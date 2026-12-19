@@ -1,0 +1,25 @@
+import P.AbcPolynomialMethod.TowerConstants.UniformPrimeVanishingOfLiftingInputs
+import P.AbcPolynomialMethod.GradedOperatorSlices.PrimeConditionDepCoeff
+import P.AbcPolynomialMethod.TowerConstants.LamIdentityMulComm
+import P.ResidueGeometry.ResidueBoundAssembly.Arithmetic
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.SizeValue
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.HradNotLt
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.FinrankBoundLeMulOfPosLeft
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.LeRflUnivSig
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.AevalIdentityAeval
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.HomOfLE
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.HkLeSelfPow
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.HQLeOfAddLeRight
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.PrimeFactorsFactorization
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.LtOfLtOfLeHxpos
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.Arithmetic
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.LogLogPos
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.ExpNatCastLeFourPow
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.DepthBoundDepth
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.LogRadicalBoundOfUniformBudget
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.ExpIdentityLogBound
+import P.AbcPolynomialMethod.ExplicitBoundsAssembly.OneLeTwoPowPowAdd
+
+-- The release's rational abc assembly (abcInequalityRationals, logarithmicRadicalBound, explicitRelativeAbc,
+-- cardConditionArithmetic_2) all ran through the existence step maxIdentity_39 and are removed.
+-- The replacement is AbsoluteShtuka.AbcFromShtuka (abc from one geometry).

@@ -1,0 +1,24 @@
+info: src/AbsoluteShtuka/Check.lean:11:0: 'AbsoluteShtuka.abc_of_shtuka' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Check.lean:20:0: nonempty_binaryGaussianModel: absent
+info: src/AbsoluteShtuka/Check.lean:20:0: nonempty_arithmeticGaussianGeometry_of_binaryModel: absent
+info: src/AbsoluteShtuka/Check.lean:20:0: maxIdentity_39: absent
+info: src/AbsoluteShtuka/Check.lean:20:0: abcInequalityRationals: absent
+info: src/AbsoluteShtuka/Check.lean:26:0: 'ShtukaCore.seam_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Check.lean:63:0: proof closure: 111759 constants, 29778 from this project
+info: src/AbsoluteShtuka/Check.lean:63:0: project modules touched by the proof: 1481
+info: src/AbsoluteShtuka/Check.lean:63:0: zMod_43: in proof as [ArithmeticProofFramework.PrimePowerModules.SubfieldSubringFlatModulesData.zMod_43]
+info: src/AbsoluteShtuka/Check.lean:63:0: IsStarExtremal: in proof as [ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.IsStarExtremal]
+info: src/AbsoluteShtuka/Check.lean:63:0: PrimeDigitModel: in proof as [ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel]
+info: src/AbsoluteShtuka/Check.lean:63:0: LiftingModel: in proof as [ArithmeticProofFramework.ResidueGeometry.LiftingModel]
+info: src/AbsoluteShtuka/Check.lean:63:0: frobeniusLimit: in proof as [ArithmeticProofFramework.ResidueGeometry.frobeniusLimit]
+info: src/AbsoluteShtuka/Check.lean:63:0: frobeniusLimitFp: in proof as [ArithmeticProofFramework.ResidueGeometry.frobeniusLimitFp]
+info: src/AbsoluteShtuka/Check.lean:63:0: DepCardCondition: in proof as [Arithmetic.AbcPolynomialMethod.DepCardCondition]
+info: src/AbsoluteShtuka/Check.lean:63:0: primeConditionDepCoeff: in proof as [Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff]
+info: src/AbsoluteShtuka/Check.lean:63:0: nonempty_binaryGaussianModel: NOT in proof
+info: src/AbsoluteShtuka/Check.lean:63:0: nonempty_arithmeticGaussianGeometry_of_binaryModel: NOT in proof
+info: src/AbsoluteShtuka/Check.lean:63:0: modules matching Ultralimits.DataAt used by the proof: 0 []
+info: src/AbsoluteShtuka/Check.lean:63:0: modules matching DyadicCycleBound used by the proof: 0 []
+info: src/AbsoluteShtuka/Check.lean:63:0: modules matching TensorValuations used by the proof: 0 []
+info: src/AbsoluteShtuka/Check.lean:63:0: modules matching FlatPrimeFunctionals used by the proof: 0 []
+info: src/AbsoluteShtuka/Check.lean:63:0: modules matching GaussianGeometryExistence used by the proof: 0 []
+info: src/AbsoluteShtuka/Check.lean:63:0: modules matching CAT0Ultralimits used by the proof: 0 []

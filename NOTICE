@@ -1,0 +1,17 @@
+absolute-shtuka-extract
+
+Derived from "Alpöge–Anonymous–Claude Lean proofs: readable edition"
+(https://github.com/AndrewVSutherland/alpoge-anon-claude, commit 91ea0fd, project 11-abc-roth-subspace-class-groups).
+Original source: Copyright 2026 Levent Alpöge.
+Readable edition: Copyright 2026 Andrew V. Sutherland.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Changes in this derivative (Dec 2026): files of project 11 were removed (existence chain and code not used by
+rational abc), import lines of 63 files were rewritten around removed files (marked "-- removed (existence chain)"
+and "-- re-routed around existence module"), the release's rational-abc assembly theorems that ran through the
+existence step (maxIdentity_39, arithmeticCondition_19, uniformPrimeVanishing_of_lifting_inputs,
+abcStatementAbcInequality, abc_and_logarithmicRadicalBound, abcInequalityRationals, abcStatementExplicitRelativeAbc,
+and the assembly in RationalAbcTheorem.lean) were removed, one private lemma in
+P/Framework/GaussianModelRealization/GaussianModels/Closed.lean was renamed (comapSubmoduleSel ->
+comapSubmoduleSel_local), and the new library src/AbsoluteShtuka/ was added.
+Mathlib is not included and is licensed separately under the Apache License 2.0.
