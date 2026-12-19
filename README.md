@@ -13,6 +13,10 @@ proof is not here.
 theorem AbsoluteShtuka.abc_of_shtuka (h : Nonempty AbsoluteShtuka.Shtuka) : AbcStatement.AbcInequality
 -- axioms: [propext, Classical.choice, Quot.sound]
 
+theorem AbsoluteShtuka.abc_release_of_shtuka (h : Nonempty AbsoluteShtuka.Shtuka) : AbcInequalityRationals.Statement
+theorem AbsoluteShtuka.logRadical_of_shtuka (h : Nonempty AbsoluteShtuka.Shtuka) : AbcStatement.LogarithmicRadicalBound
+-- (src/AbsoluteShtuka/Bridges.lean; same axioms)
+
 theorem ShtukaCore.seam_proved : ShtukaCore.Seam   -- Existence → PrimeSelection
 -- axioms: [propext, Classical.choice, Quot.sound]
 ```
@@ -20,12 +24,44 @@ theorem ShtukaCore.seam_proved : ShtukaCore.Seam   -- Existence → PrimeSelecti
 - `nonempty_binaryGaussianModel`, `nonempty_arithmeticGaussianGeometry_of_binaryModel`, `maxIdentity_39` and the
   release's `abcInequalityRationals` are **absent from the environment**, not merely unused.
 - Proof closure of `abc_of_shtuka`: 111,759 constants, of which 29,778 are from this project, in 1,481 modules.
+- `abc_of_shtuka` concludes the internal copy `AbcStatement.AbcInequality`
+  (`P/AbcPolynomialMethod/TowerConstants/AbcInequality.lean`). The release's statement
+  `AbcInequalityRationals.Statement` is a separate but identical constant; `Bridges.lean` proves the two equivalent
+  and states the result with Mathlib's `UniqueFactorizationMonoid.radical`.
 - These are **in** the proof: `frobeniusLimit`, `frobeniusLimitFp`, `PrimeDigitModel`, `LiftingModel`,
   `SubfieldSubringFlatModulesData.zMod_43`, `PointHyperplaneModel.IsStarExtremal`, `DepCardCondition`,
   `primeConditionDepCoeff`.
 - These are **not**: no constant from `Ultralimits/DataAt` (the multi-prime product), `CAT0Ultralimits`,
   `DyadicCycleBound`, `TensorValuations`, `FlatPrimeFunctionals` or `GaussianGeometryExistence`.
   Full output: `reports/check-output.txt`.
+- `frobeniusLimit` here is a strong Harder–Narasimhan (Langer) limit on P¹ read in one fibre, not a Drinfeld
+  shtuka: there is no isomorphism E ≅ F*E. `IsStarExtremal` enters only through the lifting input
+  (`arithmeticInProof_60`): the closure of `primeConditionDepCoeff` does not contain it (checked in `Report.lean`).
+- The multi-prime product `Ultralimits/DataAt` is not used, but a multi-prime mechanism is: the window primes
+  `[J¹⁰, 2J¹⁰]` of `MultiPrimeLifting` (`primesInProof_5`, `filterLeMul_7`, `filterPrimes_4`, `zModMembership_8`,
+  all in the proof).
+- `uniformPrimeVanishing_of_lifting_inputs` was emptied (its file is kept, the declaration is absent);
+  `budget_of_geometry` in `AbcFromShtuka.lean` replaces it.
+
+## Dec 19 additions: the latest research round, Lean-checked
+
+All files below compile with no `sorry`, no new axioms and no warnings; headline theorems report
+`[propext, Classical.choice, Quot.sound]` (`Round2Check.lean`, output in `reports/round2-check-output.txt`).
+
+| File | What is proved |
+|---|---|
+| `FrobeniusLine.lean` | Tracks 37/39/40. Pointwise: the integrand of `measureLogbPrime` is ≤ (p−1)²t²/2, with equality iff t ∈ μ·p^ℤ (`grid_gap_eq_iff`). Integrated: `isStarExtremal_iff_ae_grid`, i.e. `(B.ofWeight γ).IsStarExtremal ↔` γ is a.e. 0 or on the grid μ·p^ℤ. This is the release's `limIcc` plus its converse. Gap-2 instance p = 3 (integrand 2 vs bound 8). `frobeniusLimitFp_eq_onePointData`: for integer-step data the Frobenius limit on P¹(F_p) is already reached at f = 0. Track 40's depth-1 formula as plain arithmetic. |
+| `CriterionBasics.lean` | `IntegerPrimeVanishingCriterion` unfolded: `criterion_iff_forall_exists_goodAt` (by `Iff.rfl`) with the per-prime clause `GoodAt`; the criterion is free with zero stages (`criterion_zero_stages`), so all content sits in s ≥ 1. |
+| `BadPrimeCriterion.lean` | Bad-prime memo, as a theorem about the extract's own criterion. For one variable, factors u₁ = x³−x²−x−1, u₂ = x²+x−1, k = 8, z = 10⁶, J = 72 log 10: the data satisfy every hypothesis (`admissible`), yet `GoodAt` fails at p = 11 (`not_goodAt_eleven`; witness lcm(u₁², u₂²) mod 11). So any prime the criterion supplies here is ≠ 11 (`criterion_prime_ne_eleven`): the choice of prime matters. |
+| `BadPrimeEleven.lean` | Why 11: the Bézout certificate (2X²+X−6)u₂ − (2X+5)u₁ = 11, so a common root mod p forces p = 11; the common root 7 mod 11; values at 10⁶. |
+| `PrimeSelectionCounting.lean` | Track 47's reading of prime selection as elementary counting, geometry-free: Markov (`card_filter_lt_mul_le`), union bound + pigeonhole (`exists_prime_good`), the window [J¹⁰, 2J¹⁰] (`windowPrimes`, equal by `rfl` to the release's `primesInProof_5`). It states facts about the window only and does not bound the criterion's prime. |
+| `Bridges.lean` | Internal abc ⇔ release abc; `naturalRadical = UniqueFactorizationMonoid.radical`; the log-radical bound from one shtuka; and the function-field counterpart `PolyNaturalInequality` (deg c + 1 ≤ deg rad(abc) unless all derivatives vanish) from Mathlib's Mason–Stothers `Polynomial.abc`. |
+| `Report.lean` | Closure checks on `abc_of_shtuka`. Results: the Wronskian / Mason-type count on P¹ with marked points (`wronskianLeMul`, `vAddLeCard`, `polynomialNeZero`, `mulEqPow_11` in `SL2Representations/`) **is in the proof**, as are the per-prime defect `hULogBound`, `relLeAdd`, the selection lemmas and the radical lemmas `group_prime_powers_with_radical_bound`, `smallRadicalEncoding_of_primePowerGrouping`, `primeFactorsBound`. Twelve project constants in the closure mention `naturalRadical`, `Nat.primeFactors` or `Nat.factorization` in their type (listed). |
+| `Round2Check.lean` | `rfl` links between the copies and the release, and `#print axioms` for the headline theorems. |
+
+Not formalized: the Langer/HN identification of `frobeniusLimit` itself (only read off the code), the Witt-length-2
+cascade of the bad-prime memo, and the bound p ≤ 2(4 log c)¹⁰ for the prime actually used (the J re-encoding in
+`constantHInProof` is untraced).
 
 ## Layout
 
@@ -35,6 +71,7 @@ theorem ShtukaCore.seam_proved : ShtukaCore.Seam   -- Existence → PrimeSelecti
 | `src/AbsoluteShtuka/Core.lean` | definition + `ArakelovDegree` + `frobeniusLimitFp` + `IntegerPrimeVanishingCriterion`; the seams `Existence`, `PrimeSelection`, `Seam` as `Prop`s |
 | `src/AbsoluteShtuka/AbcFromShtuka.lean` | `budget_of_geometry`, `abc_of_nonempty` (the release's assembly with the geometry as a hypothesis) |
 | `src/AbsoluteShtuka/Check.lean` | `#print axioms`, absence check, proof-closure report |
+| `src/AbsoluteShtuka/{FrobeniusLine,CriterionBasics,BadPrimeCriterion,BadPrimeEleven,PrimeSelectionCounting,Bridges,Report,Round2Check}.lean` | Dec 19 additions (section above) |
 | `src/AbsoluteShtuka/ToyCurvedModel.lean` | sanity test of the finite curved digit model: for R = F_p[t]/tⁿ, R-submodules of R² as F_p-subspaces of F_p^(2n) (faithful lattice map, modular dimension law) |
 | `src/P`, `src/Q`, `src/Statements` | pruned copy of the release's project 11 |
 | `tools/` | the scripts that made the prune; `restored-files.json` lists files put back because compilation needed them |
@@ -47,7 +84,8 @@ record. Some of them sit in existence-side folders, but no constant from those f
 ## Build
 
 Lean v4.34.1 and Mathlib `d13f23b` (see `lean-toolchain` and `lake-manifest.json`).
-`lake build AbsoluteShtuka` builds 11,100 jobs, of which about 8,900 are Mathlib.
+`lake build AbsoluteShtuka` builds 11,108 jobs, of which about 8,900 are Mathlib. Where the Mathlib cache host is
+unreachable, Mathlib builds from source (about 5 hours on 4 cores).
 
 ## How the prune was made
 

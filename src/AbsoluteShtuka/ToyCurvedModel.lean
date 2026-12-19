@@ -12,6 +12,10 @@ Here we check the algebra underneath, for every `p` and `n`, inside Mathlib:
 * restriction of scalars is an injective lattice map (it commutes with `⊓` and `⊔`), so `ζ` is faithful;
 * dimensions satisfy the modular identity `dim (N ⊔ N') + dim (N ⊓ N') = dim N + dim N'`, which is exactly the
   modular law for the (dimension-normalised) indicator filtrations.
+
+Caveats from the track-40 tree-model test: this is the equal-characteristic twin of the `ℤ/p^n` model (the lattice
+isomorphism with `ℤ/p^n` was checked only for small `p`, `n`); a model of this kind satisfies the release's
+`zMod_43` only for weights in `p^ℤ`; the `zMod_5` action axioms and the Gaussian `normal` field were not tested.
 -/
 
 noncomputable section
