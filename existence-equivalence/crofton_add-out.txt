@@ -1,0 +1,16 @@
+equilateral     N= 2  Crofton(S+T)=1.7918  max+GHZ=1.7329  add axiom FAILS
+equilateral     N= 3  Crofton(S+T)=2.2822  max+GHZ=2.1383  add axiom FAILS
+equilateral     N= 4  Crofton(S+T)=2.6492  max+GHZ=2.4260  add axiom FAILS
+equilateral     N= 8  Crofton(S+T)=3.5835  max+GHZ=3.1192  add axiom FAILS
+equilateral     N=16  Crofton(S+T)=4.5661  max+GHZ=3.8123  add axiom FAILS
+right isoceles  N= 2  Crofton(S+T)=2.0789  max+GHZ=2.1635  add axiom ok
+right isoceles  N= 3  Crofton(S+T)=2.6533  max+GHZ=2.7369  add axiom ok
+right isoceles  N= 4  Crofton(S+T)=3.0798  max+GHZ=3.1438  add axiom ok
+right isoceles  N= 8  Crofton(S+T)=4.1577  max+GHZ=4.1241  add axiom FAILS
+right isoceles  N=16  Crofton(S+T)=5.2839  max+GHZ=5.1043  add axiom FAILS
+thin            N= 2  Crofton(S+T)=1.2533  max+GHZ=1.3932  add axiom ok
+thin            N= 3  Crofton(S+T)=1.6028  max+GHZ=1.7986  add axiom ok
+thin            N= 4  Crofton(S+T)=1.8604  max+GHZ=2.0863  add axiom ok
+thin            N= 8  Crofton(S+T)=2.5067  max+GHZ=2.7795  add axiom ok
+thin            N=16  Crofton(S+T)=3.1775  max+GHZ=3.4726  add axiom ok
+Crofton(GHZ_3)/log2 = 1.5  half-perimeter = 1.5

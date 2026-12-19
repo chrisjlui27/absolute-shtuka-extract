@@ -1,0 +1,32 @@
+'ArithmeticProofFramework.dyadicCycleLowerBound_tfae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProofFramework.dyadicCycleLowerBound_iff_exists_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArithmeticProofFramework.nonempty_liouvilleFlatCertificate_of_exists_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArithmeticProofFramework.TensorValuation.val_pairTensor_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArithmeticProofFramework.Flat.val_pairTensor_add_lt_crofton' depends on axioms: [propext, Classical.choice, Quot.sound]
+ArithmeticProofFramework.dyadicCycleLowerBound_tfae: closure size 51078
+  ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound: absent from environment
+  ArithmeticProofFramework.DyadicCycleBound.dualNumber_3: absent from environment
+  ArithmeticProofFramework.DyadicCycleLowerBound.maxConditionMemUniv: IN closure
+  ArithmeticProofFramework.ForAllDataTranscendentalCondition.notPosHdiam: IN closure
+  ArithmeticProofFramework.MaxCondition_2.finsuppEqAdd: IN closure
+  ArithmeticProofFramework.FlatCondition_2.flatCondition: not in closure
+ArithmeticProofFramework.dyadicCycleLowerBound_iff_exists_flat: closure size 51078
+  ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound: absent from environment
+  ArithmeticProofFramework.DyadicCycleBound.dualNumber_3: absent from environment
+  ArithmeticProofFramework.DyadicCycleLowerBound.maxConditionMemUniv: IN closure
+  ArithmeticProofFramework.ForAllDataTranscendentalCondition.notPosHdiam: IN closure
+  ArithmeticProofFramework.MaxCondition_2.finsuppEqAdd: IN closure
+  ArithmeticProofFramework.FlatCondition_2.flatCondition: not in closure
+ArithmeticProofFramework.Flat.val_pairTensor_add_lt_crofton: closure size 17198
+  ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound: absent from environment
+  ArithmeticProofFramework.DyadicCycleBound.dualNumber_3: absent from environment
+  ArithmeticProofFramework.DyadicCycleLowerBound.maxConditionMemUniv: not in closure
+  ArithmeticProofFramework.ForAllDataTranscendentalCondition.notPosHdiam: not in closure
+  ArithmeticProofFramework.MaxCondition_2.finsuppEqAdd: not in closure
+  ArithmeticProofFramework.FlatCondition_2.flatCondition: not in closure
