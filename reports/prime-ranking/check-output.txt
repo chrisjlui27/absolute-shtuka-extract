@@ -1,0 +1,14 @@
+PrimeRankingDegree : (L : Type u_1) → [Lattice L] → Type u_1
+'AbsoluteShtuka.PrimeRanking.PrimeRankingDegree.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PrimeRanking.PrimeRankingDegree.card_bad_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbsoluteShtuka.PrimeRanking.PrimeRankingDegree.exists_good_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbsoluteShtuka.PrimeRanking.ofArakelovDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PrimeRanking.release_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PrimeRanking.syl_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PrimeRanking.classicalDefect_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PrimeRanking.bad_prime_is_ranked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PrimeRanking.criterion_prime_unranked' depends on axioms: [propext, Classical.choice, Quot.sound]
