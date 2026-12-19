@@ -1,0 +1,141 @@
+case 1: u1=x**3 + x**2 + 3*x + 3 u2=x**2 + 3*x - 3 g=1 k=8 det=-315 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 2: u1=x**3 + x**2 + 3*x + 3 u2=x**2 + 3*x - 3 g=2 k=8 det=-315 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 3: u1=x**3 - 3*x**2 + 3 u2=x**3 + 2 g=1 k=8 det=-107 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 4: u1=x**3 - 3*x**2 + 3 u2=x**3 + 2 g=2 k=8 det=-107 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 5: u1=x**4 + 3*x**3 - 2*x**2 - 3*x u2=x**2 - 3*x + 3 g=1 k=12 det=387 supp=[43] bad=[] pred=[] S=True R=True t=0s
+case 6: u1=x**4 + 3*x**3 - 2*x**2 - 3*x u2=x**2 - 3*x + 3 g=2 k=12 det=387 supp=[43] bad=[43] pred=[43] S=True R=True t=0s
+case 7: u1=x**4 + x**2 + 3*x + 3 u2=x**2 - 3*x + 2 g=1 k=12 det=232 supp=[29] bad=[] pred=[] S=True R=True t=0s
+case 8: u1=x**4 + x**2 + 3*x + 3 u2=x**2 - 3*x + 2 g=2 k=12 det=232 supp=[29] bad=[29] pred=[29] S=True R=True t=0s
+case 9: u1=x**4 - x**3 + 2*x**2 + 3*x - 2 u2=x**2 + x - 3 g=1 k=12 det=251 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 10: u1=x**4 - x**3 + 2*x**2 + 3*x - 2 u2=x**2 + x - 3 g=2 k=12 det=251 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 11: u1=x**3 - 3*x**2 - 3*x - 3 u2=x**3 + 2*x**2 + x - 3 g=1 k=8 det=-1137 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 12: u1=x**3 - 3*x**2 - 3*x - 3 u2=x**3 + 2*x**2 + x - 3 g=2 k=8 det=-1137 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 13: u1=x**4 + 2*x**3 - 2*x**2 + 2 u2=x**2 - 3*x + 1 g=1 k=12 det=131 supp=[] bad=[] pred=[] S=True R=True t=0s
+case 14: u1=x**4 + 2*x**3 - 2*x**2 + 2 u2=x**2 - 3*x + 1 g=2 k=12 det=131 supp=[] bad=[] pred=[] S=True R=True t=0s
+timeout (20s): u1=x**3 + 3*x**2 u2=x**2 + x - 2 g=1
+timeout (20s): u1=x**3 + 3*x**2 u2=x**2 + x - 2 g=2
+case 15: u1=x**3 - 2*x**2 + 2*x - 2 u2=x**3 + 3*x**2 - 1 g=1 k=8 det=-289 supp=[17] bad=[] pred=[] S=True R=True t=40s
+case 16: u1=x**3 - 2*x**2 + 2*x - 2 u2=x**3 + 3*x**2 - 1 g=2 k=8 det=-289 supp=[17] bad=[] pred=[17] S=True R=False t=40s
+case 17: u1=x**2 + 3 u2=x**2 + x + 2 g=1 k=8 det=4 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 18: u1=x**2 + 3 u2=x**2 + x + 2 g=2 k=8 det=4 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 19: u1=x**2 - 2*x + 2 u2=x**2 + 2*x + 3 g=1 k=8 det=41 supp=[41] bad=[] pred=[] S=True R=True t=40s
+case 20: u1=x**2 - 2*x + 2 u2=x**2 + 2*x + 3 g=2 k=8 det=41 supp=[41] bad=[41] pred=[41] S=True R=True t=40s
+case 21: u1=x**3 - 3*x**2 + 2*x - 1 u2=x**3 + 2*x**2 + 2*x + 1 g=1 k=8 det=-133 supp=[19] bad=[] pred=[] S=True R=True t=40s
+case 22: u1=x**3 - 3*x**2 + 2*x - 1 u2=x**3 + 2*x**2 + 2*x + 1 g=2 k=8 det=-133 supp=[19] bad=[] pred=[19] S=True R=False t=40s
+case 23: u1=x**4 + x**3 + 3*x**2 + 2*x - 2 u2=x**2 - x - 1 g=1 k=12 det=-44 supp=[11] bad=[] pred=[] S=True R=True t=40s
+case 24: u1=x**4 + x**3 + 3*x**2 + 2*x - 2 u2=x**2 - x - 1 g=2 k=12 det=-44 supp=[11] bad=[11] pred=[11] S=True R=True t=40s
+case 25: u1=x**4 + 3*x**3 + x**2 + 1 u2=x**2 + 3*x - 3 g=1 k=12 det=205 supp=[41] bad=[] pred=[] S=True R=True t=40s
+case 26: u1=x**4 + 3*x**3 + x**2 + 1 u2=x**2 + 3*x - 3 g=2 k=12 det=205 supp=[41] bad=[41] pred=[41] S=True R=True t=40s
+case 27: u1=x**4 - 2*x**3 + 2*x**2 + 3*x u2=x**2 + 2 g=1 k=12 det=98 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 28: u1=x**4 - 2*x**3 + 2*x**2 + 3*x u2=x**2 + 2 g=2 k=12 det=98 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 29: u1=x**3 - x**2 + x + 2 u2=x**2 + 3*x + 2 g=1 k=8 det=12 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 30: u1=x**3 - x**2 + x + 2 u2=x**2 + 3*x + 2 g=2 k=8 det=12 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 31: u1=x**3 - 3*x**2 + 2 u2=x**3 + x**2 - 3*x + 3 g=1 k=8 det=-242 supp=[11] bad=[] pred=[] S=True R=True t=40s
+case 32: u1=x**3 - 3*x**2 + 2 u2=x**3 + x**2 - 3*x + 3 g=2 k=8 det=-242 supp=[11] bad=[] pred=[11] S=True R=False t=40s
+case 33: u1=x**2 - 3 u2=x**2 - x + 2 g=1 k=8 det=22 supp=[11] bad=[] pred=[] S=True R=True t=40s
+case 34: u1=x**2 - 3 u2=x**2 - x + 2 g=2 k=8 det=22 supp=[11] bad=[11] pred=[11] S=True R=True t=40s
+case 35: u1=x**3 + x**2 + 3*x + 1 u2=x**2 - 2*x g=1 k=8 det=19 supp=[19] bad=[] pred=[] S=True R=True t=40s
+case 36: u1=x**3 + x**2 + 3*x + 1 u2=x**2 - 2*x g=2 k=8 det=19 supp=[19] bad=[19] pred=[19] S=True R=True t=40s
+case 37: u1=x**3 + 3*x**2 + x - 1 u2=x**3 - x + 2 g=1 k=8 det=32 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 38: u1=x**3 + 3*x**2 + x - 1 u2=x**3 - x + 2 g=2 k=8 det=32 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 39: u1=x**2 + 3 u2=x**2 + 3*x + 3 g=1 k=8 det=27 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 40: u1=x**2 + 3 u2=x**2 + 3*x + 3 g=2 k=8 det=27 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 41: u1=x**3 + x**2 + 3*x + 1 u2=x**2 - 2*x g=1 k=8 det=19 supp=[19] bad=[] pred=[] S=True R=True t=40s
+case 42: u1=x**3 + x**2 + 3*x + 1 u2=x**2 - 2*x g=2 k=8 det=19 supp=[19] bad=[19] pred=[19] S=True R=True t=40s
+case 43: u1=x**2 + 3 u2=x**2 - x + 1 g=1 k=8 det=7 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 44: u1=x**2 + 3 u2=x**2 - x + 1 g=2 k=8 det=7 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 45: u1=x**3 + x**2 u2=x**2 + 3*x - 1 g=1 k=8 det=-3 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 46: u1=x**3 + x**2 u2=x**2 + 3*x - 1 g=2 k=8 det=-3 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 47: u1=x**4 - x**3 - 3*x**2 + x + 1 u2=x**2 + x + 3 g=1 k=12 det=389 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 48: u1=x**4 - x**3 - 3*x**2 + x + 1 u2=x**2 + x + 3 g=2 k=12 det=389 supp=[] bad=[] pred=[] S=True R=True t=40s
+case 49: u1=x**3 + x - 3 u2=x**3 + 3*x**2 - 2*x + 2 g=1 k=8 det=-551 supp=[19, 29] bad=[] pred=[] S=True R=True t=41s
+case 50: u1=x**3 + x - 3 u2=x**3 + 3*x**2 - 2*x + 2 g=2 k=8 det=-551 supp=[19, 29] bad=[] pred=[19, 29] S=True R=False t=41s
+case 51: u1=x**3 + x**2 + x - 2 u2=x**2 + 3*x - 3 g=1 k=8 det=4 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 52: u1=x**3 + x**2 + x - 2 u2=x**2 + 3*x - 3 g=2 k=8 det=4 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 53: u1=x**3 - 3*x**2 + 3*x + 2 u2=x**3 - 3*x**2 - 3*x + 3 g=1 k=8 det=-523 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 54: u1=x**3 - 3*x**2 + 3*x + 2 u2=x**3 - 3*x**2 - 3*x + 3 g=2 k=8 det=-523 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 55: u1=x**2 - 3 u2=x**2 + 3*x + 3 g=1 k=8 det=9 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 56: u1=x**2 - 3 u2=x**2 + 3*x + 3 g=2 k=8 det=9 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 57: u1=x**3 - 2*x**2 - x - 3 u2=x**3 + 3*x**2 + x - 2 g=1 k=8 det=-765 supp=[17] bad=[] pred=[] S=True R=True t=41s
+case 58: u1=x**3 - 2*x**2 - x - 3 u2=x**3 + 3*x**2 + x - 2 g=2 k=8 det=-765 supp=[17] bad=[] pred=[17] S=True R=False t=41s
+case 59: u1=x**3 - x**2 - 3*x - 2 u2=x**3 - 2*x**2 - x + 1 g=1 k=8 det=-7 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 60: u1=x**3 - x**2 - 3*x - 2 u2=x**3 - 2*x**2 - x + 1 g=2 k=8 det=-7 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 61: u1=x**3 + 2*x**2 - x + 2 u2=x**2 + 2*x - 1 g=1 k=8 det=4 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 62: u1=x**3 + 2*x**2 - x + 2 u2=x**2 + 2*x - 1 g=2 k=8 det=4 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 63: u1=x**4 + 2*x**3 - x**2 u2=x**2 - 3*x - 3 g=1 k=12 det=-369 supp=[41] bad=[] pred=[] S=True R=True t=41s
+case 64: u1=x**4 + 2*x**3 - x**2 u2=x**2 - 3*x - 3 g=2 k=12 det=-369 supp=[41] bad=[41] pred=[41] S=True R=True t=41s
+case 65: u1=x**3 - x u2=x**3 + 3*x**2 - 2*x - 1 g=1 k=8 det=3 supp=[] bad=[] pred=[] S=True R=True t=41s
+case 66: u1=x**3 - x u2=x**3 + 3*x**2 - 2*x - 1 g=2 k=8 det=3 supp=[] bad=[] pred=[] S=True R=True t=41s
+timeout (20s): u1=x**2 - x + 2 u2=x**2 + x - 2 g=1
+timeout (20s): u1=x**2 - x + 2 u2=x**2 + x - 2 g=2
+case 67: u1=x**4 + 3*x**3 - 3*x**2 - 2*x - 3 u2=x**2 - 2 g=1 k=12 det=-7 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 68: u1=x**4 + 3*x**3 - 3*x**2 - 2*x - 3 u2=x**2 - 2 g=2 k=12 det=-7 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 69: u1=x**2 + 2*x - 2 u2=x**2 + 2 g=1 k=8 det=24 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 70: u1=x**2 + 2*x - 2 u2=x**2 + 2 g=2 k=8 det=24 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 71: u1=x**4 + x**3 + 3*x**2 - 2*x + 2 u2=x**2 + 3*x + 2 g=1 k=12 det=182 supp=[13] bad=[] pred=[] S=True R=True t=81s
+case 72: u1=x**4 + x**3 + 3*x**2 - 2*x + 2 u2=x**2 + 3*x + 2 g=2 k=12 det=182 supp=[13] bad=[13] pred=[13] S=True R=True t=81s
+case 73: u1=x**4 - 2*x**3 + x**2 + 2*x - 3 u2=x**2 + 2 g=1 k=12 det=73 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 74: u1=x**4 - 2*x**3 + x**2 + 2*x - 3 u2=x**2 + 2 g=2 k=12 det=73 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 75: u1=x**3 + 2*x**2 + 2*x u2=x**3 - 3*x**2 + 2*x - 1 g=1 k=8 det=101 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 76: u1=x**3 + 2*x**2 + 2*x u2=x**3 - 3*x**2 + 2*x - 1 g=2 k=8 det=101 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 77: u1=x**3 - 2*x**2 - 3*x - 1 u2=x**2 - 3*x + 3 g=1 k=8 det=79 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 78: u1=x**3 - 2*x**2 - 3*x - 1 u2=x**2 - 3*x + 3 g=2 k=8 det=79 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 79: u1=x**2 - x - 1 u2=x**2 + 2*x - 2 g=1 k=8 det=-11 supp=[11] bad=[] pred=[] S=True R=True t=81s
+case 80: u1=x**2 - x - 1 u2=x**2 + 2*x - 2 g=2 k=8 det=-11 supp=[11] bad=[11] pred=[11] S=True R=True t=81s
+case 81: u1=x**4 + x**3 - x**2 - 2*x - 3 u2=x**2 + x + 3 g=1 k=12 det=75 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 82: u1=x**4 + x**3 - x**2 - 2*x - 3 u2=x**2 + x + 3 g=2 k=12 det=75 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 83: u1=x**2 + x + 3 u2=x**2 - 2*x + 1 g=1 k=8 det=25 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 84: u1=x**2 + x + 3 u2=x**2 - 2*x + 1 g=2 k=8 det=25 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 85: u1=x**4 - 2*x**3 + 3*x**2 + 3*x + 3 u2=x**2 + 3*x + 2 g=1 k=12 det=246 supp=[41] bad=[] pred=[] S=True R=True t=81s
+case 86: u1=x**4 - 2*x**3 + 3*x**2 + 3*x + 3 u2=x**2 + 3*x + 2 g=2 k=12 det=246 supp=[41] bad=[41] pred=[41] S=True R=True t=81s
+case 87: u1=x**2 - 2 u2=x**2 - x - 3 g=1 k=8 det=-1 supp=[] bad=[] pred=[] S=True R=True t=81s
+case 88: u1=x**2 - 2 u2=x**2 - x - 3 g=2 k=8 det=-1 supp=[] bad=[] pred=[] S=True R=True t=81s
+timeout (20s): u1=x**3 + x**2 + 2*x u2=x**2 + x - 2 g=1
+timeout (20s): u1=x**3 + x**2 + 2*x u2=x**2 + x - 2 g=2
+case 89: u1=x**4 - 3*x**3 + 2*x**2 - 1 u2=x**2 + x g=1 k=12 det=-5 supp=[] bad=[] pred=[] S=True R=True t=121s
+case 90: u1=x**4 - 3*x**3 + 2*x**2 - 1 u2=x**2 + x g=2 k=12 det=-5 supp=[] bad=[] pred=[] S=True R=True t=121s
+case 91: u1=x**2 - x + 1 u2=x**2 + 3*x g=1 k=8 det=13 supp=[13] bad=[13] pred=[] S=True R=False t=121s
+case 92: u1=x**2 - x + 1 u2=x**2 + 3*x g=2 k=8 det=13 supp=[13] bad=[13] pred=[13] S=True R=True t=121s
+case 93: u1=x**3 - 3*x**2 - 2*x - 2 u2=x**3 + 3*x**2 - x + 3 g=1 k=8 det=-1098 supp=[61] bad=[] pred=[] S=True R=True t=121s
+case 94: u1=x**3 - 3*x**2 - 2*x - 2 u2=x**3 + 3*x**2 - x + 3 g=2 k=8 det=-1098 supp=[61] bad=[] pred=[61] S=True R=False t=121s
+timeout (20s): u1=x**3 - x**2 - 2 u2=x**2 - x + 2 g=1
+timeout (20s): u1=x**3 - x**2 - 2 u2=x**2 - x + 2 g=2
+case 95: u1=x**2 + 3*x u2=x**2 + x - 1 g=1 k=8 det=-5 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 96: u1=x**2 + 3*x u2=x**2 + x - 1 g=2 k=8 det=-5 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 97: u1=x**2 - 2*x - 2 u2=x**2 - 2*x + 1 g=1 k=8 det=9 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 98: u1=x**2 - 2*x - 2 u2=x**2 - 2*x + 1 g=2 k=8 det=9 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 99: u1=x**3 - x**2 + 3*x - 1 u2=x**2 + x + 1 g=1 k=8 det=13 supp=[13] bad=[] pred=[] S=True R=True t=161s
+case 100: u1=x**3 - x**2 + 3*x - 1 u2=x**2 + x + 1 g=2 k=8 det=13 supp=[13] bad=[13] pred=[13] S=True R=True t=161s
+case 101: u1=x**3 - x**2 - x - 1 u2=x**3 - 3*x**2 - x - 2 g=1 k=8 det=11 supp=[11] bad=[] pred=[] S=True R=True t=161s
+case 102: u1=x**3 - x**2 - x - 1 u2=x**3 - 3*x**2 - x - 2 g=2 k=8 det=11 supp=[11] bad=[] pred=[11] S=True R=False t=161s
+case 103: u1=x**4 - 2*x**3 + x**2 + x + 3 u2=x**2 - 3*x - 1 g=1 k=12 det=183 supp=[61] bad=[] pred=[] S=True R=True t=161s
+case 104: u1=x**4 - 2*x**3 + x**2 + x + 3 u2=x**2 - 3*x - 1 g=2 k=12 det=183 supp=[61] bad=[61] pred=[61] S=True R=True t=161s
+case 105: u1=x**2 - 3 u2=x**2 + 3 g=1 k=8 det=36 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 106: u1=x**2 - 3 u2=x**2 + 3 g=2 k=8 det=36 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 107: u1=x**3 + 3*x**2 - 2*x - 1 u2=x**2 - 3*x + 1 g=1 k=8 det=-41 supp=[41] bad=[] pred=[] S=True R=True t=161s
+case 108: u1=x**3 + 3*x**2 - 2*x - 1 u2=x**2 - 3*x + 1 g=2 k=8 det=-41 supp=[41] bad=[41] pred=[41] S=True R=True t=161s
+case 109: u1=x**4 - 3*x**3 + x**2 + x - 2 u2=x**2 + x - 3 g=1 k=12 det=-181 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 110: u1=x**4 - 3*x**3 + x**2 + x - 2 u2=x**2 + x - 3 g=2 k=12 det=-181 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 111: u1=x**3 - x**2 - x + 1 u2=x**3 + x**2 - 3*x g=1 k=8 det=-3 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 112: u1=x**3 - x**2 - x + 1 u2=x**3 + x**2 - 3*x g=2 k=8 det=-3 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 113: u1=x**3 - 3*x**2 + 3*x - 3 u2=x**3 + 3*x**2 - x - 3 g=1 k=8 det=-1320 supp=[11] bad=[] pred=[] S=True R=True t=161s
+case 114: u1=x**3 - 3*x**2 + 3*x - 3 u2=x**3 + 3*x**2 - x - 3 g=2 k=8 det=-1320 supp=[11] bad=[] pred=[11] S=True R=False t=161s
+case 115: u1=x**2 - 3*x u2=x**2 - 3*x + 3 g=1 k=8 det=9 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 116: u1=x**2 - 3*x u2=x**2 - 3*x + 3 g=2 k=8 det=9 supp=[] bad=[] pred=[] S=True R=True t=161s
+case 117: u1=x**2 - 2*x - 2 u2=x**2 + 3*x + 1 g=1 k=8 det=-11 supp=[11] bad=[] pred=[] S=True R=True t=161s
+case 118: u1=x**2 - 2*x - 2 u2=x**2 + 3*x + 1 g=2 k=8 det=-11 supp=[11] bad=[11] pred=[11] S=True R=True t=161s
+case 119: u1=x**4 - 2*x**3 - 3*x**2 - 2 u2=x**2 + 2*x - 2 g=1 k=12 det=-296 supp=[37] bad=[] pred=[] S=True R=True t=161s
+case 120: u1=x**4 - 2*x**3 - 3*x**2 - 2 u2=x**2 + 2*x - 2 g=2 k=12 det=-296 supp=[37] bad=[37] pred=[37] S=True R=True t=161s
+timeouts skipped=8
+cases=120 (with nonempty support in 11..61: 52, with a bad prime: 19)  time=161s
+(S) bad subset of join-defect support: 120/120
+(R) bad == {l in supp : g*e_l*tau >= 1/k}: 111/120
+  violation: ('x**3 - 2*x**2 + 2*x - 2', 'x**3 + 3*x**2 - 1', 2, [], {17: (2, 1)}, [17])
+  violation: ('x**3 - 3*x**2 + 2*x - 1', 'x**3 + 2*x**2 + 2*x + 1', 2, [], {19: (1, 1)}, [19])
+  violation: ('x**3 - 3*x**2 + 2', 'x**3 + x**2 - 3*x + 3', 2, [], {11: (2, 1)}, [11])
+  violation: ('x**3 + x - 3', 'x**3 + 3*x**2 - 2*x + 2', 2, [], {19: (1, 1), 29: (1, 1)}, [19, 29])
+  violation: ('x**3 - 2*x**2 - x - 3', 'x**3 + 3*x**2 + x - 2', 2, [], {17: (1, 1)}, [17])
+  violation: ('x**2 - x + 1', 'x**2 + 3*x', 1, [13], {13: (1, 1)}, [])
+  violation: ('x**3 - 3*x**2 - 2*x - 2', 'x**3 + 3*x**2 - x + 3', 2, [], {61: (1, 1)}, [61])
+  violation: ('x**3 - x**2 - x - 1', 'x**3 - 3*x**2 - x - 2', 2, [], {11: (1, 1)}, [11])
+  violation: ('x**3 - 3*x**2 + 3*x - 3', 'x**3 + 3*x**2 - x - 3', 2, [], {11: (1, 1)}, [11])
