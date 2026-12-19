@@ -1,0 +1,9 @@
+info: src/AbsoluteShtuka/Proof/Check.lean:14:0: 'AbsoluteShtuka.Proof.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Proof/Check.lean:15:0: 'AbsoluteShtuka.Proof.abc_of_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Proof/Check.lean:16:0: 'AbsoluteShtuka.Proof.logRadicalBound_of_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Proof/Check.lean:17:0: 'AbsoluteShtuka.Proof.criterionBudget_of_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Proof/Check.lean:18:0: 'AbsoluteShtuka.Proof.radicalBound_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Proof/Check.lean:19:0: 'AbsoluteShtuka.Proof.abc_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Proof/Check.lean:20:0: 'AbsoluteShtuka.Proof.PrimeRanking.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Proof/Check.lean:21:0: 'AbsoluteShtuka.Proof.flat_val_lt_crofton' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11116 jobs). No errors, no warnings in src/AbsoluteShtuka/Proof*, no sorry.
