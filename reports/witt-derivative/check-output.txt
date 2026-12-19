@@ -1,0 +1,17 @@
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:20:0: 'AbsoluteShtuka.WittDerivative.ShiftDerivation.elim_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:21:0: 'AbsoluteShtuka.WittDerivative.ShiftDerivation.ofWitt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:22:0: 'AbsoluteShtuka.WittDerivative.jet_elim_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:23:0: 'AbsoluteShtuka.WittDerivative.WittTranslationBase.exists_base_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:24:0: 'AbsoluteShtuka.WittDerivative.pushNot_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:25:0: 'AbsoluteShtuka.WittDerivative.shift_does_not_choose_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: shift identity constants named finsuppIdentity_21: [ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.finsuppIdentity_21]
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: elimination (elim, FactorialMvPolynomialCondition) [Arithmetic.WittCoordinateVanishing.elim]: closure 41030; shift identity: true; Witt-Taylor D: true; TensorValuations constants: 0; ArithmeticGaussianGeometry: false
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: vanishing transfer (arithmeticInProof_46, `span` input of the criterion) [Arithmetic.WittCoordinateVanishing.arithmeticInProof_46]: closure 41030; shift identity: true; Witt-Taylor D: true; TensorValuations constants: 0; ArithmeticGaussianGeometry: false
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: lifting input (primeConditionDepCoeff, `subfieldIff` input) [Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff]: closure 80197; shift identity: false; Witt-Taylor D: true; TensorValuations constants: 0; ArithmeticGaussianGeometry: false
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: prime selection from the geometry (arithmeticCondition_19_of) [Arithmetic.AbcPolynomialMethod.arithmeticCondition_19_of]: closure 79723; shift identity: false; Witt-Taylor D: false; TensorValuations constants: 0; ArithmeticGaussianGeometry: true
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: criterion budget (budget_of_geometry) [Arithmetic.AbcPolynomialMethod.budget_of_geometry]: closure 110932; shift identity: true; Witt-Taylor D: true; TensorValuations constants: 0; ArithmeticGaussianGeometry: true
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: abc from one geometry [Arithmetic.AbcPolynomialMethod.abc_of_nonempty]: closure 111757; shift identity: true; Witt-Taylor D: true; TensorValuations constants: 0; ArithmeticGaussianGeometry: true
+info: src/AbsoluteShtuka/WittDerivativeCheck.lean:83:0: direct users of the shift identity in the abc closure: [ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.FinsuppWeightTheory.finsuppIdentity_34]
+Build completed successfully (11098 jobs).
