@@ -1,0 +1,9 @@
+p=3 n=2 witt: E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): True;  E_j^p Q == 0 always: False
+p=3 n=2 jet : E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): False;  E_j^p Q == 0 always: True
+p=5 n=2 witt: E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): True;  E_j^p Q == 0 always: False
+p=5 n=2 jet : E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): False;  E_j^p Q == 0 always: True
+p=7 n=2 witt: E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): True;  E_j^p Q == 0 always: False
+p=7 n=2 jet : E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): False;  E_j^p Q == 0 always: True
+p=3 n=3 witt: E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): True;  E_j^p Q == 0 always: False
+p=3 n=3 jet : E_j^p == d/dx_(j+1) on 3 random Q, j=n-2 (one below top): False;  E_j^p Q == 0 always: True
+n=2, p=5: E_0 x1 = -x0**4   E_0 x0 = 1   E_1 x1 = 1
