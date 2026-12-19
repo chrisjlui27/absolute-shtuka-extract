@@ -1,0 +1,36 @@
+# lake build AbsoluteShtuka, Dec 19 2026 (Lean 4.34.1, Mathlib d13f23b): Report.lean and Round2Check.lean
+info: src/AbsoluteShtuka/Report.lean:82:0: proof closure: 111759 constants, 29778 from this project
+info: src/AbsoluteShtuka/Report.lean:82:0: vAddLeCard: in proof as [ArithmeticProofFramework.ResidueGeometry.OnePointInftyTheory.vAddLeCard]
+info: src/AbsoluteShtuka/Report.lean:82:0: wronskianLeMul: in proof as [ArithmeticProofFramework.ResidueGeometry.OnePointInftyTheory.wronskianLeMul]
+info: src/AbsoluteShtuka/Report.lean:82:0: polynomialNeZero: in proof as [ArithmeticProofFramework.ResidueGeometry.OnePointInftyTheory.polynomialNeZero]
+info: src/AbsoluteShtuka/Report.lean:82:0: mulEqPow_11: in proof as [ArithmeticProofFramework.ResidueGeometry.OnePointInftyTheory.mulEqPow_11]
+info: src/AbsoluteShtuka/Report.lean:82:0: hULogBound: in proof as [ExplicitBounds.PrimesStepTheory.hULogBound]
+info: src/AbsoluteShtuka/Report.lean:82:0: relLeAdd: in proof as [ArithmeticProofFramework.AddNeTopToRealLeAddTheory.relLeAdd]
+info: src/AbsoluteShtuka/Report.lean:82:0: filterPrimes_4: in proof as [ExplicitBounds.filterPrimes_4]
+info: src/AbsoluteShtuka/Report.lean:82:0: filterLeMul_7: in proof as [_private.P.AbcPolynomialMethod.MultiPrimeLifting.ExpIsUnitCondition.0.ExplicitBounds.filterLeMul_7]
+info: src/AbsoluteShtuka/Report.lean:82:0: zModMembership_8: in proof as [ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.IterateClass.zModMembership_8]
+info: src/AbsoluteShtuka/Report.lean:82:0: valuationConditionDvdFinrankBound: in proof as [ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.valuationConditionDvdFinrankBound]
+info: src/AbsoluteShtuka/Report.lean:82:0: group_prime_powers_with_radical_bound: in proof as [ExplicitBounds.EffectiveInequalities.RationalAbc.group_prime_powers_with_radical_bound]
+info: src/AbsoluteShtuka/Report.lean:82:0: smallRadicalEncoding_of_primePowerGrouping: in proof as [ExplicitBounds.EffectiveInequalities.RationalAbc.smallRadicalEncoding_of_primePowerGrouping]
+info: src/AbsoluteShtuka/Report.lean:82:0: primeFactorsBound: in proof as [ArithmeticProofFramework.ResidueGeometry.UltrafilterTendstoAtTopRepData.primeFactorsBound,
+info: src/AbsoluteShtuka/Report.lean:82:0: IsStarExtremal: in proof as [ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.IsStarExtremal]
+info: src/AbsoluteShtuka/Report.lean:82:0: arithmeticInProof_60: in proof as [Arithmetic.E.WidthExponentTheory.arithmeticInProof_60]
+info: src/AbsoluteShtuka/Report.lean:84:0: closure of [Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff]: 80197 constants
+info: src/AbsoluteShtuka/Report.lean:84:0: IsStarExtremal: NOT in closure
+info: src/AbsoluteShtuka/Report.lean:84:0: constants with an IsStarExtremal name component: 0 []
+info: src/AbsoluteShtuka/Report.lean:86:0: closure constants from this project whose type mentions naturalRadical / Nat.primeFactors / Nat.factorization: 12
+info: src/AbsoluteShtuka/Report.lean:86:0: [_private.P.AbcPolynomialMethod.ExplicitBoundsAssembly.LtOfLtOfLeHxpos.0.ExplicitBounds.EffectiveInequalities.RationalAbc.naturalRadicalPos,
+info: src/AbsoluteShtuka/Report.lean:88:0: uniformPrimeVanishing_of_lifting_inputs: absent
+info: src/AbsoluteShtuka/Round2Check.lean:24:0: 'AbsoluteShtuka.abc_release_of_shtuka' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:25:0: 'AbsoluteShtuka.logRadical_of_shtuka' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:26:0: 'AbsoluteShtuka.polyNaturalInequality_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:27:0: 'AbsoluteShtuka.FrobeniusLine.isStarExtremal_iff_ae_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:28:0: 'AbsoluteShtuka.FrobeniusLine.grid_gap_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:29:0: 'AbsoluteShtuka.FrobeniusLine.frobeniusLimitFp_eq_onePointData' depends on axioms: [propext,
+info: src/AbsoluteShtuka/Round2Check.lean:30:0: 'AbsoluteShtuka.Criterion.criterion_zero_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:31:0: 'AbsoluteShtuka.Criterion.criterion_iff_forall_exists_goodAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:32:0: 'AbsoluteShtuka.PrimeSelection.exists_prime_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:33:0: 'AbsoluteShtuka.BadPrime.prime_eq_eleven_of_common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:34:0: 'AbsoluteShtuka.BadPrimeCriterion.not_goodAt_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/Round2Check.lean:35:0: 'AbsoluteShtuka.BadPrimeCriterion.criterion_prime_ne_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (11108 jobs).
