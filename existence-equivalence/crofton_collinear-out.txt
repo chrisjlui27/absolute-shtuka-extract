@@ -1,0 +1,10 @@
+N= 2 |pq|=1 |qr|=1: ranks p|qr=2, pq|r=2; Crofton=1.3863  flat bound=2.0794  no contradiction
+N= 2 |pq|=1 |qr|=0.5: ranks p|qr=2, pq|r=2; Crofton=1.0397  flat bound=1.7329  no contradiction
+N= 3 |pq|=1 |qr|=1: ranks p|qr=3, pq|r=3; Crofton=2.1972  flat bound=2.4849  no contradiction
+N= 3 |pq|=1 |qr|=0.5: ranks p|qr=3, pq|r=3; Crofton=1.6479  flat bound=2.1383  no contradiction
+N= 4 |pq|=1 |qr|=1: ranks p|qr=4, pq|r=4; Crofton=2.7726  flat bound=2.7726  no contradiction
+N= 4 |pq|=1 |qr|=0.5: ranks p|qr=4, pq|r=4; Crofton=2.0794  flat bound=2.4260  no contradiction
+N= 8 |pq|=1 |qr|=1: ranks p|qr=8, pq|r=8; Crofton=4.1589  flat bound=3.4657  Crofton exceeds every flat
+N= 8 |pq|=1 |qr|=0.5: ranks p|qr=8, pq|r=8; Crofton=3.1192  flat bound=3.1192  no contradiction
+N=16 |pq|=1 |qr|=1: ranks p|qr=16, pq|r=16; Crofton=5.5452  flat bound=4.1589  Crofton exceeds every flat
+N=16 |pq|=1 |qr|=0.5: ranks p|qr=16, pq|r=16; Crofton=4.1589  flat bound=3.8123  Crofton exceeds every flat
