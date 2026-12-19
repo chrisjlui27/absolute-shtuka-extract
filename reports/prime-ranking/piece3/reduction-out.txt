@@ -1,0 +1,4 @@
+pairs=300  (prime,depth) checks=3000  with nonzero predicted deficit=477
+join size  = n*rank(A+B) - sum min(n, v_p d_i): 3000/3000
+meet size  = n*rank(AcapB) + sum min(n, v_p d_i): 3000/3000
+reduction commutes with +,cap  <=>  p does not divide #T : 3000/3000
