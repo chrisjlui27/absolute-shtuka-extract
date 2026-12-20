@@ -1,0 +1,13 @@
+note: using toolchain 'v4.34.1' from override set on '/home/user/absolute-shtuka-extract/fold'
+note: to remove: elan override unset --path '/home/user/absolute-shtuka-extract/fold' | to suppress: ELAN_NO_OVERRIDE_NOTICE=1
+'Fold.square_gradesWithRebate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.square_carriesImages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.agg_gradesWithRebate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.agg_carriesImages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.agg_rank_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.frobenius_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.frobenius_iterate_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.map_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.map_leg_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.map_span_leg_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fold.lens_frobenius_gluing' depends on axioms: [propext, Classical.choice, Quot.sound]
