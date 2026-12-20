@@ -1,0 +1,5 @@
+import AbsoluteShtuka.PrimeRankingPiece3
+open AbsoluteShtuka.PrimeRanking
+#print axioms syl_map_det
+#print axioms reduction_faithful_iff
+#print axioms faithful_iff_unranked
