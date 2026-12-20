@@ -1,12 +1,5 @@
 import P.ResidueGeometry.ScaleRegimes.GoodLam
 import Mathlib  -- was reached through a removed existence module
-import P.Framework.GaussianModelRealization.GaussianModels.GaussianGeometry  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.Coord  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.HIDependsOn  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.IsUniformLocalComp  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.MvPolynomialEqAlgOfSize  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.ProductSubmodules  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.Renaming  -- re-routed around existence module
 -- removed (existence chain): import P.GaloisReductionEstimates.UniformModularVariables.FoundationsLemmas
 import P.Framework.PrimePowerFiltrations.EquivariantRules.LocLeAdd
 import P.ResidueGeometry.ScaleRegimes.SitesLam2

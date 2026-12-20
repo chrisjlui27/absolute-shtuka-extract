@@ -1,7 +1,6 @@
 import P.Framework.ArakelovDegreeBounds.FiltrationHeights.MvPolynomialLog
 import P.Framework.ArakelovDegreeBounds.MapDegreeDefects.DivRightStep
 import Mathlib  -- was reached through a removed existence module
-import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition  -- re-routed around existence module
 -- removed (existence chain): import P.LocalDegreesAtPrimes.PrimeWeightedDegrees.AtTop4
 import P.Framework.ArakelovDegreeBounds.FiltrationHeights.PrimesIsCoprimeCondition
 import P.Framework.BinaryFormFiltrations.LocalConditionsAtPoints.LinearMapMulLeft

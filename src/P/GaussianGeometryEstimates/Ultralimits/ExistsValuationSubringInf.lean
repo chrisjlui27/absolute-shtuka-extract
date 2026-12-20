@@ -2,6 +2,7 @@ module
 
 public import P.GaussianGeometryEstimates.Ultralimits.Dense
 import P.GaussianGeometryEstimates.Ultralimits.HaveI
+public import P.LocalDegreesAtPrimes.FinrankAndSaturationBounds.LamTendstoAtTopMono
 
 @[expose] public section
 

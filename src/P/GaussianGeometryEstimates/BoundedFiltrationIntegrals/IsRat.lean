@@ -5,6 +5,7 @@ public import P.RationalPointApproximation.FamilyResidueBounds.FoundationsLemmas
 import P.Framework.PrimePowerFiltrations.EquivariantRules.MatrixCondition
 import P.Framework.ArakelovDegreeBounds.BoundedStepFiltrations.MidLeDist
 import P.Framework.ArakelovDegreeBounds.BoundedStepFiltrations.LowStepFtopDataMono
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.MvPolynomialLog
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import P.Framework.PointHyperplaneModels.SL2Representations.UnivIdentity
 public import P.Framework.PointHyperplaneModels.SL2Representations.OnePointCondition
 import P.Framework.PointHyperplaneModels.SL2Representations.ToNatIdentity
+public import P.Framework.PointHyperplaneModels.SL2Representations.ExistsMatrixTrace
 
 @[expose] public section
 

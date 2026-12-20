@@ -4,6 +4,7 @@ public import P.Framework.PointHyperplaneModels.SL2Representations.UnivIdentity
 public import P.Framework.PointHyperplaneModels.SL2Representations.OnePointCondition
 public import P.Framework.PointHyperplaneModels.SL2Representations.AppGtGt
 import P.Framework.PointHyperplaneModels.SL2Representations.EvenTwoMulStarGt
+public import P.Framework.PointHyperplaneModels.SL2Representations.ExistsMatrixTrace
 
 @[expose] public section
 

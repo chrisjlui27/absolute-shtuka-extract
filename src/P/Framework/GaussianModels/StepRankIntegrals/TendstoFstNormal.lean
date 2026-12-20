@@ -5,6 +5,7 @@ import P.Framework.GaussianModels.StepRankIntegrals.BoxValuationBoundEq
 import P.Framework.GaussianModels.StepRankIntegrals.CardIdentity
 import P.Framework.GaussianModels.StepRankIntegrals.ExpIdentity
 import P.Framework.GaussianModelRealization.PartitionPaths.YLeValuationBound
+public import P.Framework.GaussianModelRealization.PartitionPaths.PartitionPathNorm
 
 @[expose] public section
 

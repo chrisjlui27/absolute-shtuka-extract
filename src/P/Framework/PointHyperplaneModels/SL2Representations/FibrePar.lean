@@ -1,6 +1,7 @@
 module
 
 public import P.Framework.PointHyperplaneModels.SL2Representations.OnePointCondition
+public import P.Framework.PointHyperplaneModels.SL2Representations.ExistsMatrixTrace
 
 @[expose] public section
 

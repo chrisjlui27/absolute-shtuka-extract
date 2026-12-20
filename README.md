@@ -97,6 +97,14 @@ effective abc with constant `tower 3 (x + 1)`. So a candidate Definition only ha
 `Proof/Check.lean` checks the agreement with `ShtukaCore.{Existence, PrimeSelection, Seam}` by `rfl` and prints
 axioms (`[propext, Classical.choice, Quot.sound]` for all headline theorems; `reports/proof-layer-check-output.txt`).
 
+## Stage 2 prune (Dec 20)
+
+The existence re-route imports are gone where they were not needed (`reports/prune-stage2.md`). The extract is now
+1,772 Lean files (about 231k lines), down from 2,202 (286k). The 430 deleted modules are almost all existence-side:
+`DyadicCycleBound` (206), `FlatPrimeFunctionals` (87), `GaussianModelRealization` (47), `TensorValuationMetrics`
+(31), `GaussianModels` (30), `TensorValuations` (26). The proof closure is unchanged (111,759 constants, 1,481
+modules, standard axioms), and `lake build` completes in 10,696 jobs.
+
 ## Layout
 
 | Path | What |

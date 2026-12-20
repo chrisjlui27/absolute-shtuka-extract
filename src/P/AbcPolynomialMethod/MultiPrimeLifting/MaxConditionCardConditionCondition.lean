@@ -1,7 +1,6 @@
 import P.AbcPolynomialMethod.MultiPrimeLifting.CardCondition
 import P.AbcPolynomialMethod.MultiPrimeLifting.ExpIsUnitCondition
 import Mathlib  -- was reached through a removed existence module
-import P.AbcPolynomialMethod.MultiPrimeLifting.CastOfNatExpLog  -- re-routed around existence module
 -- removed (existence chain): import P.AbcPolynomialMethod.MultiPrimeLifting.ResLog
 import P.AbcPolynomialMethod.MultiPrimeLifting.ExplicitBoundsCondition
 import P.AbcPolynomialMethod.MultiPrimeLifting.RootAckLamCondition

@@ -1,5 +1,6 @@
 module
 
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.SubBound
 public import P.Framework.BinaryFormFiltrations.SaturatedFamilies.TruncComapEq
 public import P.Framework.ArakelovDegreeBounds.MapDegreeDefects.Matrix
 

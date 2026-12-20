@@ -2,6 +2,7 @@ module
 
 public import P.ResidueGeometry.ScaleRegimes.DataExtIff
 public import P.ResidueGeometry.ScaleRegimes.SubIffFamCondition
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
 
 @[expose] public section
 

@@ -1,7 +1,6 @@
 module
 
 public import Mathlib  -- was reached through a removed existence module
-public import P.Framework.PointHyperplaneModels.SL2Representations.ZModIdentity  -- re-routed around existence module
 -- removed (existence chain): public import P.WittLinearExtension.RandomPointCertificates.FoundationsLemmas
 public import P.Framework.PointHyperplaneModels.ProjectiveLineConfigurations.TendstoNhdsUniqueHEGt
 

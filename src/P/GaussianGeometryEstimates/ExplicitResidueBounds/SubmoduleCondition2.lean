@@ -1,11 +1,6 @@
 import P.GaussianGeometryEstimates.ExplicitResidueBounds.CardRootAck
 import P.GaussianGeometryEstimates.Ultralimits.ExistsIdealMvPolynomial
 import Mathlib  -- was reached through a removed existence module
-import P.GaussianGeometryEstimates.Ultralimits.DistBound2  -- re-routed around existence module
-import P.GaussianGeometryEstimates.Ultralimits.ValuationLePow  -- re-routed around existence module
-import P.GaussianGeometryEstimates.Ultralimits.ZeroSmulLast  -- re-routed around existence module
-import P.GaussianGeometryMethod.RandomIntegerVariables.PairwiseGtDisjoint  -- re-routed around existence module
-import P.WittLinearExtension.WittFrames.DepthClip  -- re-routed around existence module
 -- removed (existence chain): import P.GaussianGeometryEstimates.Ultralimits.FilterLeFin
 import P.GaussianGeometryMethod.RandomIntegerVariables.SubmoduleExpCondition
 import P.GaussianGeometryEstimates.ExplicitResidueBounds.SubgroupEquivCondition

@@ -1,8 +1,5 @@
 import P.AbcPolynomialMethod.GeneralPosition.TightDep
 import Mathlib  -- was reached through a removed existence module
-import P.AbcPolynomialMethod.GeneralPosition.TightAtom  -- re-routed around existence module
-import P.GaussianGeometryMethod.UltralimitSequences.DifferentiableOnIccCondition  -- re-routed around existence module
-import P.GaussianGeometryMethod.UltralimitSequences.DistLePow  -- re-routed around existence module
 -- removed (existence chain): import P.GaussianGeometryMethod.UltralimitSequences.ComapEqValuation
 
 open scoped NNReal
