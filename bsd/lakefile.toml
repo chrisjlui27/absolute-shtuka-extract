@@ -1,0 +1,19 @@
+name = "bsdSquare"
+defaultTargets = ["BSDSquare"]
+leanOptions = { autoImplicit = false }
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+# Unmodified copies of 2,778 modules from github.com/openai/math @ 25d68c07 (lean/OAI), Apache-2.0.
+[[lean_lib]]
+name = "OAI"
+globs = ["OAI.+"]
+
+# Our own files: the seams, the statement audit and the readable map.
+[[lean_lib]]
+name = "BSDSquare"
+srcDir = "src"
+globs = ["BSDSquare.+"]
