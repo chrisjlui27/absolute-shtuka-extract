@@ -1,0 +1,19 @@
+'BSDSquare.arithmetic_of_station' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.upper_of_station' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.lowerShort_of_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.main_of_seams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.Fidelity.meromorphicOrderAt_eq_of_eqOn_halfPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.Fidelity.weakBSD_iff_forall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.Fidelity.order_ne_top_of_weakBSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.Fidelity.finrank_eq_zero_of_infinite_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.Fidelity.rank_lt_aleph0_of_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDSquare.Fidelity.weakBSD_of_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+OAI.NumberTheory.EllipticRank.production present: false
+OAI.NumberTheory.EllipticRank.arithmetic present: false
+OAI.NumberTheory.EllipticRank.upper present: false
+OAI.NumberTheory.RankCircuits.LT.modularity present: false
+OAI.NumberTheory.BSD.RADCOM.Join.LowerShort present: false
+OAI.NumberTheory.BSD.RADCOM.main present: false
+WeierstrassCurve.Affine.Rat.weakBSD present: false
+OAI.NumberTheory.EllipticRank.Down.finish present: true
+OAI.NumberTheory.BSD.RADCOM.Spine.lowerShort present: true

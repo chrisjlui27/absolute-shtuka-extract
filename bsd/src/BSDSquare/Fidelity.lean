@@ -98,7 +98,7 @@ theorem rank_lt_aleph0_of_main (h : OAI.NumberTheory.BSD.MainStatement)
   obtain ⟨⟨L, hL, -⟩, hrank⟩ := h E hE
   obtain ⟨a, -, hr⟩ := hrank L hL
   change Module.rank ℤ E.toAffine.Point = (a : Cardinal) at hr
-  rw [hr]; exact Cardinal.nat_lt_aleph0 a
+  rw [hr]; exact Cardinal.natCast_lt_aleph0
 
 /-! ### 4. From the internal statement to the challenge
 

@@ -14,4 +14,39 @@ that defines the synthetic square and the phases, and the two theorems that turn
 - `src/BSDSquare/Fidelity.lean`: audit of the comparator statement (`E.LSeries`, `finrank`, `meromorphicOrderAt`).
 - `reports/closure-map.md`: sizes of every piece of the full proof, and the proof spine.
 
-Build: `lake build` (no Mathlib cache is reachable from our sandbox; Mathlib builds from source).
+## Status (Dec 20 2026): compiled
+
+`lake build` succeeds (7,008 jobs including Mathlib) with **no change to any copied file**. The only
+setting needed is the release's `radcomOptions` for the `RADCOM` half (see `lakefile.lean`).
+`lake env lean src/BSDSquare/Check.lean` (output: `reports/check-output.txt`):
+
+```lean
+theorem BSDSquare.upper_of_station [PlaceAPI] (hex : CompletionExistence) (hp : PNT.Effective)
+    (setup : EllipticRank.Desk.Arranges) (activate : …) : EllipticRank.Upper   -- rank ≤ order
+theorem BSDSquare.lowerShort_of_stages [26 stage theories] : LowerShort        -- order ≤ rank
+theorem BSDSquare.main_of_seams (upper) [26 stage theories] : BSD.MainStatement
+theorem BSDSquare.Fidelity.weakBSD_iff_forall …   -- the order at 1 is the same for every continuation
+theorem BSDSquare.Fidelity.weakBSD_of_main (h : MainStatement) (bridge : Euler product = E.LSeries) …
+-- all: axioms [propext, Classical.choice, Quot.sound]
+```
+
+Absent from the environment: `EllipticRank.production`, `EllipticRank.arithmetic`, `EllipticRank.upper`,
+`RankCircuits.LT.modularity`, `RADCOM.Join.LowerShort`, `RADCOM.main`, `Rat.weakBSD`.
+
+## Statement audit (comparator `BSD.lean`)
+
+1. `E.LSeries` (Mathlib, T. Browning): Dirichlet series of the Euler product over height-one primes
+   of 𝓞_K, local polynomial from the **minimal model**: `1 − a_p T + p T²` (good), `1 − T` (split
+   multiplicative), `1 + T` (nonsplit), `1` (additive). Standard. The release's internal L-function is the
+   same Euler product written over `ℚ_p`/`ℤ_p`; the private `lSeries_eq` identifies the two on
+   Re s > 3/2 through the modularity atlas (`weakBSD_of_main` takes this as `bridge`).
+2. `meromorphicOrderAt L 1 = (finrank : WithTop ℤ)`: `⊤` (L ≡ 0 near 1) is excluded, and the order does
+   **not** depend on which meromorphic continuation is chosen (`weakBSD_iff_forall`, proved here by the
+   identity theorem from agreement on Re s > 3/2). So the `∃ L` cannot be gamed.
+3. `Module.finrank ℤ E(ℚ)` is 0 when the rank is infinite, and the challenge does not assume
+   Mordell–Weil. On its own the challenge is therefore weaker than BSD for a hypothetical curve of
+   infinite rank. The release proves the stronger `Module.rank ℤ E(ℚ) = a` (cardinal), which forces
+   finite rank (`rank_lt_aleph0_of_main`), so the proof closes this gap.
+
+Build: Lean 4.34.1, `lake build` (no Mathlib cache is reachable from our sandbox; Mathlib builds from
+source, about 2.5 h on 4 cores; the extract adds about 1 h).
