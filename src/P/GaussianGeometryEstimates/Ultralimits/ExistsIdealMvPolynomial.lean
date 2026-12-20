@@ -2,6 +2,7 @@ module
 
 public import P.GaussianGeometryEstimates.Ultralimits.DistLePow
 public import P.RationalPointApproximation.FamilyResidueBounds.FoundationsLemmas
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
 
 @[expose] public section
 

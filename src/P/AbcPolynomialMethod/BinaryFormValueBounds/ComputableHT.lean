@@ -1,6 +1,5 @@
 import P.AbcPolynomialMethod.BinaryFormValueBounds.LinearIndependentIdentity
 import Mathlib  -- was reached through a removed existence module
-import P.NumberFieldHouses.IdealNormBounds.HTFinsumNonneg  -- re-routed around existence module
 -- removed (existence chain): import P.AbcPolynomialMethod.BinaryFormValueBounds.AbcStatementComputableRelativeAbc
 
 section

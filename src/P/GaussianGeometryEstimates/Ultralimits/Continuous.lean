@@ -2,6 +2,7 @@ module
 
 public import P.GaussianGeometryEstimates.Ultralimits.Dense
 public import P.Framework.ArakelovDegreeBounds.BoundedStepFiltrations.MidLeDist
+public import P.LocalDegreesAtPrimes.WordMatrices.WordDiag
 
 @[expose] public section
 

@@ -1,7 +1,6 @@
 module
 
 public import Mathlib  -- was reached through a removed existence module
-public import P.Framework.GaussianModelRealization.PartitionPaths.PartitionPathNorm  -- re-routed around existence module
 -- removed (existence chain): public import P.GaloisGaussianGeometry.PartitionConditions.FoundationsLemmas
 public import P.Framework.GaussianModelRealization.GaussianModels.Closed
 public import P.GaloisGaussianGeometry.RelativeSizeBounds.FoundationsLemmas

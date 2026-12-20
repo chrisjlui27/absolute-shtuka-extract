@@ -6,8 +6,6 @@ import P.Framework.GaussianModelRealization.GaussianModels.SublatticeBotTopIciDa
 import P.Framework.PointHyperplaneModels.EmbeddingsAndLimits.GenEqUniv
 import P.Framework.GaussianModelRealization.TaggedFunctionalRealization.RelInfComm
 import Mathlib  -- was reached through a removed existence module
-import P.Framework.ArakelovDegreeBounds.FiltrationHeights.SubBound  -- re-routed around existence module
-import P.Framework.SubmoduleSystems.FiniteMassSystems.FiniteMassSubmoduleSystemLaxHom  -- re-routed around existence module
 -- removed (existence chain): import P.GaloisGaussianGeometry.RelativeSizeBounds.FoundationsLemmas2
 
 @[expose] public section

@@ -1,6 +1,4 @@
 import Mathlib  -- was reached through a removed existence module
-import P.GaussianGeometryEstimates.Ultralimits.FinBound  -- re-routed around existence module
-import P.GaussianGeometryEstimates.Ultralimits.Isomorphic  -- re-routed around existence module
 -- removed (existence chain): import P.LocalDegreesAtPrimes.LipschitzStepBounds.ContinuousGtSupIdentity
 -- removed (existence chain): import P.LocalDegreesAtPrimes.LipschitzStepBounds.ValueNonpos
 import P.LocalDegreesAtPrimes.LipschitzStepBounds.Shift

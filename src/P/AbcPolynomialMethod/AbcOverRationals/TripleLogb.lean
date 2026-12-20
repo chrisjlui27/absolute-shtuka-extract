@@ -2,27 +2,6 @@ import P.AbcPolynomialMethod.AbcOverRationals.EncodingVar
 import P.AbcPolynomialMethod.AllDegreesAbc.DerivativeConstant
 import P.AbcPolynomialMethod.AbcStatements.Tower
 import Mathlib  -- was reached through a removed existence module
-import P.AbcPolynomialMethod.GeneralPosition.TightDep  -- re-routed around existence module
-import P.Framework.DyadicCycleBound.ParameterChoices.PreLam  -- re-routed around existence module
-import P.Framework.FlatPrimeFunctionals.ConvexHullPerimeters.LinearIndependentIdentity  -- re-routed around existence module
-import P.Framework.FlatPrimeFunctionals.PadicTensorValuations.PolynomialGNonneg  -- re-routed around existence module
-import P.Framework.FlatPrimeFunctionals.UltrafilterLimits.UltrafilterFlat  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.FlatEvaluations.Local  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.GaussianModels.BinaryGaussianModel  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.PartitionPathsAndColumnAxioms  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PartitionPaths.UniformDyadicSamples  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PlanarTensorFamilies.ComapSubmodule  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.PlanarTensorFamilies.ProductSubmodules3  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.TaggedFunctionalRealization.Reindex  -- re-routed around existence module
-import P.Framework.GaussianModelRealization.TaggedFunctionalRealization.TagPreorder  -- re-routed around existence module
-import P.Framework.TensorValuations.DyadicCycleApproximation.DyadicFourCycleTable  -- re-routed around existence module
-import P.Framework.TensorValuations.DyadicCycleApproximation.SubmoduleSpanCondition  -- re-routed around existence module
-import P.Framework.TensorValuations.LabelSpaceGeometry.ComapSubmodule  -- re-routed around existence module
-import P.Framework.TensorValuations.LabelSpaceGeometry.EvalLePow  -- re-routed around existence module
-import P.Framework.TensorValuations.LabelSpaceGeometry.FlatAndLiouvilleCertificate  -- re-routed around existence module
-import P.Framework.TensorValuations.LabelSpaceGeometry.FlatHG  -- re-routed around existence module
-import P.Framework.TensorValuations.LabelledTensors.LabelledTensor  -- re-routed around existence module
-import P.Framework.TensorValuations.LabelledTensors.OfIsomorphic  -- re-routed around existence module
 -- removed (existence chain): import P.GaussianGeometryExistence.Diophantine.BinaryGaussianModel
 import P.AbcPolynomialMethod.GeneralPosition.DepDepIdentity
 import P.AbcPolynomialMethod.GeneralPosition.DepEx

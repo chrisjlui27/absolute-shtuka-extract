@@ -64,6 +64,48 @@ Not formalized: the Langer/HN identification of `frobeniusLimit` itself (only re
 cascade of the bad-prime memo, and the bound p ≤ 2(4 log c)¹⁰ for the prime actually used (the J re-encoding in
 `constantHInProof` is untraced).
 
+## The readable layer (`src/AbsoluteShtuka/Proof/`)
+
+One module per section of the readable proof ("The abc proof in Alpöge's Lean, told as mathematics", v2). Each
+module gives the release's concepts readable names (abbrevs and one-line re-proofs, no new mathematics hidden) and a
+docstring with the section it belongs to and a readable-name ↔ release-name table. Top file: `src/AbsoluteShtuka/Proof.lean`.
+
+| § | module | main exports |
+|---|---|---|
+| 1 | `Statement` | `AbcInequality`, `abcInequality_iff`, `RadicalBoundAbove`, `radicalBounds_give_abc` |
+| 2 | `Encoding` | `primePowerGrouping`, `smallRadicalEncoding` |
+| 3 | `WittDerivative` | `wittInterpolation`, `wittElimination`, `eliminantDegree`, `ShiftDerivation` |
+| 4 | `Criterion` | `PrimeVanishingCriterion`, `CriterionBudget`, `criterionBudget_of_coprime` |
+| 5 | `Certificate` | `auxiliaryForm`, `stageSpaceNonzero`, `certificate_mem_nullSpace`, `criterion_gives_radicalBound`, `radicalBound_of_budget` |
+| 6 | `Geometry` | `Geometry` |
+| 7 | `Degree`, `Lifts`, `DigitModels`, `PrimeSelection` | `arakelovDegree_exists`, `degree_bound`, `liftFamily`, `digitModelPinch`, `goodPrimeSelection_of_geometry` (the only step that uses the geometry), `criterionBudget_of_geometry` |
+| 8 | `Existence` | `Existence`, `flat_val_lt_crofton` (first compile of PR #4's Crofton no-go inside the extract) |
+| 9 | `Constants` | `wittDepth`, `radicalCutoff`, `geometryBudget`, `cutoff_le_tower` |
+| 10 | `Definition` | `budget_of_goodPrimeSelection`, `abc_of_budget`, `cutoff_le_of_growth`, `PrimeRanking`, `PrimeRanking.abc` |
+
+The main theorem, as the proof's outline:
+
+```lean
+theorem AbsoluteShtuka.Proof.abc_of_geometry (A : Geometry) : AbcInequality :=
+  abcStatementNaturalInequalityAt (radicalBound_of_geometry A) cutoff_le_tower radicalBounds_give_abc
+-- radicalBound_of_geometry A = radicalBound_of_budget geometryBudget (criterionBudget_of_geometry A)
+theorem AbsoluteShtuka.Proof.abc (h : Existence) : AbcInequality
+```
+
+New general statements (§10): **any** good-prime rule `L` (`GoodPrimeSelection L`, the `rule` input of
+`cardCondition_9`) gives a criterion budget, and any criterion budget whose cutoffs are below `tower 2 x` gives
+effective abc with constant `tower 3 (x + 1)`. So a candidate Definition only has to supply a `PrimeRanking`.
+`Proof/Check.lean` checks the agreement with `ShtukaCore.{Existence, PrimeSelection, Seam}` by `rfl` and prints
+axioms (`[propext, Classical.choice, Quot.sound]` for all headline theorems; `reports/proof-layer-check-output.txt`).
+
+## Stage 2 prune (Dec 20)
+
+The existence re-route imports are gone where they were not needed (`reports/prune-stage2.md`). The extract is now
+1,772 Lean files (about 231k lines), down from 2,202 (286k). The 430 deleted modules are almost all existence-side:
+`DyadicCycleBound` (206), `FlatPrimeFunctionals` (87), `GaussianModelRealization` (47), `TensorValuationMetrics`
+(31), `GaussianModels` (30), `TensorValuations` (26). The proof closure is unchanged (111,759 constants, 1,481
+modules, standard axioms), and `lake build` completes in 10,696 jobs.
+
 ## Layout
 
 | Path | What |

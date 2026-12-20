@@ -1,7 +1,5 @@
 import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
 import Mathlib  -- was reached through a removed existence module
-import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition  -- re-routed around existence module
-import P.Framework.ArakelovDegreeBounds.FiltrationHeights.PrimesIsCoprimeCondition  -- re-routed around existence module
 -- removed (existence chain): import P.LocalDegreesAtPrimes.PrimeWeightedDegrees.AtTop
 import P.Framework.ArakelovDegreeBounds.FiltrationHeights.ErrBound
 -- removed (existence chain): import P.LocalDegreesAtPrimes.PrimeWeightedDegrees.AtTop4

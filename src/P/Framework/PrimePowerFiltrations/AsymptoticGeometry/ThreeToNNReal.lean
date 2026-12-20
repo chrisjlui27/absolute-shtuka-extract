@@ -1,6 +1,7 @@
 module
 
 public import P.Framework.PrimePowerFiltrations.AsymptoticGeometry.WeightedProjectiveModel
+public import P.Framework.PointHyperplaneModels.SL2Representations.ZModIdentity
 
 @[expose] public section
 

@@ -1,6 +1,5 @@
 import P.Framework.ArakelovDegreeBounds.FiltrationHeights.MvPolynomialLog
 import Mathlib  -- was reached through a removed existence module
-import P.Framework.ArakelovDegreeBounds.FiltrationHeights.MvPolynomialLog  -- re-routed around existence module
 -- removed (existence chain): import P.LocalDegreesAtPrimes.PrimeWeightedDegrees.AtTop3
 import P.Framework.ArakelovDegreeBounds.FiltrationHeights.PsiLeSupp
 import P.LocalDegreesAtPrimes.PrimeWeightedDegrees.HpSumLeSum2

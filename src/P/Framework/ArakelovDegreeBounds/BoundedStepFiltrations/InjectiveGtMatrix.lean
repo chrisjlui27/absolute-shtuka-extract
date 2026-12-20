@@ -3,6 +3,7 @@ module
 public import P.ResidueGeometry.ResidueFamilies.PolynomialIffLeLam
 import P.Framework.ArakelovDegreeBounds.MapDegreeDefects.DivRightStep
 import P.Framework.ArakelovDegreeBounds.BoundedStepFiltrations.MidLeDist
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
 
 @[expose] public section
 
