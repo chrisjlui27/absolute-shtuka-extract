@@ -1,0 +1,18 @@
+'ShtukaDefinition.nonempty_adelicModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShtukaDefinition.nonempty_adelicModel_of_localLogVolumeFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShtukaDefinition.exists_gaussianLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShtukaDefinition.SchmidtDatum.localLogVolumeFamilyEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShtukaDefinition.not_gaussianLayer_of_profileBlind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShtukaDefinition.pairLogVolume_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+abc closure: 108605 constants; contains LocalLogVolumeFamily.nonempty: true; contains AdelicModel.nonempty: true
+constants from existence modules in the full closure: 1897
+closure with LocalLogVolumeFamily.nonempty opaque: 98674 constants; from existence modules besides it: 6
+their modules: [New.Model.Gaussian.ProductFormula.Defs]
+examples: [Gaussian.LocalLogVolumeFamily.Δ,
+ Gaussian.LocalLogVolumeFamily,
+ Gaussian.LocalLogVolumeFamily.hasOrderGE,
+ Gaussian.LocalLogVolumeFamily.toGaussianLogVolume,
+ Gaussian.LocalLogVolumeFamily.sum_loss_mem_Icc,
+ Gaussian.LocalLogVolumeFamily.mk]
