@@ -1,0 +1,32 @@
+note: using toolchain 'lean-4.34.1' from override set on '/home/user/absolute-shtuka-extract/dualnumber3'
+note: to remove: elan override unset --path '/home/user/absolute-shtuka-extract/dualnumber3' | to suppress: ELAN_NO_OVERRIDE_NOTICE=1
+'DualNumber3.one_le_of_near_ppow_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.four_pow_le_of_near_half_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.two_mul_card_le_rank_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.card_le_rank_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.ppow_le_abs_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.not_halfIdentityCompressed_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.not_halfIdentityCompressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.dualNumber3_of_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualNumber3.fibonacci_half_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@DualNumber3.dualNumber3_of_compression : ∀ {H1 H2 : Prop},
+  (H1 →
+      H2 →
+        ∃ n h r s R Δ,
+          64 * r * 2 ^ n ≤ 2 ^ s ∧ R * (h + r + n + 9) < 2 ^ Δ ∧ DualNumber3.HalfIdentityCompressed n h r s R Δ) →
+    H1 → H2 → False
+@DualNumber3.one_le_of_near_ppow_inv : ∀ {X : Type u_1} [inst : Fintype X] [inst_1 : DecidableEq X] (p : ℕ),
+  2 ≤ p →
+    ∀ {q : ℕ},
+      1 ≤ q →
+        ∀ (U Z : Matrix X X ℤ),
+          ¬↑p ∣ U.det →
+            ∀ (A E : Matrix X X ℝ) {a ε : ℝ},
+              0 < ε →
+                ε ≤ a →
+                  A = (↑p ^ q)⁻¹ • U.map Int.cast + Z.map Int.cast + E →
+                    (∀ (x y : X), |A x y| ≤ a) →
+                      (∀ (x y : X), |E x y| ≤ ε) →
+                        1 ≤
+                          2 ^ Fintype.card X *
+                            (↑(Fintype.card X).factorial * ((↑p ^ q * ε) ^ Fintype.card X * (a / ε) ^ A.rank))
