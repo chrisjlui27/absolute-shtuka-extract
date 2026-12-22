@@ -99,6 +99,24 @@ effective abc with constant `tower 3 (x + 1)`. So a candidate Definition only ha
 `Proof/Check.lean` checks the agreement with `ShtukaCore.{Existence, PrimeSelection, Seam}` by `rfl` and prints
 axioms (`[propext, Classical.choice, Quot.sound]` for all headline theorems; `reports/proof-layer-check-output.txt`).
 
+## Dec 22: a tensor valuation is a family of Strassen spectral points (track 50)
+
+`src/P/Framework/TensorValuations/SpectralPoint.lean` (357 lines, no `sorry`, no warnings; check in
+`spectral-point/Check.lean`, output `spectral-point/check-output.txt`, axioms `[propext, Classical.choice, Quot.sound]`).
+
+`TensorValuation.isStrassenSpectralPoint`: for every `F : TensorValuation P` and every placement `y : V → P` of a
+nonempty leg set with `0 < F.g y`, the normalized value `F.spec T y = exp (val (T, y) / F.g y)` (and `0` on `0`) is
+monotone under `IsRationalTensorRestriction`, multiplicative under `tensorKroneckerProduct`, additive under the
+block direct sum `tensorDirectSum`, and sends the unit tensor on `Fin n` to `n`: Strassen's axioms for a point of the
+asymptotic spectrum of `V`-party tensors over ℚ.
+
+- Normalization and subadditivity come from the release (`mvPolynomialIdentity`, `expBound_30`).
+- Superadditivity is new: `block_restriction` shows `⟨C(n,k)⟩ ⊗ S^{⊗k} ⊗ T^{⊗(n-k)}` is a restriction of
+  `(S ⊕ T)^{⊗n}`, and `le_spec_directSum` sums the binomial blocks.
+- So the release's max-plus axiom `add` is equivalent, given the other axioms, to additivity on direct sums, and a
+  `TensorValuation` is what OpenAI's *Euclidean geometry in the asymptotic spectrum of tensors* calls a spectral
+  space. Memo: `research/track50-strassen-spectrum-point/` in the project files.
+
 ## Stage 2 prune (Dec 20)
 
 The existence re-route imports are gone where they were not needed (`reports/prune-stage2.md`). The extract is now
@@ -116,6 +134,7 @@ modules, standard axioms), and `lake build` completes in 10,696 jobs.
 | `src/AbsoluteShtuka/AbcFromShtuka.lean` | `budget_of_geometry`, `abc_of_nonempty` (the release's assembly with the geometry as a hypothesis) |
 | `src/AbsoluteShtuka/Check.lean` | `#print axioms`, absence check, proof-closure report |
 | `src/AbsoluteShtuka/{FrobeniusLine,CriterionBasics,BadPrimeCriterion,BadPrimeEleven,PrimeSelectionCounting,Bridges,Report,Round2Check}.lean` | Dec 19 additions (section above) |
+| `src/P/Framework/TensorValuations/SpectralPoint.lean`, `spectral-point/` | Dec 22: tensor valuation ⇒ Strassen spectral point (section above) |
 | `src/AbsoluteShtuka/ToyCurvedModel.lean` | sanity test of the finite curved digit model: for R = F_p[t]/tⁿ, R-submodules of R² as F_p-subspaces of F_p^(2n) (faithful lattice map, modular dimension law) |
 | `src/P`, `src/Q`, `src/Statements` | pruned copy of the release's project 11 |
 | `tools/` | the scripts that made the prune; `restored-files.json` lists files put back because compilation needed them |

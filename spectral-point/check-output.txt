@@ -1,0 +1,29 @@
+@TensorValuation.isStrassenSpectralPoint : ∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {P : Type}
+  (F : TensorValuation P) [Nonempty V] (y : V → P),
+  0 < F.g y →
+    (∀ {X Y : V → Type} [inst_3 : (v : V) → Fintype (X v)] [inst_4 : (v : V) → Fintype (Y v)] (S : ((v : V) → X v) → ℚ)
+        (T : ((v : V) → Y v) → ℚ), IsRationalTensorRestriction S T → F.spec S y ≤ F.spec T y) ∧
+      (∀ {X Y : V → Type} [inst_3 : (v : V) → Fintype (X v)] [inst_4 : (v : V) → Fintype (Y v)]
+          (S : ((v : V) → X v) → ℚ) (T : ((v : V) → Y v) → ℚ),
+          F.spec (tensorKroneckerProduct S T) y = F.spec S y * F.spec T y) ∧
+        (∀ {X Y : V → Type} [inst_3 : (v : V) → Fintype (X v)] [inst_4 : (v : V) → Fintype (Y v)]
+            (S : ((v : V) → X v) → ℚ) (T : ((v : V) → Y v) → ℚ),
+            F.spec (tensorDirectSum S T) y = F.spec S y + F.spec T y) ∧
+          (∀ (n : ℕ), F.spec (equalityTensor Finset.univ) y = ↑n) ∧
+            ∀ {X : V → Type} [inst_3 : (v : V) → Fintype (X v)], F.spec 0 y = 0
+@TensorValuation.spec_directSum : ∀ {V : Type} {X Y : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] [inst_3 : (v : V) → Fintype (Y v)] {P : Type} (F : TensorValuation P) [Nonempty V]
+  (S : ((v : V) → X v) → ℚ) (T : ((v : V) → Y v) → ℚ) (y : V → P),
+  0 < F.g y → F.spec (tensorDirectSum S T) y = F.spec S y + F.spec T y
+@block_restriction : ∀ {V : Type} {X Y : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] [inst_3 : (v : V) → Fintype (Y v)] [Nonempty V] (S : ((v : V) → X v) → ℚ)
+  (T : ((v : V) → Y v) → ℚ) (n k : ℕ),
+  IsRationalTensorRestriction
+    (tensorKroneckerProduct (equalityTensor Finset.univ)
+      (tensorKroneckerProduct (tensorPower k S) (tensorPower (n - k) T)))
+    (tensorPower n (tensorDirectSum S T))
+'ArithmeticProofFramework.TensorValuation.isStrassenSpectralPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArithmeticProofFramework.TensorValuation.le_spec_directSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProofFramework.block_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
