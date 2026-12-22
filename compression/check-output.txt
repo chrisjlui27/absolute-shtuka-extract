@@ -1,0 +1,33 @@
+'Compression.dualNumber_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compression.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticProofFramework.DyadicCycleBound.compressionRelease' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArithmeticProofFramework.DyadicCycleBound.dualNumber_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+closure of Compression.dualNumber_3: 48384 constants, 3755 outside Mathlib/core
+  ArithmeticProofFramework.DyadicCycleBound.PrimeCharPCondition_11.accAcc: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.cardLeRank_2: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.AbsProdMapDomainRingHomTheory.oneLeDet: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.midCells: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.dualNumber_3: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.compressionRelease: IN closure
+  ArithmeticProofFramework.DyadicCycleBound.midCellsCompressed: IN closure
+  DualNumber3.not_halfIdentityCompressed: IN closure
+  DualNumber3.card_le_rank_mul_log: not in closure
+  DualNumber3.two_mul_card_le_rank_mul_log: IN closure
+closure of Compression.compression: 47902 constants, 3739 outside Mathlib/core
+  ArithmeticProofFramework.DyadicCycleBound.PrimeCharPCondition_11.accAcc: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.cardLeRank_2: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.AbsProdMapDomainRingHomTheory.oneLeDet: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.midCells: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.dualNumber_3: not in closure
+  ArithmeticProofFramework.DyadicCycleBound.compressionRelease: IN closure
+  ArithmeticProofFramework.DyadicCycleBound.midCellsCompressed: IN closure
+  DualNumber3.not_halfIdentityCompressed: not in closure
+  DualNumber3.card_le_rank_mul_log: not in closure
+  DualNumber3.two_mul_card_le_rank_mul_log: not in closure
+Compression.dualNumber_3 : ArithmeticProofFramework.DyadicCycleBound.PermCondition_2 →
+  ArithmeticProofFramework.DyadicCycleBound.SubmoduleSpanCondition_8 → False
+Compression.compression : ArithmeticProofFramework.DyadicCycleBound.PermCondition_2 →
+  ArithmeticProofFramework.DyadicCycleBound.SubmoduleSpanCondition_8 →
+    ∃ n h r s R Δ, 64 * r * 2 ^ n ≤ 2 ^ s ∧ R * (h + r + n + 9) < 2 ^ Δ ∧ DualNumber3.HalfIdentityCompressed n h r s R Δ

@@ -15,3 +15,8 @@ and the assembly in RationalAbcTheorem.lean) were removed, one private lemma in
 P/Framework/GaussianModelRealization/GaussianModels/Closed.lean was renamed (comapSubmoduleSel ->
 comapSubmoduleSel_local), and the new library src/AbsoluteShtuka/ was added.
 Mathlib is not included and is licensed separately under the Apache License 2.0.
+
+compression/ (Dec 22 2026) contains 255 unmodified files of the same release's project 11, taken at commit
+d4095ece0 (listed in compression/modules.txt), except that three declarations were appended at the end of
+P/Framework/DyadicCycleBound/SumProductFormulas/ValFrameCellsData.lean (marked in the file); the new files are
+compression/src/Compression/.

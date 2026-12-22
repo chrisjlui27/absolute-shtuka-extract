@@ -46,6 +46,9 @@ Only the compression half (1), as the hypothesis `compression` of `dualNumber3_o
 proved in Alpöge's release (`exists_recursiveStep`, `exists_universal_diagonal_correction`,
 `controlledApprox_lineFamily`, `combine_half_identity_approximations`), not here.
 
+**Dec 22 update:** the hypothesis is discharged in `../compression/` (`Compression.compression`, from the release's
+own proof cut before its parity step), which gives `Compression.dualNumber_3` with no assumed input.
+
 Plain-math discussion (sharp version of the lemma, constructions, tightness):
 `research/dualnumber3-parity/dualnumber3-parity-memo.md` in the project files.
 

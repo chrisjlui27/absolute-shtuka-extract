@@ -117,6 +117,15 @@ asymptotic spectrum of `V`-party tensors over ℚ.
   `TensorValuation` is what OpenAI's *Euclidean geometry in the asymptotic spectrum of tensors* calls a spectral
   space. Memo: `research/track50-strassen-spectrum-point/` in the project files.
 
+## Dec 22: `dualNumber_3` with no assumed input (`compression/`)
+
+`dualnumber3/` (PR #10) proved `dualNumber_3`, the hard step of the AGG existence chain, from the compression
+hypothesis. `compression/` discharges it: 255 release files (33k lines, the whole declaration closure of the
+release's `dualNumber_3`) plus the release's proof cut one line before its parity step. Result
+`Compression.dualNumber_3 : PermCondition_2 → SubmoduleSpanCondition_8 → False`, axioms
+`[propext, Classical.choice, Quot.sound]`, with the release's parity lemmas absent from the proof and
+`DualNumber3`'s Mathlib-only endgame in their place. See `compression/README.md`.
+
 ## Dec 22: explicit pieces of the cone X, and no atomic X (`explicit-cone/`)
 
 Standalone package (Mathlib d13f23b only; does not import the root extract). Check in `explicit-cone/Check.lean`,
