@@ -1,0 +1,19 @@
+name = "definition"
+defaultTargets = ["ShtukaDefinition", "Check"]
+
+# Luke Sernau's refactor of the release (full proof tree, Lean 4.36.0, Mathlib v4.36.0).
+[[require]]
+name = "Arithmetic"
+git = "https://github.com/lsernau/abc-lean"
+rev = "6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+
+[[lean_lib]]
+name = "ShtukaDefinition"
+srcDir = "src"
+globs = ["ShtukaDefinition.+", "ShtukaDefinition"]
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
+
+# Axiom report and closure check (imports the abc theorem: builds ~600 modules of the tree).
+[[lean_lib]]
+name = "Check"
+leanOptions = { maxSynthPendingDepth = 3 }
