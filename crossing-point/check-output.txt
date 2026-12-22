@@ -1,0 +1,6 @@
+lake build: Build completed successfully (2999 jobs), Lean 4.34.1, Mathlib d13f23b
+'CrossingPoint.laws_ghz_subset_ghzPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossingPoint.exists_perm_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossingPoint.ghz_laws_relabel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossingPoint.le_of_forall_pairSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossingPoint.not_flat_of_ghz_le_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
