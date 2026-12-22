@@ -117,6 +117,23 @@ asymptotic spectrum of `V`-party tensors over ℚ.
   `TensorValuation` is what OpenAI's *Euclidean geometry in the asymptotic spectrum of tensors* calls a spectral
   space. Memo: `research/track50-strassen-spectrum-point/` in the project files.
 
+## Dec 22: explicit pieces of the cone X, and no atomic X (`explicit-cone/`)
+
+Standalone package (Mathlib d13f23b only; does not import the root extract). Check in `explicit-cone/Check.lean`,
+output `explicit-cone/check-output.txt`, axioms `[propext, Classical.choice, Quot.sound]`, no `sorry`.
+
+- `ExplicitCone/AtomicLaw.lean`: rotations exclude atomic laws. If the atoms `S` of a law are countable and, for
+  uncountably many rotations `(c t, t)` with `c t² + t² = 1`, every atom has a partner atom `b` with `c t · a + t · b`
+  again an atom (what a coupling of the law with itself, whose rotated law is the same law, gives), then `S ⊆ {0}`
+  (`atoms_eq_zero`, `atomic_law_of_all_rotations`; finite version `atoms_eq_zero_of_finite`). With the
+  normalisation `‖F(fair coin)‖² = log 2` of a Gaussian model this rules out every finite-dimensional or
+  countable-dimension-range model.
+- `ExplicitCone/TropicalLogVolume.lean`: the labels-free log volumes of Sernau's step 3, `J = max_I Σ_I β` and
+  `Δ_p = max_I (Σ_I β − ord_p det v_I)`, satisfy `0 ≤ Σ_p log p · (J − Δ_p) ≤ log |det v_I|`
+  (`tropical_product_formula`), also after averaging over random labels (`averaged_product_formula`).
+
+Memo: `research/explicit-cone/explicit-cone-memo.md` in the project files.
+
 ## Stage 2 prune (Dec 20)
 
 The existence re-route imports are gone where they were not needed (`reports/prune-stage2.md`). The extract is now
@@ -135,6 +152,7 @@ modules, standard axioms), and `lake build` completes in 10,696 jobs.
 | `src/AbsoluteShtuka/Check.lean` | `#print axioms`, absence check, proof-closure report |
 | `src/AbsoluteShtuka/{FrobeniusLine,CriterionBasics,BadPrimeCriterion,BadPrimeEleven,PrimeSelectionCounting,Bridges,Report,Round2Check}.lean` | Dec 19 additions (section above) |
 | `src/P/Framework/TensorValuations/SpectralPoint.lean`, `spectral-point/` | Dec 22: tensor valuation ⇒ Strassen spectral point (section above) |
+| `explicit-cone/` | Dec 22: atomic-law no-go and tropical log volumes (section above) |
 | `src/AbsoluteShtuka/ToyCurvedModel.lean` | sanity test of the finite curved digit model: for R = F_p[t]/tⁿ, R-submodules of R² as F_p-subspaces of F_p^(2n) (faithful lattice map, modular dimension law) |
 | `src/P`, `src/Q`, `src/Statements` | pruned copy of the release's project 11 |
 | `tools/` | the scripts that made the prune; `restored-files.json` lists files put back because compilation needed them |
