@@ -1,0 +1,33 @@
+@no_rational_point : ∀ {V : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] [(v : V) → DecidableEq (X v)] (ψ : (((v : V) → X v) → ℚ) → ℝ),
+  (∀ (S T : ((v : V) → X v) → ℚ), ArithmeticProofFramework.IsRationalTensorRestriction S T → S ≠ 0 → ψ S ≤ ψ T) →
+    ∀ (v₀ : V) {ℓ : ℕ}, ℓ ≠ 0 → ∀ {T : ((v : V) → X v) → ℚ}, T ≠ 0 → ψ (↑ℓ • T) = ψ T - 1 → False
+@maxCondition_smul : ∀ {V : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] [(v : V) → DecidableEq (X v)] (v₀ : V) (n : ℤ) (T : ((v : V) → X v) → ℚ),
+  ArithmeticProofFramework.MaxCondition (↑n • T) T
+smith_identity : ∀ (d e u v : ℤ),
+  u * d + v * e = 1 → !![u, v; -e, d] * !![d, 0; 0, e] * !![1, -(v * e); 1, u * d] = !![1, 0; 0, d * e]
+coprime_one_of_smith : ∀ (f : ℕ → ℝ),
+  (∀ (a b : ℕ), f (a * b) = f a * f b) →
+    (∀ (d e : ℕ), d.Coprime e → f d + f e = 1 + f (d * e)) → ∀ {d e : ℕ}, d.Coprime e → f d = 1 ∨ f e = 1
+smith_point_eq_pow : ∀ (f : ℕ → ℝ),
+  (∀ (a b : ℕ), f (a * b) = f a * f b) →
+    f 1 = 1 →
+      ∀ {ℓ : ℕ},
+        Nat.Prime ℓ → (∀ (p : ℕ), Nat.Prime p → p ≠ ℓ → f p = 1) → ∀ {n : ℕ}, n ≠ 0 → f n = f ℓ ^ n.factorization ℓ
+pow_padicValNat_smith : ∀ (ℓ : ℕ) [Fact (Nat.Prime ℓ)] (ε : ℝ) {d e : ℕ},
+  d ≠ 0 → e ≠ 0 → d.Coprime e → ε ^ padicValNat ℓ d + ε ^ padicValNat ℓ e = 1 + ε ^ padicValNat ℓ (d * e)
+rad_not_homogeneous : ¬∃ D,
+    (∀ (c k : ℕ), D (c ^ k) = ↑k * D c) ∧ ∀ (c : ℕ), 0 < c → D c = Real.log ↑(∏ p ∈ c.primeFactors, p)
+'AbsoluteShtuka.PadicSpectralPoints.no_rational_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.maxCondition_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.smith_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.smith_left_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.smith_right_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.coprime_one_of_smith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.at_most_one_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.smith_point_eq_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.pow_padicValNat_smith' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.log_eq_sum_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.log_rad_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.PadicSpectralPoints.rad_not_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
