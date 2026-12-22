@@ -1,0 +1,25 @@
+T1  pointwise gap sup_b |rank(b) - rank(b+delta)|  (the quantity stepLevelLam bounds)
+  delta=  1e-01  lattice 0.0796   gaussian 0.039878   bound delta/sqrt(2pi) 0.039894
+  delta=  1e-02  lattice 0.0796   gaussian 0.003989   bound delta/sqrt(2pi) 0.003989
+  delta=  1e-03  lattice 0.0796   gaussian 0.000399   bound delta/sqrt(2pi) 0.000399
+  delta=  1e-04  lattice 0.0796   gaussian 0.000040   bound delta/sqrt(2pi) 0.000040
+T2  level-integrated gap  int_b (rank(b) - rank(b+delta)) db  -- law-free, equals delta
+  delta= 1e-01  lattice 0.100000   gaussian (numeric) 0.100000
+  delta= 1e-02  lattice 0.010000   gaussian (numeric) 0.010000
+  delta= 1e-03  lattice 0.001000   gaussian (numeric) 0.001000
+T3  distance -> rank: Kolmogorov gap vs level-integrated gap vs L2 distance under a coupling
+  n=  100 eps=1e-01  Kolmogorov 0.0796  integrated 0.1000  L2 0.1000
+  n=  100 eps=1e-02  Kolmogorov 0.0796  integrated 0.0100  L2 0.0100
+  n=10000 eps=1e-01  Kolmogorov 0.0478  integrated 0.1000  L2 0.1000
+  n=10000 eps=1e-02  Kolmogorov 0.0080  integrated 0.0100  L2 0.0100
+T4  Paley-Zygmund step (Sernau OneDigit): P(w < -2^-27) >= 2^-46 for centred, unit, thin-tailed laws
+  rademacher   P = 0.5000  >= 2^-46 : True
+  binomial100  P = 0.4602  >= 2^-46 : True
+  3-point      P = 0.2500  >= 2^-46 : True
+T5  Maxwell check: X ~ (X+X')/sqrt2 under CONVOLUTION forces Gaussian; iterate from Rademacher
+  k=1: atoms   3, largest atom 0.5000, Kolmogorov distance to N(0,1) 0.2500
+  k=2: atoms   5, largest atom 0.3750, Kolmogorov distance to N(0,1) 0.1875
+  k=3: atoms   9, largest atom 0.2734, Kolmogorov distance to N(0,1) 0.1367
+  k=4: atoms  23, largest atom 0.1964, Kolmogorov distance to N(0,1) 0.0982
+  k=5: atoms  73, largest atom 0.1249, Kolmogorov distance to N(0,1) 0.0700
+  k=6: atoms 243, largest atom 0.0793, Kolmogorov distance to N(0,1) 0.0497

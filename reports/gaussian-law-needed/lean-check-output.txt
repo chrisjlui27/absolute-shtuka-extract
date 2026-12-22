@@ -1,0 +1,17 @@
+'AbsoluteShtuka.GaussianLaw.FiniteLaw.not_lipschitzRank_of_atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbsoluteShtuka.GaussianLaw.FiniteLaw.integral_rank_sub_rank_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbsoluteShtuka.GaussianLaw.FiniteCoupling.integral_abs_rank_sub_le_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbsoluteShtuka.GaussianLaw.rademacher_not_lipschitzRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.GaussianLaw.rademacher_copies_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.GaussianLaw.rademacher_rotation_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.GaussianLaw.rademacher_rotation_changes_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+rademacher_rotation_moments : ∀ (a b : ℝ),
+  a ^ 2 + b ^ 2 = 1 → ∑ i, 1 / 4 * (a * copyX i + b * copyX' i) = 0 ∧ ∑ i, 1 / 4 * (a * copyX i + b * copyX' i) ^ 2 = 1
+@FiniteCoupling.integral_abs_rank_sub_le_sqrt : ∀ {ι : Type} [inst : Fintype ι] (P : FiniteCoupling ι),
+  ∫ (b : ℝ), |P.lawX.rank b - P.lawY.rank b| ≤ √(∑ i, P.w i * (P.x i - P.y i) ^ 2)
