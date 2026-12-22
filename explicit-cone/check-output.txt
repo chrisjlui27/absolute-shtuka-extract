@@ -1,0 +1,46 @@
+@atoms_eq_zero : ∀ {S T : Set ℝ},
+  S.Countable →
+    ¬T.Countable →
+      ∀ (c : ℝ → ℝ), (∀ t ∈ T, c t ^ 2 + t ^ 2 = 1) → (∀ t ∈ T, ∀ a ∈ S, ∃ b ∈ S, c t * a + t * b ∈ S) → S ⊆ {0}
+@atoms_eq_zero_of_finite : ∀ {S T : Set ℝ},
+  S.Finite →
+    T.Infinite →
+      ∀ (c : ℝ → ℝ), (∀ t ∈ T, c t ^ 2 + t ^ 2 = 1) → (∀ t ∈ T, ∀ a ∈ S, ∃ b ∈ S, c t * a + t * b ∈ S) → S ⊆ {0}
+@atomic_rotation_stable_law_eq_dirac_zero : ∀ {S T : Set ℝ},
+  S.Countable →
+    ¬T.Countable →
+      ∀ (c : ℝ → ℝ), (∀ t ∈ T, c t ^ 2 + t ^ 2 = 1) → ∀ (coupling : (t : ℝ) → t ∈ T → AtomicCoupling S (c t) t), S ⊆ {0}
+@atomic_law_of_all_rotations : ∀ {S : Set ℝ},
+  S.Countable → ∀ (coupling : (t : ℝ) → t ∈ Set.Ioo 0 1 → AtomicCoupling S (√(1 - t ^ 2)) t), S ⊆ {0}
+coin_not_rotation_stable : ¬∀ t ∈ Set.Ioo 0 1, ∀ a ∈ {-1, 1}, ∃ b ∈ {-1, 1}, √(1 - t ^ 2) * a + t * b ∈ {-1, 1}
+@second_moment_eq_zero : ∀ {S : Finset ℝ}, ↑S ⊆ {0} → ∀ (μ : ℝ → ℝ), ∑ a ∈ S, μ a * a ^ 2 = 0
+@tropΔ_le_tropJ : ∀ {r : ℕ} {κ : Type} [inst : Fintype κ] (p : ℕ) (v : Matrix (Fin r) κ ℤ) (hv : (bases v).Nonempty)
+  (β : κ → ℝ), tropΔ p v hv β ≤ tropJ v hv β
+@sum_padicValInt_mul_log_le : ∀ {n : ℤ},
+  n ≠ 0 → ∀ (P : Finset ℕ), (∀ p ∈ P, Nat.Prime p) → ∑ p ∈ P, ↑(padicValInt p n) * Real.log ↑p ≤ Real.log |↑n|
+@tropical_product_formula : ∀ {r : ℕ} {κ : Type} [inst : Fintype κ] (v : Matrix (Fin r) κ ℤ) (hv : (bases v).Nonempty)
+  (β : κ → ℝ),
+  ∃ f ∈ bases v,
+    ∀ (P : Finset ℕ),
+      (∀ p ∈ P, Nat.Prime p) →
+        0 ≤ ∑ p ∈ P, Real.log ↑p * (tropJ v hv β - tropΔ p v hv β) ∧
+          ∑ p ∈ P, Real.log ↑p * (tropJ v hv β - tropΔ p v hv β) ≤ Real.log |↑(minor v f)|
+@averaged_product_formula : ∀ {r : ℕ} {κ : Type} [inst : Fintype κ] {Ω : Type} [inst_1 : Fintype Ω] (w : Ω → ℝ),
+  (∀ (ω : Ω), 0 ≤ w ω) →
+    ∑ ω, w ω = 1 →
+      ∀ (v : Matrix (Fin r) κ ℤ) (hv : (bases v).Nonempty) (β : Ω → κ → ℝ) (P : Finset ℕ),
+        (∀ p ∈ P, Nat.Prime p) →
+          0 ≤ ∑ p ∈ P, Real.log ↑p * (∑ ω, w ω * tropJ v hv (β ω) - ∑ ω, w ω * tropΔ p v hv (β ω)) ∧
+            ∑ p ∈ P, Real.log ↑p * (∑ ω, w ω * tropJ v hv (β ω) - ∑ ω, w ω * tropΔ p v hv (β ω)) ≤
+              (bases v).sup' hv fun f => Real.log |↑(minor v f)|
+'ExplicitCone.atoms_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.atoms_eq_zero_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.atomic_rotation_stable_law_eq_dirac_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.atomic_law_of_all_rotations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.coin_not_rotation_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.second_moment_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.diracCoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.tropΔ_le_tropJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.sum_padicValInt_mul_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.tropical_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExplicitCone.averaged_product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
