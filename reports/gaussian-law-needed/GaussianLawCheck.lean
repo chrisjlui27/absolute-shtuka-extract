@@ -1,0 +1,11 @@
+import AbsoluteShtuka.GaussianLaw
+open AbsoluteShtuka.GaussianLaw
+#print axioms FiniteLaw.not_lipschitzRank_of_atom
+#print axioms FiniteLaw.integral_rank_sub_rank_add
+#print axioms FiniteCoupling.integral_abs_rank_sub_le_sqrt
+#print axioms rademacher_not_lipschitzRank
+#print axioms rademacher_copies_orthogonal
+#print axioms rademacher_rotation_moments
+#print axioms rademacher_rotation_changes_law
+#check @rademacher_rotation_moments
+#check @FiniteCoupling.integral_abs_rank_sub_le_sqrt
