@@ -1,0 +1,14 @@
+import DualNumber3.ParityRank
+import DualNumber3.Endgame
+
+#print axioms DualNumber3.one_le_of_near_ppow_inv
+#print axioms DualNumber3.four_pow_le_of_near_half_identity
+#print axioms DualNumber3.two_mul_card_le_rank_mul_log
+#print axioms DualNumber3.card_le_rank_mul_log
+#print axioms DualNumber3.ppow_le_abs_det
+#print axioms DualNumber3.not_halfIdentityCompressed_of_gap
+#print axioms DualNumber3.not_halfIdentityCompressed
+#print axioms DualNumber3.dualNumber3_of_compression
+#print axioms DualNumber3.fibonacci_half_identity
+#check @DualNumber3.dualNumber3_of_compression
+#check @DualNumber3.one_le_of_near_ppow_inv
