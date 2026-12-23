@@ -1,0 +1,12 @@
+$ lake build
+Build completed successfully (1235 jobs).
+$ lake env lean Check.lean
+'RotationsShears.fano_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationsShears.fano_bot_of_invertible_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationsShears.swap_shear_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationsShears.shear_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationsShears.shear_mulVec_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+sorry count:
+src/RotationsShears/Fano.lean:0
+src/RotationsShears/Line.lean:0
