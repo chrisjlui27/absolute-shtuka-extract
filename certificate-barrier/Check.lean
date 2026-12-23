@@ -1,0 +1,5 @@
+import CertificateBarrier
+#print axioms CertificateBarrier.sum_gmean_le
+#print axioms CertificateBarrier.lower_barrier
+#print axioms CertificateBarrier.upper_barrier
+#print axioms CertificateBarrier.upper_barrier_const

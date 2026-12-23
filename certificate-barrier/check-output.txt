@@ -1,0 +1,5 @@
+'CertificateBarrier.sum_gmean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateBarrier.lower_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateBarrier.upper_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertificateBarrier.upper_barrier_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- lake build: Build completed successfully (2080 jobs), Lean 4.34.1, Mathlib d13f23b
