@@ -1,0 +1,7 @@
+lake build: Build completed successfully (979 jobs), no warnings, no sorry
+'fano_two_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fano_exists_of_two_eq_zero' depends on axioms: [propext, Quot.sound]
+'segre_coeff_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'segre_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'zero_or_one_of_near_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dirac_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
