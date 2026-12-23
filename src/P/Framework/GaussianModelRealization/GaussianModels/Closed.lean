@@ -6,7 +6,7 @@ import P.Framework.GaussianModelRealization.GaussianModels.SublatticeBotTopIciDa
 import P.Framework.PointHyperplaneModels.EmbeddingsAndLimits.GenEqUniv
 import P.Framework.GaussianModelRealization.TaggedFunctionalRealization.RelInfComm
 import Mathlib  -- was reached through a removed existence module
--- removed (existence chain): import P.GaloisGaussianGeometry.RelativeSizeBounds.FoundationsLemmas2
+import P.GaloisGaussianGeometry.RelativeSizeBounds.FoundationsLemmas2
 
 @[expose] public section
 

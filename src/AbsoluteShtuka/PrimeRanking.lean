@@ -2,6 +2,7 @@ import Mathlib
 import P.LocalDegreesAtPrimes.LipschitzStepBounds.RelGrpOver
 import AbsoluteShtuka.PrimeSelectionCounting
 import AbsoluteShtuka.BadPrimeCriterion
+import P.Framework.ArakelovDegreeBounds.MapDegreeDefects.AddBound
 
 /-!
 # The global prime-ranking object (candidate definition, Dec 19 2026)

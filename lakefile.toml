@@ -29,3 +29,15 @@ name = "Q"
 srcDir = "src"
 globs = ["Q.+"]
 leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "Compression"
+srcDir = "src"
+globs = ["Compression.+", "Compression"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "DualNumber3"
+srcDir = "src"
+globs = ["DualNumber3.+", "DualNumber3"]
+leanOptions = { autoImplicit = false }

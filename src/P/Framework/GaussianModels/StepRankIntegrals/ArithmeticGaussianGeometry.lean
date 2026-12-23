@@ -4,7 +4,7 @@ public import P.Framework.GaussianModels.StepRankIntegrals.GeometryPlace
 public import P.Framework.GaussianModels.StepRankIntegrals.ClosedSubPurePureData
 public import Mathlib  -- was reached through a removed existence module
 public import P.Framework.BinaryFormFiltrations.LocalConditionsAtPoints.ValuationBound  -- re-routed around existence module
--- removed (existence chain): public import P.GaloisGaussianGeometry.MassAdditivity.FoundationsLemmas
+public import P.GaloisGaussianGeometry.MassAdditivity.FoundationsLemmas
 import P.Framework.GaussianModels.StepRankIntegrals.LubDir
 
 @[expose] public section
