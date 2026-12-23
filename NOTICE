@@ -20,3 +20,8 @@ compression/ (Dec 22 2026) contains 255 unmodified files of the same release's p
 d4095ece0 (listed in compression/modules.txt), except that three declarations were appended at the end of
 P/Framework/DyadicCycleBound/SumProductFormulas/ValFrameCellsData.lean (marked in the file); the new files are
 compression/src/Compression/.
+
+Dec 23 2026: 724 further files of the release (project 11, commit 91ea0fd) were copied unchanged into src/ to
+compile the existence chain (497 from its import closure, 227 from the compression/ slice); one of them,
+P/Framework/DyadicCycleBound/SumProductFormulas/ValFrameCellsData.lean, carries the marked addition from the
+compression/ package. Twelve extract files had their commented-out existence imports restored.

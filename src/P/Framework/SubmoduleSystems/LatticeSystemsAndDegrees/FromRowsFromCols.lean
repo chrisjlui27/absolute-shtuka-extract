@@ -4,7 +4,7 @@ public import P.Framework.SubmoduleSystems.LatticeSystemsAndDegrees.GeneralPosit
 public import Mathlib  -- was reached through a removed existence module
 public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.SubBound  -- re-routed around existence module
 public import P.Framework.SubmoduleSystems.FiniteMassSystems.FiniteMassSubmoduleSystemLaxHom  -- re-routed around existence module
--- removed (existence chain): public import P.GaloisGaussianGeometry.RelativeSizeBounds.FoundationsLemmas2
+public import P.GaloisGaussianGeometry.RelativeSizeBounds.FoundationsLemmas2
 
 @[expose] public section
 

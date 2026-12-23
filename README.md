@@ -2,6 +2,10 @@
 
 The "shtuka" part of Levent Alpöge's released rational-abc proof as its own Lean project.
 
+**Dec 23: abc now compiles here with no hypothesis**: `AbsoluteShtuka.Chain.abc : AbcInequality`, standard
+axioms, existence included and built on our own `dualNumber_3` (the release's is not in the environment). The proof
+is chunked into eleven step modules, `src/AbsoluteShtuka/Chain/S01Reduce.lean` … `S11Existence.lean`.
+
 **Start with [`CONSOLIDATED.md`](CONSOLIDATED.md)**: the whole proof as one chain, each step with its human-proof
 section, readable Lean name, release name and where it is compiled, and every package filed by where it belongs.
 
@@ -169,7 +173,7 @@ modules, standard axioms), and `lake build` completes in 10,696 jobs.
 | `src/P`, `src/Q`, `src/Statements` | pruned copy of the release's project 11 |
 | `tools/` | the scripts that made the prune; `restored-files.json` lists files put back because compilation needed them |
 
-Size: 1,778 Lean files under `src/` and about 232k lines (after the stage 2 prune). The release's project 11 has 3,434 files (483k lines), and its
+Size: 2,519 Lean files under `src/` and about 325k lines (Dec 23, existence restored; 1,778 / 232k after the stage 2 prune). The release's project 11 has 3,434 files (483k lines), and its
 rational-abc import closure has 2,509 modules (324k lines). Only 1,481 modules appear in the proof term. The other
 kept files are needed to *compile*: tactics, `simp` sets, and names that the release's declaration graph does not
 record. Some of them sit in existence-side folders, but no constant from those folders reaches the proof.

@@ -55,5 +55,5 @@ public import P.Framework.PrimePowerFiltrations.AsymptoticGeometry.ClosedAppSubA
 public import P.Framework.SubmoduleSystems.FiniteMassSystems.GenClosure
 public import P.Framework.SubmoduleSystems.FiniteMassSystems.PreorderMatrixRankBoundElimLamData
 public import Mathlib  -- was reached through a removed existence module
--- removed (existence chain): public import P.Framework.SubmoduleSystems.FiniteMassSystems.BaseChange
+public import P.Framework.SubmoduleSystems.FiniteMassSystems.BaseChange
 public import P.Framework.SubmoduleSystems.LatticeSystemsAndDegrees.LatticeSystem
