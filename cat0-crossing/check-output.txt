@@ -1,0 +1,11 @@
+$ lake build Cat0Crossing
+Build completed successfully (2269 jobs).
+$ lake env lean Check.lean
+'Cat0Crossing.segmentRigid_of_strictConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cat0Crossing.no_crossing_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cat0Crossing.between_forces_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cat0Crossing.euler_quadrilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cat0Crossing.euler_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cat0Crossing.square_euler_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cat0Crossing.crofton_square_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cat0Crossing.pure_crossing_violates' depends on axioms: [propext, Classical.choice, Quot.sound]
