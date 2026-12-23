@@ -1,0 +1,6 @@
+import IntegerPoints
+#print axioms IntegerPoints.ScalarCharacter.add_le_max
+#print axioms IntegerPoints.ScalarCharacter.classification
+#print axioms IntegerPoints.ScalarCharacter.residue_character
+#print axioms IntegerPoints.geomMean_strict_superadditive
+#print axioms IntegerPoints.additive_forces_proportional
