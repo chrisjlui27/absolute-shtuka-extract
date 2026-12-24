@@ -1,5 +1,5 @@
 name = "definition"
-defaultTargets = ["ShtukaDefinition", "Check", "ShtukaThreaded", "CheckThreaded"]
+defaultTargets = ["ShtukaDefinition", "Check", "ShtukaThreaded", "CheckThreaded", "PairingBound", "CheckPairing"]
 
 # Luke Sernau's refactor of the release (full proof tree, Lean 4.36.0, Mathlib v4.36.0).
 [[require]]
@@ -29,4 +29,16 @@ leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
 
 [[lean_lib]]
 name = "CheckThreaded"
+leanOptions = { maxSynthPendingDepth = 3 }
+
+# Bounds for the pairing of two information points in Sernau's entropy cone (lower bound,
+# upper bound in the exact case, the flat-triangle criterion, the remainder family). It imports
+# only New.ModP.Family.Entropy, so it builds without the abc theorem.
+[[lean_lib]]
+name = "PairingBound"
+srcDir = "pairing"
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "CheckPairing"
 leanOptions = { maxSynthPendingDepth = 3 }
