@@ -3,7 +3,7 @@ module
 public import P.ResidueGeometry.ResidueFamilies.PolynomialIffLeLam
 import P.Framework.ArakelovDegreeBounds.MapDegreeDefects.DivRightStep
 import P.Framework.ArakelovDegreeBounds.BoundedStepFiltrations.MidLeDist
-public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

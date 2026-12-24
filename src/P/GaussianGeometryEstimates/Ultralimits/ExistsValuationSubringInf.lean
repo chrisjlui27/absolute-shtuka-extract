@@ -2,7 +2,7 @@ module
 
 public import P.GaussianGeometryEstimates.Ultralimits.Dense
 import P.GaussianGeometryEstimates.Ultralimits.HaveI
-public import P.LocalDegreesAtPrimes.FinrankAndSaturationBounds.LamTendstoAtTopMono
+public import P.LocalDegreesAtPrimes.FinrankAndSaturationBounds.LamTendstoAtTopMono  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

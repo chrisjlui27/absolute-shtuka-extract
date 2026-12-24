@@ -3,7 +3,7 @@ module
 public import P.Framework.PointHyperplaneModels.SL2Representations.SubBound
 public import P.Framework.PointHyperplaneModels.SL2Representations.ExistsStab
 public import P.Framework.PointHyperplaneModels.SL2Representations.RangeConditionGt
-public import P.Framework.PointHyperplaneModels.SL2Representations.ZModIdentity
+public import P.Framework.PointHyperplaneModels.SL2Representations.ZModIdentity  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

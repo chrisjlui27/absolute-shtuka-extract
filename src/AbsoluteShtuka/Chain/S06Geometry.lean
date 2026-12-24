@@ -5,7 +5,7 @@ import AbsoluteShtuka.Proof.Degree
 /-!
 # Step 6. The geometry (the "shtuka")
 
-*Human proof §6.* Alpöge's `ArithmeticGaussianGeometry`: real-valued rank with Gaussian noise, places with a scale
+*Human proof §6.* The release's `ArithmeticGaussianGeometry` (the name was chosen by Sutherland's readable edition, not by the authors): real-valued rank with Gaussian noise, places with a scale
 flow, reduction mod `p`, and a product inequality (`primeDefectBound`). 34 Lean fields; the abc proof reads 33. It
 never mentions a triple, the radical, or Frobenius.
 

@@ -3,7 +3,7 @@ module
 public import P.Framework.PointHyperplaneModels.ProjectiveLineConfigurations.OnePointInfty
 public import P.Framework.BinaryFormFiltrations.LocalConditionsAtPoints.AppSub
 public import P.Framework.BinaryFormFiltrations.LocalConditionsAtPoints.MaximalIdealMembership
-public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.SubBound
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.SubBound  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

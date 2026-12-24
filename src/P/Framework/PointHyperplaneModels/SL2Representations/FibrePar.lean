@@ -1,7 +1,7 @@
 module
 
 public import P.Framework.PointHyperplaneModels.SL2Representations.OnePointCondition
-public import P.Framework.PointHyperplaneModels.SL2Representations.ExistsMatrixTrace
+public import P.Framework.PointHyperplaneModels.SL2Representations.ExistsMatrixTrace  -- added (absolute-shtuka extract)
 
 @[expose] public section
 
