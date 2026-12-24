@@ -1,16 +1,103 @@
-'ShtukaDefinition.nonempty_adelicModel' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ShtukaDefinition.nonempty_adelicModel_of_localLogVolumeFamily' depends on axioms: [propext,
+Check.lean:10:0: 'ShtukaDefinition.nonempty_adelicModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:11:0: 'ShtukaDefinition.nonempty_adelicModel_of_localLogVolumeFamily' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-'ShtukaDefinition.exists_gaussianLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ShtukaDefinition.SchmidtDatum.localLogVolumeFamilyEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ShtukaDefinition.not_gaussianLayer_of_profileBlind' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ShtukaDefinition.pairLogVolume_const' depends on axioms: [propext, Classical.choice, Quot.sound]
-abc closure: 108605 constants; contains LocalLogVolumeFamily.nonempty: true; contains AdelicModel.nonempty: true
-constants from existence modules in the full closure: 1897
-closure with LocalLogVolumeFamily.nonempty opaque: 98674 constants; from existence modules besides it: 6
-their modules: [New.Model.Gaussian.ProductFormula.Defs]
-examples: [Gaussian.LocalLogVolumeFamily.Δ,
+Check.lean:12:0: 'ShtukaDefinition.exists_gaussianLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:13:0: 'ShtukaDefinition.SchmidtDatum.localLogVolumeFamilyEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:14:0: 'ShtukaDefinition.not_gaussianLayer_of_profileBlind' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:15:0: 'ShtukaDefinition.pairLogVolume_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:16:0: 'ShtukaDefinition.Bridge.exp_le_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:17:0: 'ShtukaDefinition.Bridge.abcInequality_of_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:18:0: 'ShtukaDefinition.Bridge.abc_of_abcInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:19:0: 'ShtukaDefinition.Bridge.abcInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Check.lean:71:0: abc closure: 108627 constants; contains LocalLogVolumeFamily.nonempty: true; contains AdelicModel.nonempty: true
+Check.lean:71:0: constants from existence modules in the full closure: 1897
+Check.lean:71:0: closure with LocalLogVolumeFamily.nonempty opaque: 98696 constants; from existence modules besides it: 6
+Check.lean:71:0: their modules: [New.Model.Gaussian.ProductFormula.Defs]
+Check.lean:71:0: examples: [Gaussian.LocalLogVolumeFamily.Δ,
+ Gaussian.LocalLogVolumeFamily,
+ Gaussian.LocalLogVolumeFamily.hasOrderGE,
+ Gaussian.LocalLogVolumeFamily.toGaussianLogVolume,
+ Gaussian.LocalLogVolumeFamily.sum_loss_mem_Icc,
+ Gaussian.LocalLogVolumeFamily.mk]
+Check.lean:113:0: declarations in the abc closure that use AdelicModel.nonempty: 51 in 12 modules
+Check.lean:113:0: modules: [New.WittVanishing.Gluing.GluedSystem,
+ New.WittVanishing.Gluing.Pullback,
+ New.WittVanishing.DigitHeight.Scales,
+ New.WittVanishing.Gluing.Defs,
+ New.Vojta.Abc.WittVanishingOnLine,
+ New.WittVanishing.Range,
+ ShtukaDefinition.Bridge,
+ New.WittVanishing.Main,
+ Theorems.Abc,
+ New.Model.Adelic.Main,
+ New.Vojta.Abc.SlopeOne,
+ New.Vojta.Abc.Rational]
+Check.lean:113:0: declarations: [WittVanishing.Gluing.gluedSystem._proof_2,
+ WittVanishing.Gluing.value,
+ WittVanishing.Gluing.clearsPoles_gluedSystem_of_clearsPoles,
+ DigitHeight.exists_heightScales,
+ WittVanishing.Gluing.hasVanishingChain,
+ WittVanishing.Gluing.aeval_relation_eq_zero,
+ WittVanishing.Gluing.value_mem,
+ WittVanishing.Gluing.hasVanishing,
+ Abc.FormBounds.mul_absLogHeight₁_lt,
+ WittVanishing.InVanishingRange.exists_heightScales,
+ ShtukaDefinition.Bridge.abcInequality,
+ WittVanishing.Gluing.denomExponent,
+ WittVanishing.Gluing.ghostComponent_summand_pow_mul_mem_ball,
+ WittVanishing.Gluing.log_mem,
+ WittVanishing.Gluing.gluedSystem._proof_1,
+ WittVanishing.Gluing.ghostComponent_base_pow_mul_mem_ball,
+ WittVanishing.Atlas.affineAbsLogHeight_lt,
+ WittVanishing.Gluing.Partition.term,
+ WittVanishing.Gluing.denomBase,
+ WittVanishing.Gluing.mul_log_le_surplus,
+ WittVanishing.Gluing.denomExponent_partitionTerm_le,
+ Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add,
+ WittVanishing.Gluing.denomExponent.eq_2,
+ Theorems.abc_explicit,
+ WittVanishing.Gluing.gluedSystem._proof_3,
+ WittVanishing.Gluing.gluedSystem._proof_5,
+ WittVanishing.Gluing.denomExponent_mem,
+ WittVanishing.Gluing.denomExponent.eq_3,
+ WittVanishing.Gluing.Partition.mem,
+ WittVanishing.Gluing.commonMultipleInv,
+ WittVanishing.Gluing.isSolution_gluedSystem,
+ WittVanishing.Gluing.Partition.sum_eq,
+ AdelicModel.nonempty,
+ WittVanishing.Gluing.log_pos,
+ WittVanishing.Gluing.Partition.mul_eq,
+ WittVanishing.Gluing.partition,
+ WittVanishing.Gluing.Partition.mk,
+ WittVanishing.Gluing.gluedSystem,
+ Abc.abc_inequality_slope_one,
+ Abc.le_exp_mul_radical_rpow,
+ Abc.absLogHeight₁_le_logRadical_rat,
+ WittVanishing.Gluing.point,
+ WittVanishing.InVanishingRange.exists_hasVanishing,
+ WittVanishing.Gluing.denomBase._proof_1,
+ ShtukaDefinition.Bridge.sernauAbcExplicit,
+ WittVanishing.Gluing.Partition,
+ WittVanishing.Gluing.le_mul_log,
+ Abc.SlopeOne.mul_absLogHeight₁_sub_logRadical_lt,
+ WittVanishing.Gluing.nonempty_partition,
+ WittVanishing.Atlas.exists_vanishingChain,
+ Abc.log_le_of_add_eq]
+CheckThreaded.lean:7:0: 'ShtukaThreaded.abcInequality_of_definition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckThreaded.lean:8:0: 'ShtukaThreaded.sernauAbc_of_definition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckThreaded.lean:9:0: 'ShtukaThreaded.hasDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckThreaded.lean:51:0: closure: 98710 constants
+CheckThreaded.lean:51:0: contains AdelicModel.nonempty: false
+CheckThreaded.lean:51:0: contains Gaussian.LocalLogVolumeFamily.nonempty: false
+CheckThreaded.lean:51:0: contains ShtukaThreaded.hasDefinition: false
+CheckThreaded.lean:51:0: contains ShtukaDefinition.exists_gaussianLayer: false
+CheckThreaded.lean:51:0: contains ShtukaDefinition.nonempty_adelicModel: true
+CheckThreaded.lean:51:0: contains DigitHeight.exists_heightScales: false
+CheckThreaded.lean:51:0: contains DigitHeight.exists_heightScales_of_definition: true
+CheckThreaded.lean:51:0: constants from existence modules (steps 1–3 and Adelic.Main): 6
+CheckThreaded.lean:51:0: their modules: [New.Model.Gaussian.ProductFormula.Defs]
+CheckThreaded.lean:51:0: examples: [Gaussian.LocalLogVolumeFamily.Δ,
  Gaussian.LocalLogVolumeFamily,
  Gaussian.LocalLogVolumeFamily.hasOrderGE,
  Gaussian.LocalLogVolumeFamily.toGaussianLogVolume,

@@ -13,6 +13,10 @@ takes from them. -/
 #print axioms ShtukaDefinition.SchmidtDatum.localLogVolumeFamilyEquiv
 #print axioms ShtukaDefinition.not_gaussianLayer_of_profileBlind
 #print axioms ShtukaDefinition.pairLogVolume_const
+#print axioms ShtukaDefinition.Bridge.exp_le_tower
+#print axioms ShtukaDefinition.Bridge.abcInequality_of_explicit
+#print axioms ShtukaDefinition.Bridge.abc_of_abcInequality
+#print axioms ShtukaDefinition.Bridge.abcInequality
 
 open Lean Elab Command
 
@@ -48,7 +52,7 @@ def existenceModule (m : Name) : Bool :=
 
 elab "#closure_check" : command => do
   let env ← getEnv
-  let roots := [``Theorems.abc, ``Theorems.abc_explicit]
+  let roots := [``Theorems.abc, ``Theorems.abc_explicit, ``ShtukaDefinition.Bridge.abcInequality]
   let full := usedClosure env roots {}
   logInfo m!"abc closure: {full.size} constants; contains LocalLogVolumeFamily.nonempty: \
     {full.contains ``Gaussian.LocalLogVolumeFamily.nonempty}; contains AdelicModel.nonempty: \
@@ -65,3 +69,45 @@ elab "#closure_check" : command => do
   logInfo m!"examples: {cutEx.take 40}"
 
 #closure_check
+
+/-- The constants of the abc closure that use `AdelicModel.nonempty` transitively: the declarations
+a version of the proof with the Definition as a hypothesis would have to restate. -/
+elab "#threading_check" : command => do
+  let env ← getEnv
+  let roots := [``ShtukaDefinition.Bridge.abcInequality]
+  let full := usedClosure env roots {}
+  let target := ``AdelicModel.nonempty
+  -- memoised "uses target" over the closure
+  let mut uses : Std.HashMap Name Bool := {}
+  let mut order : Array Name := #[]
+  -- iterative DFS post-order
+  let mut stack : List (Name × Bool) := roots.map (·, false)
+  let mut visited : NameSet := {}
+  while !stack.isEmpty do
+    match stack with
+    | [] => break
+    | (n, done) :: rest =>
+      stack := rest
+      if done then
+        order := order.push n
+      else if !visited.contains n then
+        visited := visited.insert n
+        stack := (n, true) :: stack
+        if n != target then
+          if let some ci := env.find? n then
+            for m in ci.getUsedConstantsAsSet.toList do
+              unless visited.contains m do stack := (m, false) :: stack
+  for n in order do
+    let mut u := n == target
+    if !u then
+      if let some ci := env.find? n then
+        for m in ci.getUsedConstantsAsSet.toList do
+          if uses.getD m false then u := true
+    uses := uses.insert n u
+  let path := full.toList.filter (uses.getD · false)
+  let mods := (path.map (moduleOf env)).eraseDups
+  logInfo m!"declarations in the abc closure that use AdelicModel.nonempty: {path.length} in {mods.length} modules"
+  logInfo m!"modules: {mods}"
+  logInfo m!"declarations: {path}"
+
+#threading_check
