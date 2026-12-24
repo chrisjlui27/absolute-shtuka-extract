@@ -11,8 +11,8 @@ section, readable Lean name, release name and where it is compiled, and every pa
 
 The word "shtuka" does not occur in the release. The object playing that role is
 `ArithmeticProofFramework.ArithmeticGaussianGeometry`, aliased here as `AbsoluteShtuka.Shtuka`.
-This project keeps the definition and the proof that **one such object gives rational abc**. The existence
-proof is not here.
+This project keeps the definition and the proof that **one such object gives rational abc**. Since PR 24 the
+existence proof is here too (`AbsoluteShtuka.Chain.existence`, see `CONSOLIDATED.md`).
 
 ## Main results (Lean-checked, `src/AbsoluteShtuka/Check.lean`)
 

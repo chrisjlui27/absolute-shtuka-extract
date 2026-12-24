@@ -37,7 +37,7 @@ proof; our `Compression.dualNumber_3` and `DualNumber3.two_mul_card_le_rank_mul_
 | 4 | interface: uniform good-prime budget | §4 | `Chain.Interface` (= `Proof.CriterionBudget`) | `UniformCriterionBudget IntegerPrimeVanishingCriterion` | this repo |
 | 5 | count, eliminate, certificate ⇒ radical bound | §5 | `Chain.step5_radicalBound_of_budget` | `logRadicalBound_of_vanishing_and_certificate` | this repo |
 | 6 | the geometry (34 fields) | §6 | `Chain.Shtuka`, `step6_arakelovDegree` | `ArithmeticGaussianGeometry` | this repo (definition) |
-| 7 | geometry ⇒ good prime (only use of the geometry) | §7 | `Chain.step7_goodPrimeSelection`, `step7_interface` | `budget_of_geometry`, `cardCondition_9` | this repo |
+| 7 | geometry ⇒ good prime (only use of the geometry) | §7 | `Chain.step7_goodPrimeSelection`, `step7_interface` | `cardCondition_9` (`budget_of_geometry` is this repo's name for the composite, not a release name) | this repo |
 | 8 | `dualNumber_3`: cheap crossing + cheap routing impossible | §8 | `Chain.step8_dualNumber` | `DyadicCycleBound.dualNumber_3` | `compression/` + `dualnumber3/`, nothing assumed, our parity endgame (PRs 10, 16) |
 | 9 | `dualNumber_3` ⇒ LB | §8 | `Chain.step9_lowerBound_of` | release `dyadicCycleLowerBound` (not used) with `permCondition`, `hspanCond_2` | this repo (restored files) |
 | 10 | LB ⇔ flat ⇔ 4-point non-tree valuation; LB ⇒ Liouville flat certificate | §8 | `Chain.step10_lowerBound_iff_flat`, `step10_flat_of_lowerBound` | `DyadicCycleLowerBound.nonempty_liouvilleFlatCertificate`; TFAE ours | this repo (`AbsoluteShtuka/Existence/Equivalence.lean`, from PR 4) |
@@ -75,7 +75,17 @@ archive's `ArithmeticGaussianGeometry`.
 - Module import closure of the release's existence statements (`HspanCond2`, `NonemptyLiouvilleFlatCertificate`,
   `ExistsPrimeFunctionalsOfFlatRealization`, `SurjectiveIffValuation`): 849 modules, of which 497 (62k lines) were
   missing from the extract. They are copied **unchanged** from the release (91ea0fd, project 11). The release's
-  `DualNumber.lean` and `DyadicCycleLowerBound.lean` are not in that closure and are not copied.
+  `DualNumber.lean` and `DyadicCycleLowerBound.lean` are not in that closure. `DyadicCycleLowerBound.lean` is not
+  copied. `DualNumber.lean` is in the tree, byte-identical to the release, but no module imports it, so its
+  `dualNumber_3` is not in the environment of the chain.
+- Against the release as a whole: `Q` is identical; in `P`, 2,320 files are identical and 79 differ (3 with
+  release theorems deleted, 1 private rename, 1 with 80 lines appended (`ValFrameCellsData.lean`), the rest import
+  rewires and comments). Counted by a byte-for-byte comparison on Dec 23 2026.
+- Step 8 is the release's universality argument with our own parity endgame: 618 of the 33,786 lines in its import
+  closure are ours; the replaced release part is 9 declarations, 122 lines.
+- `src/P/Framework/TensorValuations/SpectralPoint.lean` (PR 13) and `definition/` (PR 19) are not compiled by
+  `lake build AbsoluteShtuka`; their results rest on their own check outputs.
+- `Chain/Check.lean` only logs. Compare a build's output with `reports/chain-check-output.txt` by hand.
 - The `compression/` slice (227 further release files, plus the one marked addition to `ValFrameCellsData.lean`),
   `src/Compression/*.lean` and `src/DualNumber3/*.lean` are copied in as libraries `Compression` and `DualNumber3`.
 - In 12 extract files the prune had commented out an existence-side import (`-- removed (existence chain)`).
