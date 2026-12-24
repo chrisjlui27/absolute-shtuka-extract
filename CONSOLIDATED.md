@@ -19,6 +19,8 @@ theorem AbsoluteShtuka.Chain.existence : Existence :=          -- steps 8 → 9 
   step11_existence_of_flat (step10_flat_of_lowerBound (step9_lowerBound_of step8_dualNumber))
 theorem AbsoluteShtuka.Chain.abc : AbcInequality               -- no hypothesis
 theorem AbsoluteShtuka.Chain.abc_release : AbcInequalityRationals.Statement
+theorem AbsoluteShtuka.Chain.abc_every_eps (ε : ℝ) (hε : 0 < ε) :         -- every ε > 0, constant tower 3 (12⌈1/ε⌉ + 78)
+    AbcStatement.NaturalInequalityAt ε (AbcStatement.tower 3 (12 * ⌈1 / ε⌉₊ + 78) : ℕ)
 -- all: [propext, Classical.choice, Quot.sound]
 ```
 
