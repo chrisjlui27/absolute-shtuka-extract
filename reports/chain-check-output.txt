@@ -1,27 +1,28 @@
 src/AbsoluteShtuka/Chain/Check.lean:15:0: 'AbsoluteShtuka.Chain.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
 src/AbsoluteShtuka/Chain/Check.lean:16:0: 'AbsoluteShtuka.Chain.abc_release' depends on axioms: [propext, Classical.choice, Quot.sound]
-src/AbsoluteShtuka/Chain/Check.lean:17:0: 'AbsoluteShtuka.Chain.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
-src/AbsoluteShtuka/Chain/Check.lean:18:0: 'AbsoluteShtuka.Chain.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
-src/AbsoluteShtuka/Chain/Check.lean:19:0: 'AbsoluteShtuka.Chain.step10_lowerBound_iff_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
-src/AbsoluteShtuka/Chain/Check.lean:54:0: closure of AbsoluteShtuka.Chain.abc: 134294 constants, 47712 outside Mathlib/core
-src/AbsoluteShtuka/Chain/Check.lean:54:0: modules touched: 2273
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.DyadicCycleBound.dualNumber_3: not in environment
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound: not in environment
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.DyadicCycleBound.PrimeCharPCondition_11.accAcc: not in proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.DyadicCycleBound.cardLeRank_2: not in proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.DyadicCycleBound.AbsProdMapDomainRingHomTheory.oneLeDet: not in proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.DyadicCycleBound.midCells: not in proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: Arithmetic.G.nonempty_binaryGaussianModel: not in environment
-src/AbsoluteShtuka/Chain/Check.lean:54:0: Arithmetic.AbcPolynomialMethod.maxIdentity_39: not in environment
-src/AbsoluteShtuka/Chain/Check.lean:54:0: Compression.dualNumber_3: IN proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: DualNumber3.two_mul_card_le_rank_mul_log: IN proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.ForAllDataTranscendentalCondition.permCondition: IN proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.DyadicCycleLowerBound.nonempty_liouvilleFlatCertificate: IN proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat: IN proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: ArithmeticProofFramework.nonempty_arithmeticGaussianGeometry_of_binaryModel: IN proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: Arithmetic.AbcPolynomialMethod.budget_of_geometry: not in proof
-src/AbsoluteShtuka/Chain/Check.lean:54:0: modules matching DyadicCycleBound in the proof: 216
-src/AbsoluteShtuka/Chain/Check.lean:54:0: modules matching TensorValuations in the proof: 164
-src/AbsoluteShtuka/Chain/Check.lean:54:0: modules matching FlatPrimeFunctionals in the proof: 116
-src/AbsoluteShtuka/Chain/Check.lean:54:0: modules matching GaussianModels in the proof: 134
-src/AbsoluteShtuka/Chain/Check.lean:54:0: modules matching GaussianModelRealization in the proof: 210
+src/AbsoluteShtuka/Chain/Check.lean:17:0: 'AbsoluteShtuka.Chain.abc_every_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+src/AbsoluteShtuka/Chain/Check.lean:18:0: 'AbsoluteShtuka.Chain.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+src/AbsoluteShtuka/Chain/Check.lean:19:0: 'AbsoluteShtuka.Chain.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+src/AbsoluteShtuka/Chain/Check.lean:20:0: 'AbsoluteShtuka.Chain.step10_lowerBound_iff_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+src/AbsoluteShtuka/Chain/Check.lean:55:0: closure of AbsoluteShtuka.Chain.abc: 134294 constants, 47712 outside Mathlib/core
+src/AbsoluteShtuka/Chain/Check.lean:55:0: modules touched: 2273
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.DyadicCycleBound.dualNumber_3: not in environment
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound: not in environment
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.DyadicCycleBound.PrimeCharPCondition_11.accAcc: not in proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.DyadicCycleBound.cardLeRank_2: not in proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.DyadicCycleBound.AbsProdMapDomainRingHomTheory.oneLeDet: not in proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.DyadicCycleBound.midCells: not in proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: Arithmetic.G.nonempty_binaryGaussianModel: not in environment
+src/AbsoluteShtuka/Chain/Check.lean:55:0: Arithmetic.AbcPolynomialMethod.maxIdentity_39: not in environment
+src/AbsoluteShtuka/Chain/Check.lean:55:0: Compression.dualNumber_3: IN proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: DualNumber3.two_mul_card_le_rank_mul_log: IN proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.ForAllDataTranscendentalCondition.permCondition: IN proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.DyadicCycleLowerBound.nonempty_liouvilleFlatCertificate: IN proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.FlatRealization.nonempty_binaryGaussianModel_of_liouvilleFlat: IN proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: ArithmeticProofFramework.nonempty_arithmeticGaussianGeometry_of_binaryModel: IN proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: Arithmetic.AbcPolynomialMethod.budget_of_geometry: not in proof
+src/AbsoluteShtuka/Chain/Check.lean:55:0: modules matching DyadicCycleBound in the proof: 216
+src/AbsoluteShtuka/Chain/Check.lean:55:0: modules matching TensorValuations in the proof: 164
+src/AbsoluteShtuka/Chain/Check.lean:55:0: modules matching FlatPrimeFunctionals in the proof: 116
+src/AbsoluteShtuka/Chain/Check.lean:55:0: modules matching GaussianModels in the proof: 134
+src/AbsoluteShtuka/Chain/Check.lean:55:0: modules matching GaussianModelRealization in the proof: 210

@@ -14,6 +14,7 @@ open Lean Elab Command
 
 #print axioms AbsoluteShtuka.Chain.abc
 #print axioms AbsoluteShtuka.Chain.abc_release
+#print axioms AbsoluteShtuka.Chain.abc_every_eps
 #print axioms AbsoluteShtuka.Chain.existence
 #print axioms AbsoluteShtuka.Chain.lowerBound
 #print axioms AbsoluteShtuka.Chain.step10_lowerBound_iff_flat
