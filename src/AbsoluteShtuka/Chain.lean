@@ -10,6 +10,7 @@ import AbsoluteShtuka.Chain.S09LowerBound
 import AbsoluteShtuka.Chain.S10Flat
 import AbsoluteShtuka.Chain.S11Existence
 import AbsoluteShtuka.Proof
+import AbsoluteShtuka.Proof.EveryEpsilon
 import AbsoluteShtuka.Bridges
 
 /-!
@@ -48,6 +49,12 @@ theorem abc_of_geometry (A : Shtuka) : AbcInequality :=
 
 /-- **Effective abc**, with no hypothesis. -/
 theorem abc : AbcInequality := existence.elim abc_of_geometry
+
+/-- **Effective abc for every `ε > 0`**, with no hypothesis: coprime positive `a + b = c` satisfy
+`c ≤ tower 3 (12⌈1/ε⌉ + 78) · rad(abc)^(1 + ε)`. An elementary corollary of `abc` (`Proof.EveryEpsilon`). -/
+theorem abc_every_eps (ε : ℝ) (hε : 0 < ε) :
+    AbcStatement.NaturalInequalityAt ε (AbcStatement.tower 3 (12 * ⌈1 / ε⌉₊ + 78) : ℕ) :=
+  abc_every_eps_of_abc abc ε hε
 
 /-- The same statement as the release's `AbcInequalityRationals.Statement`. -/
 theorem abc_release : AbcInequalityRationals.Statement := AbsoluteShtuka.abc_release_of_shtuka existence
