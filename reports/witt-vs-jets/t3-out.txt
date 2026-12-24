@@ -1,0 +1,6 @@
+p=3: Z/p^2: p steps of +1 raise digit 1 by one: True; (T_1-1)^p (digit1)^k == (T_p-1)(digit1)^k mod p: True
+      F_p[t]/t^2: p steps of +1 change nothing: True; (T_1-1)^p kills every function of the t-coefficient: True
+p=5: Z/p^2: p steps of +1 raise digit 1 by one: True; (T_1-1)^p (digit1)^k == (T_p-1)(digit1)^k mod p: True
+      F_p[t]/t^2: p steps of +1 change nothing: True; (T_1-1)^p kills every function of the t-coefficient: True
+p=7: Z/p^2: p steps of +1 raise digit 1 by one: True; (T_1-1)^p (digit1)^k == (T_p-1)(digit1)^k mod p: True
+      F_p[t]/t^2: p steps of +1 change nothing: True; (T_1-1)^p kills every function of the t-coefficient: True
