@@ -2,7 +2,7 @@ module
 
 public import P.ResidueGeometry.UnipotentAveraging.LamBox
 public import P.ResidueGeometry.UnipotentAveraging.ExpectLeExpectMulExpect
-public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

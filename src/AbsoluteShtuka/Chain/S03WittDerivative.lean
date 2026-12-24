@@ -8,7 +8,9 @@ import AbsoluteShtuka.Proof.WittDerivative
 carries: `D₀^p = ∂/∂x₁`, release `sIdentity_4`) removes digits at cost below one each. Jets, whose `p`-map is zero,
 fail at the lemma's own parameters.
 
-Output: interpolation on a small box and elimination to a binary form, used by step 5.
+Output: interpolation on a small box and elimination to a binary form, used downstream (the interpolation theorem is consumed on the geometry side, not by step 5).
+Note: the determinant elimination `ShiftDerivation.elim_step` is not in the closure of `Chain.abc`; the chain
+uses the release's `finsuppIdentity_34` and `pushNotInProof_2`.
 -/
 
 namespace AbsoluteShtuka.Chain

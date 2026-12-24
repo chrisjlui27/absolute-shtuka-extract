@@ -5,7 +5,7 @@ import P.Framework.GaussianModels.StepRankIntegrals.BoxValuationBoundEq
 import P.Framework.GaussianModels.StepRankIntegrals.CardIdentity
 import P.Framework.GaussianModels.StepRankIntegrals.ExpIdentity
 import P.Framework.GaussianModelRealization.PartitionPaths.YLeValuationBound
-public import P.Framework.GaussianModelRealization.PartitionPaths.PartitionPathNorm
+public import P.Framework.GaussianModelRealization.PartitionPaths.PartitionPathNorm  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

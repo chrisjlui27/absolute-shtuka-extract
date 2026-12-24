@@ -3,7 +3,7 @@ module
 public import P.GaussianGeometryEstimates.Ultralimits.Dense
 public import P.GaussianGeometryEstimates.Ultralimits.DistLePow
 import P.GaussianGeometryEstimates.Ultralimits.LamIdentity
-public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.MvPolynomialLog
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.MvPolynomialLog  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

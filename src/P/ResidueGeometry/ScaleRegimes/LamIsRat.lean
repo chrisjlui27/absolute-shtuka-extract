@@ -2,7 +2,7 @@ module
 
 public import P.ResidueGeometry.ScaleRegimes.DataExtIff
 public import P.ResidueGeometry.ScaleRegimes.SubIffFamCondition
-public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition  -- added (absolute-shtuka extract)
 
 @[expose] public section
 

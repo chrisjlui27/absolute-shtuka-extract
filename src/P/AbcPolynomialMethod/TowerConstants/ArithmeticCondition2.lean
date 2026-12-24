@@ -41,3 +41,5 @@ open ArithmeticProofFramework ArithmeticProofFramework.Ultralimits E E.WidthExpo
 
 
 end Arithmetic.AbcPolynomialMethod
+
+-- Modified for the absolute-shtuka extract: theorem `maxIdentity_39` removed (see NOTICE).

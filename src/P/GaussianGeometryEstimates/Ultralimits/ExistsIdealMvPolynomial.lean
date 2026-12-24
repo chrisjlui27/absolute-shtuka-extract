@@ -2,7 +2,7 @@ module
 
 public import P.GaussianGeometryEstimates.Ultralimits.DistLePow
 public import P.RationalPointApproximation.FamilyResidueBounds.FoundationsLemmas
-public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition
+public import P.Framework.ArakelovDegreeBounds.FiltrationHeights.LogDegCondition  -- added (absolute-shtuka extract)
 
 @[expose] public section
 
