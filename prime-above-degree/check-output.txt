@@ -1,0 +1,8 @@
+'PrimeAboveDegree.lossless_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAboveDegree.derivative_kernel_trivial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAboveDegree.eliminant_const_coprime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAboveDegree.descFactorial_lowering_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAboveDegree.lowering_cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAboveDegree.fl_step_iff' depends on axioms: [propext, Quot.sound]
+'PrimeAboveDegree.fl_range_strictly_inside' depends on axioms: [propext, Quot.sound]
+'PrimeAboveDegree.legendre_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
