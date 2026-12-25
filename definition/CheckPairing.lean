@@ -4,6 +4,7 @@ import PairingBound.Tensor
 import PairingBound.Coding
 import PairingBound.InfoTheory.CodingLemma
 import PairingBound.PrimeLegs
+import PairingBound.CarryTriangle
 
 /-! Axiom report for the pairing bounds. -/
 
@@ -60,3 +61,15 @@ import PairingBound.PrimeLegs
 #check @ModP.entropy_pair_eq_of_injective
 #check @ModP.addition_triple_synergy
 #print axioms ModP.addition_triple_synergy
+
+-- The carry triangle (Dec 25): no flat entropy cone, band, bottom criterion, curvature at the carry.
+#check @CarryTriangle.not_cancel
+#check @CarryTriangle.no_flat_embedding
+#check @CarryTriangle.carry_pairing_bounds
+#check @CarryTriangle.carry_bottom_iff
+#check @CarryTriangle.carry_curvature
+#print axioms CarryTriangle.not_cancel
+#print axioms CarryTriangle.no_flat_embedding
+#print axioms CarryTriangle.carry_pairing_bounds
+#print axioms CarryTriangle.carry_bottom_iff
+#print axioms CarryTriangle.carry_curvature
