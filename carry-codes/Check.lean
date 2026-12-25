@@ -22,3 +22,5 @@ import CarryCodes
 #print axioms CarryCodes.Diag.MK4.mk4_free
 #print axioms CarryCodes.Diag.F7Star.f7star_no_lift
 #print axioms CarryCodes.Diag.PG4Pair.pair_no_lift
+#print axioms CarryCodes.Cost.TwoPlanes.mod1024_reduce
+#print axioms CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod1024
