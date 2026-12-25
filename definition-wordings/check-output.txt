@@ -1,0 +1,18 @@
+'DefinitionWordings.UniformPowerMap.perL_uniform_imp_allPrimes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DefinitionWordings.UniformPowerMap.allPrimes_imp_wieferich_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DefinitionWordings.UniformPowerMap.uniform_price_imp_wieferich_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DefinitionWordings.HullLaurent.hull_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefinitionWordings.HullLaurent.hull_eq_of_subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefinitionWordings.HullLaurent.exists_laurent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefinitionWordings.HullLaurent.exists_pres_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefinitionWordings.HullLaurent.sInf_presCost_eq_sInf_laurentCost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DefinitionWordings.HullLaurent.hull_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefinitionWordings.HullLaurent.hull_eq_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
