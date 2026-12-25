@@ -5,6 +5,7 @@ import PairingBound.Coding
 import PairingBound.InfoTheory.CodingLemma
 import PairingBound.PrimeLegs
 import PairingBound.CarryTriangle
+import PairingBound.MuxReduction
 
 /-! Axiom report for the pairing bounds. -/
 
@@ -73,3 +74,7 @@ import PairingBound.CarryTriangle
 #print axioms CarryTriangle.carry_pairing_bounds
 #print axioms CarryTriangle.carry_bottom_iff
 #print axioms CarryTriangle.carry_curvature
+-- MUX reduction of the carry pairing (Dec 25): 2q ≤ s ≤ 2 log 2 − 2q.
+#print axioms MuxReduction.mux_squeeze
+#print axioms MuxReduction.carry_flat_of_mux_flat
+#print axioms MuxReduction.mux_le_of_bottom

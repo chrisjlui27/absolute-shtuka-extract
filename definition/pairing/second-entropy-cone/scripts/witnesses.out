@@ -1,0 +1,6 @@
+H(Z)=2.0, H(Z')=2.0, I(Z;Z')=1.0
+I(MUX pair) = 0.5
+split: Z = (e2, e1 xor e2), independent; (e2,Z') and (e1 xor e2,Z') both MUX pairs: OK
+frames with matchings of types (carry, T, T) against Z': 48
+example frame bits: ((0, 0, 0, 0, 1, 1, 1, 1), (0, 0, 1, 1, 1, 0, 1, 0), (0, 1, 1, 0, 0, 1, 1, 0)), types ['T', 'T', 'carry']
+{2,1,1} split: (c1,m) = I(c1) + I(m), c1 a function of the other leg, (m, other leg) MUX: OK
