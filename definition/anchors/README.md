@@ -58,6 +58,8 @@ Memo: `research/lean-anchor-gaps/lean-anchor-gaps-memo.md` in the project files.
 * Whether the tensor-power regularisation `isAlgClosedIsLocalRing` closes the gap between merged and
   monomial lifts was not examined.
 * The pairing bound ("pairing at most mutual information") is in `pairing/`, by another thread.
+* Clause 7 (the relation a + b = c, three legs: one Frobenius block at the own prime, separable away
+  from it, the Witt carry, the Gibbs value) is in the top-level `three-legs/` folder.
 
 Build: `lake exe cache get` inside `.lake/packages/mathlib` now works in the project container
 (`cache.mathlib.org` was allowed on Dec 25), so no source build of Mathlib is needed.
