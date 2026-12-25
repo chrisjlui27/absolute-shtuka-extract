@@ -1,0 +1,13 @@
+p=7 f=[1, 1, 0, 0, 0, 1]: N1=9, N2=63, |alpha|/sqrt p = [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+   CS (a>=0, 2000 trials): max |(rhs-lhs) - (1/2)sum|B(beta)|^2| / rhs = 2.05e-15; twisted CS max violation = 0.00e+00 (<=0 means holds)
+   upper: N1-q-1=1 <= 2g sqrt q=10.583; twist: N1'-q-1=-1 <= 10.583; N1+N1'=16=2(q+1)=16
+p=11 f=[1, 1, 0, 0, 0, 1]: N1=8, N2=134, |alpha|/sqrt p = [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+   CS (a>=0, 2000 trials): max |(rhs-lhs) - (1/2)sum|B(beta)|^2| / rhs = 4.27e-15; twisted CS max violation = 0.00e+00 (<=0 means holds)
+   upper: N1-q-1=-4 <= 2g sqrt q=13.266; twist: N1'-q-1=4 <= 13.266; N1+N1'=24=2(q+1)=24
+p=13 f=[3, 0, 1, 0, 0, 1]: N1=16, N2=210, |alpha|/sqrt p = [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+   CS (a>=0, 2000 trials): max |(rhs-lhs) - (1/2)sum|B(beta)|^2| / rhs = 2.28e-15; twisted CS max violation = 0.00e+00 (<=0 means holds)
+   upper: N1-q-1=2 <= 2g sqrt q=14.422; twist: N1'-q-1=-2 <= 14.422; N1+N1'=28=2(q+1)=28
+p=17 f=[1, 2, 0, 1, 0, 1]: N1=13, N2=313, |alpha|/sqrt p = [np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]
+   CS (a>=0, 2000 trials): max |(rhs-lhs) - (1/2)sum|B(beta)|^2| / rhs = 4.55e-15; twisted CS max violation = 0.00e+00 (<=0 means holds)
+   upper: N1-q-1=-5 <= 2g sqrt q=16.492; twist: N1'-q-1=5 <= 16.492; N1+N1'=36=2(q+1)=36
+fake q=16 alpha=(8,2): untwisted one-sided CS max(lhs-rhs)=-0.009 (<=0: not detected); twisted max(lhs-rhs)=26.375 (>0: detected)
