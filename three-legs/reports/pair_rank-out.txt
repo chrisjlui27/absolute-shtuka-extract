@@ -1,0 +1,27 @@
+frame pair  I=1.000 log(1+chi2)=1.000 log rank=1.000 [1. 1.]
+carry mod 8 (top two digits of E, E+1): 1.000 1.000 1.585 [1.    0.707 0.707]
+b=2 n=2 t=1  I=0.000 log(1+chi2)=0.000 log rank=0.000 gap(rank-chi)=0.000
+b=2 n=2 t=1  I=0.000 log(1+chi2)=0.000 log rank=0.000 gap(rank-chi)=0.000
+b=2 n=3 t=1  I=1.000 log(1+chi2)=1.000 log rank=1.585 gap(rank-chi)=0.585
+b=2 n=3 t=1  I=1.000 log(1+chi2)=1.000 log rank=1.585 gap(rank-chi)=0.585
+b=2 n=4 t=1  I=2.000 log(1+chi2)=2.000 log rank=2.807 gap(rank-chi)=0.807
+b=2 n=4 t=1  I=2.000 log(1+chi2)=2.000 log rank=2.807 gap(rank-chi)=0.807
+b=3 n=2 t=1  I=0.667 log(1+chi2)=0.737 log rank=1.585 gap(rank-chi)=0.848
+b=3 n=2 t=1  I=0.667 log(1+chi2)=0.737 log rank=1.585 gap(rank-chi)=0.848
+b=3 n=3 t=1  I=2.252 log(1+chi2)=2.322 log rank=3.170 gap(rank-chi)=0.848
+b=3 n=3 t=1  I=2.252 log(1+chi2)=2.322 log rank=3.170 gap(rank-chi)=0.848
+b=3 n=4 t=1  I=3.837 log(1+chi2)=3.907 log rank=4.755 gap(rank-chi)=0.848
+b=3 n=4 t=1  I=3.837 log(1+chi2)=3.907 log rank=4.755 gap(rank-chi)=0.848
+b=5 n=2 t=1  I=1.600 log(1+chi2)=1.766 log rank=2.322 gap(rank-chi)=0.556
+b=5 n=2 t=2  I=1.351 log(1+chi2)=1.379 log rank=2.322 gap(rank-chi)=0.943
+b=5 n=3 t=1  I=3.922 log(1+chi2)=4.087 log rank=4.644 gap(rank-chi)=0.556
+b=5 n=3 t=2  I=3.673 log(1+chi2)=3.700 log rank=4.644 gap(rank-chi)=0.943
+b=5 n=4 t=1  I=6.244 log(1+chi2)=6.409 log rank=6.966 gap(rank-chi)=0.556
+b=5 n=4 t=2  I=5.995 log(1+chi2)=6.022 log rank=6.966 gap(rank-chi)=0.943
+b=7 n=2 t=1  I=2.216 log(1+chi2)=2.402 log rank=2.807 gap(rank-chi)=0.405
+b=7 n=2 t=3  I=1.822 log(1+chi2)=1.837 log rank=2.807 gap(rank-chi)=0.971
+b=7 n=3 t=1  I=5.023 log(1+chi2)=5.209 log rank=5.615 gap(rank-chi)=0.405
+b=7 n=3 t=3  I=4.629 log(1+chi2)=4.644 log rank=5.615 gap(rank-chi)=0.971
+b=7 n=4 t=1  I=7.830 log(1+chi2)=8.017 log rank=8.422 gap(rank-chi)=0.405
+b=7 n=4 t=3  I=7.437 log(1+chi2)=7.451 log rank=8.422 gap(rank-chi)=0.971
+random 2-leg laws: min of (log(1+chi2)-I, log rank-log(1+chi2)) = -2.22e-16 (>= 0 expected)
