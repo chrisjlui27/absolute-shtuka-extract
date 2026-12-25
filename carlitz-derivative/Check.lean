@@ -1,0 +1,14 @@
+import CarlitzDerivative
+
+#print axioms CarlitzDerivative.ghost_add_coordinatewise
+#print axioms CarlitzDerivative.witt_carry_ne_zero
+#print axioms CarlitzDerivative.carlitz_dvd
+#print axioms CarlitzDerivative.carlitz_add
+#print axioms CarlitzDerivative.carlitz_leibniz
+#print axioms CarlitzDerivative.frob_fixed_iff_const
+#print axioms CarlitzDerivative.moore_three_legs
+#print axioms CarlitzDerivative.moore_kernel
+#print axioms CarlitzDerivative.moore_pullback_ne_zero
+#print axioms CarlitzDerivative.wronskian_pullback_eq_zero
+#print axioms CarlitzDerivative.moore_order_exact
+#print axioms CarlitzDerivative.derivation_eq_derivative_smul
