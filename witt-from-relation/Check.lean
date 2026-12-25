@@ -1,0 +1,8 @@
+import WittFromRelation
+
+open WittFromRelation in
+#print axioms pow_eq_zero_of_swapOnTop
+#print axioms WittFromRelation.exists_ringHom_of_swapOnTop
+#print axioms WittFromRelation.teichmuller_add_sub_one_mem
+#print axioms WittFromRelation.swapOnTop_of_ringHom
+#print axioms WittFromRelation.swapOnTop_iff
