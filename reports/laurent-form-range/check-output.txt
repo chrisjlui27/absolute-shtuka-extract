@@ -1,0 +1,50 @@
+@gaussSubadditive_of_g_le : ∀ {V P : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] (F : ArithmeticProofFramework.TensorValuation P) {G : ℝ},
+  0 < G → ∀ (y : V → P), F.g y ≤ G → GaussSubadditive X F G y
+@g_le_of_gaussSubadditive : ∀ {V P : Type} [inst : Fintype V] [inst_1 : DecidableEq V] [Nonempty V]
+  (F : ArithmeticProofFramework.TensorValuation P) {G : ℝ},
+  0 < G → ∀ (y : V → P), GaussSubadditive (fun x => Bool) F G y → F.g y ≤ G
+@gaussSubadditive_iff : ∀ {V P : Type} [inst : Fintype V] [inst_1 : DecidableEq V] [Nonempty V]
+  (F : ArithmeticProofFramework.TensorValuation P) {G : ℝ},
+  0 < G → ∀ (y : V → P), GaussSubadditive (fun x => Bool) F G y ↔ F.g y ≤ G
+@sInf_mergedCostSet_eq_of_g_le : ∀ {V P : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] [Nonempty V] {ℓ : ℕ} [Fact (Nat.Prime ℓ)]
+  (F : ArithmeticProofFramework.TensorValuation P) {G : ℝ},
+  0 < G →
+    ∀ {T : ((v : V) → X v) → ℚ},
+      T ≠ 0 →
+        ∀ (y : V → P),
+          F.g y ≤ G → sInf (mergedCostSet F ℓ G T y) = ArithmeticProofFramework.FlatRealization.sInfLog F ℓ G T y
+@Flat.gaussSubadditive_of_vleft_le : ∀ {V : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] [Nonempty V] (F : ArithmeticProofFramework.Flat) {G : ℝ},
+  0 < G →
+    ∀ (y : V → ArithmeticProofFramework.EuclideanPlane),
+      ArithmeticProofFramework.Flat.Vleft y ≤ G → GaussSubadditive X F.toTensorValuation G y
+@Flat.gaussSubadditive_iff_vleft_le : ∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] [Nonempty V]
+  (F : ArithmeticProofFramework.Flat) {G : ℝ},
+  0 < G →
+    ∀ (y : V → ArithmeticProofFramework.EuclideanPlane),
+      GaussSubadditive (fun x => Bool) F.toTensorValuation G y ↔ ArithmeticProofFramework.Flat.Vleft y ≤ G
+@Flat.sInf_mergedCostSet_eq_of_vleft_le : ∀ {V : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] [Nonempty V] {ℓ : ℕ} [Fact (Nat.Prime ℓ)] (F : ArithmeticProofFramework.Flat)
+  {G : ℝ},
+  0 < G →
+    ∀ {T : ((v : V) → X v) → ℚ},
+      T ≠ 0 →
+        ∀ (y : V → ArithmeticProofFramework.EuclideanPlane),
+          ArithmeticProofFramework.Flat.Vleft y ≤ G →
+            sInf (mergedCostSet F.toTensorValuation ℓ G T y) =
+              ArithmeticProofFramework.FlatRealization.sInfLog F.toTensorValuation ℓ G T y
+'AbsoluteShtuka.LiftInfimum.gaussSubadditive_of_g_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LiftInfimum.g_le_of_gaussSubadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LiftInfimum.gaussSubadditive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LiftInfimum.sInf_mergedCostSet_eq_of_g_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LiftInfimum.Flat.gaussSubadditive_of_vleft_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbsoluteShtuka.LiftInfimum.Flat.gaussSubadditive_iff_vleft_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AbsoluteShtuka.LiftInfimum.Flat.sInf_mergedCostSet_eq_of_vleft_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
