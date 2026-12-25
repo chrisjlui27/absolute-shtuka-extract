@@ -1,0 +1,11 @@
+l=2 k=2 Y     |supp|=  28 minv=0 slope c=0.8750 f(.5,.8,.9,.95)=[np.float64(1.2839), np.float64(1.2879), np.float64(1.3228), np.float64(1.3494)]  logθ=1.2839
+l=2 k=2 digit |supp|=  20 minv=0 slope c=0.8750 f(.5,.8,.9,.95)=[np.float64(1.2839), np.float64(1.2879), np.float64(1.3228), np.float64(1.3494)]  logθ=1.2839
+l=2 k=3 Y     |supp|= 232 minv=0 slope c=1.0625 f(.5,.8,.9,.95)=[np.float64(1.9461), np.float64(1.9566), np.float64(2.0034), np.float64(2.0355)]  logθ=1.9461
+l=2 k=3 digit |supp|= 109 minv=0 slope c=1.1250 f(.5,.8,.9,.95)=[np.float64(1.9461), np.float64(1.9566), np.float64(2.0034), np.float64(2.0354)]  logθ=1.9461
+l=3 k=2 Y     |supp|= 333 minv=0 slope c=0.7407 f(.5,.8,.9,.95)=[np.float64(2.06), np.float64(2.0896), np.float64(2.1361), np.float64(2.1637)]  logθ=2.0600
+l=3 k=2 digit |supp|= 195 minv=0 slope c=0.7778 f(.5,.8,.9,.95)=[np.float64(2.06), np.float64(2.0896), np.float64(2.1361), np.float64(2.1633)]  logθ=2.0600
+l=2 k=4 Y     |supp|=1936 minv=0 slope c=1.1615 f(.5,.8,.9,.95)=[np.float64(2.6209), np.float64(2.6367), np.float64(2.6895), np.float64(2.7247)]  logθ=2.6209
+l=2 k=4 digit |supp|= 616 minv=0 slope c=1.2812 f(.5,.8,.9,.95)=[np.float64(2.6209), np.float64(2.6367), np.float64(2.6895), np.float64(2.7239)]  logθ=2.6209
+random unipotent l=2 k=2: n=300 slope max=0.8750 min=0.8750; f(0.9) min=1.3228 (Y-basis c=0.8750)
+random unipotent l=3 k=1: n=300 slope max=0.5000 min=0.5000; f(0.9) min=1.0542 (Y-basis c=0.5000)
+random unipotent l=2 k=3: n=60 slope max=1.0625 min=1.0625; f(0.9) min=2.0033 (Y-basis c=1.0625)

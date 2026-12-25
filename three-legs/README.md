@@ -15,7 +15,10 @@ obstruction one level up, and the Gibbs identity behind its value θ_N.
 | `frobenius_graph_syzygy` | char p, j ≤ q = p^k: `x^j·x^(q-j) + y^j·y^(q-j) = (x+y)^j·(x+y)^(q-j)` (filtration count's excess when p ∤ N) |
 | `X_pow_two_q_sub_one`, `squares_independent` | `X^(2q) - 1 = (X² - 1)^q`; `x², y², (x+y)²` independent when 2 ≠ 0 (tensor value pays, count silent, N = 2q) |
 | `entropy_le_gibbs`, `entropy_gibbs`, `entropy_two_le` | H(P) ≤ log Σxⁱ − mean·log x, attained by Gibbs; D₂ exact |
+| `wrap_map_eq_zero`, `tri_eq`, `cycRel_map` | Y-basis of ℤ[ℤ/p^k]: unit entries exactly on the triangle i+j<q, all wrap entries divisible by p (residue end of the valued functional) |
+| `slope_ge_half` | averaging step: v ≥ d/(q−1), uniform marginals ⇒ generic-end slope ≥ 1/2 |
+| `bridge_identity` | char p: `(ℓ − x)^(m·p^k) = (ℓ^(p^k) − x^(p^k))^m` (Jordan bridge: R1 and R2 from one Jordan type) |
 
 Build: `lake exe cache get` (inside `.lake/packages/mathlib` if needed), `lake build` (18,256 jobs),
 `lake env lean Check.lean` → `check-output.txt` (all: `propext, Classical.choice, Quot.sound`).
-Memo and scripts: `reports/` (clause 7) and `reports/tensor-vs-filtration/` (tensor value vs three-point filtration count: they disagree both ways).
+Memo and scripts: `reports/` (clause 7), `reports/own-prime-atg/` (own-prime theory: Jordan bridge, valued ℤ_ℓ functional, assembly across places) and `reports/tensor-vs-filtration/` (tensor value vs three-point filtration count: they disagree both ways).
