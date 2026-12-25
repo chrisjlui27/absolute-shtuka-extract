@@ -1,0 +1,36 @@
+Build completed successfully (8932 jobs).
+carryMatrix_posDef : ∀ (b : ℕ), 3 ≤ b → ∀ (n : ℕ), (carryMatrix b n).PosDef
+'CarryFlatModel.carryMatrix_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.carry_F_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+base_two_eigenvalues : ∀ (n : ℕ), 3 ≤ n → ∃ i₀, ⋯.eigenvalues i₀ < 0 ∧ ∀ (j : Fin n), j ≠ i₀ → 0 < ⋯.eigenvalues j
+'CarryFlatModel.base_two_eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.base_two_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.base_two_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.base_two_pos_on_hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.primal_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.P_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.F_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.F_pos_on_hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.inertia_of_hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.tau_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.tau_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryFlatModel.tau_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+@hilbert_carry_pair_not_flat : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V]
+  (x₀ x₁ x₂ x₃ z z' : V),
+  ‖x₀‖ ^ 2 = Real.log 2 →
+    ‖x₁‖ ^ 2 = Real.log 2 →
+      ‖x₂‖ ^ 2 = Real.log 2 →
+        ‖x₃‖ ^ 2 = Real.log 2 →
+          ‖z‖ ^ 2 = 2 * Real.log 2 →
+            ‖z'‖ ^ 2 = 2 * Real.log 2 →
+              inner ℝ z x₀ = Real.log 2 →
+                inner ℝ z x₂ = Real.log 2 →
+                  inner ℝ z' x₁ = Real.log 2 →
+                    inner ℝ z' x₃ = Real.log 2 →
+                      inner ℝ x₀ x₂ = 0 →
+                        inner ℝ x₁ x₃ = 0 →
+                          inner ℝ x₀ x₁ ≤ bitMI →
+                            inner ℝ x₁ x₂ ≤ bitMI →
+                              inner ℝ x₂ x₃ ≤ bitMI →
+                                inner ℝ x₃ x₀ ≤ bitMI → inner ℝ z z' ≤ 4 * bitMI ∧ inner ℝ z z' < Real.log 2
+'CarryFlatModel.hilbert_carry_pair_not_flat' depends on axioms: [propext, Classical.choice, Quot.sound]

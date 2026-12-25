@@ -1,0 +1,12 @@
+b=2: 6 distinct variables [(1, 0), (1, 1), (2, 0), (2, 1), (2, 2), (2, 3)]
+   min eigenvalue of MI matrix (bits) = -0.082439; independent pairs whose join is in the family: [((2, 0), (2, 2), (1, 0)), ((2, 1), (2, 3), (1, 1))]
+   bit pairings I(X_t;X_u): {(0, 1): 0.188722, (0, 2): 0.0, (0, 3): 0.188722, (1, 2): 0.188722, (1, 3): 0.0, (2, 3): 0.188722}
+   I(Z;Z') = 1.0  H(Z)= 2.0  I(Z;X0)= 1.0  I(Z;X2)= 1.0  I(Z';X1)= 1.0  I(Z';X3)= 1.0
+   Hilbert bound: s(Z,Z') = sum of 4 bit pairings <= 4*0.188722 = 0.754888 = 3 log2 3 - 4 = 0.754888 < 1 = I(Z;Z')
+   lower band L = 2/3 needs bit pairings >= 1/6 = 0.1667; bit band lower end = 0.104193
+b=3: 12 distinct variables [(1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (2, 7), (2, 8)]
+   min eigenvalue of MI matrix (bits) = 0.084733; independent pairs whose join is in the family: []
+   carry pair at base 3: I(Z;Z') = 2.251629 bits, H = 3.1699
+b=5: 30 distinct variables [(1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (2, 7), (2, 8), (2, 9), (2, 10), (2, 11), (2, 12), (2, 13), (2, 14), (2, 15), (2, 16), (2, 17), (2, 18), (2, 19), (2, 20), (2, 21), (2, 22), (2, 23), (2, 24)]
+   min eigenvalue of MI matrix (bits) = 0.042114; independent pairs whose join is in the family: []
+   carry pair at base 5: I(Z;Z') = 3.921928 bits, H = 4.6439
