@@ -1,5 +1,5 @@
-ℹ [18318/18320] Replayed CheckPairing
-info: CheckPairing.lean:5:0: @ModP.entropy_mul_sub_sqrt_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
+ℹ [18319/18321] Replayed CheckPairing
+info: CheckPairing.lean:6:0: @ModP.entropy_mul_sub_sqrt_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
   {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β},
   Discrete.DependsOnFinite Z →
     Discrete.DependsOnFinite Z' →
@@ -7,7 +7,7 @@ info: CheckPairing.lean:5:0: @ModP.entropy_mul_sub_sqrt_le : ∀ {X : Type u_1} 
           √(Discrete.entropy Z * (Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z) *
               (Discrete.entropy Z' * (Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z'))) ≤
         Discrete.entropy (Discrete.pair Z Z') * inner ℝ (ModP.info X Z) (ModP.info X Z')
-info: CheckPairing.lean:6:0: @ModP.inner_info_add_entropy_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
+info: CheckPairing.lean:7:0: @ModP.inner_info_add_entropy_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
   {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
   Discrete.Uniform Z →
     Discrete.Uniform W →
@@ -15,7 +15,7 @@ info: CheckPairing.lean:6:0: @ModP.inner_info_add_entropy_le : ∀ {X : Type u_1
         Discrete.DependsOnFinite Z' →
           Function.FactorsThrough W Z' →
             inner ℝ (ModP.info X Z) (ModP.info X Z') + Discrete.entropy W ≤ Discrete.entropy Z'
-info: CheckPairing.lean:7:0: @ModP.inner_info_eq_iff_splits : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
+info: CheckPairing.lean:8:0: @ModP.inner_info_eq_iff_splits : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
   {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
   Discrete.Uniform Z →
     Discrete.Uniform W →
@@ -25,7 +25,7 @@ info: CheckPairing.lean:7:0: @ModP.inner_info_eq_iff_splits : ∀ {X : Type u_1}
             Function.FactorsThrough Z' (Discrete.pair Z W) →
               (inner ℝ (ModP.info X Z) (ModP.info X Z') = Discrete.entropy Z' - Discrete.entropy W ↔
                 CatZeroCone.Splits (ModP.info X Z) (ModP.info X W) (ModP.info X Z'))
-info: CheckPairing.lean:8:0: @ModP.exists_remainder : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ M M' : Type}
+info: CheckPairing.lean:9:0: @ModP.exists_remainder : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ M M' : Type}
   [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] [Finite M] [Nonempty M] [Finite M'] [Nonempty M'] (κ : Γ → M)
   (κ' : Γ → M'),
   (Function.Injective fun d => (κ d, κ' d)) →
@@ -33,12 +33,44 @@ info: CheckPairing.lean:8:0: @ModP.exists_remainder : ∀ {X : Type u_1} [inst :
       ConeAdd.coneAdd r 1 = ConeAdd.coneAdd (ModP.infoComp X κ) (ModP.infoComp X κ') ∧
         inner ℝ r 1 = Finset.univ.entropy κ + Finset.univ.entropy κ' - Real.log ↑(Fintype.card Γ) ∧
           2 * inner ℝ (ModP.infoComp X κ) (ModP.infoComp X κ') = ‖r‖ ^ 2 + inner ℝ r 1
-info: CheckPairing.lean:9:0: @ModP.remainder_unique : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
+info: CheckPairing.lean:10:0: @ModP.remainder_unique : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
   [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] {r r' : ModP.CenteredFamily X Γ},
   ConeAdd.coneAdd r 1 = ConeAdd.coneAdd r' 1 → r = r'
-info: CheckPairing.lean:11:0: 'ModP.entropy_mul_sub_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:12:0: 'ModP.inner_info_add_entropy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:13:0: 'ModP.inner_info_eq_iff_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:14:0: 'ModP.exists_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:15:0: 'ModP.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (18320 jobs).
+info: CheckPairing.lean:11:0: @ModP.inner_info_add_inner_info_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
+  {α β γ : Type} {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
+  Discrete.Uniform Z →
+    Discrete.Uniform W →
+      Discrete.Independent Z W →
+        Discrete.DependsOnFinite Z' →
+          inner ℝ (ModP.info X Z) (ModP.info X Z') + inner ℝ (ModP.info X W) (ModP.info X Z') ≤ Discrete.entropy Z'
+info: CheckPairing.lean:12:0: @ModP.entropy_sub_sqrt_le_inner_info : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
+  {β γ : Type} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
+  Discrete.DependsOnFinite Z' →
+    Discrete.DependsOnFinite W →
+      Discrete.entropy W - √(Discrete.entropy W * (Discrete.entropy (Discrete.pair W Z') - Discrete.entropy Z')) ≤
+        inner ℝ (ModP.info X Z') (ModP.info X W)
+info: CheckPairing.lean:13:0: @ModP.inner_info_add_entropy_le_add_sqrt : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
+  {α β γ : Type} {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
+  Discrete.Uniform Z →
+    Discrete.Uniform W →
+      Discrete.Independent Z W →
+        Discrete.DependsOnFinite Z' →
+          inner ℝ (ModP.info X Z) (ModP.info X Z') + Discrete.entropy W ≤
+            Discrete.entropy Z' + √(Discrete.entropy W * (Discrete.entropy (Discrete.pair W Z') - Discrete.entropy Z'))
+info: CheckPairing.lean:14:0: @ModP.dist_info_le_sqrt_add_sqrt : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
+  {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β},
+  Discrete.DependsOnFinite Z →
+    Discrete.DependsOnFinite Z' →
+      dist (ModP.info X Z) (ModP.info X Z') ≤
+        √(Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z) +
+          √(Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z')
+info: CheckPairing.lean:16:0: 'ModP.entropy_mul_sub_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:17:0: 'ModP.inner_info_add_entropy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:18:0: 'ModP.inner_info_eq_iff_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:19:0: 'ModP.exists_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:20:0: 'ModP.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:21:0: 'ModP.inner_info_add_inner_info_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:22:0: 'ModP.entropy_sub_sqrt_le_inner_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:23:0: 'ModP.inner_info_add_entropy_le_add_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckPairing.lean:24:0: 'ModP.dist_info_le_sqrt_add_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18321 jobs).
