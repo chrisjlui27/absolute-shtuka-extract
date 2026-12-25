@@ -1,0 +1,72 @@
+info: CheckAnchors.lean:8:0: @InformationLayer.rescale : {X : Type u_1} →
+  [inst : CatZeroCone X] →
+    [inst_1 : InformationLayer X] →
+      (s : NNReal) → ↑s ^ 2 * ‖InformationLayer.bit X‖ ^ 2 = Real.log 2 → ModP.EntropyCone X
+info: CheckAnchors.lean:9:0: @InformationLayer.norm_info_sq : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : InformationLayer X] {α : Type}
+  {Z : Discrete.SampleSpace → α},
+  InformationLayer.bit X ≠ 0 →
+    Discrete.DependsOnFinite Z →
+      ‖InformationLayer.info X Z‖ ^ 2 * Real.log 2 = ‖InformationLayer.bit X‖ ^ 2 * Discrete.entropy Z
+info: CheckAnchors.lean:10:0: @InformationLayer.norm_info_sq_eq : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : InformationLayer X] {α : Type}
+  {Z : Discrete.SampleSpace → α},
+  InformationLayer.bit X ≠ 0 →
+    Discrete.DependsOnFinite Z → ‖InformationLayer.info X Z‖ ^ 2 = InformationLayer.constant X * Discrete.entropy Z
+info: CheckAnchors.lean:11:0: @not_cancellative : ∀ {X : Type u_1} [inst : CatZeroCone X] [ModP.EntropyCone X],
+  ¬∀ (x y z : X), ConeAdd.coneAdd x z = ConeAdd.coneAdd y z → x = y
+info: CheckAnchors.lean:12:0: @InformationLayer.bit_eq_zero_of_cancellative : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : InformationLayer X],
+  (∀ (x y z : X), ConeAdd.coneAdd x z = ConeAdd.coneAdd y z → x = y) → InformationLayer.bit X = 0
+info: CheckAnchors.lean:13:0: @InformationLayer.constant_eq_zero_of_cancellative : ∀ {X : Type u_1} [inst : CatZeroCone X]
+  [inst_1 : InformationLayer X],
+  (∀ (x y z : X), ConeAdd.coneAdd x z = ConeAdd.coneAdd y z → x = y) → InformationLayer.constant X = 0
+info: CheckAnchors.lean:14:0: @InformationLayer.exists_dist_sq_eq : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : InformationLayer X],
+  InformationLayer.bit X ≠ 0 →
+    ∃ x y z, ConeAdd.coneAdd x z = ConeAdd.coneAdd y z ∧ dist x y ^ 2 = 2 * InformationLayer.constant X * Real.log 2
+info: CheckAnchors.lean:16:0: 'DefinitionAnchors.InformationLayer.norm_info_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:17:0: 'DefinitionAnchors.InformationLayer.norm_info_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:18:0: 'DefinitionAnchors.not_cancellative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:19:0: 'DefinitionAnchors.InformationLayer.bit_eq_zero_of_cancellative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CheckAnchors.lean:20:0: 'DefinitionAnchors.InformationLayer.constant_eq_zero_of_cancellative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: CheckAnchors.lean:21:0: 'DefinitionAnchors.InformationLayer.exists_dist_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:24:0: @sum_le_vol_of_basis : ∀ {R T : Type} [inst : CommRing R] [inst_1 : Preorder T] {κ ι : Type} [inst_2 : Fintype κ]
+  [inst_3 : Fintype ι] [inst_4 : DecidableEq κ] [DecidableEq ι] (vol : ValuedModule.LogVolume R T) (wt : T → ℝ),
+  (∀ {κ : Type} [inst_6 : Fintype κ] [inst_7 : DecidableEq κ] (p : κ → T), vol.vol 1 p = ∑ i, wt (p i)) →
+    ∀ {v : Matrix κ ι R} (a : ι → T),
+      Function.Surjective v.mulVec →
+        ∀ {e : κ → ι} {l : Matrix κ κ R}, l * v.submatrix id e = 1 → ∑ k, wt (a (e k)) ≤ vol.vol v a
+info: CheckAnchors.lean:25:0: @vol_eq_sum_of_respects : ∀ {R T : Type} [inst : CommRing R] [inst_1 : Preorder T] {κ ι : Type} [inst_2 : Fintype κ]
+  [inst_3 : Fintype ι] [inst_4 : DecidableEq κ] [DecidableEq ι] (vol : ValuedModule.LogVolume R T) (wt : T → ℝ),
+  (∀ {κ : Type} [inst_6 : Fintype κ] [inst_7 : DecidableEq κ] (p : κ → T), vol.vol 1 p = ∑ i, wt (p i)) →
+    ∀ {v : Matrix κ ι R} (a : ι → T),
+      Function.Surjective v.mulVec →
+        ∀ {e : κ → ι} {l : Matrix κ κ R},
+          l * v.submatrix id e = 1 → (l * v).RespectsLabels a (a ∘ e) → vol.vol v a = ∑ k, wt (a (e k))
+info: CheckAnchors.lean:26:0: @isGreatest_vol : ∀ {K T : Type} [inst : Field K] [inst_1 : Preorder T] {κ ι : Type} [inst_2 : Fintype κ]
+  [inst_3 : Fintype ι] [inst_4 : DecidableEq κ] [DecidableEq ι] (vol : ValuedModule.LogVolume K T) (wt : T → ℝ),
+  (∀ {κ : Type} [inst_6 : Fintype κ] [inst_7 : DecidableEq κ] (p : κ → T), vol.vol 1 p = ∑ i, wt (p i)) →
+    ∀ {v : Matrix κ ι K} (a : ι → T),
+      Function.Surjective v.mulVec →
+        (∀ (i j : ι), wt (a i) ≤ wt (a j) → a i ≤ a j) →
+          IsGreatest {w | ∃ e, IsUnit (v.submatrix id e) ∧ w = ∑ k, wt (a (e k))} (vol.vol v a)
+info: CheckAnchors.lean:27:0: @Gaussian.ConvexLogVolume.isGreatest_vol_of_profile : ∀ {K : Type} [inst : Field K] {κ ι : Type} [inst_1 : Fintype κ]
+  [inst_2 : Fintype ι] [inst_3 : DecidableEq κ] [DecidableEq ι] (J : Gaussian.ConvexLogVolume K) {v : Matrix κ ι K},
+  Function.Surjective v.mulVec →
+    ∀ (x : Discrete.PartitionProfile) (β : ι → ℝ),
+      IsGreatest {w | ∃ e, IsUnit (v.submatrix id e) ∧ w = ∑ k, β (e k)} (J.vol v fun i => (x, β i))
+info: CheckAnchors.lean:28:0: @Gaussian.ConvexLogVolume.sum_le_vol : ∀ {K : Type} [inst : Field K] {κ ι : Type} [inst_1 : Fintype κ]
+  [inst_2 : Fintype ι] [inst_3 : DecidableEq κ] [DecidableEq ι] (J : Gaussian.ConvexLogVolume K) {v : Matrix κ ι K},
+  Function.Surjective v.mulVec →
+    ∀ (p : ι → Gaussian.Label) {e : κ → ι}, IsUnit (v.submatrix id e) → ∑ k, (p (e k)).2 ≤ J.vol v p
+info: CheckAnchors.lean:29:0: @Gaussian.ConvexLogVolume.vol_eq_of_profile : ∀ {K : Type} [inst : Field K] {κ ι : Type} [inst_1 : Fintype κ]
+  [inst_2 : Fintype ι] [DecidableEq κ] [DecidableEq ι] (J J' : Gaussian.ConvexLogVolume K) {v : Matrix κ ι K},
+  Function.Surjective v.mulVec →
+    ∀ (x : Discrete.PartitionProfile) (β : ι → ℝ), (J.vol v fun i => (x, β i)) = J'.vol v fun i => (x, β i)
+info: CheckAnchors.lean:31:0: 'DefinitionAnchors.sum_le_vol_of_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:32:0: 'DefinitionAnchors.isGreatest_vol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:33:0: 'Gaussian.ConvexLogVolume.isGreatest_vol_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:34:0: 'Gaussian.ConvexLogVolume.sum_le_vol' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:35:0: 'Gaussian.ConvexLogVolume.vol_eq_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18358 jobs).
