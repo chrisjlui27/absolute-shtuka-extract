@@ -1,0 +1,6 @@
+'PowerMapClause.logLift_comp_pow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerMapClause.logLift_commute_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerMapClause.logLift_fixed_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerMapClause.fermatQuotient_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerMapClause.chain_rule_mod_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerMapClause.wieferichDepth_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
