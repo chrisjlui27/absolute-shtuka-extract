@@ -13,3 +13,8 @@ import CarryCodes
 #print axioms CarryCodes.Cost.ShareX.lifts_reduce
 #print axioms CarryCodes.Cost.ShareX.shareX_no_lift
 #print axioms CarryCodes.Cost.ShareX.shareX_one_term
+#print axioms CarryCodes.Slice.two_site
+#print axioms CarryCodes.Slice.slice_cost
+#print axioms CarryCodes.Slice.cost_le_two_mul
+#print axioms CarryCodes.Cost.TwoPlanes.mod8_reduce
+#print axioms CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod8

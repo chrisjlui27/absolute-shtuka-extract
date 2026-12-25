@@ -12,3 +12,8 @@
 'CarryCodes.Cost.ShareX.lifts_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryCodes.Cost.ShareX.shareX_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryCodes.Cost.ShareX.shareX_one_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Slice.two_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Slice.slice_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Slice.cost_le_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Cost.TwoPlanes.mod8_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
