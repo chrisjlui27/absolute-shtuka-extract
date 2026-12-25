@@ -84,4 +84,66 @@ info: CheckAnchors.lean:43:0: 'DefinitionCore.HeightCore.loss_fromBlocks' depend
 info: CheckAnchors.lean:44:0: 'DefinitionAnchors.CoreOfSernau.columnRules' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: CheckAnchors.lean:45:0: 'DefinitionAnchors.CoreOfSernau.convexOn_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: CheckAnchors.lean:46:0: 'DefinitionAnchors.CoreOfSernau.heightCore' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (18402 jobs).
+info: CheckAnchors.lean:49:0: @vol_add_vol_le : ∀ {R T : Type} [inst : CommRing R] [inst_1 : Preorder T] {κ ι : Type} [inst_2 : Fintype κ]
+  [inst_3 : Fintype ι] [DecidableEq κ] [DecidableEq ι] (vol : ValuedModule.LogVolume R T) {v : Matrix κ ι R},
+  Function.Surjective v.mulVec →
+    ∀ (s m a b : ι → T),
+      (∀ (i : ι), s i ≤ a i ∨ s i ≤ b i) →
+        (∀ (i : ι), m i ≤ a i) → (∀ (i : ι), m i ≤ b i) → vol.vol v s + vol.vol v m ≤ vol.vol v a + vol.vol v b
+info: CheckAnchors.lean:50:0: @vol_shift_submodular : ∀ {O : Type} [inst : CommRing O] {κ ι : Type} [inst_1 : Fintype κ] [inst_2 : Fintype ι]
+  [DecidableEq κ] [DecidableEq ι] (vol : ValuedModule.LogVolume O Gaussian.Label) {v : Matrix κ ι O},
+  Function.Surjective v.mulVec →
+    ∀ (x : ι → Discrete.PartitionProfile) (β β' : ι → ℝ),
+      ((vol.vol v fun i => (x i, (β ⊔ β') i)) + vol.vol v fun i => (x i, (β ⊓ β') i)) ≤
+        (vol.vol v fun i => (x i, β i)) + vol.vol v fun i => (x i, β' i)
+info: CheckAnchors.lean:51:0: @Gaussian.ConvexLogVolume.submodular : ∀ {O : Type} [inst : CommRing O] {κ ι : Type} [inst_1 : Fintype κ]
+  [inst_2 : Fintype ι] [DecidableEq κ] [DecidableEq ι] (J : Gaussian.ConvexLogVolume O) {v : Matrix κ ι O},
+  Function.Surjective v.mulVec →
+    ∀ (x : ι → Discrete.PartitionProfile) (β β' : ι → ℝ),
+      ((J.vol v fun i => (x i, (β ⊔ β') i)) + J.vol v fun i => (x i, (β ⊓ β') i)) ≤
+        (J.vol v fun i => (x i, β i)) + J.vol v fun i => (x i, β' i)
+info: CheckAnchors.lean:52:0: @DefinitionCore.ColumnRules.submodular : ∀ {X : Type} {Q : X → Prop} {f : DefinitionCore.ColumnFunction X},
+  DefinitionCore.ColumnRules Q f →
+    ∀ {ρ κ : Type} [inst : Fintype ρ] [inst_1 : DecidableEq ρ] [inst_2 : Fintype κ] [DecidableEq κ] (v : Matrix ρ κ ℤ)
+      (x : κ → X) (β β' : κ → ℝ), DefinitionCore.Admissible Q v x → f v x (β ⊔ β') + f v x (β ⊓ β') ≤ f v x β + f v x β'
+info: CheckAnchors.lean:53:0: @DefinitionCore.HeightCore.submodular_global : ∀ {X : Type} {Q : X → Prop} {Pr : Type}
+  {J : DefinitionCore.ColumnFunction X} {Δ : Pr → DefinitionCore.ColumnFunction X},
+  DefinitionCore.HeightCore Q Pr J Δ →
+    ∀ {ρ κ : Type} [inst : Fintype ρ] [inst_1 : DecidableEq ρ] [inst_2 : Fintype κ] [DecidableEq κ] (v : Matrix ρ κ ℤ)
+      (x : κ → X) (β β' : κ → ℝ), DefinitionCore.Admissible Q v x → J v x (β ⊔ β') + J v x (β ⊓ β') ≤ J v x β + J v x β'
+info: CheckAnchors.lean:54:0: @DefinitionCore.HeightCore.submodular_atPrime : ∀ {X : Type} {Q : X → Prop} {Pr : Type}
+  {J : DefinitionCore.ColumnFunction X} {Δ : Pr → DefinitionCore.ColumnFunction X},
+  DefinitionCore.HeightCore Q Pr J Δ →
+    ∀ (𝔭 : Pr) {ρ κ : Type} [inst : Fintype ρ] [inst_1 : DecidableEq ρ] [inst_2 : Fintype κ] [DecidableEq κ]
+      (v : Matrix ρ κ ℤ) (x : κ → X) (β β' : κ → ℝ),
+      DefinitionCore.Admissible Q v x → Δ 𝔭 v x (β ⊔ β') + Δ 𝔭 v x (β ⊓ β') ≤ Δ 𝔭 v x β + Δ 𝔭 v x β'
+info: CheckAnchors.lean:56:0: 'DefinitionAnchors.vol_add_vol_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:57:0: 'DefinitionAnchors.vol_sup_add_vol_inf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:58:0: 'DefinitionAnchors.vol_shift_submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:59:0: 'Gaussian.ConvexLogVolume.submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:60:0: 'DefinitionCore.ColumnRules.submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:61:0: 'DefinitionCore.HeightCore.submodular_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:62:0: 'DefinitionCore.HeightCore.submodular_atPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:72:0: @ModPLayer.norm_one_sq_mul_log_two : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModPLayer.EntropyCone X]
+  {Γ : Type} [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ],
+  ‖1‖ ^ 2 * Real.log 2 =
+    ‖ModPLayer.EntropyCone.point X (Discrete.PartitionProfile.block 1 {(2, 0)})‖ ^ 2 * Real.log ↑(Fintype.card Γ)
+info: CheckAnchors.lean:73:0: @ModPLayer.info_eq_zero_of_bit : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModPLayer.EntropyCone X] {α : Type}
+  {Z : Discrete.SampleSpace → α},
+  ModPLayer.EntropyCone.point X (Discrete.PartitionProfile.block 1 {(2, 0)}) = 0 →
+    Discrete.DependsOnFinite Z → ModPLayer.info X Z = 0
+info: CheckAnchors.lean:74:0: @InformationLayer.info_eq_zero_of_bit : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : InformationLayer X] {α : Type}
+  {Z : Discrete.SampleSpace → α},
+  InformationLayer.bit X = 0 → Discrete.DependsOnFinite Z → InformationLayer.info X Z = 0
+info: CheckAnchors.lean:75:0: @InformationLayer.norm_info_sq_all : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : InformationLayer X] {α : Type}
+  {Z : Discrete.SampleSpace → α},
+  Discrete.DependsOnFinite Z →
+    ‖InformationLayer.info X Z‖ ^ 2 * Real.log 2 = ‖InformationLayer.bit X‖ ^ 2 * Discrete.entropy Z
+info: CheckAnchors.lean:76:0: @InformationLayer.norm_info_sq_eq_all : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : InformationLayer X] {α : Type}
+  {Z : Discrete.SampleSpace → α},
+  Discrete.DependsOnFinite Z → ‖InformationLayer.info X Z‖ ^ 2 = InformationLayer.constant X * Discrete.entropy Z
+info: CheckAnchors.lean:78:0: 'ModPLayer.norm_one_sq_mul_log_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:79:0: 'DefinitionAnchors.InformationLayer.info_eq_zero_of_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:80:0: 'DefinitionAnchors.InformationLayer.norm_info_sq_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:81:0: 'DefinitionAnchors.InformationLayer.norm_info_sq_eq_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18424 jobs).

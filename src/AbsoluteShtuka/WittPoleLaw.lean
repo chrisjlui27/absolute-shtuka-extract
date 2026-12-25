@@ -27,9 +27,9 @@ property 1, at Witt length 2.
   `u₀ = 0` and residue `k`, which is nonzero in `R` exactly when `p ∤ k`. The multiplicity `k` enters only
   through its residue, never through the pole order: this truncation is where the radical is read.
 
-The file uses Mathlib only. It is not connected to `ShiftDerivation` / `WittTranslationBase` of
-`AbsoluteShtuka.WittDerivative` (those are translation derivatives of the additive Witt group; this is the
-multiplicative law for the first coordinate).
+The file uses Mathlib only. `WittPoleLawTie.lean` connects it to `ShiftDerivation` of
+`AbsoluteShtuka.WittDerivative`: both are σ-derivations (σ = Frobenius on the head here, σ = id there) and
+the pole law is one theorem about σ-derivations.
 -/
 
 namespace AbsoluteShtuka.WittPoleLaw

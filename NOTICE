@@ -30,3 +30,8 @@ Dec 24 2026: the release files whose import lines we changed now carry an in-fil
 Two files under src/P/Framework/TensorValuations/ are ours, not the release's, although they sit in its tree:
 SpectralPoint.lean and CroftonNoGo.lean. All readable Lean names are those of the readable edition
 (github.com/AndrewVSutherland/alpoge-anon-claude), not the original authors'.
+
+definition/anchors/DefinitionAnchors/LayerFamily/ (Dec 25 2026) contains modified copies of eight files of
+src/New/ModP/Family/ from Luke Sernau's lsernau/abc-lean at commit 6b1a33c (Apache License 2.0; Copyright 2026
+Anthropic, PBC, per that repository's NOTICE). Changes are listed in that folder's README.md and in each file's
+header.
