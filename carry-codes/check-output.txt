@@ -17,3 +17,7 @@
 'CarryCodes.Slice.cost_le_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryCodes.Cost.TwoPlanes.mod8_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Diag.diag_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Diag.MK4.mk4_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Diag.F7Star.f7star_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Diag.PG4Pair.pair_no_lift' depends on axioms: [propext, Classical.choice, Quot.sound]

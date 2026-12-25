@@ -3,3 +3,7 @@ import CarryCodes.Counterexample
 import CarryCodes.BoundedCost
 import CarryCodes.SliceCost
 import CarryCodes.Depth2
+import CarryCodes.DiagonalFree
+import CarryCodes.F7Star
+import CarryCodes.PG4Pair
+import CarryCodes.MK4
