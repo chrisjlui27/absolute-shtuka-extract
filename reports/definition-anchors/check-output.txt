@@ -1,0 +1,54 @@
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:10:0: @WittPoleLaw.mul_coeff_one : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)] {R : Type u_1} [inst : CommRing R] [CharP R p]
+  (x y : WittVector p R), (x * y).coeff 1 = x.coeff 0 ^ p * y.coeff 1 + x.coeff 1 * y.coeff 0 ^ p
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:11:0: @WittPoleLaw.pole_law : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)] {R : Type u_1} [inst : CommRing R] [CharP R p]
+  (u w : WittVector p R) {k : ℕ},
+  0 < k → (u ^ k * w).coeff 1 = u.coeff 0 ^ (p * (k - 1)) * (↑k * u.coeff 1 * w.coeff 0 ^ p + u.coeff 0 ^ p * w.coeff 1)
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:12:0: @WittPoleLaw.exists_cofactor : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)] {R : Type u_1} [inst : CommRing R] [CharP R p]
+  (u w : WittVector p R) {k : ℕ},
+  0 < k → ∃ r, (u ^ k * w).coeff 1 = u.coeff 0 ^ (p * (k - 1)) * (↑k * u.coeff 1 * w.coeff 0 ^ p + u.coeff 0 * r)
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:13:0: @WittPoleLaw.pole_law_of_dvd : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)] {R : Type u_1} [inst : CommRing R] [CharP R p]
+  (u w : WittVector p R) {k : ℕ}, 0 < k → p ∣ k → (u ^ k * w).coeff 1 = u.coeff 0 ^ (p * k) * w.coeff 1
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:14:0: @WittPoleLaw.wittDlog_chart : ∀ {p : ℕ} [hp : Fact (Nat.Prime p)] {K : Type u_1} [inst : Field K] [CharP K p]
+  {u w : WittVector p K},
+  u.coeff 0 ≠ 0 →
+    w.coeff 0 ≠ 0 → ∀ (k : ℕ), WittPoleLaw.wittDlog (u ^ k * w) = ↑k * WittPoleLaw.wittDlog u + WittPoleLaw.wittDlog w
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:16:0: 'AbsoluteShtuka.WittPoleLaw.mul_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:17:0: 'AbsoluteShtuka.WittPoleLaw.pole_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:18:0: 'AbsoluteShtuka.WittPoleLaw.exists_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:19:0: 'AbsoluteShtuka.WittPoleLaw.pole_law_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:20:0: 'AbsoluteShtuka.WittPoleLaw.wittDlog_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:22:0: @LiftInfimum.sInfLog_eq_sInf_lift : ∀ {V P : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] {ℓ : ℕ} [hℓ : Fact (Nat.Prime ℓ)] [Nonempty V]
+  (F : ArithmeticProofFramework.TensorValuation P) (G : ℝ) (T : ((v : V) → X v) → ℚ) (y : V → P),
+  ArithmeticProofFramework.FlatRealization.sInfLog F ℓ G T y = sInf (LiftInfimum.costSet F ℓ G T y)
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:23:0: @LiftInfimum.costSet_smul_prime : ∀ {V P : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] {ℓ : ℕ} [hℓ : Fact (Nat.Prime ℓ)] [Nonempty V]
+  (F : ArithmeticProofFramework.TensorValuation P) {G : ℝ},
+  G ≠ 0 →
+    ∀ {T : ((v : V) → X v) → ℚ},
+      T ≠ 0 → ∀ (y : V → P), LiftInfimum.costSet F ℓ G (↑ℓ • T) y = (fun r => r - 1) '' LiftInfimum.costSet F ℓ G T y
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:24:0: @LiftInfimum.exists_lift_add : ∀ {V P : Type} {X : V → Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : (v : V) → Fintype (X v)] {ℓ : ℕ} {S T : ((v : V) → X v) → ℚ} (L : LiftInfimum.MonomialLift ℓ S)
+  (M : LiftInfimum.MonomialLift ℓ T) (F : ArithmeticProofFramework.TensorValuation P) (G : ℝ) (y : V → P),
+  ∃ N, N.cost F G y = L.cost F G y + M.cost F G y
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:26:0: 'AbsoluteShtuka.LiftInfimum.sInfLog_eq_sInf_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:27:0: 'AbsoluteShtuka.LiftInfimum.costSet_smul_zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:28:0: 'AbsoluteShtuka.LiftInfimum.costSet_smul_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:29:0: 'AbsoluteShtuka.LiftInfimum.exists_lift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:32:0: @DefinitionCore.HeightCore : {X : Type} →
+  (X → Prop) → (Pr : Type) → DefinitionCore.ColumnFunction X → (Pr → DefinitionCore.ColumnFunction X) → Prop
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:33:0: @DefinitionCoreOfRelease.columnRules : ∀ {N : Type} [inst : ArithmeticProofFramework.CoordinateAlphabet N]
+  [DecidableEq N] {Q : ArithmeticProofFramework.PartitionPath N → Prop}
+  {f : ArithmeticProofFramework.ColumnFunctional N},
+  (ArithmeticProofFramework.ColumnFunctionalAxioms Q fun {ρ κ} => f) →
+    DefinitionCore.ColumnRules Q (DefinitionCoreOfRelease.toCore fun {ρ κ} => f)
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:34:0: @DefinitionCoreOfRelease.heightCore : ∀ {N : Type} [inst : ArithmeticProofFramework.CoordinateAlphabet N]
+  [inst_1 : DecidableEq N] {Q : ArithmeticProofFramework.PartitionPath N → Prop}
+  {J : ArithmeticProofFramework.ColumnFunctional N} {Δ : ℕ → ArithmeticProofFramework.ColumnFunctional N},
+  ArithmeticProofFramework.GaussianFunctionalAxioms Q (fun {ρ κ} => J) Δ →
+    DefinitionCore.HeightCore Q { ℓ // Nat.Prime ℓ } (DefinitionCoreOfRelease.toCore fun {ρ κ} => J) fun ℓ =>
+      DefinitionCoreOfRelease.toCore fun {ρ κ} => Δ ↑ℓ
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:36:0: 'DefinitionCore.HeightCore.loss_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:37:0: 'AbsoluteShtuka.DefinitionCoreOfRelease.columnRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/AbsoluteShtuka/DefinitionAnchorsCheck.lean:38:0: 'AbsoluteShtuka.DefinitionCoreOfRelease.heightCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9085 jobs).

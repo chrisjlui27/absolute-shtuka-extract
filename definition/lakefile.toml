@@ -42,3 +42,15 @@ leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
 [[lean_lib]]
 name = "CheckPairing"
 leanOptions = { maxSynthPendingDepth = 3 }
+
+# Lean anchors for the reworded Definition (Dec 25): layer rigidity, height rigidity, common core.
+# It imports only New.ModP.Family.Entropy and New.Model.Gaussian.LogVolume.Basic.
+[[lean_lib]]
+name = "DefinitionAnchors"
+srcDir = "anchors"
+globs = ["DefinitionAnchors.+", "DefinitionAnchors"]
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "CheckAnchors"
+leanOptions = { maxSynthPendingDepth = 3 }
