@@ -1,0 +1,33 @@
+root FiltrationCone.IsPeriodSum.red_digitPoint: closure 78506 constants
+modules touched at decl level: 2558
+--- target exists_isTeichmullerAction: 1 hit(s)
+  ModP.SpectralMeasure.exists_isTeichmullerAction [New.ModP.SpectralMeasure.Orbit.Scalars] path length 16
+     FiltrationCone.IsPeriodSum.red_digitPoint   [New.Lift.FullNorm.Rules]
+     FiltrationCone.red_digitPoint_pi   [New.Lift.FullNorm.Criterion]
+     FiltrationCone.IsPeriodSum.red_digitPoint_eq_red_info   [New.Lift.Residue.Main]
+     FiltrationCone.IsOneDigitExtension.red_digitPoint_eq_red_info   [New.Lift.Residue.Main]
+     FiltrationCone.HasScales.exists_dist_sq_le   [New.Lift.Residue.OneDigit]
+     FiltrationCone.HasScales.exists_meetsConditions   [New.Lift.Residue.OneDigit]
+     FiltrationCone.exists_meetsConditions   [New.Lift.Pencil.CheapestLifts]
+     FiltrationCone.sum_sub_le_norm_mul_norm   [New.Lift.Pencil.CheapestLifts]
+     FiltrationCone.le_inner_reduce_fibre_hnFiltration   [New.Lift.DigitPoint.ParabolicDegree]
+     FiltrationCone.exists_leAlong_hnFibreInUnit   [New.Lift.DigitPoint.ParabolicDegree]
+     ModP.SpectralMeasure.PolynomialCoords.le_inner_taylorFlag_fibre_hnFiltration   [New.ModP.SpectralMeasure.OsculatingCurve]
+     ModP.SpectralMeasure.PolynomialCoords.fibre_orbitHNFiltration   [New.ModP.SpectralMeasure.OsculatingCurve]
+     ModP.SpectralMeasure.PolynomialCoords.le_localParabolicDegree_orbitHNFiltration   [New.ModP.SpectralMeasure.OsculatingCurve]
+     ModP.SpectralMeasure.PolynomialCoords.orbitMap_chart   [New.ModP.SpectralMeasure.OsculatingCurve]
+     ModP.SpectralMeasure.PolynomialCoords.exists_isTeichmullerAction_unit   [New.ModP.SpectralMeasure.OsculatingCurve]
+     ModP.SpectralMeasure.exists_isTeichmullerAction   [New.ModP.SpectralMeasure.Orbit.Scalars]
+--- target IsFrobenius: 0 hit(s)
+--- target inner_red_coneAdd_le_swap: 0 hit(s)
+--- target exists_spectralMeasure: 1 hit(s)
+  ModP.exists_spectralMeasure [New.ModP.SpectralMeasure.Main] path length 9
+     FiltrationCone.IsPeriodSum.red_digitPoint   [New.Lift.FullNorm.Rules]
+     FiltrationCone.red_digitPoint_pi   [New.Lift.FullNorm.Criterion]
+     FiltrationCone.norm_digitPoint_le   [New.Lift.DigitPoint.Basic]
+     FiltrationCone.norm_limitDigitFiltration_sq_le   [New.Lift.DigitPoint.DigitFiltration]
+     FiltrationCone.norm_limitDigitFiltration_le   [New.Lift.DigitPoint.DigitFiltration]
+     FiltrationCone.eventually_norm_sum_eq   [New.Lift.DigitPoint.DigitFiltration]
+     FiltrationCone.spectralMeasure   [New.Lift.DigitPoint.DigitFiltration]
+     FiltrationCone.spectralMeasure._proof_2   [New.Lift.DigitPoint.DigitFiltration]
+     ModP.exists_spectralMeasure   [New.ModP.SpectralMeasure.Main]
