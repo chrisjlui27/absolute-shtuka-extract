@@ -1,0 +1,12 @@
+l=2 k=1: digit start c=0.5000; hill-climb (indep. legs, 1500 steps x3) best=0.5000; tau=0.5000 upper U=2.0000
+l=3 k=1: digit start c=0.5000; hill-climb (indep. legs, 1500 steps x3) best=0.5000; tau=0.5000 upper U=1.3333
+l=2 k=2: digit start c=0.8750; hill-climb (indep. legs, 1500 steps x3) best=0.8750; tau=0.8750 upper U=2.2500
+l=5 k=1: digit start c=0.5000; hill-climb (indep. legs, 800 steps x3) best=0.5000; tau=0.5000 upper U=0.9500
+l=3 k=2: digit start c=0.7778; hill-climb (indep. legs, 300 steps x3) best=0.7778; tau=0.7778 upper U=1.4444
+l=2 k=3: digit start c=1.1250; hill-climb (indep. legs, 300 steps x3) best=1.1250; tau=1.1250 upper U=2.3750
+tau_l(k) table and limit (l+1)/(2(l-1)):
+2 ['1/2', '7/8', '9/8', '41/32', '11/8', '183/128'] 1.5
+3 ['1/2', '7/9', '49/54', '26/27', '479/486', '725/729'] 1.0
+5 ['1/2', '17/25', '183/250', '466/625', '4681/6250', '2343/3125'] 0.75
+7 ['1/2', '31/49', '453/686', '1598/2401', '22403/33614', '78429/117649'] 0.6666666666666666
+11 ['1/2', '71/121', '1593/2662', '8782/14641', '193255/322102', '1062933/1771561'] 0.6

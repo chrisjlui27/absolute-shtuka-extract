@@ -1,0 +1,12 @@
+name = "everyPrime"
+defaultTargets = ["EveryPrime"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "EveryPrime"
+srcDir = "src"
+globs = ["EveryPrime", "EveryPrime.+"]

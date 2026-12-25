@@ -1,0 +1,7 @@
+tau = (v disc - wild)/(2q) = (iota + tame/2)/q checked for l<=7, k<=5
+N<200000: 1/2 log rad <= F_tau <= F_U <= 1/2 log rad + 3 sum log l/(l-1) holds; F_tau/log rad in [0.5000,1.4999]
+n, log rad, F_tau, F_U(upper), EMW jet loss:
+(30030, 10.31, 5.155, 9.306, 10.31)
+(131072, 0.693, 1.04, 1.733, 0.693)
+(177147, 1.099, 1.099, 1.648, 1.099)
+(196608, 1.792, 1.589, 3.198, 1.099)
