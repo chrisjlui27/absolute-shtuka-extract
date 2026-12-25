@@ -1,0 +1,5 @@
+'RHCurves.hodge_route_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHCurves.upper_iff_oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHCurves.oneSided_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHCurves.bombieri_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHCurves.weil_hyperelliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
