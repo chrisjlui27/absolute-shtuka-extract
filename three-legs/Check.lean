@@ -10,3 +10,6 @@ import ThreeLegs
 #print axioms ThreeLegs.entropy_le_gibbs
 #print axioms ThreeLegs.entropy_gibbs
 #print axioms ThreeLegs.entropy_two_le
+#print axioms ThreeLegs.frobenius_graph_syzygy
+#print axioms ThreeLegs.X_pow_two_q_sub_one
+#print axioms ThreeLegs.squares_independent

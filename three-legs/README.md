@@ -12,8 +12,10 @@ obstruction one level up, and the Gibbs identity behind its value θ_N.
 | `sub_one_pow_eq_zero` | `g^(p^k) = 1 ⇒ (g - 1)^(p^k) = 0` (carry-free groups: blocks ≤ exponent) |
 | `separable_X_pow_sub_one` / `not_separable_X_pow_sub_one` | flat away from p, not at p |
 | `prime_dvd_add_pow_sub`, `carry_mul`, `carry_one_one_dvd_iff` | Witt carry; carry of 1+1 ≡ 0 mod p ⇔ p² ∣ 2^p − 2 |
+| `frobenius_graph_syzygy` | char p, j ≤ q = p^k: `x^j·x^(q-j) + y^j·y^(q-j) = (x+y)^j·(x+y)^(q-j)` (filtration count's excess when p ∤ N) |
+| `X_pow_two_q_sub_one`, `squares_independent` | `X^(2q) - 1 = (X² - 1)^q`; `x², y², (x+y)²` independent when 2 ≠ 0 (tensor value pays, count silent, N = 2q) |
 | `entropy_le_gibbs`, `entropy_gibbs`, `entropy_two_le` | H(P) ≤ log Σxⁱ − mean·log x, attained by Gibbs; D₂ exact |
 
 Build: `lake exe cache get` (inside `.lake/packages/mathlib` if needed), `lake build` (18,256 jobs),
 `lake env lean Check.lean` → `check-output.txt` (all: `propext, Classical.choice, Quot.sound`).
-Memo and scripts: `reports/`.
+Memo and scripts: `reports/` (clause 7) and `reports/tensor-vs-filtration/` (tensor value vs three-point filtration count: they disagree both ways).
