@@ -1,0 +1,4 @@
+ℹ [18252/18254] Built WieferichAbc.Check (2.9s)
+info: src/WieferichAbc/Check.lean:3:0: 'abc_wieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: src/WieferichAbc/Check.lean:4:0: 'abc_wieferich_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18254 jobs).
