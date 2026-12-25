@@ -1,0 +1,8 @@
+'FrobAff.toFun_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobAff.frob_comp_aff' depends on axioms: [propext]
+'FrobAff.eq_comp_frobPow' depends on axioms: [propext]
+'FrobAff.translation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobAff.frobPow_fixes_primeField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobAff.frobPow_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobAff.wittFrobenius_teichmuller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrobAff.verschiebung_wittFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]

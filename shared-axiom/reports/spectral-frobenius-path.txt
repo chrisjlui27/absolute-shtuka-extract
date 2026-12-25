@@ -1,0 +1,33 @@
+root ModP.exists_spectralMeasure: closure 58834 constants
+modules touched at decl level: 2001
+--- target hasFibres_pow_char: 1 hit(s)
+  ParabolicBundle.RationalMap.hasFibres_pow_char [Lib.Polynomial.ProjectiveLine.RationalMap] path length 19
+     ModP.exists_spectralMeasure   [New.ModP.SpectralMeasure.Main]
+     ModP.Indicator.keepArc_eq_outerPart_inf   [New.ModP.Arc.ArcPart]
+     ModP.Indicator.keepArc_le   [New.ModP.Arc.KeepArc]
+     ModP.Indicator.leastSaturating_rpow_le   [New.ModP.Arc.KeepArc]
+     ModP.CenteredFamily.leastSaturating_le   [New.ModP.Saturation.Least]
+     ModP.CenteredFamily.Saturates.leastSaturating_le   [New.ModP.Saturation.Least]
+     ModP.CenteredFamily.isLeast_leastSaturating   [New.ModP.Saturation.Least]
+     ModP.CenteredFamily.Saturates.ker_leAlong   [New.ModP.Saturation.Basic]
+     ModP.CenteredFamily.fibre_hnFiltration_translates_leAlong   [New.ModP.Saturation.Basic]
+     ModP.CenteredFamily.LeAlong.fibre_hnFiltration   [New.ModP.Saturation.HNFamily]
+     ModP.CenteredFamily.fibre_hnFiltration_apply_coneAdd   [New.ModP.Saturation.HNFamily]
+     ModP.fibre_hnFiltration_copy_coneAdd   [New.ModP.CenteredPoint.Main]
+     ModP.instIsCenteredFiltrationAlgebraicClosureZModMFibreHnFiltration   [New.ModP.CenteredPoint.Main]
+     ParabolicBundle.tendsto_meanHNFiltration   [New.ModP.ParabolicBundle.HNFiltration.FullContact]
+     ParabolicBundle.norm_fibre_hnFiltration   [New.ModP.ParabolicBundle.HNFiltration.Frobenius]
+     ParabolicBundle.limitFibre_hnFiltration   [New.ModP.ParabolicBundle.HNFiltration.Frobenius]
+     ParabolicBundle.fibre_hnFiltration_eq_fibre_harderNarasimhanFiltration   [New.ModP.ParabolicBundle.HNFiltration.Frobenius]
+     ParabolicBundle.eventually_hasFibres_pow_factorial   [New.ModP.ParabolicBundle.HNFiltration.Frobenius]
+     ParabolicBundle.RationalMap.hasFibres_pow_char   [Lib.Polynomial.ProjectiveLine.RationalMap]
+--- target leastSaturating_pow_smul: 1 hit(s)
+  ModP.CenteredFamily.leastSaturating_pow_smul [New.ModP.Saturation.Least] path length 8
+     ModP.exists_spectralMeasure   [New.ModP.SpectralMeasure.Main]
+     ModP.Indicator.keepArc_eq_outerPart_inf   [New.ModP.Arc.ArcPart]
+     ModP.Indicator.keepArc_le_sup   [New.ModP.Arc.KeepArc]
+     ModP.Indicator.keepArc_inf_keepArc_le_sup   [New.ModP.Arc.KeepArc]
+     ModP.Indicator.restrict_step_pencil_le   [New.ModP.Arc.KeepArc]
+     ModP.CenteredFamily.pencilFibre_smul_leAlong   [New.ModP.Saturation.PencilFibre]
+     ModP.CenteredFamily.pencilFibre_smul   [New.ModP.Saturation.PencilFibre]
+     ModP.CenteredFamily.leastSaturating_pow_smul   [New.ModP.Saturation.Least]
