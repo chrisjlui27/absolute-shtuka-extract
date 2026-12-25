@@ -24,3 +24,6 @@ import CarryCodes
 #print axioms CarryCodes.Diag.PG4Pair.pair_no_lift
 #print axioms CarryCodes.Cost.TwoPlanes.mod1024_reduce
 #print axioms CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod1024
+#print axioms CarryCodes.MatrixSpace.flatten_lift
+#print axioms CarryCodes.MatrixSpace.not_LStar_fano
+#print axioms CarryCodes.MatrixSpace.cost_le_codim
