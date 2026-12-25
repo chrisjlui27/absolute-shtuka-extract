@@ -145,3 +145,30 @@ theorem exists_balanced_card_ne_le {S : Type} [Fintype S] [DecidableEq S] {M T :
           · rw [min_eq_left h, sub_self]; exact abs_nonneg _
           · rw [min_eq_right h]; exact le_abs_self _
 end PairingBound
+
+namespace PairingBound
+
+/-- The exact coupling on a finite subset `S` of a type, extended by `0` off `S`. -/
+theorem exists_balanced_on_finset {Ω : Type} [Fintype Ω] [DecidableEq Ω] {M T : ℕ} [NeZero M]
+    (S : Finset Ω) (hS : #S = M * T) (v : Ω → Fin M) :
+    ∃ ω : Ω → Fin M, (∀ m, #(S.filter fun x => ω x = m) = T) ∧
+      (#(S.filter fun x => ω x ≠ v x) : ℝ) ≤ ∑ m, |(#(S.filter fun x => v x = m) : ℝ) - T| := by
+  classical
+  have card_sub : ∀ P : Ω → Prop, [DecidablePred P] →
+      #{x : {x // x ∈ S} | P x.1} = #(S.filter P) := by
+    intro P _
+    rw [← card_map (Function.Embedding.subtype _)]
+    congr 1; ext x; simp [and_comm]
+  obtain ⟨ω', hbal, hne⟩ := exists_balanced_card_ne_le (S := {x // x ∈ S})
+    (by rw [Fintype.card_coe, hS]) fun x => v x.1
+  let ω : Ω → Fin M := fun x => if h : x ∈ S then ω' ⟨x, h⟩ else 0
+  have hω : ∀ x : {x // x ∈ S}, ω x.1 = ω' x := fun x => by simp [ω, x.2]
+  refine ⟨ω, fun m => ?_, ?_⟩
+  · rw [← card_sub, ← hbal m]; simp_rw [hω]
+  · have e1 := card_sub fun x => ω x ≠ v x
+    simp_rw [hω] at e1
+    rw [← e1]
+    refine hne.trans_eq (sum_congr rfl fun m _ => ?_)
+    rw [card_sub fun x => v x = m]
+
+end PairingBound
