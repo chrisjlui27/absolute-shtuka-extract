@@ -1,0 +1,14 @@
+✔ [18254/18256] Built MasonRoute (4.2s)
+Build completed successfully (18256 jobs).
+'MasonRoute.meter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.three_legs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.pole_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.aux_form_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.route_mason' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.route_mason_char_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.pullback_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.derivative_pow_char_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.pth_root_of_derivative_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasonRoute.mason_inseparable' depends on axioms: [propext, Classical.choice, Quot.sound]
