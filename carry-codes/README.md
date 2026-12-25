@@ -24,3 +24,15 @@ Lean 4.34.1, Mathlib `d13f23b` (same pin as the root package). Build: `lake buil
 - `Cost.ShareX`: two Fano copies sharing the first factor have no lift (`shareX_no_lift`), but one
   extra term `2·(x⊗y⊗z)` fixes both (`shareX_one_term`).
 Build: ~5 min for this file (`decide +kernel` on 84–98 term sums).
+
+## General carry cost bound and depth 2 (Dec 25, `SliceCost.lean`, `Depth2.lean`)
+
+- `Slice.two_site`: a two-site dependency `Σ bₙ⊗cₙ = 0` over F₂ lifts mod 4 (lift a basis of the
+  row space; `saturated_of_linearIndependent` + `relift`), with `βₙ = 0` where `bₙ = 0`.
+- `Slice.slice_cost`: slicing the first factor, the 0/1 lifts of any one-carry dependency sum to
+  twice a sum of `2·Σₙ wt(aₙ)` rank-one terms mod 4.
+- `Slice.cost_le_two_mul`: `CostLE a b c (2·r·N)`: the cost is at most `2·r·N` when the first factor
+  is `F₂^r`. Linear per term whenever one factor is narrow.
+- `Cost.TwoPlanes.twoPlanes_lift_mod8` (+ `mod8_reduce`): the 84-term two-plane dependency lifts
+  mod 8, so its depth-2 carry is free.
+Memo: `research/carry-cost-bound/carry-cost-bound-memo.md` in the project files.
