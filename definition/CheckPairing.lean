@@ -1,5 +1,8 @@
 import PairingBound
 import PairingBound.Slack
+import PairingBound.Tensor
+import PairingBound.Coding
+import PairingBound.InfoTheory.CodingLemma
 
 /-! Axiom report for the pairing bounds. -/
 
@@ -12,6 +15,18 @@ import PairingBound.Slack
 #check @ModP.entropy_sub_sqrt_le_inner_info
 #check @ModP.inner_info_add_entropy_le_add_sqrt
 #check @ModP.dist_info_le_sqrt_add_sqrt
+-- Theorem B: the pairing is at most the mutual information (Dec 25, complete).
+#check @ModP.pairing_powMap
+#check @ModP.pairing_le_of_codingAt
+#check @ModP.pairing_le_mutualInfo
+#check @PairingBound.expect_sum_abs_sub_le
+#check @PairingBound.condEntropy_le_prob_ne_mul_log_add
+#check @PairingBound.exists_balanced_card_ne_le
+#check @PairingBound.prob_typical_le
+#check @PairingBound.exists_colouring
+#check @PairingBound.exists_coupling
+#check @ModP.codingLemma
+#check @ModP.inner_info_le_mutualInfo'
 
 #print axioms ModP.entropy_mul_sub_sqrt_le
 #print axioms ModP.inner_info_add_entropy_le
@@ -22,3 +37,14 @@ import PairingBound.Slack
 #print axioms ModP.entropy_sub_sqrt_le_inner_info
 #print axioms ModP.inner_info_add_entropy_le_add_sqrt
 #print axioms ModP.dist_info_le_sqrt_add_sqrt
+#print axioms ModP.pairing_powMap
+#print axioms ModP.pairing_le_of_codingAt
+#print axioms ModP.pairing_le_mutualInfo
+#print axioms PairingBound.expect_sum_abs_sub_le
+#print axioms PairingBound.condEntropy_le_prob_ne_mul_log_add
+#print axioms PairingBound.exists_balanced_card_ne_le
+#print axioms PairingBound.prob_typical_le
+#print axioms PairingBound.exists_colouring
+#print axioms PairingBound.exists_coupling
+#print axioms ModP.codingLemma
+#print axioms ModP.inner_info_le_mutualInfo'
