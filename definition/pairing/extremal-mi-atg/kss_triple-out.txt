@@ -1,0 +1,7 @@
+N=  2 H(P)=0.6365 logN=0.6931 | carry-free: H(a,b)=H(abc)=1.0986 I(a;b)=0.1744 TC=0.8109 | Z/N: I(a;b)=0 TC=0.6931 | marg err 9.6e-09
+N=  3 H(P)=1.0135 logN=1.0986 | carry-free: H(a,b)=H(abc)=1.7881 I(a;b)=0.2388 TC=1.2522 | Z/N: I(a;b)=0 TC=1.0986 | marg err 4.5e-11
+N=  4 H(P)=1.2839 logN=1.3863 | carry-free: H(a,b)=H(abc)=2.2945 I(a;b)=0.2733 TC=1.5572 | Z/N: I(a;b)=0 TC=1.3863 | marg err 8.1e-09
+N=  5 H(P)=1.4955 logN=1.6094 | carry-free: H(a,b)=H(abc)=2.6955 I(a;b)=0.2955 TC=1.7910 | Z/N: I(a;b)=0 TC=1.6094 | marg err 9.9e-09
+N=  7 H(P)=1.8175 logN=1.9459 | carry-free: H(a,b)=H(abc)=3.3115 I(a;b)=0.3234 TC=2.1409 | Z/N: I(a;b)=0 TC=1.9459 | marg err 4.3e-11
+N= 11 H(P)=2.2548 logN=2.3979 | carry-free: H(a,b)=H(abc)=4.1561 I(a;b)=0.3535 TC=2.6084 | Z/N: I(a;b)=0 TC=2.3979 | marg err 1.8e-09
+N= 16 H(P)=2.6209 logN=2.7726 | carry-free: H(a,b)=H(abc)=4.8679 I(a;b)=0.3739 TC=2.9947 | Z/N: I(a;b)=0 TC=2.7726 | marg err 1.0e-09

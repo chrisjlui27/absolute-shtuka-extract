@@ -3,6 +3,7 @@ import PairingBound.Slack
 import PairingBound.Tensor
 import PairingBound.Coding
 import PairingBound.InfoTheory.CodingLemma
+import PairingBound.PrimeLegs
 
 /-! Axiom report for the pairing bounds. -/
 
@@ -48,3 +49,14 @@ import PairingBound.InfoTheory.CodingLemma
 #print axioms PairingBound.exists_coupling
 #print axioms ModP.codingLemma
 #print axioms ModP.inner_info_le_mutualInfo'
+-- Prime legs are orthogonal (Dec 25): zero mutual information ⇒ zero pairing; CRT instance.
+#check @ModP.inner_info_eq_zero_of_mutualInfo_eq_zero
+#check @ModP.norm_info_pair_sq_of_mutualInfo_eq_zero
+#check @ModP.entropy_uniform_eq
+#check @ModP.entropy_crt_legs
+#check @ModP.inner_info_crt_legs
+#print axioms ModP.inner_info_crt_legs
+#print axioms ModP.norm_info_pair_sq_of_mutualInfo_eq_zero
+#check @ModP.entropy_pair_eq_of_injective
+#check @ModP.addition_triple_synergy
+#print axioms ModP.addition_triple_synergy
