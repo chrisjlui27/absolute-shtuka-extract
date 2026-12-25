@@ -33,3 +33,14 @@ open DefinitionAnchors
 #print axioms Gaussian.ConvexLogVolume.isGreatest_vol_of_profile
 #print axioms Gaussian.ConvexLogVolume.sum_le_vol
 #print axioms Gaussian.ConvexLogVolume.vol_eq_of_profile
+
+-- Common core of the two height data: the map from Sernau's `LocalLogVolumeFamily`.
+#check @DefinitionCore.HeightCore
+#check @DefinitionAnchors.CoreOfSernau.columnRules
+#check @DefinitionAnchors.CoreOfSernau.convexOn_shifts
+#check @DefinitionAnchors.CoreOfSernau.heightCore
+
+#print axioms DefinitionCore.HeightCore.loss_fromBlocks
+#print axioms DefinitionAnchors.CoreOfSernau.columnRules
+#print axioms DefinitionAnchors.CoreOfSernau.convexOn_shifts
+#print axioms DefinitionAnchors.CoreOfSernau.heightCore

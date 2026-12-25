@@ -1,5 +1,6 @@
 import AbsoluteShtuka.WittPoleLaw
 import AbsoluteShtuka.LiftInfimum
+import AbsoluteShtuka.DefinitionCoreOfRelease
 
 /-! Axiom report for the Lean anchors of the reworded Definition that live on the archive tree
 (Dec 25 2026): the pole law at Witt length 2 and the lift-infimum form of `sInfLog`. -/
@@ -26,3 +27,12 @@ open AbsoluteShtuka
 #print axioms LiftInfimum.costSet_smul_zpow
 #print axioms LiftInfimum.costSet_smul_prime
 #print axioms LiftInfimum.exists_lift_add
+
+-- Common core of the two height data: the map from the release's `GaussianFunctionalAxioms`.
+#check @DefinitionCore.HeightCore
+#check @AbsoluteShtuka.DefinitionCoreOfRelease.columnRules
+#check @AbsoluteShtuka.DefinitionCoreOfRelease.heightCore
+
+#print axioms DefinitionCore.HeightCore.loss_fromBlocks
+#print axioms AbsoluteShtuka.DefinitionCoreOfRelease.columnRules
+#print axioms AbsoluteShtuka.DefinitionCoreOfRelease.heightCore

@@ -69,4 +69,19 @@ info: CheckAnchors.lean:32:0: 'DefinitionAnchors.isGreatest_vol' depends on axio
 info: CheckAnchors.lean:33:0: 'Gaussian.ConvexLogVolume.isGreatest_vol_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: CheckAnchors.lean:34:0: 'Gaussian.ConvexLogVolume.sum_le_vol' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: CheckAnchors.lean:35:0: 'Gaussian.ConvexLogVolume.vol_eq_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (18358 jobs).
+info: CheckAnchors.lean:38:0: @DefinitionCore.HeightCore : {X : Type} →
+  (X → Prop) → (Pr : Type) → DefinitionCore.ColumnFunction X → (Pr → DefinitionCore.ColumnFunction X) → Prop
+info: CheckAnchors.lean:39:0: @CoreOfSernau.columnRules : ∀ {O : Type} [inst : CommRing O] (J : Gaussian.ConvexLogVolume O),
+  DefinitionCore.ColumnRules (fun x => True) (CoreOfSernau.toCore J)
+info: CheckAnchors.lean:40:0: @CoreOfSernau.convexOn_shifts : ∀ {O : Type} [inst : CommRing O] {ρ κ : Type} [inst_1 : Fintype ρ] [inst_2 : Fintype κ]
+  (J : Gaussian.ConvexLogVolume O) {V : Matrix ρ κ O},
+  Function.Surjective V.mulVec →
+    ∀ (x : κ → Discrete.PartitionProfile), ConvexOn ℝ Set.univ fun β => J.vol V (CoreOfSernau.labels x β)
+info: CheckAnchors.lean:41:0: @CoreOfSernau.heightCore : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] (F : Gaussian.LocalLogVolumeFamily K),
+  DefinitionCore.HeightCore (fun x => True) (IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K))
+    (CoreOfSernau.toCore F.toConvexLogVolume) fun 𝔭 => CoreOfSernau.toCore (F.Δ 𝔭)
+info: CheckAnchors.lean:43:0: 'DefinitionCore.HeightCore.loss_fromBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:44:0: 'DefinitionAnchors.CoreOfSernau.columnRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:45:0: 'DefinitionAnchors.CoreOfSernau.convexOn_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckAnchors.lean:46:0: 'DefinitionAnchors.CoreOfSernau.heightCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18402 jobs).
