@@ -1,0 +1,22 @@
+bini_zmod : ∀ (n k N : ℕ),
+  Restricts (diag (Fin N) (2 ^ k)) (tensorUnit (Bn (ZMod (2 ^ (k + 1))) n) (2 ^ k)) →
+    N ≤ 3 * 2 ^ k * lowCount n ((n + k) / 3)
+bini_padic : ∀ (n k N : ℕ),
+  Restricts (diag (Fin N) (2 ^ k)) (tensorUnit (Bn ℤ_[2] n) (2 ^ k)) → N ≤ 3 * 2 ^ k * lowCount n ((n + k) / 3)
+bini_int : ∀ (n k N : ℕ),
+  Restricts (diag (Fin N) (2 ^ k)) (tensorUnit (Bn ℤ n) (2 ^ k)) → N ≤ 3 * 2 ^ k * lowCount n ((n + k) / 3)
+@card_le_of_sliceDecomp_diag : ∀ {R : Type u_1} [inst : CommRing R] {X : Type u_2},
+  DvdChain R →
+    ∀ [inst_1 : Fintype X] [inst_2 : DecidableEq X] {I : Type u_3} {J : Type u_4} {L : Type u_5} [inst_3 : Fintype I]
+      [inst_4 : Fintype J] [inst_5 : Fintype L] (π : R),
+      π ≠ 0 → SliceDecomp (diag X π) I J L → Fintype.card X ≤ Fintype.card I + Fintype.card J + Fintype.card L
+Bn_support : ∀ (n k : ℕ) (a b c : Fin n → Bool),
+  Bn (ZMod (2 ^ (k + 1))) n a b c ≠ 0 → wt a ≤ (n + k) / 3 ∨ wt b ≤ (n + k) / 3 ∨ cowt c ≤ (n + k) / 3
+B1_restricts_G1 : Restricts (B1 ℤ) (G1 ℤ)
+G1_restricts_B1 : Restricts (G1 ℤ) (B1 ℤ)
+'BiniGroupRing.bini_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.bini_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.bini_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.card_le_of_sliceDecomp_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.B1_restricts_G1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.G1_restricts_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
