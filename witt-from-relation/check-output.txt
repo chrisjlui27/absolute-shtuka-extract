@@ -1,0 +1,7 @@
+$ lake build && lake env lean Check.lean   (Lean v4.36.0, Mathlib v4.36.0)
+Build completed successfully (18256 jobs).
+'WittFromRelation.pow_eq_zero_of_swapOnTop' depends on axioms: [propext, Quot.sound]
+'WittFromRelation.exists_ringHom_of_swapOnTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittFromRelation.teichmuller_add_sub_one_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittFromRelation.swapOnTop_of_ringHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittFromRelation.swapOnTop_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
