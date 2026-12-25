@@ -21,3 +21,10 @@ Pieces, all in `src/BiniGroupRing/Basic.lean`:
 Build: Lean v4.34.1, Mathlib `d13f23b`. `lake build` (3,099 jobs, about 80 minutes from source
 on 4 cores), then `lake env lean src/Check.lean`. Output in `check-output.txt`: standard axioms
 only, no `sorry`.
+
+## Per-carry cost (Dec 25, `PerCarry.lean`)
+
+Corollary of `bini_padic`: with `k` carries, `N ≤ 3·2^k·3^⌊(k+2)/3⌋·S(n,⌊n/3⌋)`, where
+`3·S(n,⌊n/3⌋)` is the carry-free F₂ bound. Each carry costs a bounded factor (≤ 6 for the first,
+≤ 2·3^{1/3} on average): `bini_per_carry_padic`, `bini_per_carry_zmod`, `one_carry_factor_six`.
+Memo: `research/bounded-cost-carry/bounded-cost-carry-memo.md` in the project files.

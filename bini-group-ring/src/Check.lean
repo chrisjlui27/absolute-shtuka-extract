@@ -15,3 +15,7 @@ open BiniGroupRing
 #print axioms card_le_of_sliceDecomp_diag
 #print axioms B1_restricts_G1
 #print axioms G1_restricts_B1
+
+#print axioms BiniGroupRing.bini_per_carry_zmod
+#print axioms BiniGroupRing.bini_per_carry_padic
+#print axioms BiniGroupRing.one_carry_factor_six
