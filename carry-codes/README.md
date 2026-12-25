@@ -38,3 +38,15 @@ Build: ~5 min for this file (`decide +kernel` on 84–98 term sums).
 Memo: `research/carry-cost-bound/carry-cost-bound-memo.md` in the project files.
 
 - `Depth4.lean` (Dec 25, thread "Separate the two carry-cost readings"): explicit rank-one lifts of the 84-term two-plane dependency mod 2^10 (`twoPlanes_lift_mod1024`, `mod1024_reduce`). With the Hensel–Newton argument in `research/carry-readings/` (project files) this shows its carries at every depth are free.
+
+## Matrix-space form of the carry (Dec 25, `MatrixSpace.lean`, thread "Bound Fano pieces to get a carry cost")
+
+- `MatrixSpace.flatten_lift`: flatten a dependency `Σ Aₙ⊗Cₙ⊗Dₙ = 0` along `(A, C)`. If a saturated
+  ℤ/4-submodule reducing into `W = span{Aₙ⊗Cₙ}` contains rank-one lifts of all `Aₙ⊗Cₙ`, the third
+  factor re-lifts so that the dependency lifts mod 4. Any sizes.
+- `MatrixSpace.not_LStar_fano`: the matrix-space conjecture L\* (carry-readings) is false: the
+  Fano space `W ⊂ 𝔽₂^{3×7}` (dim 14) has no such lift for its 49 rank-one points.
+- `MatrixSpace.cost_le_codim`: if `q` rank-one matrices span `𝔽₂^{s×t}` modulo `W = span{bₙ⊗cₙ}`,
+  the cost is at most `q` (`Slice.CostLE a b c q`).
+Memo: `research/carry-cost-universal/carry-cost-universal-memo.md` in the project files; scripts in
+`scripts/carry-cost-universal/`.
