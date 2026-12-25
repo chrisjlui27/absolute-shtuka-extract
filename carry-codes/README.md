@@ -36,3 +36,5 @@ Build: ~5 min for this file (`decide +kernel` on 84–98 term sums).
 - `Cost.TwoPlanes.twoPlanes_lift_mod8` (+ `mod8_reduce`): the 84-term two-plane dependency lifts
   mod 8, so its depth-2 carry is free.
 Memo: `research/carry-cost-bound/carry-cost-bound-memo.md` in the project files.
+
+- `Depth4.lean` (Dec 25, thread "Separate the two carry-cost readings"): explicit rank-one lifts of the 84-term two-plane dependency mod 2^10 (`twoPlanes_lift_mod1024`, `mod1024_reduce`). With the Hensel–Newton argument in `research/carry-readings/` (project files) this shows its carries at every depth are free.

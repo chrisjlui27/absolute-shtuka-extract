@@ -18,3 +18,5 @@ import CarryCodes
 #print axioms CarryCodes.Slice.cost_le_two_mul
 #print axioms CarryCodes.Cost.TwoPlanes.mod8_reduce
 #print axioms CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod8
+#print axioms CarryCodes.Cost.TwoPlanes.mod1024_reduce
+#print axioms CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod1024

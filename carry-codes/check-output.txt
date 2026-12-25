@@ -17,3 +17,5 @@
 'CarryCodes.Slice.cost_le_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryCodes.Cost.TwoPlanes.mod8_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Cost.TwoPlanes.mod1024_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryCodes.Cost.TwoPlanes.twoPlanes_lift_mod1024' depends on axioms: [propext, Classical.choice, Quot.sound]
