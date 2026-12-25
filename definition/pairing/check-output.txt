@@ -184,3 +184,31 @@
               ModP.info X (Discrete.pair (Prod.snd ∘ U) ((fun x => x.1 + x.2) ∘ U)) =
                 ModP.info X (Discrete.pair (Prod.fst ∘ U) ((fun x => x.1 + x.2) ∘ U))
 'ModP.addition_triple_synergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@CarryTriangle.not_cancel : ∀ {X : Type u_1} [inst : CatZeroCone X] [ModP.EntropyCone X] {β : Type} [AddCommGroup β]
+  [inst_3 : Fintype β] [Nonempty β],
+  ∃ a b c,
+    ConeAdd.coneAdd a b = ConeAdd.coneAdd a c ∧
+      inner ℝ b c = 0 ∧ ‖b‖ ^ 2 = Real.log ↑(Fintype.card β) ∧ ‖c‖ ^ 2 = Real.log ↑(Fintype.card β)
+@CarryTriangle.no_flat_embedding : ∀ {X : Type u_1} [inst : CatZeroCone X] [ModP.EntropyCone X] {β : Type}
+  [AddCommGroup β] [inst_3 : Fintype β] [Nonempty β],
+  1 < Fintype.card β →
+    ∀ {V : Type u_2} [inst_5 : NormedAddCommGroup V] [inst_6 : InnerProductSpace ℝ V] (φ : X → V),
+      (∀ (a b : X), φ (ConeAdd.coneAdd a b) = φ a + φ b) → (∀ (a b : X), inner ℝ (φ a) (φ b) = inner ℝ a b) → False
+@CarryTriangle.carry_pairing_bounds : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  2 / 3 * Real.log 2 ≤ inner ℝ (CarryTriangle.x X) (CarryTriangle.z X) ∧
+    inner ℝ (CarryTriangle.x X) (CarryTriangle.z X) ≤ Real.log 2
+@CarryTriangle.carry_bottom_iff : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  inner ℝ (CarryTriangle.x X) (CarryTriangle.z X) = 2 / 3 * Real.log 2 ↔
+    ConeAdd.coneAdd (CarryTriangle.x X) (CarryTriangle.z X) = (4 / 3) • 1
+@CarryTriangle.carry_curvature : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  inner ℝ (ModP.infoComp X CarryTriangle.bit2) (ModP.infoComp X CarryTriangle.bit2') +
+            inner ℝ (ModP.infoComp X CarryTriangle.bit2) (ModP.infoComp X CarryTriangle.bit1') +
+          inner ℝ (ModP.infoComp X CarryTriangle.bit1) (ModP.infoComp X CarryTriangle.bit2') +
+        inner ℝ (ModP.infoComp X CarryTriangle.bit1) (ModP.infoComp X CarryTriangle.bit1') +
+      (5 / 3 * Real.log 2 - 3 / 4 * Real.log 3) ≤
+    inner ℝ (CarryTriangle.x X) (CarryTriangle.z X)
+'CarryTriangle.not_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryTriangle.no_flat_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryTriangle.carry_pairing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryTriangle.carry_bottom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CarryTriangle.carry_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
