@@ -51,3 +51,9 @@ argument `[ShtukaThreaded.HasDefinition]` on every declaration, and one call rep
 model from `ShtukaDefinition.nonempty_adelicModel`). Its declarations share names with Sernau's
 originals, so it cannot be imported next to `Theorems.Abc`; it is a separate library with its own
 check, `CheckThreaded.lean`.
+
+## The working Definition (Dec 25)
+
+`working/` states the Dec 25 clause wording as a structure `WorkingDefinition K` and proves abc from it,
+over `ℚ` alone (`threadedq/`), with three named extra hypotheses (homogeneity, Chernoff tail, layer scale
+`c ≥ exp (-5)`). Clauses 3–6 are theorems of the model, not hypotheses. See `working/README.md`.

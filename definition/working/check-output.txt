@@ -1,0 +1,47 @@
+CheckWorkingQ.lean:6:0: 'ShtukaThreadedQ.abcInequality_of_definition_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorkingQ.lean:7:0: 'ShtukaThreadedQ.abcInequality_of_workingDefinition_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorkingQ.lean:8:0: 'ShtukaThreadedQ.sernauAbc_of_workingDefinition_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorkingQ.lean:37:0: closure: 98729 constants
+CheckWorkingQ.lean:37:0: contains AdelicModel.nonempty: false
+CheckWorkingQ.lean:37:0: contains Gaussian.LocalLogVolumeFamily.nonempty: false
+CheckWorkingQ.lean:37:0: contains ShtukaDefinition.exists_gaussianLayer: false
+CheckWorkingQ.lean:37:0: contains WorkingDefinition.holds: false
+CheckWorkingQ.lean:37:0: contains DigitHeight.exists_heightScales: false
+CheckWorkingQ.lean:37:0: contains DigitHeight.exists_heightScales_of_definition: true
+CheckWorkingQ.lean:37:0: contains ShtukaThreadedQ.HasDefinitionAt.nonempty_adelicModel: true
+CheckWorking.lean:8:0: 'WorkingDefinition.abcInequality_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorking.lean:9:0: 'WorkingDefinition.sernauAbc_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorking.lean:10:0: 'WorkingDefinition.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorking.lean:11:0: 'WorkingDefinition.submodular' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorking.lean:12:0: 'WorkingDefinition.clause3_seesNoMore' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckWorking.lean:13:0: 'WorkingDefinition.toLocalLogVolumeFamily_ofLocalLogVolumeFamily' depends on axioms: [propext,
+CheckWorking.lean:70:0: closure: 98732 constants
+CheckWorking.lean:70:0: contains AdelicModel.nonempty: false
+CheckWorking.lean:70:0: contains Gaussian.LocalLogVolumeFamily.nonempty: false
+CheckWorking.lean:70:0: contains ShtukaThreaded.hasDefinition: false
+CheckWorking.lean:70:0: contains WorkingDefinition.holds: false
+CheckWorking.lean:70:0: field ValuedModule.LogVolume.mul_mul_le read by the threaded abc proof: true
+CheckWorking.lean:70:0: field ValuedModule.LogVolume.add_le read by the threaded abc proof: true
+CheckWorking.lean:70:0: field ValuedModule.LogVolume.fromBlocks_eq read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.ConvexLogVolume.one read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.ConvexLogVolume.invariant read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.ConvexLogVolume.convexOn read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.GaussianLogVolume.homogeneous read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.GaussianLogVolume.pairLogVolume_zero_le read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.GaussianLogVolume.le_pairLogVolume_sub read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.LocalLogVolumeFamily.Δ read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.LocalLogVolumeFamily.hasOrderGE read by the threaded abc proof: true
+CheckWorking.lean:70:0: field Gaussian.LocalLogVolumeFamily.sum_loss_mem_Icc read by the threaded abc proof: true
+CheckWorking.lean:70:0: contains Discrete.Uniform.inner_info_le (in env: true): true
+CheckWorking.lean:70:0: contains ModP.EntropyCone.centered_subset_closure (in env: true): true
+CheckWorking.lean:70:0: contains ModP.DependsOnVar.inner_info_coneAdd_nonneg (in env: true): true
+CheckWorking.lean:70:0: constants from New.ModP.Family: 468
+CheckWorking.lean:70:0: constants from New.ModP.CenteredPoint: 73
+CheckWorking.lean:70:0: constants from New.Lift.Pencil.CheapestLifts: 26
+CheckWorking.lean:70:0: constants from New.Lift: 659
+CheckWorking.lean:70:0: constants from New.ModP.SpectralMeasure.Orbit.Scalars: 30
+CheckWorking.lean:70:0: constants from New.WittVanishing.JetDuality.WittAction: 58
+CheckWorking.lean:70:0: constants from New.WittVanishing.JetElimination: 100
+CheckWorking.lean:70:0: constants from New.WittVanishing.DigitHeight: 172
+CheckWorking.lean:70:0: constants from ShtukaThreaded.WittVanishing: 211
+CheckWorking.lean:70:0: constants named IsFrobenius: 0 []

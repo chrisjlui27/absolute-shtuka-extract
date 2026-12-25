@@ -55,3 +55,26 @@ leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
 [[lean_lib]]
 name = "CheckAnchors"
 leanOptions = { maxSynthPendingDepth = 3 }
+
+# The working Definition (Dec 25 clause wording) as a structure, mapped onto Sernau's datum, with
+# abc as a theorem (folder working/). Imports ShtukaThreaded, so not next to Theorems.Abc.
+[[lean_lib]]
+name = "WorkingDefinition"
+srcDir = "working"
+globs = ["WorkingDefinition", "WorkingDefinition.+"]
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "CheckWorking"
+leanOptions = { maxSynthPendingDepth = 3 }
+
+# Copy of ShtukaThreaded with the Definition over one field (`HasDefinitionAt F`): abc needs it over ℚ only.
+[[lean_lib]]
+name = "ShtukaThreadedQ"
+srcDir = "threadedq"
+globs = ["ShtukaThreadedQ.+", "ShtukaThreadedQ"]
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "CheckWorkingQ"
+leanOptions = { maxSynthPendingDepth = 3 }
