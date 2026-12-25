@@ -1,0 +1,3 @@
+l=3 k=3 digit |supp|=3357 slope c=0.9074
+l=2 k=5 digit |supp|=3531 slope c=1.3750
+l=5 k=2 digit |supp|=3975 slope c=0.6800

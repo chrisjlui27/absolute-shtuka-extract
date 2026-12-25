@@ -13,3 +13,9 @@ import ThreeLegs
 #print axioms ThreeLegs.frobenius_graph_syzygy
 #print axioms ThreeLegs.X_pow_two_q_sub_one
 #print axioms ThreeLegs.squares_independent
+#print axioms ThreeLegs.OwnPrime.cycRel_monic
+#print axioms ThreeLegs.OwnPrime.cycRel_map
+#print axioms ThreeLegs.OwnPrime.wrap_map_eq_zero
+#print axioms ThreeLegs.OwnPrime.tri_eq
+#print axioms ThreeLegs.OwnPrime.slope_ge_half
+#print axioms ThreeLegs.OwnPrime.bridge_identity

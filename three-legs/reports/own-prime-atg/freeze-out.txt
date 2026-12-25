@@ -1,0 +1,9 @@
+l=2 k=1 q=2: v>=d/(q-1) on all 4 entries: True (attained at 4); freeze threshold eps_c ~ 0.797
+l=2 k=2 q=4: v>=d/(q-1) on all 28 entries: True (attained at 16); freeze threshold eps_c ~ 0.759
+l=2 k=3 q=8: v>=d/(q-1) on all 232 entries: True (attained at 64); freeze threshold eps_c ~ 0.734
+l=2 k=4 q=16: v>=d/(q-1) on all 1936 entries: True (attained at 256); freeze threshold eps_c ~ 0.719
+l=3 k=1 q=3: v>=d/(q-1) on all 12 entries: True (attained at 12); freeze threshold eps_c ~ 0.710
+l=3 k=2 q=9: v>=d/(q-1) on all 333 entries: True (attained at 117); freeze threshold eps_c ~ 0.658
+l=5 k=1 q=5: v>=d/(q-1) on all 55 entries: True (attained at 53); freeze threshold eps_c ~ 0.630
+l=5 k=2 q=25: v>=d/(q-1) on all 7525 entries: True (attained at 1455); freeze threshold eps_c ~ 0.582
+l=7 k=1 q=7: v>=d/(q-1) on all 154 entries: True (attained at 149); freeze threshold eps_c ~ 0.594
