@@ -1,0 +1,9 @@
+import PrimeAboveDegree
+#print axioms PrimeAboveDegree.lossless_iff
+#print axioms PrimeAboveDegree.derivative_kernel_trivial_iff
+#print axioms PrimeAboveDegree.eliminant_const_coprime_iff
+#print axioms PrimeAboveDegree.descFactorial_lowering_cost
+#print axioms PrimeAboveDegree.lowering_cost_eq
+#print axioms PrimeAboveDegree.fl_step_iff
+#print axioms PrimeAboveDegree.fl_range_strictly_inside
+#print axioms PrimeAboveDegree.legendre_bound
