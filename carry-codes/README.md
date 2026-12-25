@@ -14,3 +14,13 @@ Lean check that the single carry at three sites (the smallest instance of the �
 So `TwoCodeLift → single carry at three sites`. **Update (Dec 25, thread "Prove the two-code lifting statement"): both are false.** `Counterexample.lean` proves `no_lift_mod4` and `not_twoCodeLift` from the Fano-plane configuration. Memo: `research/two-code-lift/two-code-lift-memo.md` in the project files.
 
 Lean 4.34.1, Mathlib `d13f23b` (same pin as the root package). Build: `lake build` (1,372 jobs with the Mathlib cache; `lake exe cache get` inside `.lake/packages/mathlib`). Axioms: `lake env lean Check.lean`, output in `check-output.txt` (only `propext`, `Classical.choice`, `Quot.sound`; no `sorry`).
+
+## Carry cost: obstructions do not compound (Dec 25, `BoundedCost.lean`)
+
+- `Cost.no_lift_of_cert`: the certificate argument of `no_lift_mod4` for any sizes and any form.
+- `Cost.TwoPlanes`: two Fano planes in PG(3,2) sharing a line. Each alone has no lift mod 4
+  (`plane1_no_lift`, `plane2_no_lift`); their sum (84 terms after cancelling 7 common pairs)
+  lifts (`twoPlanes_lift`).
+- `Cost.ShareX`: two Fano copies sharing the first factor have no lift (`shareX_no_lift`), but one
+  extra term `2·(x⊗y⊗z)` fixes both (`shareX_one_term`).
+Build: ~5 min for this file (`decide +kernel` on 84–98 term sums).

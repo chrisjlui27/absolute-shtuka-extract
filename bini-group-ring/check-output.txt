@@ -20,3 +20,6 @@ G1_restricts_B1 : Restricts (G1 ℤ) (B1 ℤ)
 'BiniGroupRing.card_le_of_sliceDecomp_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BiniGroupRing.B1_restricts_G1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BiniGroupRing.G1_restricts_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.bini_per_carry_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.bini_per_carry_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BiniGroupRing.one_carry_factor_six' depends on axioms: [propext, Classical.choice, Quot.sound]
