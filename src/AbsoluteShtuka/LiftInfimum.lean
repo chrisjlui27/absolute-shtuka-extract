@@ -21,8 +21,9 @@ What is *not* proved: that one may merge monomials of equal degree, that is, tha
 Laurent polynomials `∑ₘ sₘ tᵐ` with distinct degrees equals the one over monomial lifts. The memo's
 hand proof uses `φ(s + s') ≤ φ(s) + φ(s')` for this. The field `TensorValuation.add` gives only
 `F(s + s') ≤ max (F s) (F s') + F(equality tensor)`, which does not imply it for every `G`. The
-infimum over merged lifts is at least `sInfLog` (they are monomial lifts); the other inequality is
-open as far as this file goes.
+infimum over merged lifts is at least `sInfLog` (they are monomial lifts). `LiftInfimumMerged.lean`
+proves equality when `exp (F / G)` is subadditive, and the memo of Dec 25
+(`research/lean-anchor-gaps/`) gives a valuation and `G` for which equality fails.
 -/
 import P.Framework.FlatPrimeFunctionals.PadicTensorValuations.SInfIntegral
 import P.Framework.TensorValuations.LabelledTensors.OfIsomorphic

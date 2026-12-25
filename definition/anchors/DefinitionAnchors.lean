@@ -2,3 +2,6 @@ import DefinitionAnchors.LayerRigidity
 import DefinitionAnchors.HeightRigidity
 import DefinitionAnchors.Core
 import DefinitionAnchors.CoreOfSernau
+import DefinitionAnchors.Submodular
+import DefinitionAnchors.CoreSubmodular
+import DefinitionAnchors.LayerRigidityZero

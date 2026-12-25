@@ -1,4 +1,5 @@
 import AbsoluteShtuka.DefinitionCore
+import AbsoluteShtuka.DefinitionCoreSubmodular
 import P.Framework.GaussianModelRealization.PartitionPaths.PartitionPathsAndColumnAxioms
 
 /-!
@@ -45,5 +46,22 @@ theorem heightCore {J : ColumnFunctional N} {Δ : ℕ → ColumnFunctional N}
   atPrime ℓ := columnRules (h.primeDefectAxioms.columnFunctionalAxioms ℓ ℓ.2)
   le ℓ _ _ _ _ _ v x β hv := h.primeDefectAxioms.le ℓ ℓ.2 ⟨v, x, β⟩ hv
   convex v x hv := h.convex ⟨v, x, 0⟩ hv
+
+/-- **P3 for the release** (Dec 25, from the common core): with the profiles fixed, the release's
+global functional `J` is submodular in the shifts on admissible matrices. -/
+theorem submodular_global {J : ColumnFunctional N} {Δ : ℕ → ColumnFunctional N}
+    (h : GaussianFunctionalAxioms Q J Δ) {ρ κ : Type} [Fintype ρ] [DecidableEq ρ] [Fintype κ]
+    [DecidableEq κ] (v : Matrix ρ κ ℤ) (x : κ → PartitionPath N) (β β' : κ → ℝ)
+    (hv : Admissible Q v x) :
+    J ⟨v, x, β ⊔ β'⟩ + J ⟨v, x, β ⊓ β'⟩ ≤ J ⟨v, x, β⟩ + J ⟨v, x, β'⟩ :=
+  (heightCore h).submodular_global v x β β' hv
+
+/-- P3 for the release's functional `Δ ℓ` at each prime `ℓ`. -/
+theorem submodular_atPrime {J : ColumnFunctional N} {Δ : ℕ → ColumnFunctional N}
+    (h : GaussianFunctionalAxioms Q J Δ) (ℓ : ℕ) (hℓ : ℓ.Prime) {ρ κ : Type} [Fintype ρ]
+    [DecidableEq ρ] [Fintype κ] [DecidableEq κ] (v : Matrix ρ κ ℤ) (x : κ → PartitionPath N)
+    (β β' : κ → ℝ) (hv : Admissible Q v x) :
+    Δ ℓ ⟨v, x, β ⊔ β'⟩ + Δ ℓ ⟨v, x, β ⊓ β'⟩ ≤ Δ ℓ ⟨v, x, β⟩ + Δ ℓ ⟨v, x, β'⟩ :=
+  (heightCore h).submodular_atPrime ⟨ℓ, hℓ⟩ v x β β' hv
 
 end AbsoluteShtuka.DefinitionCoreOfRelease

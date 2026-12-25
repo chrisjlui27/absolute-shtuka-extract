@@ -18,8 +18,8 @@ a fair bit has squared norm `log 2`. `InformationLayer` below is that class with
 * `InformationLayer.dist_info_xor_sq`: the size of the failure, `d(𝓘(E + D), 𝓘(E))² = 2 c log 2`
   for independent fair bits, although both points have the same sum with `𝓘(D)`.
 
-Not covered: the statement `‖𝓘(Z)‖² = c · H(Z)` when `c = 0` (then the bit is zero, and the proof by
-rescaling has nothing to rescale).
+The case `c = 0` (bit zero, nothing to rescale) is proved in `LayerRigidityZero.lean`
+(`norm_info_sq_all`), through a copy of Sernau's family calculus without the unit field.
 -/
 
 open Function Filter Discrete CatZeroCone ModP

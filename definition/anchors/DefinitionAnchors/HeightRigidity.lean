@@ -22,7 +22,8 @@ invertible.
   all columns labelled by one profile `x` with shifts `β`: `J v (x, β) = max_I ∑_{i ∈ I} β i`,
   whatever the profile `x` is.
 
-P3 of the memo (submodularity in the shifts) is not formalised here.
+P3 of the memo (submodularity in the shifts) is in `Submodular.lean` (any log volume) and
+`CoreSubmodular.lean` (the common core, so also the release's functional).
 -/
 
 open Matrix Finset ValuedModule
