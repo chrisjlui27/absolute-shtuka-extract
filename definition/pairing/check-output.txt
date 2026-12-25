@@ -1,5 +1,4 @@
-ℹ [18319/18321] Replayed CheckPairing
-info: CheckPairing.lean:6:0: @ModP.entropy_mul_sub_sqrt_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
+@ModP.entropy_mul_sub_sqrt_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
   {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β},
   Discrete.DependsOnFinite Z →
     Discrete.DependsOnFinite Z' →
@@ -7,7 +6,7 @@ info: CheckPairing.lean:6:0: @ModP.entropy_mul_sub_sqrt_le : ∀ {X : Type u_1} 
           √(Discrete.entropy Z * (Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z) *
               (Discrete.entropy Z' * (Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z'))) ≤
         Discrete.entropy (Discrete.pair Z Z') * inner ℝ (ModP.info X Z) (ModP.info X Z')
-info: CheckPairing.lean:7:0: @ModP.inner_info_add_entropy_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
+@ModP.inner_info_add_entropy_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
   {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
   Discrete.Uniform Z →
     Discrete.Uniform W →
@@ -15,7 +14,7 @@ info: CheckPairing.lean:7:0: @ModP.inner_info_add_entropy_le : ∀ {X : Type u_1
         Discrete.DependsOnFinite Z' →
           Function.FactorsThrough W Z' →
             inner ℝ (ModP.info X Z) (ModP.info X Z') + Discrete.entropy W ≤ Discrete.entropy Z'
-info: CheckPairing.lean:8:0: @ModP.inner_info_eq_iff_splits : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
+@ModP.inner_info_eq_iff_splits : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β γ : Type}
   {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
   Discrete.Uniform Z →
     Discrete.Uniform W →
@@ -25,7 +24,7 @@ info: CheckPairing.lean:8:0: @ModP.inner_info_eq_iff_splits : ∀ {X : Type u_1}
             Function.FactorsThrough Z' (Discrete.pair Z W) →
               (inner ℝ (ModP.info X Z) (ModP.info X Z') = Discrete.entropy Z' - Discrete.entropy W ↔
                 CatZeroCone.Splits (ModP.info X Z) (ModP.info X W) (ModP.info X Z'))
-info: CheckPairing.lean:9:0: @ModP.exists_remainder : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ M M' : Type}
+@ModP.exists_remainder : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ M M' : Type}
   [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] [Finite M] [Nonempty M] [Finite M'] [Nonempty M'] (κ : Γ → M)
   (κ' : Γ → M'),
   (Function.Injective fun d => (κ d, κ' d)) →
@@ -33,23 +32,23 @@ info: CheckPairing.lean:9:0: @ModP.exists_remainder : ∀ {X : Type u_1} [inst :
       ConeAdd.coneAdd r 1 = ConeAdd.coneAdd (ModP.infoComp X κ) (ModP.infoComp X κ') ∧
         inner ℝ r 1 = Finset.univ.entropy κ + Finset.univ.entropy κ' - Real.log ↑(Fintype.card Γ) ∧
           2 * inner ℝ (ModP.infoComp X κ) (ModP.infoComp X κ') = ‖r‖ ^ 2 + inner ℝ r 1
-info: CheckPairing.lean:10:0: @ModP.remainder_unique : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
+@ModP.remainder_unique : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
   [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] {r r' : ModP.CenteredFamily X Γ},
   ConeAdd.coneAdd r 1 = ConeAdd.coneAdd r' 1 → r = r'
-info: CheckPairing.lean:11:0: @ModP.inner_info_add_inner_info_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
+@ModP.inner_info_add_inner_info_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
   {α β γ : Type} {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
   Discrete.Uniform Z →
     Discrete.Uniform W →
       Discrete.Independent Z W →
         Discrete.DependsOnFinite Z' →
           inner ℝ (ModP.info X Z) (ModP.info X Z') + inner ℝ (ModP.info X W) (ModP.info X Z') ≤ Discrete.entropy Z'
-info: CheckPairing.lean:12:0: @ModP.entropy_sub_sqrt_le_inner_info : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
+@ModP.entropy_sub_sqrt_le_inner_info : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
   {β γ : Type} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
   Discrete.DependsOnFinite Z' →
     Discrete.DependsOnFinite W →
       Discrete.entropy W - √(Discrete.entropy W * (Discrete.entropy (Discrete.pair W Z') - Discrete.entropy Z')) ≤
         inner ℝ (ModP.info X Z') (ModP.info X W)
-info: CheckPairing.lean:13:0: @ModP.inner_info_add_entropy_le_add_sqrt : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
+@ModP.inner_info_add_entropy_le_add_sqrt : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
   {α β γ : Type} {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β} {W : Discrete.SampleSpace → γ},
   Discrete.Uniform Z →
     Discrete.Uniform W →
@@ -57,20 +56,81 @@ info: CheckPairing.lean:13:0: @ModP.inner_info_add_entropy_le_add_sqrt : ∀ {X 
         Discrete.DependsOnFinite Z' →
           inner ℝ (ModP.info X Z) (ModP.info X Z') + Discrete.entropy W ≤
             Discrete.entropy Z' + √(Discrete.entropy W * (Discrete.entropy (Discrete.pair W Z') - Discrete.entropy Z'))
-info: CheckPairing.lean:14:0: @ModP.dist_info_le_sqrt_add_sqrt : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
+@ModP.dist_info_le_sqrt_add_sqrt : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
   {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β},
   Discrete.DependsOnFinite Z →
     Discrete.DependsOnFinite Z' →
       dist (ModP.info X Z) (ModP.info X Z') ≤
         √(Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z) +
           √(Discrete.entropy (Discrete.pair Z Z') - Discrete.entropy Z')
-info: CheckPairing.lean:16:0: 'ModP.entropy_mul_sub_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:17:0: 'ModP.inner_info_add_entropy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:18:0: 'ModP.inner_info_eq_iff_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:19:0: 'ModP.exists_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:20:0: 'ModP.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:21:0: 'ModP.inner_info_add_inner_info_le' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:22:0: 'ModP.entropy_sub_sqrt_le_inner_info' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:23:0: 'ModP.inner_info_add_entropy_le_add_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: CheckPairing.lean:24:0: 'ModP.dist_info_le_sqrt_add_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (18321 jobs).
+@ModP.pairing_powMap : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
+  [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] {α β : Type} (κ : Γ → α) (κ' : Γ → β) (n : ℕ),
+  ModP.pairing X (ModP.powMap κ n) (ModP.powMap κ' n) = ↑n * ModP.pairing X κ κ'
+@ModP.pairing_le_of_codingAt : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
+  [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] {α β : Type} {κ : Γ → α} {κ' : Γ → β} {R : ℝ},
+  ModP.CodingAt κ κ' R → ModP.pairing X κ κ' ≤ Finset.univ.entropy κ' - R
+@ModP.pairing_le_mutualInfo : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
+  [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] {α β : Type},
+  ModP.CodingLemma →
+    ∀ (κ : Γ → α) (κ' : Γ → β),
+      ModP.pairing X κ κ' ≤ Finset.univ.entropy κ + Finset.univ.entropy κ' - Finset.univ.entropy fun x => (κ x, κ' x)
+@PairingBound.expect_sum_abs_sub_le : ∀ {M : ℕ} [NeZero M] {B : Type} [inst : Fintype B] [inst_1 : DecidableEq B]
+  (Q : B → ℝ) {q : ℝ},
+  (∀ (y : B), 0 ≤ Q y) →
+    (∀ (y : B), Q y ≤ q) →
+      (Finset.univ.expect fun w => ∑ m, |(∑ y, if w y = m then Q y else 0) - (∑ y, Q y) / ↑M|) ≤ √(↑M * q * ∑ y, Q y)
+@PairingBound.condEntropy_le_prob_ne_mul_log_add : ∀ {Ω β : Type} [inst : Fintype Ω] {M : ℕ} [NeZero M] (W : Ω → Fin M)
+  (Y : Ω → β) (g : β → Fin M),
+  Finset.univ.condEntropy W Y ≤ (Finset.univ.prob fun x => W x ≠ g (Y x)) * Real.log ↑M + Real.log 2
+@PairingBound.exists_balanced_card_ne_le : ∀ {S : Type} [inst : Fintype S] [DecidableEq S] {M T : ℕ},
+  Fintype.card S = M * T →
+    ∀ (v : S → Fin M),
+      ∃ ω, (∀ (m : Fin M), {x | ω x = m}.card = T) ∧ ↑{x | ω x ≠ v x}.card ≤ ∑ m, |↑{x | v x = m}.card - ↑T|
+@PairingBound.prob_typical_le : ∀ {Γ : Type} [inst : Fintype Γ] [DecidableEq Γ] {α β : Type} [DecidableEq α]
+  [DecidableEq β] (κ : Γ → α) (κ' : Γ → β) [Nonempty Γ] {n : ℕ},
+  0 < n →
+    ∀ {δ : ℝ},
+      0 < δ →
+        (Finset.univ.prob fun x =>
+            Real.exp (-(↑n * (Finset.univ.condEntropy κ' κ - δ))) <
+              (Finset.univ.fibre (ModP.powMap κ n) x).prob fun x' => ModP.powMap κ' n x' = ModP.powMap κ' n x) ≤
+          (Finset.univ.expect fun γ => (PairingBound.condSurp κ κ' γ - Finset.univ.condEntropy κ' κ) ^ 2) / (↑n * δ ^ 2)
+@PairingBound.exists_colouring : ∀ {Ω A B : Type} [inst : Fintype Ω] [DecidableEq Ω] [DecidableEq A]
+  [inst_3 : Fintype B] [DecidableEq B] {M : ℕ} [NeZero M] [Nonempty Ω] (Z : Ω → A) (Y : Ω → B) {q : ℝ},
+  0 ≤ q →
+    ∃ w,
+      (Finset.univ.expect fun x => PairingBound.tv Y (Finset.univ.fibre Z x) w) ≤
+        √(↑M * q) + 2 * Finset.univ.prob fun x => q < PairingBound.lawOn Y (Finset.univ.fibre Z x) (Y x)
+@PairingBound.exists_coupling : ∀ {Ω A B : Type} [inst : Fintype Ω] [DecidableEq Ω] [inst_2 : DecidableEq A]
+  [inst_3 : Fintype B] [DecidableEq B] {M : ℕ} [NeZero M] [Nonempty Ω] (Z : Ω → A) (Y : Ω → B) (w : B → Fin M),
+  ∃ ω,
+    (∀ (x : Ω) (m : Fin M), {p | Z p.1 = Z x ∧ ω p = m}.card = (Finset.univ.fibre Z x).card) ∧
+      (Finset.univ.prob fun p => ω p ≠ w (Y p.1)) ≤
+        Finset.univ.expect fun x => PairingBound.tv Y (Finset.univ.fibre Z x) w
+@ModP.codingLemma : ModP.CodingLemma
+@ModP.inner_info_le_mutualInfo' : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {α β : Type}
+  {Z : Discrete.SampleSpace → α} {Z' : Discrete.SampleSpace → β},
+  Discrete.DependsOnFinite Z →
+    Discrete.DependsOnFinite Z' →
+      inner ℝ (ModP.info X Z) (ModP.info X Z') ≤
+        Discrete.entropy Z + Discrete.entropy Z' - Discrete.entropy (Discrete.pair Z Z')
+'ModP.entropy_mul_sub_sqrt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.inner_info_add_entropy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.inner_info_eq_iff_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.exists_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.remainder_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.inner_info_add_inner_info_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.entropy_sub_sqrt_le_inner_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.inner_info_add_entropy_le_add_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.dist_info_le_sqrt_add_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.pairing_powMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.pairing_le_of_codingAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.pairing_le_mutualInfo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.expect_sum_abs_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.condEntropy_le_prob_ne_mul_log_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.exists_balanced_card_ne_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.prob_typical_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.exists_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.exists_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.codingLemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModP.inner_info_le_mutualInfo'' depends on axioms: [propext, Classical.choice, Quot.sound]
