@@ -212,3 +212,39 @@
 'CarryTriangle.carry_pairing_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryTriangle.carry_bottom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CarryTriangle.carry_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxReduction.mux_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxReduction.carry_flat_of_mux_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxReduction.mux_le_of_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+@MuxIdentities.pairing_eq_of_perm : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X] {Γ : Type}
+  [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] {α β γ δ : Type} {κ : Γ → α} {κ' : Γ → β} {l : Γ → γ} {l' : Γ → δ}
+  (σ : Γ → Γ),
+  Function.Bijective σ →
+    (∀ (a b : Γ), κ (σ a) = κ (σ b) ↔ l a = l b) →
+      (∀ (a b : Γ), κ' (σ a) = κ' (σ b) ↔ l' a = l' b) → ModP.pairing X κ κ' = ModP.pairing X l l'
+@MuxIdentities.infoComp_pair_of_balanced : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X]
+  {Γ : Type} [inst_2 : Fintype Γ] [inst_3 : Nonempty Γ] {α β : Type} (u : Γ → α) (v : Γ → β),
+  (Discrete.IsBalanced fun d => (u d, v d)) →
+    (ModP.infoComp X fun d => (u d, v d)) = ConeAdd.coneAdd (ModP.infoComp X u) (ModP.infoComp X v)
+@MuxIdentities.frame_sum : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  ConeAdd.coneAdd
+      (ConeAdd.coneAdd (ModP.infoComp X fun e => (MuxIdentities.f0 e, MuxIdentities.f1 e))
+        (ModP.infoComp X fun e => (MuxIdentities.f1 e, MuxIdentities.f2 e)))
+      (ModP.infoComp X fun e => (MuxIdentities.f0 e, MuxIdentities.f2 e)) =
+    2 • 1
+@MuxIdentities.mux_squeeze : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  2 * MuxIdentities.q X ≤ MuxIdentities.s X ∧ MuxIdentities.s X ≤ 2 * Real.log 2 - 2 * MuxIdentities.q X
+@MuxIdentities.carry_flat_of_mux_flat : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  MuxIdentities.q X = Real.log 2 / 2 → MuxIdentities.s X = Real.log 2
+@MuxIdentities.q_le_of_bottom : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  MuxIdentities.s X = 2 / 3 * Real.log 2 → MuxIdentities.q X ≤ Real.log 2 / 3
+@MuxIdentities.q_le_half : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  MuxIdentities.q X ≤ Real.log 2 / 2
+@MuxIdentities.log_two_add_q_le_tee : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  Real.log 2 + MuxIdentities.q X ≤ MuxIdentities.tee X
+@MuxIdentities.s_add_two_mul_tee_le : ∀ {X : Type u_1} [inst : CatZeroCone X] [inst_1 : ModP.EntropyCone X],
+  MuxIdentities.s X + 2 * MuxIdentities.tee X ≤ 4 * Real.log 2
+'MuxIdentities.frame_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.mux_squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.carry_flat_of_mux_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.q_le_of_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.q_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]

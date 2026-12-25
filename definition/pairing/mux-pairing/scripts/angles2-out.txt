@@ -1,0 +1,2 @@
+independent splits 4235
+MUX q >= 0.31010205144336433

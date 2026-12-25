@@ -6,6 +6,7 @@ import PairingBound.InfoTheory.CodingLemma
 import PairingBound.PrimeLegs
 import PairingBound.CarryTriangle
 import PairingBound.MuxReduction
+import PairingBound.MuxIdentities
 
 /-! Axiom report for the pairing bounds. -/
 
@@ -78,3 +79,18 @@ import PairingBound.MuxReduction
 #print axioms MuxReduction.mux_squeeze
 #print axioms MuxReduction.carry_flat_of_mux_flat
 #print axioms MuxReduction.mux_le_of_bottom
+-- MUX identities (Dec 25): the hypotheses of the MUX squeeze proved; the squeeze is unconditional.
+#check @MuxIdentities.pairing_eq_of_perm
+#check @MuxIdentities.infoComp_pair_of_balanced
+#check @MuxIdentities.frame_sum
+#check @MuxIdentities.mux_squeeze
+#check @MuxIdentities.carry_flat_of_mux_flat
+#check @MuxIdentities.q_le_of_bottom
+#check @MuxIdentities.q_le_half
+#check @MuxIdentities.log_two_add_q_le_tee
+#check @MuxIdentities.s_add_two_mul_tee_le
+#print axioms MuxIdentities.frame_sum
+#print axioms MuxIdentities.mux_squeeze
+#print axioms MuxIdentities.carry_flat_of_mux_flat
+#print axioms MuxIdentities.q_le_of_bottom
+#print axioms MuxIdentities.q_le_half
