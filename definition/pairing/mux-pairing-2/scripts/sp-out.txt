@@ -1,0 +1,3 @@
+q table 0.31010205144336433
+indep pairs 4235 max |P| 1.4e-16; max P-I 6.7e-16; min P-ThmA -6.7e-16
+splits 4235 violated 3395 worst 0.3604 (shortest-path table alone is not superadditive)

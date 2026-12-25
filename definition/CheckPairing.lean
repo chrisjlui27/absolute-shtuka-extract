@@ -7,6 +7,7 @@ import PairingBound.PrimeLegs
 import PairingBound.CarryTriangle
 import PairingBound.MuxReduction
 import PairingBound.MuxIdentities
+import PairingBound.MuxFlat
 
 /-! Axiom report for the pairing bounds. -/
 
@@ -94,3 +95,15 @@ import PairingBound.MuxIdentities
 #print axioms MuxIdentities.carry_flat_of_mux_flat
 #print axioms MuxIdentities.q_le_of_bottom
 #print axioms MuxIdentities.q_le_half
+-- MUX flat reading (Dec 25, second thread): q + t ≤ 2 log 2 by superadditivity; q = ½ log 2 ⟺ split ∧ t = log 2 + q.
+#check @MuxIdentities.q_add_tee_le
+#check @MuxIdentities.q_add_tee_eq_iff_splits
+#check @MuxIdentities.q_le_half_of_superadditive
+#check @MuxIdentities.q_eq_half_iff
+#print axioms MuxIdentities.mux_vsel_split
+#print axioms MuxIdentities.pairing_sel_vsel
+#print axioms MuxIdentities.q_add_tee_le
+#print axioms MuxIdentities.q_add_tee_eq_iff_splits
+#print axioms MuxIdentities.q_le_half_of_superadditive
+#print axioms MuxIdentities.q_eq_half_iff
+#print axioms MuxIdentities.tee_of_q_eq_half

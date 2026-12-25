@@ -1,0 +1,2 @@
+8M random scaled quadruples on the global floor table: max violation 0.0436; 7 violating quadruples, 1 with exactly one exact minus-pair (see bn_find.py)
+MI max 4-point violation over 8M samples -0.00027848231451034266

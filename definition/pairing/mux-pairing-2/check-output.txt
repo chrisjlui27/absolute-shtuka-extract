@@ -1,0 +1,7 @@
+'MuxIdentities.mux_vsel_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.pairing_sel_vsel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.q_add_tee_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.q_add_tee_eq_iff_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.q_le_half_of_superadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.q_eq_half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MuxIdentities.tee_of_q_eq_half' depends on axioms: [propext, Classical.choice, Quot.sound]
