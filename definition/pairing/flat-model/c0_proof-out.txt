@@ -1,0 +1,53 @@
+(0) tau_inf = 1/(2 ln 2) = 0.7213475204  check by quadrature: 0.7213475204
+(1) reduction check: signature of C0(n) vs signs of the pivots (1 for index 0, interior, last)
+  b=2 n=2: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=2 n=3: #neg eigenvalues 1, #neg pivots 1, det/prod(pivots*scale) sign agree: True
+  b=2 n=5: #neg eigenvalues 1, #neg pivots 1, det/prod(pivots*scale) sign agree: True
+  b=2 n=8: #neg eigenvalues 1, #neg pivots 1, det/prod(pivots*scale) sign agree: True
+  b=3 n=2: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=3 n=3: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=3 n=5: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=3 n=8: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=4 n=2: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=4 n=3: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=4 n=5: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=4 n=8: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=5 n=2: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=5 n=3: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=5 n=5: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=5 n=8: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=7 n=2: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=7 n=3: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=7 n=5: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+  b=7 n=8: #neg eigenvalues 0, #neg pivots 0, det/prod(pivots*scale) sign agree: True
+(2) psi_k tables (C0(n) > 0 for all n <=> all psi_k > 1)
+  b=  2: 1.0 0.87744 0.84243 0.83233 0.82958 0.82887 0.82869 0.82864 0.82863 0.82863  ...  0.828627 (k=21)
+  b=  3: 1.589 1.4504 1.4308 1.4281 1.4278 1.4278 1.4278 1.4278 1.4278 1.4278  ...  1.42776 (k=13)
+  b=  4: 2.0505 1.9088 1.8957 1.8946 1.8945 1.8945 1.8945 1.8945 1.8945 1.8945
+  b=  5: 2.429 2.2868 2.2768 2.2761 2.2761 2.2761 2.2761 2.2761 2.2761
+  b=  6: 2.7494 2.6074 2.599 2.5985 2.5984 2.5984 2.5984 2.5984
+  b=  7: 3.0269 2.8853 2.8778 2.8774 2.8774 2.8774 2.8774
+  b= 10: 3.6878 3.5474 3.5414 3.5412 3.5411 3.5411
+  b=100: 8.2127 8.097 8.0951
+(3) proof certificate
+  b=3 (gamma=1): psi_1 = L/tau_1 - 1 = 1.58897 >= 1;  lam* = L/(tau_inf - tau_1/b^2) = 2.42599 >= b^2/(2(b-1)) = 2.25  -> F_1(lam*) = 2b-1-b^2/lam* = 1.29018 >= 1
+  b=4 (gamma=1): psi_1 = L/tau_1 - 1 = 2.05046 >= 1;  lam* = L/(tau_inf - tau_1/b^2) = 2.93958 >= b^2/(2(b-1)) = 2.66667  -> F_1(lam*) = 2b-1-b^2/lam* = 1.55704 >= 1
+  b=5 (gamma=mu-2): mu = L/tau_inf = 3.2189 (>= 3), (1-mu rho)^2 = 0.1269 <= mu(1+rho^2)-3 = 0.3476
+  b=6 (gamma=mu-2): mu = L/tau_inf = 3.5835 (>= 3), (1-mu rho)^2 = 0.1622 <= mu(1+rho^2)-3 = 0.6831
+  b=7 (gamma=mu-2): mu = L/tau_inf = 3.8918 (>= 3), (1-mu rho)^2 = 0.1972 <= mu(1+rho^2)-3 = 0.9712
+  b=8 (gamma=mu-2): mu = L/tau_inf = 4.1589 (>= 3), (1-mu rho)^2 = 0.2305 <= mu(1+rho^2)-3 = 1.224
+  b>=8: mu >= 3/tau_inf*... = log2(8)*2ln2 = 4.1589 >= 4, so mu(1+rho^2)-3 >= 1 >= (1-mu rho)^2 since 0 <= mu rho <= 2
+(4) base 2: psi_2 < 1 and psi_k <= 0.95 for all k >= 2 (upper induction), interior pivots > 0 (lower induction)
+  psi_2 = 0.87744375  -> last pivot at n=3: -0.122556
+  Lam = max lam_k (k>=3) <= 1/(tau_3 - tau_inf/4) = 1.91577 ; G(Lam, 0.95) = 0.911639 <= 0.95
+  k>=3: lam_k >= 1/(tau_inf - tau_2/4) = 1.79392 ; lower induction psi >= 0.7 (psi_2 = 0.8774 ): F(lam_min, 0.7) = 0.722418 >= 0.7
+  interior pivots psi_k + lam_{k+1}/4 - 1 >= 0.7 + (1/tau_inf)/4 - 1 = 0.046574 > 0 (k=1: lam_2/4 > 0)  -> exactly one negative eigenvalue for every n >= 3
+  min psi_k over k=2..22: 0.828627  max: 0.877444
+(5) the carry budget: tau_1 / log2 b  (gamma=1 base case needs <= 1/2)
+  b=2: 0.5
+  b=3: 0.38625
+  b=4: 0.32782
+  b=5: 0.29163
+  b=7: 0.24833
+  b=11: 0.20542
+  b=101: 0.10831

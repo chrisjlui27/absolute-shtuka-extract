@@ -1,0 +1,13 @@
+b=3 n=3: 13 variables; max |model - K| = 1.76e-15; min eig K =  0.0847; min eig C0 =  0.0675
+b=5 n=2: 6 variables; max |model - K| = 4.92e-16; min eig K =  0.5680; min eig C0 =  0.3803
+b=3 n=4: 40 variables; max |model - K| = 4.60e-15; min eig K =  0.0223; min eig C0 =  0.0508
+b=2 n=3: 7 variables; max |model - K| = 2.39e-16; min eig K = -0.0868; min eig C0 = -0.0251
+remainder S = L*G - B' (k = 1..n-1): bridge kernel minus carry kernel
+  b=3 n=4: eig(S) = [0.0513 0.1965 1.6772]
+  b=3 n=8: eig(S) = [0.039  0.0551 0.0976 0.206  0.5219 1.6902 9.1099]
+  b=2 n=4: eig(S) = [-0.0321  0.0449  0.6292]
+low digits: D = E mod b^k, Z = Z_{k,0}, Z' = Z_{k,t}.  I(D;Z)=I(D;Z')=0, H(D)+H(Z)=H(E)=I(E;Z)+I(E;D) forces x_E = x_D + x_Z = x_D + x_Z'
+  b=3 n=2 k=1 t=1: Gram over ['D', 'Z', "Z'", 'E'] min eig = -0.2334;  I(Z;Z') = 0.6667 < H(Z) = 1.5850
+  b=5 n=2 k=1 t=2: Gram over ['D', 'Z', "Z'", 'E'] min eig = -0.2306;  I(Z;Z') = 1.3510 < H(Z) = 2.3219
+  b=7 n=3 k=1 t=3: Gram over ['D', 'Z', "Z'", 'E'] min eig = -0.2145;  I(Z;Z') = 4.6295 < H(Z) = 5.6147
+  b=2 n=3 k=1 t=1: Gram over ['D', 'Z', "Z'", 'E'] min eig = -0.2548;  I(Z;Z') = 1.0000 < H(Z) = 2.0000
