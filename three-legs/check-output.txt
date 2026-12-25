@@ -9,3 +9,6 @@
 'ThreeLegs.entropy_le_gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ThreeLegs.entropy_gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ThreeLegs.entropy_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeLegs.frobenius_graph_syzygy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeLegs.X_pow_two_q_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeLegs.squares_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+(1) gap_p(N,N,N) >= 3N-2q, q = least p-power >= N
+  395 cases, 0 failures, bound attained in 127
+(2a) p odd, N=2q: R2 gap_p, gap_0, R1 loss D_q
+  p=3 N=6: gap_p=0 gap_0=0  D_q=0.0852
+  p=3 N=18: gap_p=0 gap_0=0  D_q=0.1372
+  p=5 N=10: gap_p=0 gap_0=0  D_q=0.1139
+  p=5 N=50: gap_p=0 gap_0=0  D_q=0.1589
+  p=7 N=14: gap_p=0 gap_0=0  D_q=0.1284
+  p=7 N=98: gap_p=0 gap_0=0  D_q=0.1655
+(2b) p∤N: R2 gap_p vs gap_0 (R1 loss = 0 since X^N-1 separable)
+  p=2 N=7: gap_p=5 gap_0=1 (3N-2q=5)
+  p=2 N=15: gap_p=13 gap_0=1 (3N-2q=13)
+  p=2 N=31: gap_p=29 gap_0=1 (3N-2q=29)
+  p=3 N=8: gap_p=6 gap_0=0 (3N-2q=6)
+  p=3 N=26: gap_p=24 gap_0=0 (3N-2q=24)
+  p=5 N=4: gap_p=2 gap_0=0 (3N-2q=2)
+  p=5 N=24: gap_p=22 gap_0=0 (3N-2q=22)
+  p=7 N=6: gap_p=4 gap_0=0 (3N-2q=4)
+  p=7 N=48: gap_p=46 gap_0=0 (3N-2q=46)
+(3) tensor-power count: (1/n) log #{a in [0,q)^n : |a| <= n(q-1)/3}  vs  log theta_q
+  q=2: n=30,300,3000 -> 0.5929 0.6287 0.6354;  log theta_q = 0.6365
+  q=3: n=30,300,3000 -> 0.9615 1.0047 1.0122;  log theta_q = 1.0135
+  q=4: n=30,300,3000 -> 1.2277 1.2747 1.2826;  log theta_q = 1.2839
+  q=5: n=30,300,3000 -> 1.4367 1.4861 1.4942;  log theta_q = 1.4955
+  q=8: n=30,300,3000 -> 1.8833 1.9363 1.9448;  log theta_q = 1.9461
+(4) g'(u) = 1/u - 1/(e^u-1) - 1/3 at u = log 2: 0.10936170755563007
+    D_N strictly increasing for 2<=N<400: True
