@@ -1,0 +1,96 @@
+# Our own abc proof, level 2: the ledger
+
+*Dec 26 2026. Thread "Build our own abc proof in Lean". Lean 4.34.1, Mathlib d13f23b, the archive tree of this repo.*
+
+**What this is.** abc, compiled along the project's 11-step readable chain, with every step marked **ours** or
+**imported**. The top theorem is `OwnAbc.abc_of_datum : Datum → AbcStatement.AbcInequality` (the datum is one
+`ArithmeticGaussianGeometry`, the release's object) and `OwnAbc.abc : AbcStatement.AbcInequality` with existence
+imported. Both: `propext, Classical.choice, Quot.sound`, no `sorry` (see `check-output.txt`).
+
+**What "ours" means here (the strict standard).** A step is ours only if (1) its proof was written in this thread
+from our plain-math understanding (human proof v2/v4, the research memos), not copied or re-cut from Alpöge's
+release or Sernau's rewrite; and (2) the closure audit (`OwnAbc/Audit.lean`, `#audit_ours`) finds **zero release
+theorems** in its proof term. It may use the release's *definitions*, because the statement it proves is the
+release's own proposition (checked to be literally the release's definition by `rfl` in `OwnAbc/Bridge.lean`).
+Mathlib is used freely and is not counted as imported. Imported inputs enter our theorems as explicit hypotheses,
+so they are visible in the statements, not hidden in the closure.
+
+## Ours (written here; 0 release theorems in each closure)
+
+| step | what it says | Lean | release definitions used |
+|---|---|---|---|
+| 1 | radical bounds at level `n+2` above a cutoff `B ≤ tower 2 x` give abc with exponent `1 + 1/(n+1)` and constant `tower 3 (x+1)`; then the tower-shaped cutoffs give the release's constant `tower 3 (12n + 90)` | `S01Reduce.abc_of_radicalBound`, `Abc.abc_of_radicalBounds` | none (Mathlib only) |
+| 2a | grouping: `x = w ∏ u_e^(e+1)`, `u_e` coprime, `(1 − 2/r) log x − log rad x ≤ Σ e log u_e` (our construction: `k = ⌈v/r⌉`, `d = ⌊v/k⌋`) | `S02Grouping.primePowerGrouping` | none |
+| 2b | encoding: a small-radical triple becomes an integer point with two stages of coprime factors whose multiplicities beat the stage budgets | `S02Encoding.smallRadicalEncoding` | none |
+| 5c | the encoding polynomials have degree `≤ r² + 1` and coefficients `≤ 3` | `S05Admissible.encodingPolynomialsAdmissible` | none |
+| 5d | contradiction: the criterion's good prime `p ∤ bc` kills the certificate at the Witt point, but there it equals `(bc)^(p^m(2κ+1))` | `S05Contradiction.contradiction`, with our lemma `ev_grpOver_wittVector` | vocabulary only (67 defs: the criterion, the Witt-coordinate encoding, `grpOver`, `ev`) |
+| 5e | assembly at the level-`j` parameters, and monotonicity of the criterion in its thresholds | `S05Assembly.radicalBound_of_budget`, `criterion_mono` | vocabulary only (69 defs) |
+| 5f | the level-`j` parameters are admissible; this is where the depth exponent `4j − ⌊j/11⌋` comes from | `S05Parameters.parametersAdmissible` | none |
+| 5g | the Siegel count closes at those parameters: the harmonic Witt gain `T·H_m` pays the `20th` the depth costs | `S05Count.countClosesAtLevel` | none |
+
+Every row above compiles against Mathlib alone except 5d and 5e, which need the release's definitions to state the
+criterion.
+
+## Imported (the to-do list for level 3)
+
+Ordered along the chain. "Understood" says what our plain-math write-ups cover: **paper** = a written proof exists
+in our human proof or a memo, but we have not written the Lean; **sketch** = argument with named gaps; **no** =
+only the statement and a Lean pointer. Sizes are the number of repository theorems in the imported Lean theorem's
+proof closure (`#audit_ours`, `check-output.txt`).
+
+| step | what it says | Lean (imported) | understood | size |
+|---|---|---|---|---|
+| 3a | Witt interpolation: vanishing on a small integer box gives vanishing at every integer Witt point | `AbsoluteShtuka.Proof.wittInterpolation` | paper (human proof §3) | 288 (shares its closure with 3b) |
+| 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` | paper (§3, track 48, lift-elimination memo) | 288 |
+| 5a | Siegel count: a nonzero auxiliary form with the prescribed vanishing exists | `auxiliaryForm` | paper (§5; the closing inequality is now ours, 5g) | 225 |
+| 5a+3b | count + elimination give a nonzero `h` in the stage spaces | `stageSpaceNonzero` | paper | 420 |
+| 5b | the certificate `(X₁(X₀+X₁))^(2κ+1)` lies in the stage-2 null space for every `p > k` (Taylor split of the factor evaluations) | `certificate_mem_nullSpace` | paper, outline (§5) | 130 |
+| 5h | the geometry's cutoffs sit below `tower 2 (12j + 65)` | `cutoff_le_tower` | bookkeeping (arithmetic of the composite budget) | 10 |
+| 4 | coprime-divisor budget ⇒ integer criterion budget (two primes `q` then `p`, `q`-adic rescaling) | `criterionBudget_of_coprime` | paper (§4) | 138 |
+| 7 | the datum gives the criterion budget: Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,144 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
+| 8 | crossings are not cheap (`dualNumber_3`) | `AbsoluteShtuka.Chain.step8_dualNumber` | parity endgame ours (earlier threads, 9 decls); universality (≈3,185 decls) **no** | 2,530 |
+| 9–10 | LB ⇔ a flat exists; LB gives a Liouville flat certificate | `step10_flat_of_lowerBound` | TFAE and compactness paper; duality paper given a toolkit; four-point ⇒ flat sketch (gap: CN for valuation metrics); gadget bound sketch (rigidity lemma) | 989 |
+| 11 | a flat certificate gives the datum | `step11_existence_of_flat` | ℓ-adic price paper; rank as far-field slope, Gaussian chain law, assembly of the 34 fields (≈5,900 decls) **no** | 7,218 |
+
+Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,303, of which step 7 alone
+is 16,144; `Chain.existence` 10,496; `abc` 24,795. Our own steps add none. Steps 3–5's imported pieces together are
+under 1,000. So the readable half (steps 1–5) is now almost entirely ours or understood on paper, and the weight sits
+in step 7 and in existence. For comparison, the release's own proof of 5g (`countingFits`) has 2 repository
+theorems; ours replaces it with 0.
+
+## The pieces we do not understand
+
+This is the list the user asked for: what stands between level 2 and an independent proof, with the parts we have
+on paper removed.
+
+1. **Step 7's analytic core.** The lift family (`MaxLogCondition`, ≈1,800 declarations, no ultrafilter; the
+   Liouville strength sits in the field `top`, a doubling lemma using the geometry axiom `prod`), the step-function
+   calculus under the two pinches (≈5,300 lines), atom closeness through the exact Gaussian law, and the nine
+   estimates behind the degree bound at 2000.
+2. **Step 8 universality** (C1 ∧ C2 ⇒ a low-rank `½·I` mod ℤ): ≈3,185 declarations of sorting, routing,
+   compaction and hashing.
+3. **Step 11 assembly**: rank as a regularised far-field slope, the Gaussian chain law, the 34 fields (≈5,900
+   declarations).
+4. **Step 10's two named gaps**: CN (the EG curvature inequality for valuation metrics, used by four-point ⇒ flat,
+   the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound.
+
+Understood on paper but not yet written by us in Lean (next to make ours, cheapest first): 5h tower bookkeeping,
+5b certificate, 3a interpolation, 4 coprime ⇒ criterion, 5a count, 3b elimination.
+
+## What this does not claim
+
+- It is not an independent proof: the imported rows are Alpöge's (through our extract), and the top theorem's
+  closure contains them.
+- "Ours" is about who wrote the proof and what its closure contains. Several of our steps are natural and may
+  coincide in idea with the release's (the statements are the release's, by design). The release's proofs of steps
+  1 and 2 were not opened in this thread; the statement of the release's private lemma behind
+  `ev_grpOver_wittVector` was seen before ours was written, and ours uses only Mathlib's `constantCoeff` where the
+  release uses its own lemmas.
+- The datum is the release's `ArithmeticGaussianGeometry`, not Definition v4's adelic model, which the release does
+  not read (v4 §5).
+
+## Build
+
+`lake build OwnAbc.Check` from the repo root (Lean 4.34.1, `lake exe cache get` first). The Mathlib-only modules
+(`Statement`, `S01Reduce`, `S02Grouping`, `S02Encoding`, `S05Admissible`, `S05Parameters`, `S05Count`) also check
+with `lake env lean` in seconds once Mathlib is fetched.
