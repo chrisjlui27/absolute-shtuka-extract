@@ -1,6 +1,8 @@
 import AbsoluteShtuka.LFunctions.ModularDegree
 import OAI.NumberTheory.RankCircuits.LT.Coda
 import OAI.NumberTheory.Transcendence.Modularity.GalEC.EulerProof
+import P.SzpiroConjecture.FixedLocusForms.NeZeroModularForm
+import P.SzpiroConjecture.FixedLocusForms.MatrixDetFinTwo
 
 /-!
 # The modular degree bound, made unconditional
@@ -325,5 +327,15 @@ theorem modularDegree_le_conductor_semistable :
   obtain ⟨N, f, hN, hsq, hbad, hq, hfr⟩ := modularity_semistable (W.baseChange ℚ) hss
   obtain ⟨c, D, hc, hper, hD, hle⟩ := hC W L N f ⟨hΔ, hmin, hL, hN, hq⟩
   exact ⟨N, f, c, D, hN, hsq, hbad, hq, hfr, hc, hper, hD, hle⟩
+
+/-- **Degree conjecture at the conductor-type product `N′`, fully unconditional.** The newform
+fact `CuspFormPrimeCondition` is proved in the release (`neZeroModularForm matrixDetFinTwo_2`,
+found by the sibling thread for PR 95), and modularity is `modularity` above. So for every
+`δ > 0` there is `C` such that every globally minimal `W/ℤ` has a cusp form on `Γ₀(M)` with
+`N′ ∣ M ∣ 2¹²·3³·N′` and Manin-scaled degree `D ≤ C·N′^(2+δ)`; plus the Goldfeld–Szpiro-type
+bounds on `L^{(r)}(E,1)`. -/
+theorem modularDegree_le_conductor_unconditional :
+    WeierstrassCurveIsGloballyMinimal_25 ∧ WeierstrassCurveIsGloballyMinimal_27 :=
+  modularDegree_le_conductor (neZeroModularForm matrixDetFinTwo_2) modularity
 
 end AbsoluteShtuka.LFunctions.Unconditional
