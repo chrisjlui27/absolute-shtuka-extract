@@ -1,5 +1,17 @@
 # abc through L-functions and motives: is there a version, and what is it?
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-kato-motive/referee-report.md` (check files `optimal_vs_frey.py`, `optimal_vs_frey-out.txt` there). No verdict changes. The text below is unchanged except where marked.
+
+- The identity log deg φ = 2h_F + log N + log L(Sym²E,1) − c₀ is a classical theorem. "Checked on 20 Frey curves to 3 decimals" carries no weight: PARI's `ellmoddegree` computes the degree from that identity, so the residual had to be constant. c₀ = log 2π = 1.8379. The second value 2.126 is log 2π + log(4/3), one bad Euler factor at 2 in PARI's normalisation, and is not a function of N. A real check, done by the referee: PARI's analytic degree equals Cremona's modular-symbol degree on the optimal curve of all 20 classes.
+- The degree table uses the Frey model y² = x(x−a)(x+b), which is not the optimal curve in 16 of the 20 classes. Its degree is 2×, 4×, 6× or 8× the optimal degree (8× for 1 + 80 = 81 and 1 + 2400 = 2401). The headline "deg φ = N^2.010 on the best triple" is the non-optimal curve 53130bo2; the optimal curve 53130bo1 has degree 1,579,253,760 = N^1.947. Also 1 + 48 = 49 and 7 + 9 = 16 are in one isogeny class (336e), so the table has 19 classes. No exponent claim depends on this.
+- §0.2 "which is Szpiro, which is abc" should read "the height conjecture, which for Frey curves is abc". Plain Szpiro does not give abc with exponent 1. Likewise "abc ⇔ deg φ ≪ N^{2+ε} ⇔ Szpiro" should say "⇔ the height conjecture / modified Szpiro".
+- §0.6 "abc's content is a deformation tangent space" holds in one direction only: abc ⇒ a bound on the adjoint Selmer group. The converse fails as stated, because on PR 87's numbers 68% of log deg φ sits at ℓ = 2, where the Frey representation is reducible and the Selmer dictionary does not apply. arXiv 0810.5176 is Agashe's solo follow-up, not Agashe–Ribet–Stein, and the ARS statement is for the optimal curve. Hida's theorem numbers were not checked.
+- Lean `modularDegree_le`: f is any weight-2 cusp form on Γ₀(M) with E's coefficients, at any level M, not required to be a newform; D is the largest fibre for some c ≥ 1 (existential), so the true modular degree is ≤ D. The release's abc ⇒ degree theorem depends on a release lemma that bounds a Manin-type constant by C·log(2M) for every curve. It compiles in the release; its proof was not vetted, and the referee knows no such bound in the literature at that generality.
+- §6.2 "clause 1 vs Kato height: half" is superseded by the correction at the top of `kato-triple/memo.md`.
+- File counts differ between this memo (248 files copied) and PR 79 (205 orphan files); `orphan-files.txt` has 250 lines. Unexplained; no claim depends on it.
+
 Dec 26 2026. Thread "Research an L-function and motive route". Asked (Lui): Baez's first post-millennium problem (Langlands reciprocity for motives plus the Grand RH) suggests L-functions and motives are the next step for GRH and number theory; is there a version of our work through them? Iterate to next steps where they exist.
 
 **Marks.** **[L]** compiled Lean. **[G]** release explorer graph (declaration level, no build). **[S]** read in release source. **[N]** checked numerically here (PARI 2.19). **[K]** known in the literature (cited). **[R]** our reading.
@@ -16,7 +28,7 @@ Dec 26 2026. Thread "Research an L-function and motive route". Asked (Lui): Baez
 
 3. **The L-function version is the modular degree.** For E/ℚ with newform f of level N (reciprocity, Wiles–BCDT), the Petersson/Shimura identity gives, exactly up to a local constant,
    log deg φ_E = 2·h_F(E) + log N + log L(Sym² E, 1) − c₀.
-   Checked on 20 Frey curves: the residual is −1.838 or −2.126 (the two differ by log 4/3, a local factor at 2 or 3) on every curve. **[N]** Since L(Sym² E,1) is between 1/log N (Goldfeld–Hoffstein–Lieman, unconditional, no Siegel zero for Sym²) and a power of log N, **abc ⇔ Szpiro ⇔ deg φ_E ≪ N^{2+ε}** (Frey's degree conjecture). **[K]** On the best triple tested, 11² + 3²·5⁶·7³ = 2²¹·23 (quality 1.626), deg φ = 3,158,507,520 = N^{2.010} with N = 53,130 and Szpiro ratio 6.88. **[N]**
+   [Corrected 26 Dec 2026: this check is circular and c₀ = log 2π; see the referee corrections at the top.] Checked on 20 Frey curves: the residual is −1.838 or −2.126 (the two differ by log 4/3, a local factor at 2 or 3) on every curve. **[N]** Since L(Sym² E,1) is between 1/log N (Goldfeld–Hoffstein–Lieman, unconditional, no Siegel zero for Sym²) and a power of log N, **abc ⇔ Szpiro ⇔ deg φ_E ≪ N^{2+ε}** (Frey's degree conjecture). **[K]** On the best triple tested, 11² + 3²·5⁶·7³ = 2²¹·23 (quality 1.626), deg φ = 3,158,507,520 = N^{2.010} with N = 53,130 and Szpiro ratio 6.88. **[N]**
 
 4. **The release proves abc ⇒ degree conjecture, but never uses it.** Project 10's orphan file `ModularParametrization/IcoIciOneBound.lean` has `icoIciOneBound : QualitativeNaturalAbc → (deg φ ≤ C(δ)·M^{2+δ} for every globally minimal E with a weight-2 newform of level M)`. `NewformLevels/HType.lean` pins the level between N′ and 2¹²·3³·N′ (N′ = ∏_{p|Δ} p or p²), given modularity in Atkin–Lehner form and one newform fact the release leaves as a hypothesis. **[S]** We discharge abc with our compiled `Chain.abc` in `AbsoluteShtuka/LFunctions/ModularDegree.lean`; it compiles (11,681 jobs) with only the standard axioms (§3). **[L]**
 
@@ -46,11 +58,11 @@ Scripts `frey.py`, `resid.py`; outputs `frey-out.txt`, `resid-out.txt`. Frey cur
 | 1 + 4374 = 4375 | 1.568 | 3,360 | 4.47 | 1.43 | 1.61 |
 | 343 + 59049 = 59392 | 1.547 | 9,744 | 6.36 | 1.70 | 2.10 |
 | 2 + 3¹⁰·109 = 23⁵ | 1.630 | 240,672 | 5.40 | 1.79 | 1.01 |
-| 11² + 3²5⁶7³ = 2²¹·23 | 1.626 | 53,130 | 6.88 | **2.01** | 1.53 |
+| 11² + 3²5⁶7³ = 2²¹·23 | 1.626 | 53,130 | 6.88 | **2.01** (Frey model, not optimal; the optimal curve gives 1.947, corrected 26 Dec 2026) | 1.53 |
 | 1 + 2¹⁵ = 2¹⁵+1 | 1.041 | 174,768 | 3.68 | 1.41 | 1.52 |
 | 1 + 26 = 27 | 0.756 | 1,248 | 2.23 | 0.84 | 1.39 |
 
-The identity log deg − (2h_F + log N + log L(Sym²,1)) = −1.838 / −2.126 holds on all 20 curves to 3 decimals. log|Δ_min| − 6(log deg − log N − log L) stays in [8, 28], the archimedean term, bounded above as theory says. So log deg/log N and the Szpiro ratio move together, and L(Sym²,1) does not.
+The identity log deg − (2h_F + log N + log L(Sym²,1)) = −1.838 / −2.126 holds on all 20 curves to 3 decimals. [Corrected 26 Dec 2026, see the referee corrections at the top.] log|Δ_min| − 6(log deg − log N − log L) stays in [8, 28], the archimedean term, bounded above as theory says. So log deg/log N and the Szpiro ratio move together, and L(Sym²,1) does not.
 
 ## 3. Lean [L]
 

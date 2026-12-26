@@ -1,5 +1,20 @@
 # The three gaps to Scholze's shtuka: global legs, a leg at ∞, a Kodaira–Spencer class
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-dec26/item6-shtuka-gaps-clause8/referee-report.md` (check files in `checks/` there). Everything marked compiled compiles and every number reproduces. The corrections are to what the compiled statements are said to mean. The text below is unchanged.
+
+- The Lean is elementary: 14 theorems (not 11), identities about polynomials and powers. No scheme, section, leg, cohomology class or triple appears in the file. "Gap 1 supplied [L]" and "KS class nonzero at every prime [L]" are true as mathematics, but the Lean covers only the last algebraic step of each. `toric_lift_exists` proves only that X^p vanishes at 0, and `carry_integral` proves p ∣ (a+b)^p − a^p − b^p.
+- "All three gaps can be supplied" should read: one classical object proposed, one archimedean extension for the toric half, one local class established. The object of gap 1 is a classical Λ-scheme with marked sections, a candidate analogue; it is not a bundle with legs and nothing is tested against Scholze's side.
+- The solid part is the Kodaira–Spencer part: the obstruction to a Frobenius lift of (P¹, {0,1,∞}) mod p² is nonzero at every prime, its natural cocycle is the Witt carry polynomial, its value at λ is the entropy mod p (needs ℓ ∤ c), and the archimedean analogue is the Shannon entropy. Leg zeros have order exactly v_ℓ(abc) for odd ℓ.
+- The idele class identification is wrong. The idele scaling action translates log|u|; the power flow dilates it. The matching Connes–Consani object is the scaling site [0,∞) ⋊ ℕ^×.
+- Off-leg zeros: the exact expectation grows like about 2·Σ 1/ℓ, not Σ 1/ℓ. "So the assembled class has infinitely many zeros" is a random-model heuristic; for a fixed triple it is open.
+- "Exactly Mason's local law, zeros of order v − 1": the order v − 1 belongs to Buium's δ of a single coordinate, not to the entropy, whose order is v.
+- The Mason inequality: the right form is log(abc/rad) ≤ log(ab) + εh, which is log c ≤ log rad + εh. "abc restated" holds with this form.
+- Chebyshev maps are a second commuting family of Frobenius lifts, so the toric line is not "the only standard place".
+- Do not lean on: "the information layer and the carries are the same entropy" (asserted, not compared anywhere); that a/c is a marked point of Sernau's P¹ (in Sernau's files the marked points are all of F_p and the sheets carry no triple); "no product formula for the KS components" as a no-go (it is an absence).
+- The comparisons to Scholze are against a paraphrase. We hold three paragraphs of his MathOverflow answer through a third-party copy; the flow, time-p map, legs and mapping torus come from secondhand summaries. The rows on the flow line and the time-p map match in shape. The rows on legs, differentials and the Kodaira–Spencer class are not supported (the last is a name match only).
+
 Dec 25 2026. Thread "Fill the gaps to Scholze's shtuka" (step 4 of the Dec 25 list). Starts from clause F (`research/shared-axiom/shared-axiom-memo.md`, PR 62), whose §6 lists the three things Scholze's description has and clause F lacks.
 
 **Marks.** **[L]** compiled today (`shtuka-gaps/src/ShtukaGaps/Basic.lean`, Lean 4.36.0, Mathlib v4.36.0, 11 theorems, axioms propext / Classical.choice / Quot.sound only, `check-output.txt`). **[C]** exact or numerical check (`scripts/checks.py`, `checks-out.txt`, ~3 s). **[lit]** read today. **[R]** our reading.

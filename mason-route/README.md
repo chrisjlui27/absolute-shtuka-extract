@@ -1,5 +1,15 @@
 # Mason–Stothers by the working Definition's route
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-mason-rh-curves/referee-mason-rh-curves.md` (referee Lean files in that folder). The mathematics is correct and every theorem compiles. The text below is unchanged.
+
+- The Lean project does not contain the Definition. No clause is a Lean object; the clause names are doc comments on lemmas about k[X]. "Mason–Stothers is Lean-proved from the Definition" should read: Mathlib's Wronskian proof is re-cut into steps that we label by clause, and the labels are on paper.
+- `route_mason` is Mathlib's own proof re-cut. It does not reference `Polynomial.abc`, but it is the same Wronskian proof, built from the same Mathlib support lemmas, with two blocks copied verbatim. The sharp constant is Mathlib's (Snyder's), not something the route produced.
+- `mason_inseparable` as stated has no content: its conclusion "∃ e" holds for every field and every integer p ≥ 2, since deg rad(abc) ≥ 2 always. The intended theorem (e = the inseparable exponent) is true; a pinned statement compiles (`MasonInseparablePinned.lean` in the referee folder). "Attains it with e = 1" is meaningful only for the pinned statement.
+- "The one clause-free step is a degree-lowering derivative" is corrected. The auxiliary form W = ab′ − a′b, the pole law and the elimination all use the same global derivation. What is true: the degree-lowering bound is the one property of d/dt that the memo does not assign to a clause, and the attribution of the other three uses is open too.
+- Readings, not theorems: the steps as "one per clause"; clauses 2, 3, 8 idle and clause 4 degenerate; "non-zero carry price = arithmetic form of separability". The release-shape toy runs were quoted from track 47 and not rerun.
+
 Machine check for `research/mason-route/mason-route-memo.md` (project files, Dec 25).
 Lean 4.36.0, Mathlib v4.36.0, Mathlib only.
 

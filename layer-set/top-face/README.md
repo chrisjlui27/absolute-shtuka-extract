@@ -1,5 +1,15 @@
 # Are the layers with the largest c unique? (top face of the layer set)
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/layer-set/referee/referee-layer-set-ceiling.md` (new compiled lemma `Flat.lean` there). The ceiling c ≤ G(12) = 0.8806 with its equality case is confirmed as a paper proof, every step re-derived. The text below is unchanged.
+
+- The ceiling is a paper theorem. Its two soft spots are closed: frame flatness is now compiled (`GaussianModel.isFlat_frame`, `exists_distributive_frame`; the source never proved it for Gaussian models), and the measure-algebra step is restated. "A distributive lattice with a modular dimension is a measure algebra" is false as worded; the correct statement is the Smiley–Horn–Tarski extension of a modular valuation to the generated Boolean algebra. The only machine-checked parts of the ceiling are frame flatness and the bound 0 ≤ ℓ ≤ 5.
+- In the verdict, "all pair rows pinned" means pairs with one zero profile. Other one-frame values (J = E max_I …) are inference.
+- The cited `atoms_eq_zero` is not a name in Sernau's tree at this commit.
+- Unverified: the ergodic split of Case B (given deterministic V the numbers reproduce); that the duality J* is a layer; "release datum's exact pair field = c at its ceiling".
+- Referee's remark, on paper: T_s with s > 1 is a map of layers whenever s²·V_q ≤ log q, so the ceiling is attained if and only if some layer has deterministic V_q = w·log q with one constant w > 0.
+
 26 Dec 2026. Follows `research/layer-set/layer-set-memo.md` §5 (PR 80), which left open: *is the J-part of the
 top face F_max = {L : c(L) = c_max} a single point?* Source read: Sernau `lsernau/abc-lean` @6b1a33c
 (`LogVolume/Basic.lean`, `Model/Steps.lean`, `Model/OfLogVolume.lean`, `Profile/Basic.lean`, `Profile/Copies.lean`,

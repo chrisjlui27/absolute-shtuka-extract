@@ -1,10 +1,23 @@
 # The Riemann hypothesis from the working Definition, in Lean (Dec 26)
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/rh-from-definition/referee-report.md`. Every compiled claim was rebuilt and reproduced. The text below is unchanged except where marked.
+
+- Framing. RH is already an unconditional theorem of the same tree, so "Definition ⇒ RH" is trivially true as a bare implication. The whole content of this result is a dependency fact: Sernau's RH proof runs from this datum as its only model input, and the proof term does not pass through the existence theorems. It is not evidence that the Definition is the right object, since any theorem of the tree threads the same way. Quote the headline as the dependency fact.
+  In the same spirit, "clauses 3 to 8 are theorems, not assumptions" holds by construction, since the structure only has fields for clauses 1 and 2.
+- Clause labels are name markers. The table assigns Sernau's constants to clauses by name or substring. The counts are right. Whether those constants are the clauses is a reading, and "reached" is not "needed", in every row.
+- C1. "RH needs the Definition over ℚ(i), not ℚ" is a fact about this proof, not about RH. Sernau's proof asks for the model over a Galois field containing √−1, and ℚ(i) is the smallest such field for ζ. Nothing shows a proof over ℚ is impossible. The table line "The Definition must be posited over number fields, not only ℚ" should read "this proof uses it over ℚ(i)". The open question "does a Definition over ℚ give one over ℚ(i)?" is trivially true as a Lean implication, because `WorkingDefinition.holds` proves existence over every number field. The real question is whether there is a canonical base change.
+- C2. Clause 8's Frobenius property is not built from Mathlib's `IsArithFrobAt.exists_primesOver_isConj`. `FiltrationCone.eventually_isFrobenius` does not depend on it at all: it takes `NumberField.ActsAsPow c v.p v` as a hypothesis and is Sernau's own, and its statement does not mention the model. Mathlib's `arithFrobAt` enters separately, in `Ladder.index_inequality`, to choose the element. "A theorem, not an axiom" stands.
+- C3. "abc uses c ≥ e⁻⁵ quantitatively" is not shown here. abc fails in the fork because the fork deletes the field abc reads. That shows abc's proof reads thin tails, not that abc needs the scale e⁻⁵. Row 2a should say "abc reads the thin-tail field, whose constant 2¹⁷ was derived from e⁻⁵".
+- C4. "Removing Chernoff breaks the model [L]" has no compiled artifact. It is a source fact (the filtration's integrability proof uses `tail_le`). Mark it [R].
+- C5. "Gives all of Sernau's statements": the threaded `Riemann.lean` carries three of the five theorems of Sernau's file. `extendedRiemannHypothesis` and `exists_continuation_dedekindZeta` are not compiled in the threaded library.
+
 **Result.** RH compiles from the working Definition the same way abc did: one call of the existence
 theorem in Sernau's RH proof is replaced by the Definition as a hypothesis. Two findings make it
 instructive:
 
-1. **RH asks for the Definition over ℚ(i), not over ℚ.** abc asked for it over ℚ only.
+1. **RH asks for the Definition over ℚ(i), not over ℚ.** [Corrected 26 Dec 2026, see the referee corrections at the top.] abc asked for it over ℚ only.
 2. **RH reads less of the information layer than abc.** In a fork of Sernau's tree with the layer
    constant c any positive number and no thin-tail field, RH still compiles. abc does not compile there.
 

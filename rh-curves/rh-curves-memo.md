@@ -1,5 +1,17 @@
 # RH for curves from the Definition's route: the function-field test of the eighth clause
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-mason-rh-curves/referee-mason-rh-curves.md`. The paper derivation is correct and the five theorems compile. The text below is unchanged.
+
+- "Weil bound 2g√q from clauses 1 and 8 is compiled" is corrected. The Lean file is real arithmetic only: it takes the Hodge index inequality and N ≤ Γ·Δ as hypotheses on real numbers. There is no curve, no intersection theory, no height and no clause in it. It should read: the release's RH route, transported to a curve by the source's own analogy, is Weil's Castelnuovo–Severi proof plus Bombieri's averaging; the transport is on paper and the arithmetic is compiled.
+- The dictionary is the source author's stated analogy made explicit (Sernau's file heads say "Compare D·D ≤ 2 d₁ d₂ in Weil's proof" and "Upper bounds suffice (Bombieri)"). That lowers its risk and also its novelty.
+- "The release proves 8b by Stepanov's count" is a reading: the source argues a degree-versus-contact count of Stepanov type and does not name Stepanov.
+- "If one only knew Δ² ≥ −c, the upper constant would be c/2": the algebra gives N − q − 1 ≤ (c + 2)√q, so the constant in units of 2√q is c/2 + 1. RH still follows.
+- The fake-numbers example is trivial (A = −10 is negative, so every one-sided test passes), and the numerics are a consistency check of the code, not a test of the route. The Lean for Bombieri is the averaging step only.
+- The clause table and "entropy layer = missing generic point, Witt action = missing global Frobenius" are readings.
+- The prediction "exponents, not sharp constants" is an interpretation; it has not been tested against a statement that could have contradicted it.
+
 Dec 25 2026. Thread "Prove RH for curves from the eighth clause". Follows `research/eighth-clause-rh/eighth-clause-memo.md` (clause 8, the compiled RH proof term) and `research/stepanov-over-z/`.
 
 **Marks.** **[P]** proved here by hand (standard algebraic geometry, each step checkable). **[L]** Lean-checked (`lean/Basic.lean`, Mathlib v4.36.0, axioms `propext, Classical.choice, Quot.sound`). **[N]** numerics (`ffcs.py`, output `ffcs-out.txt`). **[S]** stated in a source file head (Sernau `abc-lean` @ 6b1a33c: `New/Zeta/CastelnuovoSeveri.lean`, `New/Zeta/RiemannHypothesis/Main.lean`, `New/Zeta/Artin/Positivity.lean`). **[R]** our reading.
