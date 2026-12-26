@@ -46,3 +46,10 @@ Build: `lake exe cache get` inside `.lake/packages/mathlib`, then `lake build` (
 | `CarryInfinity` | relaxed leg invariance: third-leg condition ⇔ drad(x+y) ∣ C; forced carry ≥ cofactor; exact-residue gluing fails for every ε < 1 (`exactGlue_fails`). |
 | `FullCarrier` | chain cosines multiply; A-direction at D cannot fit the tripod ∗ S² link (3⁵ < 2⁸ core). |
 | `CoherenceSheaf` | W3_p = ab(q_p(b) − q_p(a)) (Fermat quotients) off S; unit digits per leg; `exact_glue_iff`; function-field Wronskians rescale coherently; no coherent family over ℤ (`no_coherent_family`). |
+
+## Round 6
+| Module | Content |
+|---|---|
+| `ThinLink` | right angles and tight medians at ℤ/4; golden threshold cos(π/5) < x via 3²⁹ < 2⁴⁶; no carrier of the form {D} ∗ Σ. |
+| `Link69` | angle-at-D formula (obtuse ⇔ L·I < H_P H_Q); prime-power instances at ℤ/6, ℤ/8, ℤ/9; Tits-building angle formula. |
+| `Apartments` | digit-frame flat Gram on ℤ/p^a; Boolean positions; frames vs Aff orbit. |
