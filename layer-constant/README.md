@@ -12,9 +12,13 @@ So c enters only the explicit constant, as about log₂(e⁻⁵/c) extra slope-o
 
 ## What was done
 
-1. **Patched Sernau's tree** (`sernau-layer-constant.patch`, 21 files of `lsernau/abc-lean` @
-   6b1a33c). `GaussianLogVolume` gets a field `layerExp : ℕ`, and the layer bound becomes
-   `e⁻⁵ ≤ 2^layerExp · (M 0 − M(−5))`. The exponent is then carried down the one chain that reads the numeral:
+1. **Patched Sernau's tree** (`sernau-layer-constant.patch`, 23 files of `lsernau/abc-lean` @
+   6b1a33c). `GaussianLogVolume` and `LocalLogVolumeFamily` get a type parameter `τ : ℕ` with
+   default `0`, and the layer bound becomes `e⁻⁵ ≤ layerScale τ (M 0 − M(−5))`, where
+   `layerScale τ x = 2^τ · x` is defined by recursion so that `layerScale 0 x` *is* `x`. So
+   `LocalLogVolumeFamily K` (no `τ`) is Sernau's structure verbatim, and his existence theorem
+   `LocalLogVolumeFamily.nonempty` is untouched; the relaxed families are `LocalLogVolumeFamily K τ`.
+   `AdelicModel` gets a field `tailExp : ℕ := 0`. The exponent is then carried down the one chain that reads the numeral:
 
    | Sernau (τ = 0) | patched |
    |---|---|
@@ -46,13 +50,22 @@ Homogeneity and the Chernoff upper tail stay. The RH thread (PR 72) found that a
 fork without thin tails. That fits: the tail bound is what `dist_truncate` turns into the 2^(17+τ)
 truncation, and only its *constant* may float. Rotation invariance is still a field.
 
-## Build
+## Build (two workspaces, Dec 26 build-hygiene pass)
 
-    cd definition && lake exe cache get
-    ../layer-constant/apply-patch.sh
-    lake build CheckLayerConstant      # ~25 min on 4 cores from cache
+The test has its own Lake workspace, `layer-constant/workspace/`, with its own copy of Sernau's
+tree, and only that copy is patched. `definition/` keeps the unpatched tree, so all its libraries
+and this test build side by side with no patch to apply or undo:
 
-`LayerConstant` and `CheckLayerConstant` are not default targets. While the patch is applied, the
-other libraries (`ShtukaDefinition`, `WorkingDefinition`, …) do not build, because they construct
-`LocalLogVolumeFamily`/`AdelicModel` without the new fields. To undo the patch, run
-`git -C definition/.lake/packages/Arithmetic checkout -- src`.
+    ./layer-constant/setup.sh                       # cache get + patch, once
+    (cd layer-constant/workspace && lake build)     # LayerConstant, CheckLayerConstant (~25 min)
+    (cd definition && lake build <libs>)            # unpatched, as before
+
+Why not one workspace: with `τ` as a defaulted type parameter, `ShtukaDefinition`, the anchors and
+the RH reports build on the patched tree too (checked: the τ = 0 structures are definitionally
+Sernau's). What cannot is the threaded copies (`ShtukaThreaded`, `ShtukaThreadedQ` and everything
+importing them: `WorkingDefinition`, `PrunedDefinition`, `ShtukaThreadedRH`, …). They take a model
+from `Nonempty (AdelicModel F)`, whose `tailExp` is then unknown, and the patched `HeightScales`
+needs `2^tailExp ≤ L`. Making `tailExp` a type parameter as well would thread `τ` through 92 files
+of the tree. A second workspace costs one more build of the tree and nothing else.
+
+Sernau's own `Theorems.Abc` still builds on the patched tree (19,443 jobs, Dec 26).

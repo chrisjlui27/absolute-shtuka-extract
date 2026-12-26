@@ -1,14 +1,12 @@
-warning: Arithmetic: repository has local changes:
-  /home/user/absolute-shtuka-extract/definition/.lake/packages/Arithmetic
-'LayerConstant.abc_explicit_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LayerConstant.abc_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LayerConstant.abc_of_gaussianLayerWith' depends on axioms: [propext, Classical.choice, Quot.sound]
-closure: 98744 constants
-contains AdelicModel.nonempty: false
-contains AdelicModel.exists_tailExp_eq_zero: false
-contains Gaussian.LocalLogVolumeFamily.nonempty: false
-contains Gaussian.LocalLogVolumeFamily.exists_layerExp_eq_zero: false
-contains DigitHeight.exists_heightScales: false
-contains DigitHeight.exists_heightScales_of_definition: true
-contains AdelicModel.exists_of_localLogVolumeFamily: true
-contains Gaussian.GaussianLogVolume.layerExp: true
+info: CheckLayerConstant.lean:6:0: 'LayerConstant.abc_explicit_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckLayerConstant.lean:7:0: 'LayerConstant.abc_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckLayerConstant.lean:8:0: 'LayerConstant.abc_of_gaussianLayerWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckLayerConstant.lean:38:0: closure: 98752 constants
+info: CheckLayerConstant.lean:38:0: contains AdelicModel.nonempty: false
+info: CheckLayerConstant.lean:38:0: contains AdelicModel.exists_tailExp_eq_zero: false
+info: CheckLayerConstant.lean:38:0: contains Gaussian.LocalLogVolumeFamily.nonempty: false
+info: CheckLayerConstant.lean:38:0: contains DigitHeight.exists_heightScales: false
+info: CheckLayerConstant.lean:38:0: contains DigitHeight.exists_heightScales_of_definition: true
+info: CheckLayerConstant.lean:38:0: contains AdelicModel.exists_of_localLogVolumeFamily: true
+info: CheckLayerConstant.lean:38:0: contains Gaussian.GaussianLogVolume.layerExp: true
+info: CheckLayerConstant.lean:38:0: contains Gaussian.layerScale: true
