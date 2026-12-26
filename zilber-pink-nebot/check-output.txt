@@ -1,0 +1,21 @@
+zilber-pink-nebot/ZPNeBot.lean:38:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+zilber-pink-nebot/ZPNeBot.lean:93:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+zilber-pink-nebot/ZPNeBot.lean:103:12: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+'ZPNeBot.finrankEqProd_neBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZPNeBot.eventually_fixed_isAlgebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZPNeBot.finrankEqProd_ne_pure_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZPNeBot.exists_nontrivial_near_id' depends on axioms: [propext, Classical.choice, Quot.sound]

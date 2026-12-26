@@ -41,3 +41,7 @@ name = "DualNumber3"
 srcDir = "src"
 globs = ["DualNumber3.+", "DualNumber3"]
 leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "ZPNeBot"
+srcDir = "zilber-pink-nebot"
