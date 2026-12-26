@@ -1,0 +1,14 @@
+nil ranks [0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1] rm 1 rm2 0
+1+242=243 N=1056 l=5 cusp dim=177 rank T_m/l=2 dim Sel=dim m/m^2=1 | a_l(f)=2 ordinary=True | n_l in m^2: False
+nil ranks [0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 1, 1] rm 1 rm2 0
+1+512=513 N=912 l=5 cusp dim=149 rank T_m/l=2 dim Sel=dim m/m^2=1 | a_l(f)=2 ordinary=True | n_l in m^2: False
+nil ranks [0, 2, 0, 2, 0, 0, 2, 2, 2, 2, 2, 2] rm 2 rm2 1
+1+6655=6656 N=1430 l=7 cusp dim=245 rank T_m/l=3 dim Sel=dim m/m^2=1 | a_l(f)=0 ordinary=False | n_l in m^2: False
+nil ranks [1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1] rm 1 rm2 0
+1+2047=2048 N=4094 l=7 cusp dim=537 rank T_m/l=2 dim Sel=dim m/m^2=1 | a_l(f)=0 ordinary=False | n_l in m^2: False
+nil ranks [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] rm 0 rm2 0
+1+242=243 N=1056 l=7 cusp dim=177 rank T_m/l=1 dim Sel=dim m/m^2=0 | a_l(f)=4 ordinary=True | n_l in m^2: True
+nil ranks [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] rm 0 rm2 0
+1+512=513 N=912 l=7 cusp dim=149 rank T_m/l=1 dim Sel=dim m/m^2=0 | a_l(f)=0 ordinary=False | n_l in m^2: True
+nil ranks [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] rm 0 rm2 0
+1+224=225 N=1680 l=11 cusp dim=361 rank T_m/l=1 dim Sel=dim m/m^2=0 | a_l(f)=-4 ordinary=True | n_l in m^2: True
