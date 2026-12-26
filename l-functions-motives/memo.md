@@ -87,3 +87,47 @@ Compiled Dec 26: `lake build AbsoluteShtuka.LFunctions.ModularDegree` succeeds, 
 - Agashe–Ribet–Stein, [The modular degree, congruence primes and multiplicity one](https://arxiv.org/pdf/0810.5176).
 - Kato, [Heights of motives](https://ar5iv.arxiv.org/html/1306.5691); Koshikawa, [On heights of motives with semistable reduction](https://arxiv.org/pdf/1505.01873).
 - Wei, [Smallness of Faltings heights of CM abelian varieties](https://arxiv.org/abs/2111.00617) (Colmez side).
+
+---
+
+## 6. Follow-up rounds (Dec 26 afternoon, run at the coordinator's suggestion after Lui's "iterate")
+
+### 6.1 Converse in Lean, as far as it goes without L(Sym²E,1) [L]
+
+`src/AbsoluteShtuka/LFunctions/Converse.lean`, theorem `szpiro_of_degree`: for fixed δ, C,
+**degree bound `DegreeBoundAt δ C` + Petersson lower bound `PeterssonLowerBound δ` ⇒
+max(|c₄|³, c₆²)^{1/6} ≤ K·M^{1+2δ}·(1 + log max(|c₄|³, c₆²))**, i.e. log H ≤ (6+12δ) log M + O(log log H): modified Szpiro.
+Inputs from release code only: degree formula `icoIci_6` (D·area = 4π²c²‖f‖²), area = lattice covolume `corollariesInProof_500`, area ≤ C₀·H^{−1/6}(1 + log(H/|Δ|)) `addIdentityLinearCombination`, a₁ = 1 `baseChangeLFunction`; plus our lemma |Δ| < H from 1728Δ = c₄³ − c₆². Builds; standard axioms only.
+The one hypothesis, ‖f‖² ≥ κ·M^{1−δ}, is the Rankin–Selberg form of L(Sym² E, 1) ≫ N^{−δ} (Goldfeld–Hoffstein–Lieman give ≫ 1/log N for non-CM E). With `modularDegree_le` this closes the Frey triangle in Lean: **abc ⇒ degree bound ⇒ (given the L(Sym²) lower bound) Szpiro**. This is the only place an automorphic L-value is an input toward abc, and it enters as a lower bound on a size, at the edge of the strip, not through zeros. Formalising GHL would be a separate analytic project (Rankin–Selberg unfolding, Hoffstein–Lockhart, Sym² holomorphy); not started.
+
+### 6.2 Round 2: is clause 1 Kato's height of a motive? [K, N, R]
+
+Kato's height of a pure motive M is the Arakelov degree of L(M) = ⊗_r (det gr^r M_dR)^{⊗r}: a weighted degree Σ_r r·deg(gr^r) of the Hodge filtration, with the Hodge metric at ∞ and a p-adic Hodge integral structure (H¹_cf; Néron Lie algebra for abelian varieties). Clause 1's J is also a degree of a weighted filtration (support function of a matroid base polytope; shifts β = Faltings–Wüstholz weights), with Δ_𝔭 a lattice volume at each prime (schmidt-height-datum memo).
+
+- **Same kind of functional.** Both are "Arakelov degree of a filtered integral structure, weighted by filtration index". [R]
+- **Same values on the Frey motive, up to O(log log).** 2h_F(E_{a,b,c}) − log c stays in [−5.3, −2.6] on 25 triples with log c from 2.2 to 27.7, drifting like −log log c (`kato.py`, `kato-out.txt`). So h_Kato(h¹E_{a,b,c}) = ½·h(a:b:c) + O(log log c), and the conductor is rad(abc) up to powers of 2. The release's slope g/2 = ½ is exactly the factor ½ here. [N, K: Silverman's comparison of Faltings and naive heights]
+- **Not the same data.** (i) The Definition has no archimedean metric (η is a Hahn–Banach price from Hadamard); Kato's height needs the Hodge metric. (ii) At bad primes Kato uses p-adic Hodge integral structures; clause 1 uses the valuated matroid of ord_𝔭 Plücker coordinates. They agree at good primes (Fontaine–Laffaille lattices are lattices). (iii) Clause 1 is evaluated on the triple (a point of ℙ¹ with legs 0, 1, ∞, a Kummer-type mixed object), and Kato's paper defines heights for pure motives. The passage triple → Frey motive is Frey's construction, not part of the Definition.
+- **Verdict: half.** Clause 1 computes the same number as Kato's height of the Frey motive (×2, up to log log), by a functional of the same shape, but it is not Kato's construction: it lacks the archimedean Hodge metric and works on the triple, not on h¹. A Definition stated "through motives" would read: *the Kato-type weighted degree of the integral structure attached to a+b=c, with the archimedean place replaced by the information layer.* The release's HeightConjecture is the theorem that version proves for all h¹(A).
+
+### 6.3 Round 3: Alpöge's auxiliary prime vs Taylor–Wiles primes [K, S, R]
+
+| | Taylor–Wiles primes q | Alpöge/Sernau auxiliary prime P |
+|---|---|---|
+| how chosen | Chebotarev: q ≡ 1 mod ℓⁿ and ρ̄(Frob_q) regular semisimple | any large prime outside cofinite exclusions (P ∤ t, M, t^β + M^{k²}); no congruence, Frobenius at P never read (clause8-prime-count memo) |
+| how many | r = dim of dual Selmer, at each level n | one per stage |
+| limit | patching over n, via ultrafilters in modern versions (Scholze, Kisin) | stageUltrafilter: lim_k lim_P (Sernau GenericReduction.lean) |
+| depth | n at the residual prime ℓ, through q ≡ 1 mod ℓⁿ | Witt length n at P itself (digits mod Pⁿ) |
+| job | kill the dual Selmer group, so R = T and \|Sel(Ad)\| = η exactly | make a global filtration reduce faithfully to a local digit model, then a Liouville **inequality** at P |
+| output | an identity (Bloch–Kato for the adjoint) | an inequality (height ≤ (1+ε)·log rad + C) |
+
+- **Same method, opposite jobs.** Both borrow Frobenius-type structure at auxiliary primes chosen by counting and pass to an ultralimit. But Taylor–Wiles primes compute the tangent space exactly and say nothing about its size. Alpöge's prime bounds a height and computes no Selmer group. [R]
+- **The adjoint Selmer link, made precise.** Through Taylor–Wiles (R = T) and Hida, abc becomes |Sel(Ad ρ_E)| ≈ η_f ≈ deg φ ≤ N^{2+ε} (away from ℓ | N). This is how Pasten's route works: Taylor–Wiles gives the identity, and the inequality has to come from elsewhere (Shimura-curve counting, so far h ≪ N log log N). Alpöge's engine supplies the inequality directly on the height side. So in the motive picture, Alpöge's prime is **not** a Taylor–Wiles prime. It is the missing inequality that Taylor–Wiles leaves open. [R]
+- **Two "arithmetic Kodaira–Spencers".** (a) Global: the deformation tangent space H¹_f(ℚ, Ad ρ) ≅ (Ω_{R/W})^∨, whose size is abc's content. (b) Local at one prime: Buium's p-derivation and the Frobenius-lift obstruction, which is the Definition's derivative half (Witt translation, carries; shtuka-gaps memo: KS local only, global assembly = abc). abc is the statement that the local one at a generic prime controls the global one. No known theorem connects (a) and (b) directly. [R]
+- **Verdict: no** (analogy at the method level only). The testable difference is clean: Taylor–Wiles needs a congruence and a regular-Frobenius condition, and Alpöge's selection uses neither.
+
+### 6.4 Where the iteration stops
+
+No further round has a real next step at the scale of this thread:
+- Formalising the L(Sym²E,1) lower bound (GHL) is a large analytic project. It would only close an equivalence, not prove anything new.
+- Kato heights for mixed (Kummer) motives would let the triple itself carry a motivic height. That is a research question in its own right, and the Frey construction already gives the numbers.
+- Connecting the global (Selmer) and local (Buium) Kodaira–Spencer classes would be new mathematics. A positive answer would essentially be a new proof strategy for abc via R = T.
