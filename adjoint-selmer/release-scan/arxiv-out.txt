@@ -1,0 +1,101 @@
+## adjoint Selmer 26
+2611.33361 | 24 November, 2026 | Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms
+2607.11769 | 13 July, 2026 | Adjoint Bloch--Kato Selmer groups of regular algebraic automorphic Galois representations
+2607.10728 | 14 July, 2026 | Greenberg's $μ=0$ conjecture for lisse sheaves over global function fields
+2508.17156 | 7 September, 2026 | Massey products and the Iwasawa theory of fine Selmer groups
+2411.18846 | 6 September, 2026 | The Unipotent Chabauty-Kim-Kantor Method for Relative Completions
+2410.03903 | 17 October, 2026 | Forcing ramification in the relative deformation method
+2409.14933 | 4 June, 2026 | Adjoint $L$-functions, congruence ideals, and Selmer groups over $\mathrm{GL}_n$
+2403.01500 | 10 October, 2026 | On the adjoint Selmer groups of semi-stable elliptic curves and Flach's zeta elements
+2312.16706 | 27 December, 2023 | A canonical generator for congruence ideals of Hida families
+2312.04665 | 17 March, 2025 | An Euler system for the adjoint of a modular form
+2310.00472 | 8 November, 2023 | Factorization of Algebraic $p$-adic $L$-functions Attached to Adjoint Representations of Coleman Families: Non-critical Case
+2304.03077 | 6 April, 2023 | Flach system of Jacquet-Langlands type and quaternionic period
+2207.04925 | 11 July, 2022 | On the vanishing of adjoint Bloch--Kato Selmer groups of irreducible automorphic Galois representations
+2205.05401 | 27 September, 2022 | On adjoint homological Selmer modules for SL$_2$-representations of knot groups
+2202.14022 | 19 May, 2023 | Rigidity of Automorphic Galois Representations over CM Fields
+## "modular degree" 25
+2611.41465 | 30 November, 2026 | Unobstructed Deformation Rings, Residual Ramification, and Modular Degrees in the Level Aspect
+2608.22171 | 16 September, 2026 | $b^k$-Symplectic Manifolds and $[Q,R]=0$
+2608.13371 | 13 August, 2026 | Gross vectors modulo 2 and elliptic curves of prime conductor
+2608.06054 | 6 September, 2026 | Strong Weil Degree Divisibility at Higher Levels
+2607.23244 | 3 December, 2026 | On the Comparison of the D-new Modular Degree and the Shimura Degree of Modular Abelian Varieties
+2411.08321 | 17 July, 2025 | Elliptic curves of conductor $2^m p$, quadratic twists, and Watkins' conjecture
+2407.17680 | 24 July, 2024 | Watkins's conjecture for elliptic curves with a rational torsion
+2406.18219 | 21 June, 2025 | A Closer Look into Mixture-of-Experts in Large Language Models
+2308.13708 | 16 November, 2025 | Modular degree and a conjecture of Watkins
+2206.10008 | 24 September, 2024 | Watkins's conjecture for quadratic twists of Elliptic Curves with Prime Power Conductor
+2203.10932 | 21 March, 2022 | Watkins' conjecture for elliptic curves over function fields
+2108.13480 | 23 January, 2024 | Arithmetic statistics for Galois deformation rings
+2102.04185 | 8 February, 2021 | A conjecture of Watkins for quadratic twists
+2004.09316 | 11 January, 2022 | Degree-targeted cascades in modular, degree-heterogeneous networks
+1911.09446 | 2 November, 2022 | The Manin constant and the modular degree
+## "congruence module" 15
+2611.33361 | 24 November, 2026 | Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms
+2604.06446 | 7 April, 2026 | Congruence modules and Wiles defects of determinantal rings of maximal minors
+2510.05418 | 27 March, 2026 | The commutative algebra of congruence ideals and applications to number theory
+2410.08795 | 11 October, 2024 | Mod $\ell$ multiplicities in certain $U(4)$ Shimura varieties
+2408.15410 | 1 September, 2026 | Quantitative level lowering for weight two Hilbert modular forms
+2311.13070 | 21 November, 2023 | Congruence modules in higher codimension and zeta lines in Galois cohomology
+2208.13097 | 27 August, 2022 | Freeness of Hecke modules at non-minimal levels
+2206.08212 | 29 September, 2024 | Congruence modules and the Wiles-Lenstra-Diamond numerical criterion in higher codimensions
+2102.06305 | 11 February, 2021 | On Euler systems for adjoint Hilbert modular Galois representations
+1810.07808 | 17 October, 2018 | Modularity of residual Galois extensions and the Eisenstein ideal
+1801.01674 | 9 February, 2020 | On congruence modules related to Hilbert Eisenstein series
+1508.03090 | 12 August, 2015 | Hida duality and the Iwasawa main conjecture
+1410.7440 | 27 October, 2014 | Constant terms of Eisenstein series over a totally real field
+1302.2381 | 10 February, 2013 | On higher congruences between automorphic forms
+0802.0596 | 4 January, 2010 | Towards an analogue of Ihara's lemma for Shimura curves
+## abc conjecture 50
+2612.39031 | 23 December, 2026 | The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI
+2612.34058 | 21 December, 2026 | Euclidean Tensor Geometry and Diversity Theory
+2612.29186 | 17 December, 2026 | Cubic Thue equations $F(x,y)=1$: at most five solutions for large discriminant and at most eight with one exception
+2612.27034 | 16 December, 2026 | A note on additive energy for squares in arithmetic progressions
+2612.26442 | 16 December, 2026 | Approximation gains of $abc$-triples, Diagonal inequalities, Belyi maps and monodromy
+2612.23435 | 14 December, 2026 | Density of Minimal Integral Mahler Measures in Even Degree Number Fields
+2612.21913 | 14 December, 2026 | Arithmetic Tensor Geometry and the Cost of Sharing Information
+2612.20914 | 13 December, 2026 | The Percentile Distortion of Asymmetric Maximal Lotteries and the Surprising Equivalence to the Caccetta-Häggkvist Conjecture
+2612.20200 | 16 December, 2026 | ABC Gain Decompositions and the $k = 3$ Erdős--Woods Problem
+2612.18897 | 22 December, 2026 | New Algebraic Points on Curves II
+2612.18281 | 11 December, 2026 | From polynomial abc to Campana's Orbifold Mordell Conjecture
+2612.15853 | 9 December, 2026 | The \(abc\) conjecture over $\mathbb{Q}$ and orders in $\mathbb{Q}(\sqrt[3]{2})$
+2612.08971 | 13 December, 2026 | Hilbert's tenth problem over number fields
+2612.04719 | 2 December, 2026 | On Fibonacci triangles
+2612.02284 | 1 December, 2026 | A bound related to the $abc$ conjecture
+## Szpiro conjecture 44
+2610.03212 | 14 October, 2026 | The quality plane of $abc$-triples and the decomposition into gains
+2609.17390 | 15 September, 2026 | Improved bounds for Szpiro's conjecture
+2609.15589 | 14 September, 2026 | Polarized varieties without arithmetically Cohen-Macaulay bundles and section rings without graded maximal Cohen-Macaulay modules 
+2609.00039 | 29 August, 2026 | Radical defects, Wieferich primes, and the $abc$ conjecture
+2608.24018 | 23 November, 2026 | Counterexamples to Peskine-Szpiro's conjectures on modules of finite projective dimension
+2608.23559 | 6 September, 2026 | Power-saving bounds for Thue--Mahler and Mordell equations
+2608.22285 | 30 August, 2026 | Uniformity in rational torsion and small points on abelian varieties
+2608.13609 | 20 September, 2026 | Intensional semantics for comparison problems in arithmetic geometry
+2606.08416 | 6 June, 2026 | Variants on the $abc$-Conjecture using Alternative Quality Metrics
+2504.15971 | 7 September, 2025 | On the greatest prime factor of polynomial values and subexponential Szpiro in families
+2501.17155 | 24 February, 2025 | Rational points and rational moduli spaces
+2308.11002 | 25 September, 2023 | A note on some polynomial-factorial diophantine equations
+2308.07114 | 15 August, 2023 | Szpiro's conjecture when the denominator of the $j$-invariant is small
+2307.06944 | 13 July, 2023 | Integral points on coarse Hilbert moduli schemes
+2305.10398 | 27 November, 2026 | Construction of Arithmetic Teichmuller Spaces I$\frac{1}{2}$: Deformations of Number Fields
+===  2611.41465 | Unobstructed Deformation Rings, Residual Ramification, and Modular Degrees in the Level Aspect | Authors:Bartu Bingol
+Abstract:Fix a prime $p \geq 5$. For elliptic curves $E/\mathbb{Q}$ with good reduction at $p$, we study how often the deformation ring $R_{E,p}$ of Ray and Weston is unobstructed. Ordering all curves by height, we prove that the number of unobstructed curves of height at most $X$ is bounded by a constant multiple of $X^{5/6}(\log X)^{-2/(p-1)}$. Using theorems of Mazur and Yasuda, we show that the local conditions defining the Ray-Weston family force $E[p]$ to be absolutely irreducible. Within this family, curves whose mod-$p$ representation is unramified at a bad prime are always obstructed and have $p$ dividing the modular degree. On the complement, data for all $2{,}164{,}260$ isogeny classes of conductor at most $500{,}000$, together with an Euler characteristic heuristic, suggest that $p$ divides the modular degree with the Cohen-Lenstra frequency of Watkins, with no detectable dependence on the number of bad primes.
+
+===  2611.33361 | Effective bounds for adjoint Bloch-Kato Selmer groups of Hilbert modular forms | Authors:Chandrashekhar B. Khare, Stefan Patrikis
+Abstract:Let $F$ be a totally real field and let $\Pi$ be a regular algebraic cuspidal automorphic representation of $\mathrm{GL}_2(\mathbb A_F)$. Under the usual Taylor-Wiles residual irreducibility hypothesis, we prove the vanishing of the adjoint Bloch-Kato Selmer group with characteristic-zero coefficients and give an explicit upper bound for a corresponding Selmer group with divisible coefficients. The argument revisits Wiles's use of level raising at Taylor-Wiles primes. In place of freeness or almost freeness of automorphic cohomology over a Hecke algebra, we compare congruence modules at the original and auxiliary levels and control the part of the Hecke cotangent space detected by the automorphic module. This produces Galois cohomology classes with prescribed ramification at the auxiliary primes. The resulting bounds depend explicitly on congruence data at the original automorphic level and on torsion in cotangent spaces of local deformation rings.
+
+===  2403.01500 | On the adjoint Selmer groups of semi-stable elliptic curves and Flach's zeta elements | Authors:Chan-Ho Kim
+Abstract:We explicitly construct the rank one primitive Stark (equivalently, Kolyvagin) system extending a constant multiple of Flach's zeta elements for semi-stable elliptic curves. As its arithmetic applications, we obtain the equivalence between a specific behavior of the Stark system and the minimal modularity lifting theorem, and we also discuss the cyclicity of the adjoint Selmer groups. This Stark system construction yields a more refined interpretation of the collection of Flach's zeta elements than the "geometric Euler system" approach due to Flach, Wiles, Mazur, and Weston.
+
+===  2512.02348 | Adjoint motives of modular forms and the Tamagawa number conjecture | Authors:Fred Diamond, Matthias Flach, Li Guo
+Abstract:Let $f$ be a newform of weight $k\geq 2$, level $N$ with coefficients in a number field $K$, and $A$ the adjoint motive of the motive $M$ associated to $f$. We carefully discuss the construction of the realisations of $M$ and $A$, as well as natural integral structures in these realisations. We then use the method of Taylor and Wiles to verify the $\lambda$-part of the Tamagawa number conjecture of Bloch and Kato for $L(A,0)$ and $L(A,1)$. Here $\lambda$ is any prime of $K$ not dividing $Nk!$, and so that the mod $\lambda$ representation associated to $f$ is absolutely irreducible when restricted to the Galois group over $\mathbb{Q}(\sqrt{(-1)^{(\ell-1)/2}\ell})$ where $\lambda\mid \ell$. The method also establishes modularity of all lifts of the mod $\lambda$ representation which are crystalline of Hodge-Tate type $(0,k-1)$.
+
+===  2607.23244 | On the Comparison of the D-new Modular Degree and the Shimura Degree of Modular Abelian Varieties | Authors:Mohammad Masih Hamidi
+Abstract:Let $E$ be an elliptic curve over $\mathbb{Q}$. We prove that the degree of the Shimura parametrization of $E$ arising from the optimal quotient $J^D(M)\to E$ is equal to the $D$-new modular degree of $E$, under mild assumptions on the local Galois representations of $E$. As an application, we prove a conjecture of Deines asserting the equality of the $D$-new modular degree, the $D$-new congruence number, and the Shimura degree of $E$. We introduce the Shimura congruence number into this framework and prove, under the same assumptions, that all four quantities coincide; moreover, the two congruence numbers are always equal. We establish new cases of multiplicity one for Shimura Jacobians and use them to prove the main theorems, following a strategy introduced by Agashe, Ribet, and Stein. Building on these results, we obtain new examples of the failure of multiplicity one. Finally, we give a negative answer to a question of Papikian and Rabinoff asking whether the functorial map between the component groups of the Néron models of $J^D(M)$ and $E$ is surjective when $D>1$, and we relate this phenomenon to the failure of multiplicity one.
+
+===  2609.17390 | Improved bounds for Szpiro's conjecture | Authors:Hector Pasten
+Abstract:In the direction of Szpiro's conjecture for all elliptic curves $E$ over $\mathbb{Q}$, the current best bound is $\log \Delta \ll N \log N$ where $\Delta$ is the absolute value of the minimal discriminant of $E$ and $N$ is the conductor of $E$ (the implicit constant is absolute). This bound dates back to 2013. We obtain the stronger bound $\log \Delta \ll N\log \log N$ which was previously known only under GRH. In addition, for semistable elliptic curves we prove $\log \Delta \ll N$. Our methods build on the theory developed by the author for approaching the $abc$ conjecture via Shimura curves.
+
+===  2612.39031 | The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI | Authors:Tokuhiro Eto
+Abstract:The recently announced proofs of the extended Riemann hypothesis by Alpöge and collaborators and by OpenAI measure placed tensors by geometric functionals and need one arithmetic estimate for one such functional. We study what the geometric axioms give, how the two theories are connected, and what OpenAI's proofs of several conjectures have in common. Without the sum law, the axioms imply the mean-width law and determine the value of every functional on a family of square tensors including the four-qubit cluster state; the sum law is equivalent to Strassen's spectral structure. A Crofton-type functional satisfies all axioms but the sum law and violates this estimate for two primes; whether the full axioms imply it is open. Alpöge's preorder coincides with OpenAI's on integral tensors, and his functionals and OpenAI's local functionals at finite places are instances of one definition. For a given functional, the upper-bound form of OpenAI's product inequality implies Alpöge's estimate for its restriction to rational tensors; this does not prove that such a functional exists. A positive answer to an open comparison problem for spectral points on nine points would give Alpöge's input from any functional satisfying his axioms. In OpenAI's proofs of this hypothesis, the $abc$ conjecture, the Riemann hypothesis for elliptic curves, the Birch and Swinnerton-Dyer rank equality and Beal's conjecture, arithmetic tensor geometry supplies a product inequality between local and g
+

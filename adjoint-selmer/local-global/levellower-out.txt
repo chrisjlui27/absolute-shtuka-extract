@@ -1,0 +1,5 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+1+242: N=1056, q=3, v_q(Delta)=10, ell=5
+   congruent newforms at level N/q: [M, index, [K:Q], e(lambda), ord((q+1)^2-a_q^2), ord(q+1-a_q), ord(q+1+a_q)] = [[352, 6, 1, 1, 1, 1, 0]]
+1+4374: N=3360, q=3, v_q(Delta)=14, ell=7
+   congruent newforms at level N/q: [M, index, [K:Q], e(lambda), ord((q+1)^2-a_q^2), ord(q+1-a_q), ord(q+1+a_q)] = [[1120, 1, 1, 1, 1, 0, 1]]

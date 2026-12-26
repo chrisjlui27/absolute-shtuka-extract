@@ -1,0 +1,24 @@
+name | p | n | s | degj | dDmin | ratio | dimU | dimpar | h30 | h21 | ks_zeros | check
+t^2+(1-t^2)=1 [cyclic Belyi] | 0 | 2 | 4 | 12 | 12 | 1.0 | 6 | 2 | 1 | 0 | 0 | True
+t^3+(1-t^3)=1 [cyclic Belyi] | 0 | 3 | 5 | 18 | 24 | 1.333 | 9 | 4 | 2 | 0 | 0 | True
+t^4+(1-t^4)=1 [cyclic Belyi] | 0 | 4 | 6 | 24 | 24 | 1.0 | 12 | 6 | 3 | 0 | 0 | True
+t^5+(1-t^5)=1 [cyclic Belyi] | 0 | 5 | 7 | 30 | 36 | 1.2 | 15 | 8 | 4 | 0 | 0 | True
+t^6+(1-t^6)=1 [cyclic Belyi] | 0 | 6 | 8 | 36 | 36 | 1.0 | 18 | 10 | 5 | 0 | 0 | True
+(t^3+3t)^2+(3t^2+8)=(t^2+2)^3 [Davenport-Stothers] | 0 | 6 | 8 | 36 | 36 | 1.0 | 18 | 10 | 5 | 0 | 0 | True
+T_3^2-(t^2-1)U_2^2=1 [Chebyshev Belyi] | 0 | 6 | 8 | 36 | 36 | 1.0 | 18 | 10 | 5 | 0 | 0 | True
+T_4^2-(t^2-1)U_3^2=1 [Chebyshev Belyi] | 0 | 8 | 10 | 48 | 48 | 1.0 | 24 | 14 | 7 | 0 | 0 | True
+T_5^2-(t^2-1)U_4^2=1 [Chebyshev Belyi] | 0 | 10 | 12 | 60 | 60 | 1.0 | 30 | 18 | 9 | 0 | 0 | True
+t^5+((t+1)^5-t^5)=(t+1)^5 | 0 | 5 | 7 | 30 | 36 | 1.2 | 15 | 8 | 4 | 0 | 0 | True
+t^2(t-1)^3 + (2t^5+7) [generic-ish] | 0 | 5 | 12 | 30 | 36 | 0.6 | 30 | 18 | 4 | 5 | 5 | True
+t^3(t+2)+...=(t-1)^2(t+3)^2 | 0 | 4 | 8 | 24 | 24 | 0.667 | 18 | 10 | 3 | 2 | 2 | True
+random degree 6 | 0 | 6 | 18 | 36 | 36 | 0.375 | 48 | 30 | 5 | 10 | 10 | True
+t^3+1=(t+1)^3 over F_3 | 3 | 3 | 3 | 18 | 24 | 4.0 | 3 | 0 | 2 | -2 | None | KS=0
+t^9+1=(t+1)^9 over F_3 | 3 | 9 | 3 | 54 | 60 | 10.0 | 3 | 0 | 8 | -8 | None | KS=0
+t^5+1=(t+1)^5 over F_5 | 5 | 5 | 3 | 30 | 36 | 6.0 | 3 | 0 | 4 | -4 | None | KS=0
+t^25+1=(t+1)^25 over F_5 | 5 | 25 | 3 | 150 | 156 | 26.0 | 3 | 0 | 24 | -24 | None | KS=0
+t^7+1=(t+1)^7 over F_7 | 7 | 7 | 3 | 42 | 48 | 8.0 | 3 | 0 | 6 | -6 | None | KS=0
+t^49+1=(t+1)^49 over F_7 | 7 | 49 | 3 | 294 | 300 | 50.0 | 3 | 0 | 48 | -48 | None | KS=0
+t^5+((t+1)^5-t^5+t) over F_7 | 7 | 5 | 10 | 30 | 36 | 0.75 | 24 | 14 | 4 | 3 | 3 | True
+n = deg lambda = deg F^1(Ad) = 2 deg omega(stable); degj should be 6n; dDmin = 12*ceil(n/2) (6n iff semistable);
+ratio = deg Delta_min / (6(s-2)) (Szpiro <= 1 for semistable); h21 = 2g-2+s-n must equal #zeros of KS section (check).
+char p rows: h30 = n-1 would exceed dimpar/2 => Hodge argument fails; KS = 0 since lambda in K^p.
