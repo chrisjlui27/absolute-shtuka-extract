@@ -1,0 +1,10 @@
+import AbsoluteShtuka.LFunctions.StripUnfold
+#print axioms AbsoluteShtuka.LFunctions.petersson_ge_const
+#print axioms AbsoluteShtuka.LFunctions.peterssonLowerBoundExp_zero
+#print axioms AbsoluteShtuka.LFunctions.szpiro_of_degree_exp
+#print axioms AbsoluteShtuka.LFunctions.szpiro_of_abc_via_degree
+#print axioms AbsoluteShtuka.LFunctions.gamma0_strip_eq_one_or_neg_one
+#print axioms AbsoluteShtuka.LFunctions.strip_le_two_petersson_of_lt
+#print axioms AbsoluteShtuka.LFunctions.coeffMass_le_two_petersson
+#print axioms AbsoluteShtuka.LFunctions.peterssonLowerBound_of_mass
+#print axioms AbsoluteShtuka.LFunctions.szpiro_of_degree_mass
