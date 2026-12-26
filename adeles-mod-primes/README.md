@@ -21,3 +21,12 @@ Build: `lake exe cache get` inside `.lake/packages/mathlib`, then `lake build` (
 | `SharedMeter` | one law shared across primes costs ≥ M·min log ℓ (shared meter infinite); CRT Haar product. |
 | `AffineLayer` | full Theorem-B no-go for scalar layers on ℤ/8; Hilbert layers with the chain bound die on ℤ/3, ℤ/4 (Cauchy–Schwarz). |
 | `LefschetzCount` | no S-unit triple without 2 ∈ S; |2^m − 3^k| = 1 core case. |
+
+## Round 3
+| Module | Content |
+|---|---|
+| `DeltaWronskian` | Buium δ_p: v_p drop by exactly 1, Fermat-quotient form, carry and twisted Leibniz rules; per-prime Wronskian v_p(W3_p) = v_p(abc) − 1 at every p ∣ abc (LTE); Σ log p·drop = log rad; glued Wronskian with Mason bound ⇔ c ≤ K·rad (abc restated); ε = 0 false. |
+| `MasonTemplate` | function-field first main theorem + Mason–Stothers (Mathlib `Polynomial.abc`) in the P1Truncated API; `SecondMainTheoremData`; over ℤ every field holds except the derivation (Der ℤ = 0), `IntNondeg` the single missing hypothesis. |
+| `ConeLayer` | two-step join lemma; ℤ/3 tripod cone layer; ℤ/4 no layer in a cone over a tree. |
+| `CarrySupport` | carry position rules (no carry at positions ≤ max v_ℓ), small-partner rule, Lucas form; abc excess = Σ(v_ℓ c − 1) log ℓ ≤ carry depth. |
+| `LawPerPrime` | two-prime gadget kills couplings separating cheap sets; product couplings suffice; leg-coupling counterexample; triangle mass bound for σ^tr_ℓ. |
