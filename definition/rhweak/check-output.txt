@@ -1,0 +1,11 @@
+ℹ [19341/19343] Built CheckRHWeak (3.9s)
+CheckRHWeak.lean:5:0: 'ShtukaRHWeak.riemannHypothesis_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckRHWeak.lean:6:0: 'ShtukaRHWeak.numberField_riemannHypothesis_of_workingDefinition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CheckRHWeak.lean:7:0: 'ShtukaRHWeak.riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckRHWeak.lean:8:0: 'AdelicModel.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (19343 jobs).
+
+--- abc in the fork: lake build New.WittVanishing.DigitHeight.ProjectionsAndTails
+error: src/New/WittVanishing/DigitHeight/ProjectionsAndTails.lean:129:6: Invalid field `dist_truncate_sq_le`: The environment does not contain `FiltrationCone.dist_truncate_sq_le`
