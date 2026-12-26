@@ -1,0 +1,6 @@
+17 match to degree 77 : True
+19 match to degree 85 : True
+23 match to degree 101 : True
+29 match to degree 125 : True
+31 match to degree 133 : True
+37 match to degree 157 : True
