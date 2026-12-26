@@ -1,0 +1,12 @@
+# roots: first block = P.ArtinLFunctions.ArtinHolomorphy.ValDual (Q route); second = P.ArtinLFunctions.ArtinHolomorphy.ExtendedRiemannHypothesis (L route)
+P.BoxTileEstimates.TiledBoxFamilies.DistIdentity True
+P.GaloisReductionEstimates.CoordinateRenamings.ValueNonpos2 True
+P.GaloisGeometryBaseChange.BaseChangeData.Ext False
+P.IntegralSubmoduleSystems.PrimeIdealComponents.ResResSub False
+2552
+P.GaloisGeometryBaseChange.BaseChangeData.Ext True
+P.IntegralSubmoduleSystems.PrimeIdealComponents.ResResSub True
+P.IntegralSubmoduleSystems.PrimeIdealComponents.GrpOverIdentity True
+P.GaloisReductionEstimates.CoordinateRenamings.ValueNonpos True
+P.BoxTileEstimates.TiledBoxFamilies.DistIdentity False
+3894
