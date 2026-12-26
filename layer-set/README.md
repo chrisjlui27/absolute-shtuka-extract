@@ -1,5 +1,15 @@
 # The set of all layers (debate plan, step "space of layers")
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/layer-set/referee/referee-layer-set-ceiling.md`. The headline results stand and convexity was recompiled. The text below is unchanged.
+
+- "Truncated cone with apex L₀" should read "star-shaped towards the classical datum, c linear on each segment". Nothing shows a ray continues past L, and by the top-face lemma it cannot in general: each ray stops where the mass of {V = 0} runs out, not at a common ceiling.
+- "Never a point" / "non-uniqueness is unconditional" holds only when the layer constant may be any c > 0. In Sernau's literal type with the fixed e⁻⁵ it needs a layer with c > e⁻⁵ or a second layer, and neither is proved. `mix_injective` only says two different layers span a segment.
+- The classical datum L₀ is not constructed in Lean; `NondegAt.mix_classical` is about bare log volumes with the hypothesis ℓ(f₀) = 0. That L₀ meets every field but non-degeneracy is confirmed on paper.
+- The ceiling c ≤ 5 is superseded by 0.8806 for layers (top-face memo).
+- Unverified: "Galois orbits add infinitely many more layers"; that the t → 0 limit is removable (the lemma exists; the trace was not checked); that the Banach mean can be replaced by compactness. "Strassen leaves the Definition" is a judgement about the rung, not a theorem.
+
 26 Dec 2026. Paper first, then the convexity, radial and ceiling claims compiled in Lean (§10, PR on branch claude/project-thread-togqgu, folder layer-set/). Source read: Sernau `lsernau/abc-lean` @6b1a33c,
 `src/New/Model/Gaussian/LogVolume/Basic.lean` (ConvexLogVolume, GaussianLogVolume, HasOrderGE, pairLogVolume),
 `ProductFormula/Defs.lean` (LocalLogVolumeFamily, RankFamily), `ProductFormula/InvariantMean.lean`,

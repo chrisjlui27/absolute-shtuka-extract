@@ -1,5 +1,13 @@
 # Does a bare layer constant c > 0 suffice for abc? (Dec 26)
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-abc-working-definition/referee-report.md`. The theorem rebuilds and the patch is a true generalisation that weakens nothing silently.
+
+- Framing. abc is an unconditional theorem of the same tree, and the c > 0 theorem (constant exp(2^2^(12·max(n, τ) + 89))) is, as a statement, weaker than Sernau's unconditional one. Its content is the dependency fact: the proof term does not pass through the existence theorems.
+- "Chernoff tail stays needed" and "abc fails without thin tails" are corrected. The evidence (PR 72's fork) is that Sernau's abc proof stops compiling at one read site when the thin-tail field is deleted. That is a dependency of this proof, not a failure of abc.
+- Whether c > 0 is a strictly weaker hypothesis than c ≥ e⁻⁵ is unverified: nothing here shows a datum with small c that has no rescaling to c ≥ e⁻⁵.
+
 **Verdict: yes, compiled.** The working Definition over ℚ, with homogeneity and the Chernoff
 tail but **without** `LayerScale` (c ≥ e⁻⁵), gives abc in Lean. Axioms: `propext`,
 `Classical.choice`, `Quot.sound`. Sernau's existence theorem is not in the closure. The constant

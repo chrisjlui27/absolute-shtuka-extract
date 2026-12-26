@@ -1,5 +1,17 @@
 # working/: the working Definition as a Lean structure, and abc from it (Dec 25)
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-abc-working-definition/referee-report.md`. Nothing that Lean checks was wrong. The text below is unchanged except where marked.
+
+- Framing. abc is already an unconditional theorem of the same tree, so "Definition ⇒ abc" is trivially true as a bare implication. The whole content of this result is a dependency fact: Sernau's abc proof runs from this datum as its only model input, and the proof term does not pass through the existence theorems. It is not evidence that the Definition is the right object, since any theorem of the tree threads the same way. Quote the headline as the dependency fact.
+- "c must be quantitative, c ≥ e⁻⁵; c ≠ 0 does not map" is false. PR 73 compiles abc from any c > 0, and the referee confirmed that build.
+- "Used" in the clause table means "read by the proof term". No field was tested for necessity. That `Homogeneous` and `ChernoffTail` "must be added" is unverified as necessity: they are fields of Sernau's datum and his proof reads them. "Rigidity on profile 0 does not give homogeneity" is asserted without a counter-model.
+- The round trip is a retraction, not an equivalence. Family → working Definition → family is the identity by `rfl`. The other composite forgets the constant c and returns c = e⁻⁵.
+- "Over ℚ alone" means the datum is indexed by ℚ. A datum over ℚ already contains, for each prime, a log volume on matrices over the ring of all algebraic integers.
+- The module counts for clauses 4 to 7 reproduce. That those modules are the clauses is our identification, not a Lean fact.
+- "Clause 8 idle" means no clause-8 (counted-prime) Frobenius in the closure. The closure contains 110 Mathlib Frobenius constants, so never write "no Frobenius".
+
 `WorkingDefinition K` (`WorkingDefinition/Basic.lean`) states the clauses of the progress summary
 (rev 101) that can be hypotheses on a datum, in their closest Lean reading on Sernau's tree, and maps
 the structure onto Sernau's `LocalLogVolumeFamily` / `AdelicModel`. `WorkingDefinition/Abc.lean`

@@ -1,5 +1,17 @@
 # Kato heights for the abc triple itself
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-kato-motive/referee-report.md`. The strong claims (height = κ log c, conductor = rad) are confirmed. The text below is unchanged except where marked.
+
+- "Clause 1 vs Kato: the half match becomes a full match" is downgraded. What matches is the classical picture of clause 1 (Schmidt height, Δ_p with all profiles zero). Both sides are Weil heights of the point (a : b : c) for the same line bundle, so they agree up to scale and O(1) automatically. It should read: both reduce to the naive height of the point, and this gives no information about the Definition's non-classical part. It is not evidence that the Definition's height is Kato's.
+- "Hilbert norm, κ = 3": the arithmetic is right, but the Hilbert (max − min) norm is not a polarisation, so this is not literally a Kato height. With the S₃-invariant form, κ = √6 and the finite part is √(2/3)·log(abc). The two inequalities are unchanged up to that scale.
+- The numerics cover 27 distinct triples, not 28 (1 + 4374 = 4375 appears twice).
+- Conductor = rad(abc) is standard and not new (track 26 had it). The Lean `conductor_eq_rad` proves only that ∏_{p|abc} p¹ = rad(abc) for a hand-defined exponent; the Galois step is on paper.
+- "Szpiro" here means Szpiro restricted to Frey curves.
+- Kato's Remark 2.5.5 rests the g = 1 case on Mochizuki's preprint, so it is a remark about a claimed proof.
+- "The Definition holds the conductor" (field-14 index at n = 1) is still a reading: nobody has checked that the abc proof applies the Schmidt law to the scalar abc at n = 1.
+
 Dec 26 2026. Thread "Define Kato heights for the triple". Big project (b) of §6.4 in
 `l-functions-motives/memo.md` (PR 82): apply Kato's height of a motive to the triple a + b = c
 directly, not to the Frey motive, and test the "half a match" with clause 1 of the Definition
@@ -61,7 +73,7 @@ Prop. 1.4.18, motivic Vojta Questions 4–6 and Remark 2.5.5).
    height comes from the relation a + b = c**, which is exactly where the Kodaira–Spencer map of the
    Legendre family (ω² ≅ Ω¹(log cusps) on X(2) = ℙ¹ ∖ {0,1,∞}) lives. **[K, R]**
 
-6. **Clause 1 vs Kato on the triple: the "half a match" becomes a full match on the height side,
+6. [Corrected 26 Dec 2026: the match is automatic and is not evidence; see the referee corrections at the top.] **Clause 1 vs Kato on the triple: the "half a match" becomes a full match on the height side,
    and the Definition holds more.**
    - Same per-prime datum. The triple is a rank-2 configuration whose Plücker vector is (a, b, c)
      (the relation vector). Clause 1's local height Δ_p(β) = max_I(β_I − ord_p p_I) is a tropical

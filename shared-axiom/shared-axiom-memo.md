@@ -1,5 +1,16 @@
 # Clause 8 and clause 5+7 as one axiom: Frobenius as time log ℓ of the digit flow
 
+## Referee corrections (26 Dec 2026)
+
+Applied from the independent Fable referee report `research/referee-dec26/item6-shtuka-gaps-clause8/referee-report.md`. The closure table reproduces and the Lean compiles. The text below is unchanged.
+
+- "One axiom" is not established. The memo shows that abc and RH share lemmas. It does not exhibit one statement from which both follow; clause F is stated only in prose. The memo's own third reading ("hierarchy, not symmetry") is the accurate one: base → Witt action → abc, with Galois sheets added for RH.
+- "The same Frobenius pull-back law (C4) serves both sides" is wrong at lemma level. `leastSaturating_pow_smul` (abc side) does not have C4 in its closure; it rests on `fibre_hnFiltration_pullback`, `hasFibres_pow_char` and `map_pow_primeFieldPoint`. The two RH-only pull-back lemmas rest on C4 and on none of those three. C4 and `fibre_hnFiltration_pullback` are independent. The only items common to both Frobenius uses are the definition `RationalMap.pow` and `le_multiplicity_pow_char`. C4 reaches the Witt action through the torus maps, not through Frobenius, and C4 is not in the spectral measure's closure (§4's sentence saying otherwise is a slip). Fair wording: both sides use "pull-back along u ↦ u^p multiplies contact by p" through two different, independent theorems.
+- "Clause 8 is not a separate axiom, it is a corollary" is unverified. Clause 8 still needs the residue law, a 763-line Stepanov-type argument, RH-only lemmas and the Galois datum; nobody has written the derivation.
+- "abc cannot come from the clause-8 side" is unverified; point 3 of its argument is circular.
+- The comparisons to Scholze are against a paraphrase (see the shtuka-gaps correction). "The closest match so far to Scholze's shtuka axiom" is acceptable for the flow-line and time-p rows only; "differentials ↔ the affine half" is not supported.
+- The rival reading (a Kummer-sheet count to pick abc's prime) was tested later: no.
+
 Dec 25 2026. Thread "Test the eighth clause as a shared axiom". Takes up §4 of `research/eighth-clause-rh/eighth-clause-memo.md` (PR 57) together with `research/witt-from-relation/` (PR 54).
 
 **Marks.** **[L]** checked today on a compiled build (proof-term closures, or a Lean proof). **[S]** read in a source file head or docstring. **[R]** our reading.
