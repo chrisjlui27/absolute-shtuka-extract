@@ -1,0 +1,14 @@
+warning: Arithmetic: repository has local changes:
+  /home/user/absolute-shtuka-extract/definition/.lake/packages/Arithmetic
+'LayerConstant.abc_explicit_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerConstant.abc_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerConstant.abc_of_gaussianLayerWith' depends on axioms: [propext, Classical.choice, Quot.sound]
+closure: 98744 constants
+contains AdelicModel.nonempty: false
+contains AdelicModel.exists_tailExp_eq_zero: false
+contains Gaussian.LocalLogVolumeFamily.nonempty: false
+contains Gaussian.LocalLogVolumeFamily.exists_layerExp_eq_zero: false
+contains DigitHeight.exists_heightScales: false
+contains DigitHeight.exists_heightScales_of_definition: true
+contains AdelicModel.exists_of_localLogVolumeFamily: true
+contains Gaussian.GaussianLogVolume.layerExp: true

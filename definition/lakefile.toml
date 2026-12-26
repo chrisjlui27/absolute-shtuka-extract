@@ -78,3 +78,15 @@ leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
 [[lean_lib]]
 name = "CheckWorkingQ"
 leanOptions = { maxSynthPendingDepth = 3 }
+
+# Layer-constant test (Dec 26): abc from a layer constant c > 0 alone. Needs Sernau's tree patched
+# with layer-constant/sernau-layer-constant.patch (see layer-constant/README.md); not a default target.
+[[lean_lib]]
+name = "LayerConstant"
+srcDir = "layerconstant"
+globs = ["LayerConstant.+", "LayerConstant"]
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "CheckLayerConstant"
+leanOptions = { maxSynthPendingDepth = 3 }
