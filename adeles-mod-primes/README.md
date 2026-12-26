@@ -30,3 +30,11 @@ Build: `lake exe cache get` inside `.lake/packages/mathlib`, then `lake build` (
 | `ConeLayer` | two-step join lemma; ℤ/3 tripod cone layer; ℤ/4 no layer in a cone over a tree. |
 | `CarrySupport` | carry position rules (no carry at positions ≤ max v_ℓ), small-partner rule, Lucas form; abc excess = Σ(v_ℓ c − 1) log ℓ ≤ carry depth. |
 | `LawPerPrime` | two-prime gadget kills couplings separating cheap sets; product couplings suffice; leg-coupling counterexample; triangle mass bound for σ^tr_ℓ. |
+
+## Round 4
+| Module | Content |
+|---|---|
+| `EpsTemplate` | ε-relaxed template ⇔ abc(ε/(1−ε)); `PerPrimeSMTData` (Buium axioms force δ_p uniquely), every finite-place field instantiated over ℤ, only `ArchField` left and it ⇔ abc(ε) (`only_archimedean_missing`); leg-invariant truncating W vanishes at x=1; k[X] Wronskian is local at every prime and at ∞. |
+| `DeltaInfinity` | δ_∞ x = x log|x|: Leibniz, unique continuous Leibniz map, limit of rescaled Buium δ_p as p→1, addition defect = entropy carry, W_∞ identities. |
+| `CatCarrier` | rigidity arithmetic at ℤ/4; directions at D not graph-like (no 2-dim CAT(1) carrier); exact carrier identities for 10 of 14 partitions in tripod ∗ S². |
+| `PrimeLevelCone` | tree no-go criterion and at every m ≥ 4 (prime too); no independent pairs at prime levels; pair law (angle form); 4-step chains not tree-like. |
