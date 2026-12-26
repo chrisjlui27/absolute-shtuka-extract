@@ -79,6 +79,27 @@ leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
 name = "CheckWorkingQ"
 leanOptions = { maxSynthPendingDepth = 3 }
 
+# Sernau's Riemann-hypothesis proof with the Definition as a hypothesis (Dec 25): copies of the five
+# modules between the one existence call (in Castelnuovo–Severi) and `Theorems.Riemann`, plus the
+# working Definition over `ℚ(i)`. Its declarations share names with Sernau's originals.
+[[lean_lib]]
+name = "ShtukaThreadedRH"
+srcDir = "threadedrh"
+globs = ["ShtukaThreadedRH.+", "ShtukaThreadedRH"]
+leanOptions = { autoImplicit = false, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "CheckRH"
+leanOptions = { maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "ClauseReport"
+srcDir = "clausereport"
+
+[[lean_lib]]
+name = "CheckRHAbc"
+leanOptions = { maxSynthPendingDepth = 3 }
+
 # The Definition pruned to what abc reads (Dec 25): clauses 1 + 2 + three conditions = Sernau's
 # datum; clauses 3–6 and clause F as consequences (folder pruned/).
 [[lean_lib]]
