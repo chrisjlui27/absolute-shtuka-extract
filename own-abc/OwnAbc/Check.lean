@@ -1,0 +1,52 @@
+import OwnAbc.Abc
+import OwnAbc.Audit
+
+/-! # Checks: axioms, and the closure audit of every "ours" step and every imported piece -/
+
+-- the end result
+#print axioms OwnAbc.abc
+#print axioms OwnAbc.abc_of_datum
+
+-- ours: each must list 0 repository theorems
+#audit_ours OwnAbc.abc_of_radicalBound
+#audit_ours OwnAbc.abc_of_radicalBounds
+#audit_ours OwnAbc.primePowerGrouping
+#audit_ours OwnAbc.smallRadicalEncoding
+#audit_ours OwnAbc.encodingPolynomialsAdmissible
+#audit_ours OwnAbc.Params.parametersAdmissible
+#audit_ours OwnAbc.Count.countClosesAtLevel
+#audit_ours OwnAbc.Bridge.countingFits
+#audit_ours OwnAbc.ev_grpOver_wittVector
+#audit_ours OwnAbc.contradiction
+#audit_ours OwnAbc.criterion_mono
+#audit_ours OwnAbc.radicalBound_of_budget
+#audit_ours OwnAbc.Bridge.radicalBounds_give_abc
+#audit_ours OwnAbc.Bridge.smallRadicalEncoding
+#audit_ours OwnAbc.Bridge.encodingPolynomialsAdmissible
+#audit_ours OwnAbc.Bridge.parametersAdmissible
+
+-- imported: the size of what each brings in (repository theorems in its closure)
+#audit_ours AbsoluteShtuka.Proof.countingFits
+#audit_ours AbsoluteShtuka.Proof.cutoff_le_tower
+#audit_ours AbsoluteShtuka.Proof.auxiliaryForm
+#audit_ours AbsoluteShtuka.Proof.wittElimination
+#audit_ours AbsoluteShtuka.Proof.stageSpaceNonzero
+#audit_ours AbsoluteShtuka.Proof.certificate_mem_nullSpace
+#audit_ours AbsoluteShtuka.Proof.wittInterpolation
+#audit_ours AbsoluteShtuka.Proof.criterionBudget_of_coprime
+#audit_ours AbsoluteShtuka.Proof.coprimeBudget_of_ruleBudget
+#audit_ours AbsoluteShtuka.Proof.ruleBudget_of_goodPrimes
+#audit_ours AbsoluteShtuka.Proof.digitModelPinch
+#audit_ours AbsoluteShtuka.Proof.arakelovDegree_exists
+#audit_ours AbsoluteShtuka.Proof.degree_bound
+#audit_ours AbsoluteShtuka.Proof.liftFamily
+#audit_ours AbsoluteShtuka.Proof.rootPrimeData_of_lifts
+#audit_ours AbsoluteShtuka.Proof.scaleChoice
+#audit_ours AbsoluteShtuka.Proof.goodPrimeSelection_of_geometry
+#audit_ours AbsoluteShtuka.Proof.criterionBudget_of_geometry
+#audit_ours AbsoluteShtuka.Chain.step8_dualNumber
+#audit_ours AbsoluteShtuka.Chain.step10_flat_of_lowerBound
+#audit_ours AbsoluteShtuka.Chain.step11_existence_of_flat
+#audit_ours AbsoluteShtuka.Chain.existence
+#audit_ours OwnAbc.abc_of_datum
+#audit_ours OwnAbc.abc

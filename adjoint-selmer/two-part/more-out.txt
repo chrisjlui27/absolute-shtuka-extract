@@ -1,0 +1,21 @@
+R2=0.285  const:+1.800 E2extra:+0.147 Tam:+0.547 t2:-0.892 rank:+0.555 LL=sum v2(v_q Delta):+0.004 LLnonsplit:+0.074 v2(abc):+0.177
+R2=0.287  const:+1.301 E2extra:+0.143 Tam:+0.557 t2:-0.785 rank:+0.561 LL=sum v2(v_q Delta):-0.050 LLnonsplit:+0.080 v2(abc):+0.143 log c:+0.094
+R2=0.289  const:+2.151 E2extra:+0.145 Tam:+0.530 t2:-1.006 rank:+0.552 LL=sum v2(v_q Delta):+0.107 LLnonsplit:+0.077 v2(abc):+0.174 sum_q v_q(Delta) odd:-0.042
+v2(abc)= 1 n 1284 excess mean 3.89
+v2(abc)= 2 n 2804 excess mean 4.25
+v2(abc)= 3 n 2209 excess mean 4.62
+v2(abc)= 4 n 7712 excess mean 3.84
+v2(abc)= 5 n 3659 excess mean 5.05
+v2(abc)= 6 n 2717 excess mean 5.93
+v2(abc)= 7 n 2116 excess mean 4.79
+v2(abc)= 8 n 1545 excess mean 6.77
+v2(abc)= 9 n 1184 excess mean 4.65
+v2(abc)= 10 n 936 excess mean 5.58
+v2(abc)= 11 n 692 excess mean 4.54
+v2(abc)= 12 n 446 excess mean 7.68
+v2(abc)= 13 n 320 excess mean 4.68
+v2(abc)= 14 n 191 excess mean 5.61
+v2(abc)= 15 n 119 excess mean 5.06
+within-N R2=0.248  E2extra:+0.094 Tam:+0.326 t2:-0.000 rank:+0.229 LL=sum v2(v_q Delta):+0.204 LLnonsplit:+0.111 v2(abc):+0.111 log c:+0.146
+within-N R2=0.241  E2extra:+0.096 Tam:+0.319 t2:-0.000 rank:+0.204 LL=sum v2(v_q Delta):+0.304 LLnonsplit:+0.108 v2(abc):+0.158 sum_q v_q(Delta) odd:-0.015
+within-N R2=0.240  E2extra:+0.097 Tam:+0.326 t2:+0.000 rank:+0.207 LL=sum v2(v_q Delta):+0.268 LLnonsplit:+0.109 v2(abc):+0.159

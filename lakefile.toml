@@ -63,3 +63,9 @@ name = "OAIModularity"
 srcDir = "modularity"
 globs = ["OAI.+"]
 leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "OwnAbc"
+srcDir = "own-abc"
+globs = ["OwnAbc.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }

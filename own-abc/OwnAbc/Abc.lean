@@ -1,0 +1,61 @@
+import OwnAbc.S05Assembly
+import AbsoluteShtuka.Chain
+
+/-!
+# abc along our chain, with every step marked "ours" or "imported"
+
+This is the top of the level-2 proof: our own organization of the abc proof in Alpöge's release, following the
+11-step readable chain. Each step is either **ours** (a proof written here from our own understanding, using
+Mathlib and only the release's *definitions*, checked by `OwnAbc.Check` and the closure audit) or **imported**
+(a theorem of the release, or of an earlier thread of this project, used as is). The imported list is the precise
+to-do list for an independent proof.
+
+| step | content | status | Lean |
+|---|---|---|---|
+| 1 | radical bounds above tower cutoffs ⇒ abc | ours | `abc_of_radicalBound`, `abc_of_radicalBounds` |
+| 2a | grouping prime powers | ours | `primePowerGrouping` |
+| 2b | small radical ⇒ encoded point with high multiplicities | ours | `smallRadicalEncoding` |
+| 3a | Witt interpolation on a box | imported | inside `criterionBudget_of_geometry` |
+| 3b | Witt derivative elimination (needs Witt, not jets) | imported | inside `stageSpaceNonzero` |
+| 4 | coprime-divisor budget ⇒ integer criterion budget | imported | inside `criterionBudget_of_geometry` |
+| 5a | Siegel count: an auxiliary form exists | imported | inside `stageSpaceNonzero` |
+| 5b | certificate `(X₁(X₀+X₁))^(2κ+1)` in the stage-2 null space | imported | `certificate_mem_nullSpace` |
+| 5c | encoding polynomials have small degree and coefficients | ours | `encodingPolynomialsAdmissible` |
+| 5d | contradiction: good prime vs small radical | ours | `contradiction` |
+| 5e | assembly at the level-`j` parameters | ours | `radicalBound_of_budget` |
+| 5f | the level-`j` parameters are admissible (depth `2^(4j − ⌊j/11⌋ − 2)`) | ours | `Params.parametersAdmissible` |
+| 5g | the Siegel count closes at those parameters (harmonic Witt gain) | ours | `Count.countClosesAtLevel` |
+| 5h | the geometry's cutoffs sit below `tower 2 (12j + 65)` | imported | `cutoff_le_tower` |
+| 6 | the datum: one `ArithmeticGaussianGeometry` | the stated input | `Datum` |
+| 7 | datum ⇒ good primes ⇒ criterion budget | imported | `criterionBudget_of_geometry` |
+| 8–11 | existence of the datum | imported | `AbsoluteShtuka.Chain.existence` |
+-/
+
+namespace OwnAbc
+open AbsoluteShtuka.Proof
+
+/-- **The datum**, the stated input: one `ArithmeticGaussianGeometry` (Alpöge's release object; this project's
+"shtuka" of track 36). Definition v4's adelic model is Sernau's corresponding object; the release does not read it. -/
+abbrev Datum : Type 1 := Geometry
+
+/-- Step 1, final form (ours): radical bounds at every level `j ≥ 2` above cutoffs `B_j ≤ tower 2 (12j + 65)`
+give effective abc with constant `tower 3 (12n + 90)`. -/
+theorem abc_of_radicalBounds (B : ℕ → ℕ) (hR : ∀ j, 2 ≤ j → RadicalBoundAbove j (B j))
+    (hB : ∀ j, 2 ≤ j → B j ≤ tower 2 (12 * j + 65)) : OwnAbc.AbcInequality := by
+  intro n
+  have h := abc_of_radicalBound n (B (n + 2)) (12 * n + 89) (by
+    have := hB (n + 2) (by omega); rwa [show 12 * (n + 2) + 65 = 12 * n + 89 by ring] at this)
+    (hR (n + 2) (by omega))
+  rwa [show 12 * n + 89 + 1 = 12 * n + 90 by ring] at h
+
+/-- **abc from the datum.** Ours: steps 1, 2, 5c, 5d, 5e, 5f, 5g and this assembly. Imported: the rest (see the table). -/
+theorem abc_of_datum (A : Datum) : AbcStatement.AbcInequality :=
+  (Bridge.abcInequality_iff).mp <| abc_of_radicalBounds _
+    (radicalBound_of_budget Bridge.countingFits Bridge.parametersAdmissible stageSpaceNonzero Bridge.encodingPolynomialsAdmissible
+      certificate_mem_nullSpace geometryBudget (criterionBudget_of_geometry A))
+    (fun j hj => by rw [Bridge.tower_eq]; exact cutoff_le_tower j hj)
+
+/-- **abc**, with the existence of the datum imported (steps 8–11). -/
+theorem abc : AbcStatement.AbcInequality := AbsoluteShtuka.Chain.existence.elim abc_of_datum
+
+end OwnAbc
