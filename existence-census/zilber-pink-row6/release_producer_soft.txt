@@ -1,0 +1,43 @@
+### ultra 10
+   PureShimura.N.endInProof.iioIffEval P/PureShimuraVarieties/HermitianSymmetricDomains/PowThreeMulVecInjective [78]
+   PureShimura.N.A.SubmoduleMvPolynomialCondition.existsSubmoduleDual P/PureShimuraVarieties/HermitianSymmetricDomains/Shift [116, 117]
+   PureShimura.N.NumberFieldHeightOneSpectrum_7.subalgebraGt P/PureShimuraVarieties/HermitianSymmetricDomains/SubalgebraGt [9, 49]
+   PureShimura.N.A.tendstoGtFilter_6 P/PureShimuraVarieties/HermitianSymmetricDomains/Submodule2 [12]
+   PureShimura.N.A.zMembership P/PureShimuraVarieties/HermitianSymmetricDomains/Submodule2 [130]
+   PureShimura.N.endInProof.subringInProof_99 P/PureShimuraVarieties/HermitianSymmetricDomains/Subring [14]
+   PureShimura.AutomorphicForms.UltrafilterFilterCondition_2 P/PureShimuraVarieties/LieLattices/AtTopIsCompact [43]
+   PureShimura.AutomorphicForms.B.filterEqOne P/PureShimuraVarieties/LieLattices/FilterEqOne [82, 83]
+   PureShimuraFromComplexityBound.subringInProof_128 P/SiegelModularVarieties/PureShimuraAssembly/LieBoth [256]
+   PureShimura.AutomorphicForms.B.mvPolynomialCondInr P/SiegelModularVarieties/PureShimuraAssembly/Shift [187]
+### zorn 0
+### hb 1
+   PureShimura.MonodromyFramework.submoduleCompletion_3.completionEqZero P/SiegelModularVarieties/UniformizingMaps/DifferentiableOnMemBallIffNorm [104]
+### baire 1
+   PureShimura.GaloisActionOnPoints.CosAddSinAddTheory.gen P/PureShimuraVarieties/SymplecticEmbeddings/TopologicalClosureCosSqArctan [127]
+### cpt 8
+   Arithmetic.AbelianHeights.matrixEqOfReal_3 P/FaltingsHeightBounds/SiegelReduction/EqZeroOrPosOneMem [262]
+   Arithmetic.AbelianHeights.hliftZeroLocus P/FaltingsHeightBounds/SiegelReduction/HliftZeroLocus [348]
+   PureShimura.MonodromyFramework.elimFiniteSubcoverMemI P/SiegelModularVarieties/BoundedRealizations/ElimFiniteSubcoverMemI [69]
+   PureShimura.N.A.SubmoduleMvPolynomialCondition.existsSubmoduleDual P/PureShimuraVarieties/HermitianSymmetricDomains/Shift [116]
+   PureShimura.L.isClosedSubmodule_2 P/PureShimuraVarieties/HermitianSymmetricDomains/StatementEqProofType [97]
+   SymplecticEmbeddingZilberPink.MapContinuousIsBoundedSMulTheory.lam P/SiegelSubdomainBounds/SymplecticEmbeddingZilberPink/Chart [10]
+   SymplecticEmbeddingZilberPink.RankConjTransposeMulSelfMatrixConjTheory.affineHeightIdeal.productSubmodules P/SiegelSubdomainBounds/SymplecticEmbeddingZilberPink/ProductSubmodules [20]
+   PureShimura.TorCondition.vanishingIdealIff P/SiegelModularVarieties/PureShimuraAssembly/VanishingIdealIff [95]
+### tilt 0
+### iso 1
+   algebraMapEqF P/SiegelModularVarieties/NoetherianClosedSets/FiniteTypeOut [19]
+### choice 9
+   PureShimura.AutomorphicForms.IntermediateFieldAdjoinCondition.varAtlas P/PureShimuraVarieties/GaloisActionOnPoints/CardLinearIndependentCondition [177]
+   PureShimura.AutomorphicForms.IntermediateFieldAdjoinCondition.addBoundMvPolynomial_2 P/PureShimuraVarieties/GaloisActionOnPoints/CardLinearIndependentCondition [284]
+   PureShimura.GaloisActionOnPoints.EventuallyEqOfMemInterSelfTheory.linearIndependentIdentity P/PureShimuraVarieties/GaloisActionOnPoints/EventuallyEqOfMemEqOn [29]
+   PureShimura.GaloisActionOnPoints.EventuallyMemNhdsWithinIffEqOrNeTheory.mvPolynomialIffHyperfilter P/PureShimuraVarieties/GaloisActionOnPoints/MemOfMemNhdsWithinTendstoNhdsUniqueOfEventuallyEq [88]
+   PureShimura.GaloisActionOnPoints.PosSemidefTraceSmulTheory.tailGtClosureMono P/PureShimuraVarieties/GaloisActionOnPoints/MemOfSupersetInterMemNhdsWithin [8]
+   PureShimura.AutomorphicForms.IntermediateFieldAdjoinCondition.conclusionInProof P/PureShimuraVarieties/HermitianSymmetricDomains/Noeth [117]
+   PureShimura.AutomorphicForms.IntermediateFieldAdjoinCondition.singleMembershipToSubmodule P/PureShimuraVarieties/HermitianSymmetricDomains/Noeth [196]
+   PureShimura.MonodromyFramework.connectedComponentInSubsetMem P/SiegelModularVarieties/BoundedRealizations/ConnectedComponentInSubsetMem [114]
+   PureShimura.AutomorphicForms.IntermediateFieldAdjoinCondition.depEqZero_3 P/PureShimuraVarieties/HermitianSymmetricDomains/Noeth [156]
+### germ 3
+   PureShimura.GaloisActionOnPoints.Ab.Et P/PureShimuraVarieties/GaloisActionOnPoints/CoeEqGerm [38]
+   PureShimura.GaloisActionOnPoints.Ab.mono P/PureShimuraVarieties/GaloisActionOnPoints/CoeEqGerm [72, 76, 82]
+   PureShimura.GaloisActionOnPoints.Ab.Et.optionEquivLeftEqAeval_3 P/PureShimuraVarieties/GaloisActionOnPoints/CoeEqGerm [49]
+### agg 0

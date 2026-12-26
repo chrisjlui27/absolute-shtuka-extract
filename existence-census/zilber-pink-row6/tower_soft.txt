@@ -1,0 +1,65 @@
+Lib/Complex/Germ/Ultrapower.lean:7:# Finite numbers in an ultrapower of `ℂ`
+Lib/Complex/Germ/Ultrapower.lean:10:ultrafilter on a set `κ`. The ultrapower of `ℂ` is the field of families `κ → ℂ` up to equality
+Lib/Complex/Germ/Ultrapower.lean:14:is a place of the ultrapower (`limit`).
+Lib/Complex/Germ/Ultrapower.lean:17:ultrapower, and a germ becomes finite if and only if it is holomorphic
+Lib/Complex/Germ/Ultrapower.lean:18:(`meromorphicGerms.exists_ringHom_ultrapower`). In
+Lib/Complex/Germ/Ultrapower.lean:23:open Filter IsLocalRing Topology Ultrafilter.Ultraproduct
+Lib/Complex/Germ/Ultrapower.lean:27:namespace Ultrafilter
+Lib/Complex/Germ/Ultrapower.lean:29:variable {κ : Type} (𝒰 : Ultrafilter κ) {a : κ → ℂ} {c : ℂ}
+Lib/Complex/Germ/Ultrapower.lean:80:/-- The limit along `𝒰` as a place of the ultrapower: the residue of a finite number, read in
+Lib/Complex/Germ/Ultrapower.lean:106:end Ultrafilter
+Lib/Complex/Germ/Ultrapower.lean:110:a ring homomorphism `ρ` from the field of meromorphic germs at `0` to the ultrapower of `ℂ`: a germ
+Lib/Complex/Germ/Ultrapower.lean:113:theorem meromorphicGerms.exists_ringHom_ultrapower {κ : Type} {𝒰 : Ultrafilter κ} {s : κ → ℂ}
+Lib/Complex/Germ/Ultrapower.lean:128:    Ultrafilter.classOf_mem_finiteNumbers.2
+Lib/Complex/Germ/Ultrapower.lean:132:    simpa [Ultrafilter.classOf_notMem_finiteNumbers] using! tendsto_inv₀_nhdsNE_zero.comp hs
+Lib/Complex/Holomorphic/Montel.lean:16:limit exists along every ultrafilter (`exists_analyticOnNhd_tendstoLocallyUniformlyOn`). Series
+Lib/Complex/Holomorphic/Montel.lean:126:along an ultrafilter at each point of `U` converges locally uniformly on `U` to a map that is
+Lib/Complex/Holomorphic/Montel.lean:129:    {𝒰 : Ultrafilter ι} (hf : ∀ z ∈ U, IsLocallyBoundedFamily f 𝒰 z) :
+Lib/Complex/Holomorphic/Section.lean:120:  -- If the base points converge in `Ω` along an ultrafilter, the values are bounded, so they
+Lib/Complex/Holomorphic/Section.lean:123:    refine isProperMap_iff_ultrafilter_of_t2.2 ⟨by fun_prop, fun 𝒰 ⟨x, hx⟩ base ↦ ?_⟩
+Lib/Complex/Plurisubharmonic/Basic.lean:245:  obtain ⟨l, norm_l, hl⟩ := exists_dual_vector'' ℂ (f (γ 0))
+Lib/Complex/Variety/Finite.lean:23:normalisation then gives the density of the set `g ≠ 0` (`dense_ne_zero`). By Baire's theorem most
+Lib/Complex/Variety/Finite.lean:130:none but zero vanishes are dense, by Baire's theorem. -/
+Lib/Complex/Variety/Generic.lean:15:countably many hypersurfaces, so by Baire's theorem the generic points are dense
+Lib/Complex/Variety/Generic.lean:34:  -- The ring is countable, so by Baire's theorem most points kill no element but zero.
+Lib/Complex/Variety/Point.lean:78:    (isCompact_univ_pi fun a ↦ isCompact_closedBall 0 (M a))
+Lib/Complex/Variety/Point.lean:131:/-- The points of a variety are separable and completely metrisable, so Baire's theorem holds. -/
+Lib/Complex/Variety/ZeroLocus.lean:87:  -- By Baire's theorem only the class zero among their classes vanishes at some point `x`.
+Lib/Elimination/Specialization/Moved.lean:2:import Lib.Complex.Germ.Ultrapower
+Lib/Elimination/Specialization/Moved.lean:25:limit along an ultrafilter is a place that creates no small equation, and points can be copied and
+Lib/Elimination/Specialization/Moved.lean:242:open Ultrafilter Ultraproduct FunctionField
+Lib/Elimination/Specialization/Moved.lean:245:/-- **The limit creates no small equation.** Let an ultrafilter tend to `a` within the zero set of
+Lib/Elimination/Specialization/Moved.lean:247:be the class of the coordinates in the ultrapower of `ℂ`. The limit along the ultrafilter, a place
+Lib/Elimination/Specialization/Moved.lean:248:of the ultrapower (`Ultrafilter.limit`), sends `c` to `a`, and the roots of polynomials of size `g`
+Lib/Elimination/Specialization/Moved.lean:250:theorem isGenericUpTo_limit {𝒰 : Ultrafilter (μ → ℂ)} (converges : ↑𝒰 ≤ 𝓝[spread g {a}] a) {c}
+Lib/Elimination/Specialization/Moved.lean:274:  -- It is enough to treat one point `z b` for each `b`, along an ultrafilter `𝒰` that tends to `a`.
+Lib/Elimination/Specialization/Moved.lean:275:  refine mem_iff_ultrafilter.2 fun 𝒰 converges ↦ eventually_forall_iff_forall_pi_eventually.2
+Lib/Elimination/Specialization/Moved.lean:298:  -- Argue along an ultrafilter. The limit `π` creates no small equation on the class `c` of `b`.
+Lib/Elimination/Specialization/Moved.lean:299:  refine mem_iff_ultrafilter.2 fun 𝒰 converges ↦ ?_
+Lib/Hermitian/ArithmeticGroup/NearAction.lean:318:Along an ultrafilter their lifts tend to a holomorphic map `φ` on this ball, in the strong sense
+Lib/Hermitian/ArithmeticGroup/NearAction.lean:320:theorem exists_tendsto_lift {𝒰 : Ultrafilter W} (a : W → W)
+Lib/Hermitian/ArithmeticGroup/NearAction.lean:340:ultrafilter of words. -/
+Lib/Hermitian/ArithmeticGroup/NearAction.lean:342:    ∃ 𝒰 : Ultrafilter W, Tendsto (fun w ↦ w ∗ x) 𝒰 (𝓝 x') :=
+Lib/Hermitian/ArithmeticGroup/NearAction.lean:346:  (mapClusterPt_iff_ultrafilter.1 cluster).imp fun _ ↦ And.right
+Lib/Hermitian/HodgeSystem/CoverLift.lean:73:  -- By Baire's theorem one of them has an interior point, so `Z` has one, `y`.
+Lib/Hermitian/PeriodMap/Branch.lean:97:    -- The identity theorem holds on the cover, a connected Baire space.
+Lib/Hermitian/Slice/Irreducible.lean:22:many analytic sets, some point of `B` lies only on those that contain `B`. By Baire's theorem this
+Lib/Hermitian/Slice/Irreducible.lean:23:holds for the image of a Baire space on which the identity theorem holds
+Lib/Hermitian/Slice/Irreducible.lean:54:/-- Let `f` be a continuous map from a nonempty Baire space to the domain. Suppose that for every
+Lib/Hermitian/Slice/Irreducible.lean:57:theorem isAnalyticallyIrreducible_range {Y : Type} [TopologicalSpace Y] [BaireSpace Y] [Nonempty Y]
+Lib/Hermitian/Slice/Irreducible.lean:73:    -- By Baire's theorem the equations of some `Z i` vanish near a point, so everywhere.
+Lib/Padic/Place/Basic.lean:199:  IsAlgClosed.ringEquiv_of_equiv_of_charZero (by simpa using Cardinal.aleph0_lt_continuum)
+Lib/Projective/Cone/Basic.lean:119:  -- Let `v` tend to `x` in the cone, along an ultrafilter. It lies over a point `q v` of `K`.
+Lib/Projective/Cone/Basic.lean:121:  obtain ⟨𝒰, cone, tends⟩ := mem_closure_iff_ultrafilter.1 mem
+Lib/Projective/Cone/Basic.lean:128:  obtain ⟨r, hr, converges⟩ := compact.ultrafilter_le_nhds' (𝒰.map q) inside
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:9:(`Ultrafilter.subringOfBalls`), as the finite hyperreal numbers do. Examples are the ultraproduct of
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:15:`Lib.Complex.Germ.Ultrapower`.
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:18:open Filter Ultrafilter.Ultraproduct
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:22:/-- If each ultrafilter on `I` contains one of the sets `s a`, then finitely many of these sets
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:24:theorem Ultrafilter.exists_finset_cover {I α : Type*} {s : α → Set I}
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:25:    (mem : ∀ U : Ultrafilter I, ∃ a, s a ∈ U) : ∃ S : Finset α, ∀ i, ∃ a ∈ S, i ∈ s a := by
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:26:  obtain ⟨S, cover⟩ := isCompact_univ.elim_finite_subcover (fun a ↦ {U : Ultrafilter I | s a ∈ U})
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:27:    (fun a ↦ ultrafilter_isOpen_basic (s a)) fun U _ ↦ Set.mem_iUnion.2 (mem U)
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:32:namespace Ultrafilter
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:34:variable (U : Ultrafilter ι) {a : ∀ i, K i}
+Lib/Valuation/ZariskiRiemann/Ultraproduct.lean:124:end Ultrafilter
