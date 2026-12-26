@@ -1,0 +1,23 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+S3 check Theta(1-lam)=-Theta(lam): True
+1+8=9: N=48 deg=4 cong primes=[2] Ribet l|v_q(D)=[5] | canonical-mod-l^2 primes=[] | entropy zeros=[73, 83] | ss=9
+1+48=49: N=336 deg=128 cong primes=[2] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[5, 19, 103, 571] | entropy zeros=[13, 181] | ss=10
+1+80=81: N=240 deg=128 cong primes=[2] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[] | entropy zeros=[419, 457] | ss=12
+1+224=225: N=1680 deg=3072 cong primes=[2, 3] Ribet l|v_q(D)=[7] | canonical-mod-l^2 primes=[467] | entropy zeros=[13, 59, 1193] | ss=11
+1+242=243: N=1056 deg=1920 cong primes=[2, 3, 5] Ribet l|v_q(D)=[5] | canonical-mod-l^2 primes=[] | entropy zeros=[7, 31, 271, 911] | ss=8
+5+27=32: N=30 deg=4 cong primes=[2] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[149, 541] | entropy zeros=[7, 127] | ss=22
+1+2400=2401: N=1680 deg=24576 cong primes=[2, 3] Ribet l|v_q(D)=[7] | canonical-mod-l^2 primes=[107] | entropy zeros=[73, 193, 409] | ss=10
+1+4374=4375: N=3360 deg=107520 cong primes=[2, 3, 5, 7] Ribet l|v_q(D)=[7] | canonical-mod-l^2 primes=[11, 73, 439] | entropy zeros=[] | ss=13
+3+125=128: N=240 deg=288 cong primes=[2, 3] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[149, 541] | entropy zeros=[7, 193, 2287] | ss=22
+1+512=513: N=912 deg=2880 cong primes=[2, 3, 5] Ribet l|v_q(D)=[11] | canonical-mod-l^2 primes=[5, 47] | entropy zeros=[601, 1993] | ss=4
+1+63=64: N=42 deg=8 cong primes=[2] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[139] | entropy zeros=[37, 59, 109] | ss=13
+1+6655=6656: N=1430 deg=13440 cong primes=[2, 3, 5, 7] Ribet l|v_q(D)=[5] | canonical-mod-l^2 primes=[2749] | entropy zeros=[59] | ss=12
+17+64=81: N=816 deg=768 cong primes=[2, 3] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[11, 401] | entropy zeros=[13, 179, 421, 443] | ss=13
+3+13=16: N=624 deg=128 cong primes=[2] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[17] | entropy zeros=[7, 31, 1217] | ss=12
+7+9=16: N=336 deg=64 cong primes=[2] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[5, 19, 103, 571] | entropy zeros=[193, 2749] | ss=10
+1+26=27: N=1248 deg=384 cong primes=[2, 3] Ribet l|v_q(D)=[] | canonical-mod-l^2 primes=[5, 23, 2713] | entropy zeros=[19, 37] | ss=14
+343+59049=59392: N=9744 deg=5806080 cong primes=[2, 3, 5, 7] Ribet l|v_q(D)=[5, 13] | canonical-mod-l^2 primes=[31] | entropy zeros=[1009] | ss=18
+1+32768=32769: N=174768 deg=25141248 cong primes=[2, 3, 11, 31] Ribet l|v_q(D)=[17] | canonical-mod-l^2 primes=[89] | entropy zeros=[73, 631, 929] | ss=7
+2+6436341=6436343: N=240672 deg=4450176000 cong primes=[2, 3, 5, 3863] Ribet l|v_q(D)=[5] | canonical-mod-l^2 primes=[] | entropy zeros=[] | ss=18
+121+48234375=48234496: N=53130 deg=3158507520 cong primes=[2, 3, 5, 7, 17] Ribet l|v_q(D)=[17] | canonical-mod-l^2 primes=[37, 2999] | entropy zeros=[31, 977] | ss=12
+totals over 20 triples, l< 3000 : {'canon': 31, 'entropy': 44, 'both': 0, 'canon&cong': 1}  sum 1/l (5..X)= 1.511

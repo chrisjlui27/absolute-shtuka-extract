@@ -1,0 +1,42 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+1+8=9 N=48 log deg/log N=0.36 predicted l-parts {} actual {} leg share of log deg=0.000
+1+48=49 N=336 log deg/log N=0.83 predicted l-parts {} actual {} leg share of log deg=0.000
+1+80=81 N=240 log deg/log N=0.89 predicted l-parts {} actual {} leg share of log deg=0.000
+1+224=225 N=1680 log deg/log N=1.08 predicted l-parts {} actual {} leg share of log deg=0.000
+1+242=243 N=1056 log deg/log N=1.09 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.213
+5+27=32 N=30 log deg/log N=0.41 predicted l-parts {} actual {} leg share of log deg=0.000
+1+2400=2401 N=1680 log deg/log N=1.36 predicted l-parts {} actual {} leg share of log deg=0.000
+1+4374=4375 N=3360 log deg/log N=1.43 predicted l-parts {7: 1} actual {7: 1} leg share of log deg=0.168
+3+125=128 N=240 log deg/log N=1.03 predicted l-parts {} actual {} leg share of log deg=0.000
+1+512=513 N=912 log deg/log N=1.17 predicted l-parts {} actual {} leg share of log deg=0.000
+1+63=64 N=42 log deg/log N=0.56 predicted l-parts {} actual {} leg share of log deg=0.000
+1+6655=6656 N=1430 log deg/log N=1.31 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.169
+17+64=81 N=816 log deg/log N=0.99 predicted l-parts {} actual {} leg share of log deg=0.000
+3+13=16 N=624 log deg/log N=0.75 predicted l-parts {} actual {} leg share of log deg=0.000
+7+9=16 N=336 log deg/log N=0.71 predicted l-parts {} actual {} leg share of log deg=0.000
+1+26=27 N=1248 log deg/log N=0.83 predicted l-parts {} actual {} leg share of log deg=0.000
+343+59049=59392 N=9744 log deg/log N=1.70 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.103
+1+32768=32769 N=174768 log deg/log N=1.41 predicted l-parts {} actual {} leg share of log deg=0.000
+2+6436341=6436343 N=240672 log deg/log N=1.79 predicted l-parts {5: 2} actual {5: 3} leg share of log deg=0.145
+1+31=32 N=62 log deg/log N=0.34 predicted l-parts {} actual {} leg share of log deg=0.000
+1+63=64 N=42 log deg/log N=0.56 predicted l-parts {} actual {} leg share of log deg=0.000
+1+127=128 N=254 log deg/log N=0.70 predicted l-parts {} actual {} leg share of log deg=0.000
+1+255=256 N=510 log deg/log N=0.89 predicted l-parts {} actual {} leg share of log deg=0.000
+1+511=512 N=1022 log deg/log N=0.93 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.249
+1+1023=1024 N=2046 log deg/log N=1.05 predicted l-parts {} actual {} leg share of log deg=0.000
+1+2047=2048 N=4094 log deg/log N=1.11 predicted l-parts {7: 1} actual {7: 1} leg share of log deg=0.212
+1+4095=4096 N=2730 log deg/log N=1.23 predicted l-parts {} actual {} leg share of log deg=0.000
+1+8191=8192 N=16382 log deg/log N=1.25 predicted l-parts {} actual {} leg share of log deg=0.000
+1+16383=16384 N=32766 log deg/log N=1.30 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.119
+1+32767=32768 N=65534 log deg/log N=1.30 predicted l-parts {11: 1} actual {11: 1} leg share of log deg=0.166
+1+65535=65536 N=131070 log deg/log N=1.39 predicted l-parts {} actual {} leg share of log deg=0.000
+1+262143=262144 N=58254 log deg/log N=1.53 predicted l-parts {7: 1} actual {7: 1} leg share of log deg=0.116
+1+242=243 N=1056 log deg/log N=1.09 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.213
+1+728=729 N=4368 log deg/log N=1.17 predicted l-parts {} actual {} leg share of log deg=0.000
+1+2186=2187 N=104928 log deg/log N=1.21 predicted l-parts {7: 1} actual {7: 1} leg share of log deg=0.139
+1+6560=6561 N=9840 log deg/log N=1.37 predicted l-parts {} actual {} leg share of log deg=0.000
+1+59048=59049 N=32208 log deg/log N=1.52 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.102
+1+3124=3125 N=62480 log deg/log N=1.25 predicted l-parts {5: 1} actual {5: 1} leg share of log deg=0.117
+1+15624=15625 N=52080 log deg/log N=1.40 predicted l-parts {} actual {} leg share of log deg=0.000
+Kim-Ota lower bound v_l(deg) >= sum t(q): holds 14 fails 0
+max leg share 0.2490823863102774 mean 0.057178524621525055
