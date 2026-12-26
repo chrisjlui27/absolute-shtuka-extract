@@ -1,0 +1,19 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+multiplicative q only
+curves with some ell>=5 dividing some v_q(Delta): 88; (curve,ell) pairs satisfied: 88; failures: 0
+  OK (1, 242, 1056, 5, 1, 1, '')
+  OK (2, 241, 23136, 5, 1, 1, '')
+  OK (4, 239, 11472, 5, 1, 1, '')
+  OK (5, 238, 57120, 5, 1, 1, 'ell|N')
+  OK (7, 236, 9912, 5, 1, 1, '')
+  OK (8, 235, 11280, 5, 1, 1, 'ell|N')
+  OK (10, 233, 111840, 5, 1, 1, 'ell|N')
+  OK (11, 232, 7656, 5, 1, 2, '')
+  OK (13, 230, 143520, 5, 1, 1, 'ell|N')
+  OK (14, 229, 153888, 5, 1, 1, '')
+  OK (16, 227, 10896, 5, 1, 3, '')
+  OK (17, 226, 184416, 5, 1, 2, '')
+  OK (19, 224, 798, 5, 1, 1, '')
+  OK (20, 223, 53520, 5, 1, 2, 'ell|N')
+  OK (22, 221, 233376, 5, 1, 1, '')
+ok pairs with ell|N: 37  fails with ell|N: 0

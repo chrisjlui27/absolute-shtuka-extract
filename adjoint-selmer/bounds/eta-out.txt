@@ -1,0 +1,8 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+1+48=49 N=336 log deg=4.85 deg=Mat([2, 7])  sum log gcd-eta=24.26 (odd part 0.00, log odd deg=0.00)  single-prime charge=45.1  orbits with odd eta>1: []  #orbits=19
+1+26=27 N=1248 log deg=5.95 deg=[2, 7; 3, 1]  sum log gcd-eta=56.55 (odd part 1.10, log odd deg=1.10)  single-prime charge=117.3  orbits with odd eta>1: [(416, 1, 3)]  #orbits=50
+1+242=243 N=1056 log deg=7.56 deg=[2, 7; 3, 1; 5, 1]  sum log gcd-eta=51.92 (odd part 2.71, log odd deg=2.71)  single-prime charge=128.1  orbits with odd eta>1: [(352, 1, 5), (1056, 1, 6)]  #orbits=43
+1+224=225 N=1680 log deg=8.03 deg=[2, 10; 3, 1]  sum log gcd-eta=125.17 (odd part 1.10, log odd deg=1.10)  single-prime charge=246.2  orbits with odd eta>1: [(1680, 1, 6)]  #orbits=83
+1+2400=2401 N=1680 log deg=10.11 deg=[2, 13; 3, 1]  sum log gcd-eta=125.87 (odd part 1.10, log odd deg=1.10)  single-prime charge=246.2  orbits with odd eta>1: [(1680, 1, 6)]  #orbits=83
+27+512=539 N=462 log deg=6.87 deg=[2, 6; 3, 1; 5, 1]  sum log gcd-eta=28.35 (odd part 2.71, log odd deg=2.71)  single-prime charge=53.4  orbits with odd eta>1: [(154, 1, 6), (231, 3, 20)]  #orbits=23
+1+4374=4375 N=3360 log deg=11.59 deg=[2, 10; 3, 1; 5, 1; 7, 1]  sum log gcd-eta=218.14 (odd part 4.65, log odd deg=4.65)  single-prime charge=505.2  orbits with odd eta>1: [(1120, 1, 7), (3360, 1, 10), (3360, 1, 12)]  #orbits=156
