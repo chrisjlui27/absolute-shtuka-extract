@@ -1,0 +1,12 @@
+name = "shtukaGaps"
+defaultTargets = ["ShtukaGaps"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "ShtukaGaps"
+srcDir = "src"
+globs = ["ShtukaGaps.+"]

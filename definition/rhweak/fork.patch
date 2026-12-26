@@ -1,0 +1,142 @@
+--- a/src/New/Model/Gaussian/LogVolume/Basic.lean
++++ b/src/New/Model/Gaussian/LogVolume/Basic.lean
+@@ -145,6 +145,11 @@
+   /-- A bound of Chernoff's type for the upper tail, `E max (X + β, 0) ≤ E exp (X + β)`: for
+   `a = (ξ, β)` the right side is `laplace a = exp (β + siteVariance ξ / 2)`. -/
+   pairLogVolume_zero_le : ∀ g a, toLogVolume.pairLogVolume (frame g a) 0 ≤ laplace a
++  -- RH-weak fork (Dec 26): the constant `exp (-5)` of the lower tail is replaced by any constant
++  -- `layerConstant > 0`.
++  /-- The one constant of the layer (any positive number). -/
++  layerConstant : ℝ
++  layerConstant_pos : 0 < layerConstant
+   /-- Non-degeneracy, a lower bound for the lower tail: for the variance twelve,
+   `exp (-5) ≤ E max (X + 1, 0) - E max (X + 1, -5)`. The difference is at most `5 P (X < -1)`, so
+   `X` is not zero; this excludes the example with all `U(x) = o`. Its one use is
+@@ -153,6 +158,6 @@
+   that the laws of ranks give in `Rank.Tails`; they are not sharp. -/
+   le_pairLogVolume_sub : ∀ g ξ, siteVariance ξ = 12 →
+     letI M := toLogVolume.pairLogVolume (frame g (ξ, 1))
+-    Real.exp (-5) ≤ M 0 - M (-5)
++    layerConstant ≤ M 0 - M (-5)
+ 
+ end Gaussian
+--- a/src/New/Model/Gaussian/Model/OfLogVolume.lean
++++ b/src/New/Model/Gaussian/Model/OfLogVolume.lean
+@@ -141,60 +141,48 @@
+     simpa only [frame, one_smul, Prod.mk_add_mk, ← neg_add] using!
+       J.step_add_mem_uIcc 1 (ξ, -a) (η, -b)
+ 
+-/-- **Variance bound.** The second moment `‖F(x)‖ ^ 2` is at least `2 ^ (-18)` times the variance of
+-`x = g • ofCoeffs ξ`. It puts `‖F(x)‖` in place of the variance in `dist_truncate_sq_le`, and shows
+-that the filtrations are not all zero. The constant is not sharp. For the variance `12` the lower
+-bound of a Gaussian log volume, `pairLogVolume_sub_le` and Chebyshev give
+-`exp (-5) ≤ E max (X + 1, 0) - E max (X + 1, -5) ≤ 5 ℙ (X < -1) ≤ 5 ‖F(x)‖ ^ 2`, and
+-`exp (-5) / 5 ≥ 12 / 2 ^ 18`. -/
+-theorem variance_le : siteVariance ξ ≤ 2 ^ 18 * ‖J.filtration (g • .ofCoeffs ξ)‖ ^ 2 := by
++/-- **Variance bound** (RH-weak fork: any layer constant `c > 0`). `c · Var ≤ 60 ‖F(x)‖ ^ 2` for
++`x = g • ofCoeffs ξ`. For the variance `12`: `c ≤ E max (X + 1, 0) - E max (X + 1, -5) ≤ 5 ℙ (X < -1)
++≤ 5 ‖F(x)‖ ^ 2` (Chebyshev). Both sides are homogeneous of degree two. Its one use is that the
++filtrations are not all zero (`norm_filtration_coin_pos`). -/
++theorem variance_le : J.layerConstant * siteVariance ξ ≤
++    60 * ‖J.filtration (g • .ofCoeffs ξ)‖ ^ 2 := by
+   wlog variance : siteVariance ξ = 12 generalizing ξ
+   · -- Both sides are homogeneous.
+     obtain zero | pos := (siteVariance_nonneg (ξ := ξ)).eq_or_lt
+     · simp [← zero, sq_nonneg]
+     let c : ℝ≥0 := ⟨√(12 / siteVariance ξ), Real.sqrt_nonneg _⟩
+     have square : (c : ℝ) ^ 2 = 12 / siteVariance ξ := Real.sq_sqrt (by positivity)
+-    have scaled := this (c • ξ) (by simp [NNReal.smul_def, square, pos.ne'])
+-    rw [← PartitionProfile.nnreal_smul_smul_ofCoeffs] at scaled
+-    simpa [J.filtration_smul, CatZeroCone.norm_smul, mul_pow, mul_left_comm (2 ^ 18 : ℝ),
+-      NNReal.smul_def, square, pos] using scaled
++    have var_c : siteVariance (c • ξ) = 12 := by simp [NNReal.smul_def, square, pos.ne']
++    have scaled := this (c • ξ) var_c
++    rw [← PartitionProfile.nnreal_smul_smul_ofCoeffs, J.filtration_smul, CatZeroCone.norm_smul,
++      mul_pow, var_c] at scaled
++    have sq_pos : (0 : ℝ) < (c : ℝ) ^ 2 := by rw [square]; positivity
++    rw [show (12 : ℝ) = (c : ℝ) ^ 2 * siteVariance ξ by rw [square]; field_simp] at scaled
++    have := J.layerConstant_pos
++    nlinarith
+   set x := g • PartitionProfile.ofCoeffs ξ
+   -- The probability `P` of `X < -1` is not small. Then use Chebyshev's inequality.
+   let F := J.filtration x
+   let P := 1 - val (F.step (-1))
+-  have often := calc (3 ^ 5)⁻¹
+-    _ ≤ Real.exp (-5) := by
+-        grw [Real.exp_neg, ← Real.exp_one_lt_three, Real.exp_one_pow, Nat.cast_ofNat]
++  have often := calc J.layerConstant
+     _ ≤ J.pairLogVolume (x, 1) 0 - J.pairLogVolume (x, 1) (-5) :=
+         J.le_pairLogVolume_sub g ξ variance
+     _ ≤ 5 * P := by
+         simpa [P, F, filtration, dim_stepInClosure] using! J.pairLogVolume_sub_le (x, 1) 5
+   have chebyshev : P ≤ ‖F‖ ^ 2 := by simpa [P, tail_eq] using F.tail_mul_sq_le (-1)
++  rw [variance]
+   linarith
+ 
+-/-- **Error of truncation.** Moving the jumps of `F(x)` outside `[-r, r]` to the nearer end moves
+-`F(x)` by a squared distance of at most `exp (2 ^ 17 ‖F(x)‖ ^ 2 + 5 - r)`. Integration of the tails
+-gives `4 exp (Q / 2 + 1 - r)` for the variance `Q ≤ 2 ^ 18 ‖F(x)‖ ^ 2`, and `4 ≤ exp 4`. -/
+-theorem dist_truncate_sq_le (r : ℝ≥0) : dist (J.filtration x) ((J.filtration x).truncate r) ^ 2 ≤
+-    Real.exp (2 ^ 17 * ‖J.filtration x‖ ^ 2 + 5 - r) := by
+-  obtain ⟨g, ξ, rfl⟩ := x.exists_eq
+-  calc _ ≤ 4 * Real.exp (siteVariance ξ / 2 + 1 - r) :=
+-        RealFiltration.dist_truncate_sq_le _ (by exact J.tail_le g ξ) r
+-    _ ≤ Real.exp 4 * Real.exp (siteVariance ξ / 2 + 1 - r) := by
+-        gcongr
+-        linarith [Real.add_one_le_exp 4]
+-    _ ≤ _ := by
+-        rw [← Real.exp_add]
+-        exact Real.exp_le_exp.2 (by linarith [J.variance_le g ξ])
+-
+ /-! ### The model -/
+ 
+ /-- The profile with the coefficient `1` at one site with two symbols is a fair coin. Its filtration
+ is not zero, as its variance `log 2` is not zero. -/
+ theorem norm_filtration_coin_pos : 0 < ‖J.filtration (.block 1 {(2, 0)})‖ := by
+-  refine (CatZeroCone.norm_nonneg _).lt_of_ne' fun zero => (Real.log_pos one_lt_two).not_ge ?_
+-  calc Real.log 2
+-    _ ≤ 2 ^ 18 * ‖J.filtration (.block 1 {(2, 0)})‖ ^ 2 := by
++  refine (CatZeroCone.norm_nonneg _).lt_of_ne' fun zero =>
++    (mul_pos J.layerConstant_pos (Real.log_pos one_lt_two)).not_ge ?_
++  calc J.layerConstant * Real.log 2
++    _ ≤ 60 * ‖J.filtration (.block 1 {(2, 0)})‖ ^ 2 := by
+         simpa [siteVariance, Finsupp.indicator_singleton, PartitionProfile.block] using
+           J.variance_le 1 (.indicator {(2, 0)} fun _ _ => 1)
+     _ = 0 := by simp [zero]
+--- a/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
++++ b/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
+@@ -137,6 +137,8 @@
+       refine (hμ.mono (bounded _) (const_boundedAtFilter ..) ?_).trans_eq (hμ.map_const _)
+       filter_upwards [eventually_scale_mem_Ioc] with i hi
+       simpa using! i.rank.pairLogVolume_le g a 0 hi
++    layerConstant := Real.exp (-5)
++    layerConstant_pos := Real.exp_pos _
+     le_pairLogVolume_sub g ξ variance := by
+       refine (hμ.le_apply ((bounded _).sub (bounded _)) ?_).trans_eq (map_sub ..)
+       exact eventually_scale_mem_Ioc.mono fun i => i.rank.le_pairLogVolume_sub g variance }
+--- a/src/New/Model/Adelic/Defs.lean
++++ b/src/New/Model/Adelic/Defs.lean
+@@ -53,12 +53,7 @@
+   /-- The steps generate the model: the definable subspaces are dense among all subspaces, for the
+   distance `dim (S + T) - dim (S ∩ T)`. Properties of steps then extend by continuity. -/
+   dense ι [Fintype ι] : Dense {A : M.Sub ι | IsDefinableFrom toGaussianModel.steps A}
+-  /-- The tails are thin: moving the jumps of `F(x)` outside `[-r, r]` to the nearer end moves
+-  `F(x)` by an exponentially small distance. The constants are not sharp; they come from Chernoff's
+-  bound (`GaussianLogVolume.dist_truncate_sq_le`). Step 6(b) uses it to replace filtrations by ones
+-  with bounded jumps, as the pencil laws need (`dist_info_truncate_le`). -/
+-  dist_truncate_sq_le x (r : NNReal) : dist (filtration x) ((filtration x).truncate r) ^ 2 ≤
+-    Real.exp (2 ^ 17 * ‖filtration x‖ ^ 2 + 5 - r)
++  -- RH-weak fork (Dec 26): the thin-tail field `dist_truncate_sq_le` is removed.
+   /-- The lattices at the primes. -/
+   lattices : GlobalLattices toGaussianModel
+   /-- Let `ξ`, `η` be finitely supported families of real coefficients (this `η` is not the height),
+--- a/src/New/Model/Adelic/Main.lean
++++ b/src/New/Model/Adelic/Main.lean
+@@ -98,7 +98,6 @@
+   exact ⟨{
+     toGaussianModel := G
+     dense := h.dense_isDefinableFrom
+-    dist_truncate_sq_le x := h.dist_truncate_sq_le (c • x)
+     lattices := L
+     lattice_step_mem_uIcc 𝔭 ξ ζ a b := by
+       simp only [steps, smul_add, neg_add]

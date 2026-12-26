@@ -1,0 +1,13 @@
+1. 1.5-log identity, odd p<100, all residues: failures = 0
+2a. chain rule mod p, odd p<60: 4475 cases, failures = 0
+2b. chain rule over R, 10^4 random: max error = 3.33e-16
+3. d/dt[u^t+(1-u)^t] at t=1 + H(u): max error = 1.45e-10
+4. at the legs (odd primes): v(K_l)=v_l(abc) holds in 12/12 triples; Fermat delta gives log(abc/rad) in 12/12
+5. X=5000: mean off-leg zeros per triple = 2.400 ; sum_{3<=l<X} 1/l = 1.905
+5. X=20000: mean off-leg zeros per triple = 2.575 ; sum_{3<=l<X} 1/l = 2.055
+5. X=50000: mean off-leg zeros per triple = 2.800 ; sum_{3<=l<X} 1/l = 2.143
+6. (1,8,9): log C(c,a)=2.1972  sum carries*log l=2.1972  c*H(a/c)=3.1395  log c=2.197
+6. (5,27,32): log C(c,a)=12.2129  sum carries*log l=12.2129  c*H(a/c)=13.8688  log c=3.466
+6. (32,49,81): log C(c,a)=51.9439  sum carries*log l=51.9439  c*H(a/c)=54.3476  log c=4.394
+6. (1,4374,4375): log C(c,a)=8.3837  sum carries*log l=8.3837  c*H(a/c)=9.3835  log c=8.384
+6. (1234,5678,6912): log C(c,a)=3238.4353  sum carries*log l=3238.4353  c*H(a/c)=3242.8150  log c=8.841

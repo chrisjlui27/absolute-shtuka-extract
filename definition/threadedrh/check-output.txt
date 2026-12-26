@@ -1,0 +1,261 @@
+ℹ [19570/19575] Built CheckRHAbc (23s)
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] closure: 98729 constants
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] existence: AdelicModel.nonempty (in env: true) reached: false
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] existence: Gaussian.LocalLogVolumeFamily.nonempty (in env: true) reached: false
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] existence: ShtukaDefinition.exists_gaussianLayer (in env: true) reached: false
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] existence: WorkingDefinition.holds (in env: true) reached: false
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] hypothesis: ShtukaThreadedQ.HasDefinitionAt.nonempty_adelicModel (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: ValuedModule.LogVolume.mul_mul_le (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: ValuedModule.LogVolume.add_le (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: ValuedModule.LogVolume.fromBlocks_eq (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: Gaussian.ConvexLogVolume.one (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: Gaussian.ConvexLogVolume.convexOn (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: Gaussian.LocalLogVolumeFamily.Δ (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: Gaussian.LocalLogVolumeFamily.hasOrderGE (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 1 field: Gaussian.LocalLogVolumeFamily.sum_loss_mem_Icc (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] extra hyp Homogeneous: Gaussian.GaussianLogVolume.homogeneous (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 2 field: Gaussian.ConvexLogVolume.invariant (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] extra hyp ChernoffTail: Gaussian.GaussianLogVolume.pairLogVolume_zero_le (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 2 field (LayerScale): Gaussian.GaussianLogVolume.le_pairLogVolume_sub (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 3 theorem: Discrete.Uniform.inner_info_le (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 3 theorem: ModP.EntropyCone.centered_subset_closure (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 3 theorem: ModP.DependsOnVar.inner_info_coneAdd_nonneg (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 5+7 Witt action: ModP.SpectralMeasure.exists_isTeichmullerAction (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 5+7 Witt action: WittVector.exists_ringHom_teichmuller (in env: true) reached: true
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 6 residue law (8c): "red_digitPoint" 7 constants, e.g. [(FiltrationCone.red_digitPoint_pi,
+  New.Lift.FullNorm.Criterion),
+ (FiltrationCone.IsPeriodSum.red_digitPoint, New.Lift.FullNorm.Rules),
+ (FiltrationCone.IsPeriodSum.red_digitPoint_eq_red_info, New.Lift.Residue.Main),
+ (FiltrationCone.IsOneDigitExtension.dist_red_digitPoint_sq_le, New.Lift.Residue.Main)]
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 8a/8b Frobenius on sheets: "IsFrobenius" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 8 eventually Frobenius: "eventually_isFrobenius" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 8b swap (Stepanov): "inner_red_coneAdd_le_swap" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 8a orbit invariance: "samePairing_polygon" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 8 local pairing law: "IsLocalPairing" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause 8 disc pairing: "discPairing" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause F power map: "RationalMap.pow" 7 constants, e.g. [(ParabolicBundle.RationalMap.pow_degree,
+  Lib.Polynomial.ProjectiveLine.RationalMap),
+ (ParabolicBundle.RationalMap.pow_apply, Lib.Polynomial.ProjectiveLine.RationalMap),
+ (ParabolicBundle.RationalMap.pow._proof_3, Lib.Polynomial.ProjectiveLine.RationalMap),
+ (ParabolicBundle.RationalMap.pow, Lib.Polynomial.ProjectiveLine.RationalMap)]
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause F power map: "hasFibres_pow_char" 1 constants, e.g. [(ParabolicBundle.RationalMap.hasFibres_pow_char,
+  Lib.Polynomial.ProjectiveLine.RationalMap)]
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause F power map: "map_pow_primeFieldPoint" 1 constants, e.g. [(OnePoint.map_pow_primeFieldPoint,
+  Lib.Polynomial.ProjectiveLine.PrimeFieldPoint)]
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] clause F power map: "leastSaturating_pow_smul" 2 constants, e.g. [(ModP.CenteredFamily.leastSaturating_pow_smul._simp_1_1,
+  New.ModP.Saturation.Least),
+ (ModP.CenteredFamily.leastSaturating_pow_smul, New.ModP.Saturation.Least)]
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] field contains √-1: "HeightBoundParameters.I_sq" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] Witt vanishing (abc's aux prime): "WittVanishing" 926 constants, e.g. [(WittVanishing.Gluing.gluedSystem._proof_2,
+  ShtukaThreadedQ.WittVanishing.Gluing.GluedSystem),
+ (WittVanishing.JetScales.corner._proof_1, New.WittVanishing.FiltrationLiouville.ModPrimes),
+ (WittVanishing.InVanishingRange.instIsMonomialMagnitudesOfNatRatSingleFinSuccNatInt,
+  ShtukaThreadedQ.WittVanishing.Range),
+ (WittVanishing.PolynomialSystem.SolutionAtPrime.numeratorForm.eq_1, New.WittVanishing.OneDenominator.Negligible)]
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] auxiliary polynomial: "AuxiliaryPolynomial" 0 constants, e.g. []
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Model.Gaussian: 408
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Model.Adelic: 274
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.ModP.Family: 468
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.ModP.CenteredPoint: 73
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Lift.Pencil.CheapestLifts: 26
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Lift: 659
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.ModP.SpectralMeasure.Orbit.Scalars: 30
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.ModP.SpectralMeasure: 388
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.WittVanishing.JetDuality.WittAction: 58
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.WittVanishing.JetElimination: 100
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.WittVanishing.DigitHeight: 172
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.WittVanishing: 1644
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from ShtukaThreadedQ.WittVanishing: 211
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Zeta.FixedPrime: 0
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Zeta.HeightUpperBound: 0
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Zeta.HeightLowerBound: 0
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Zeta: 0
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from New.Lift.DigitPoint.Frobenius: 0
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] constants from Lib.LFunction: 0
+CheckRHAbc.lean:9:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] Mathlib Frobenius constants: 110, e.g. [(WittVector.bind₁_frobeniusPoly_wittPolynomial,
+  Mathlib.RingTheory.WittVector.Frobenius),
+ (WittVector.frobenius._proof_4, Mathlib.RingTheory.WittVector.Frobenius),
+ (iterateFrobeniusEquiv, Mathlib.FieldTheory.Perfect),
+ (_private.Mathlib.RingTheory.WittVector.TeichmullerSeries.0.WittVector.dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff._simp_1_1,
+  Mathlib.RingTheory.WittVector.TeichmullerSeries),
+ (iterateFrobenius.congr_simp, Mathlib.Algebra.CharP.Frobenius),
+ (iterateFrobenius._proof_1, Mathlib.Algebra.CharP.Lemmas),
+ (WittVector.frobeniusPolyAux.eq_1, Mathlib.RingTheory.WittVector.Frobenius),
+ (WittVector.map_frobeniusPoly.key₂, Mathlib.RingTheory.WittVector.Frobenius),
+ (Coalgebra.IsFrobenius.mk, Mathlib.RingTheory.Coalgebra.IsFrobenius),
+ (WittVector.frobeniusEquiv._proof_4, Mathlib.RingTheory.WittVector.Frobenius),
+ (_private.Mathlib.RingTheory.WittVector.Frobenius.0.WittVector.frobenius._simp_1,
+  Mathlib.RingTheory.WittVector.Frobenius),
+ (Coalgebra.IsFrobenius.of_commSemiring, Mathlib.RingTheory.Coalgebra.IsFrobenius)]
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] closure cut at ShtukaThreadedQ.HasDefinitionAt.nonempty_adelicModel: 97795 constants
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] AdelicModel fields read: [toGaussianModel,
+ dense,
+ dist_truncate_sq_le,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ η_smul]; not read: []
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] GaussianModel fields read: [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]; not read: []
+CheckRHAbc.lean:11:0: no structure GlobalLattices
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: ValuedModule.LogVolume.mul_mul_le: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: ValuedModule.LogVolume.add_le: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: ValuedModule.LogVolume.fromBlocks_eq: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: Gaussian.ConvexLogVolume.one: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: Gaussian.ConvexLogVolume.convexOn: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: Gaussian.LocalLogVolumeFamily.Δ: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: Gaussian.LocalLogVolumeFamily.hasOrderGE: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 1 field: Gaussian.LocalLogVolumeFamily.sum_loss_mem_Icc: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, extra hyp Homogeneous: Gaussian.GaussianLogVolume.homogeneous: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 2 field: Gaussian.ConvexLogVolume.invariant: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, extra hyp ChernoffTail: Gaussian.GaussianLogVolume.pairLogVolume_zero_le: false
+CheckRHAbc.lean:11:0: [ShtukaThreadedQ.abcInequality_of_workingDefinition_rat] downstream of model, clause 2 field (LayerScale): Gaussian.GaussianLogVolume.le_pairLogVolume_sub: false
+ℹ [19573/19575] Built CheckRH (26s)
+CheckRH.lean:7:0: 'ShtukaThreadedRH.riemannHypothesis_of_definitionAt_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckRH.lean:8:0: 'ShtukaThreadedRH.riemannHypothesis_of_workingDefinition' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckRH.lean:9:0: 'ShtukaThreadedRH.numberField_riemannHypothesis_of_workingDefinition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CheckRH.lean:10:0: 'ShtukaThreadedRH.generalizedRiemannHypothesis_of_workingDefinition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CheckRH.lean:11:0: 'ShtukaThreadedRH.riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckRH.lean:12:0: 'ShtukaThreadedRH.extendedRiemannHypothesis_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] closure: 109804 constants
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] existence: AdelicModel.nonempty (in env: true) reached: false
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] existence: Gaussian.LocalLogVolumeFamily.nonempty (in env: true) reached: false
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] existence: ShtukaDefinition.exists_gaussianLayer (in env: true) reached: false
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] existence: WorkingDefinition.holds (in env: true) reached: false
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] hypothesis: ShtukaThreadedQ.HasDefinitionAt.nonempty_adelicModel (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: ValuedModule.LogVolume.mul_mul_le (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: ValuedModule.LogVolume.add_le (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: ValuedModule.LogVolume.fromBlocks_eq (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: Gaussian.ConvexLogVolume.one (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: Gaussian.ConvexLogVolume.convexOn (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: Gaussian.LocalLogVolumeFamily.Δ (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: Gaussian.LocalLogVolumeFamily.hasOrderGE (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 1 field: Gaussian.LocalLogVolumeFamily.sum_loss_mem_Icc (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] extra hyp Homogeneous: Gaussian.GaussianLogVolume.homogeneous (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 2 field: Gaussian.ConvexLogVolume.invariant (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] extra hyp ChernoffTail: Gaussian.GaussianLogVolume.pairLogVolume_zero_le (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 2 field (LayerScale): Gaussian.GaussianLogVolume.le_pairLogVolume_sub (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 3 theorem: Discrete.Uniform.inner_info_le (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 3 theorem: ModP.EntropyCone.centered_subset_closure (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 3 theorem: ModP.DependsOnVar.inner_info_coneAdd_nonneg (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 5+7 Witt action: ModP.SpectralMeasure.exists_isTeichmullerAction (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 5+7 Witt action: WittVector.exists_ringHom_teichmuller (in env: true) reached: true
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 6 residue law (8c): "red_digitPoint" 8 constants, e.g. [(FiltrationCone.red_digitPoint_pi,
+  New.Lift.FullNorm.Criterion),
+ (FiltrationCone.SplittingHoms.IsFrobenius.inner_red_digitPoint_eq_zero, New.Zeta.FixedPrime.PairingPeriodic),
+ (FiltrationCone.IsPeriodSum.red_digitPoint, New.Lift.FullNorm.Rules),
+ (FiltrationCone.IsPeriodSum.red_digitPoint_eq_red_info, New.Lift.Residue.Main)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 8a/8b Frobenius on sheets: "IsFrobenius" 32 constants, e.g. [(FiltrationCone.SplittingHoms.IsFrobenius.samePairing_polygon._proof_1_1,
+  New.Zeta.FixedPrime.MoveDigits),
+ (FiltrationCone.SplittingHoms.IsFrobenius.toResidue_hom, New.Lift.DigitPoint.Frobenius),
+ (FiltrationCone.SplittingHoms.IsFrobenius.toResidue_hom_pow, New.Lift.DigitPoint.Frobenius),
+ (FiltrationCone.SplittingHoms.IsFrobenius.samePairing_add_smul, New.Zeta.FixedPrime.PairingPeriodic)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 8 eventually Frobenius: "eventually_isFrobenius" 2 constants, e.g. [(FiltrationCone.eventually_isFrobenius._simp_1_1,
+  New.Lift.DigitPoint.Frobenius),
+ (FiltrationCone.eventually_isFrobenius, New.Lift.DigitPoint.Frobenius)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 8b swap (Stepanov): "inner_red_coneAdd_le_swap" 3 constants, e.g. [(FiltrationCone.SplittingHoms.IsFrobenius.inner_red_coneAdd_le_swap,
+  New.Zeta.FixedPrime.Swap),
+ (FiltrationCone.SplittingHoms.IsFrobenius.inner_red_coneAdd_le_swap.match_1_3, New.Zeta.FixedPrime.Swap),
+ (FiltrationCone.SplittingHoms.IsFrobenius.inner_red_coneAdd_le_swap.match_1_1, New.Zeta.FixedPrime.Swap)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 8a orbit invariance: "samePairing_polygon" 2 constants, e.g. [(FiltrationCone.SplittingHoms.IsFrobenius.samePairing_polygon._proof_1_1,
+  New.Zeta.FixedPrime.MoveDigits),
+ (FiltrationCone.SplittingHoms.IsFrobenius.samePairing_polygon, New.Zeta.FixedPrime.MoveDigits)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 8 local pairing law: "IsLocalPairing" 2 constants, e.g. [(IsDedekindDomain.HeightOneSpectrum.IsLocalPairing,
+  New.Lift.FiltrationCone.LocalPairing),
+ (IsDedekindDomain.HeightOneSpectrum.IsLocalPairing.apply_coneAdd, New.Lift.FiltrationCone.LocalPairing)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause 8 disc pairing: "discPairing" 7 constants, e.g. [(IsDedekindDomain.HeightOneSpectrum.discPairing_congr,
+  New.Lift.Pencil.Reduction),
+ (IsDedekindDomain.HeightOneSpectrum.discPairing, New.Lift.Pencil.Reduction),
+ (AdelicModel.discPairing, New.Lift.Pencil.DiscPairing),
+ (IsDedekindDomain.HeightOneSpectrum.discPairing.eq_1, New.Lift.Pencil.Reduction)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause F power map: "RationalMap.pow" 7 constants, e.g. [(ParabolicBundle.RationalMap.pow_degree,
+  Lib.Polynomial.ProjectiveLine.RationalMap),
+ (ParabolicBundle.RationalMap.pow_apply, Lib.Polynomial.ProjectiveLine.RationalMap),
+ (ParabolicBundle.RationalMap.pow._proof_3, Lib.Polynomial.ProjectiveLine.RationalMap),
+ (ParabolicBundle.RationalMap.pow, Lib.Polynomial.ProjectiveLine.RationalMap)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause F power map: "hasFibres_pow_char" 1 constants, e.g. [(ParabolicBundle.RationalMap.hasFibres_pow_char,
+  Lib.Polynomial.ProjectiveLine.RationalMap)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause F power map: "map_pow_primeFieldPoint" 1 constants, e.g. [(OnePoint.map_pow_primeFieldPoint,
+  Lib.Polynomial.ProjectiveLine.PrimeFieldPoint)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] clause F power map: "leastSaturating_pow_smul" 2 constants, e.g. [(ModP.CenteredFamily.leastSaturating_pow_smul._simp_1_1,
+  New.ModP.Saturation.Least),
+ (ModP.CenteredFamily.leastSaturating_pow_smul, New.ModP.Saturation.Least)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] field contains √-1: "HeightBoundParameters.I_sq" 1 constants, e.g. [(HeightUpperBound.HeightBoundParameters.I_sq,
+  New.Zeta.HeightUpperBound.Parameters)]
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] Witt vanishing (abc's aux prime): "WittVanishing" 0 constants, e.g. []
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] auxiliary polynomial: "AuxiliaryPolynomial" 0 constants, e.g. []
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Model.Gaussian: 407
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Model.Adelic: 223
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.ModP.Family: 473
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.ModP.CenteredPoint: 72
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Lift.Pencil.CheapestLifts: 25
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Lift: 806
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.ModP.SpectralMeasure.Orbit.Scalars: 24
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.ModP.SpectralMeasure: 362
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.WittVanishing.JetDuality.WittAction: 0
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.WittVanishing.JetElimination: 0
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.WittVanishing.DigitHeight: 0
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.WittVanishing: 0
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from ShtukaThreadedQ.WittVanishing: 0
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Zeta.FixedPrime: 143
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Zeta.HeightUpperBound: 470
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Zeta.HeightLowerBound: 25
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Zeta: 746
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from New.Lift.DigitPoint.Frobenius: 8
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] constants from Lib.LFunction: 267
+CheckRH.lean:14:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] Mathlib Frobenius constants: 132, e.g. [(WittVector.bind₁_frobeniusPoly_wittPolynomial,
+  Mathlib.RingTheory.WittVector.Frobenius),
+ (WittVector.frobenius._proof_4, Mathlib.RingTheory.WittVector.Frobenius),
+ (iterateFrobeniusEquiv, Mathlib.FieldTheory.Perfect),
+ (_private.Mathlib.RingTheory.WittVector.TeichmullerSeries.0.WittVector.dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff._simp_1_1,
+  Mathlib.RingTheory.WittVector.TeichmullerSeries),
+ (iterateFrobenius.congr_simp, Mathlib.Algebra.CharP.Frobenius),
+ (iterateFrobenius._proof_1, Mathlib.Algebra.CharP.Lemmas),
+ (WittVector.frobeniusPolyAux.eq_1, Mathlib.RingTheory.WittVector.Frobenius),
+ (WittVector.map_frobeniusPoly.key₂, Mathlib.RingTheory.WittVector.Frobenius),
+ (IsArithFrobAt.exists_primesOver_isConj, Mathlib.RingTheory.Frobenius),
+ (_private.Mathlib.Algebra.Polynomial.Expand.0.Polynomial.map_iterateFrobenius_expand._simp_1_2,
+  Mathlib.Algebra.Polynomial.Expand),
+ (Coalgebra.IsFrobenius.mk, Mathlib.RingTheory.Coalgebra.IsFrobenius),
+ (WittVector.frobeniusEquiv._proof_4, Mathlib.RingTheory.WittVector.Frobenius)]
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] closure cut at ShtukaThreadedQ.HasDefinitionAt.nonempty_adelicModel: 109255 constants
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] AdelicModel fields read: [toGaussianModel,
+ dense,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ η_smul]; not read: [dist_truncate_sq_le]
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] GaussianModel fields read: [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]; not read: []
+CheckRH.lean:16:0: no structure GlobalLattices
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: ValuedModule.LogVolume.mul_mul_le: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: ValuedModule.LogVolume.add_le: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: ValuedModule.LogVolume.fromBlocks_eq: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: Gaussian.ConvexLogVolume.one: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: Gaussian.ConvexLogVolume.convexOn: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: Gaussian.LocalLogVolumeFamily.Δ: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: Gaussian.LocalLogVolumeFamily.hasOrderGE: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 1 field: Gaussian.LocalLogVolumeFamily.sum_loss_mem_Icc: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, extra hyp Homogeneous: Gaussian.GaussianLogVolume.homogeneous: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 2 field: Gaussian.ConvexLogVolume.invariant: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, extra hyp ChernoffTail: Gaussian.GaussianLogVolume.pairLogVolume_zero_le: false
+CheckRH.lean:16:0: [ShtukaThreadedRH.riemannHypothesis_of_workingDefinition] downstream of model, clause 2 field (LayerScale): Gaussian.GaussianLogVolume.le_pairLogVolume_sub: false
+Build completed successfully (19575 jobs).

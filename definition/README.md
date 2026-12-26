@@ -57,3 +57,11 @@ check, `CheckThreaded.lean`.
 `working/` states the Dec 25 clause wording as a structure `WorkingDefinition K` and proves abc from it,
 over `ℚ` alone (`threadedq/`), with three named extra hypotheses (homogeneity, Chernoff tail, layer scale
 `c ≥ exp (-5)`). Clauses 3–6 are theorems of the model, not hypotheses. See `working/README.md`.
+
+## The Riemann hypothesis from the working Definition (Dec 26)
+
+`threadedrh/` threads the working Definition into Sernau's RH proof (one existence call, in
+Castelnuovo–Severi). RH compiles from one working Definition over **ℚ(i)** (abc needed ℚ), and
+`rhweak/` shows, in a 5-file fork, that RH needs **any layer constant c > 0 and no thin tails**
+(abc fails in that fork). `clausereport/` + `CheckRH.lean` / `CheckRHAbc.lean` give the side-by-side
+clause report. See `threadedrh/README.md` and `threadedrh/rh-from-definition-memo.md`.
