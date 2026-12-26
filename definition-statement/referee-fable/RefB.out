@@ -1,0 +1,263 @@
+'Theorems.abc_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Theorems.riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Theorems.abc_explicit : ∀ (n : ℕ) {a b c : ℕ},
+  0 < a →
+    0 < b →
+      a.Coprime b →
+        a + b = c →
+          ↑c ≤ Real.exp (2 ^ 2 ^ (12 * n + 89)) * ↑(UniqueFactorizationMonoid.radical (a * b * c)) ^ (1 + 1 / (↑n + 1))
+full closure: 108603
+  AdelicModel.nonempty: in env true, in closure true
+  Gaussian.LocalLogVolumeFamily.nonempty: in env true, in closure true
+  PrunedDefinition.nonempty: in env false, in closure false
+  WorkingDefinition.holds: in env false, in closure false
+  ShtukaDefinition.exists_gaussianLayer: in env false, in closure false
+  sorryAx: in env true, in closure false
+  Lean.ofReduceBool: in env false, in closure false
+  Lean.trustCompiler: in env false, in closure false
+  theorems in closure concluding Nonempty/∃ mentioning a model structure: [Gaussian.LocalLogVolumeFamily.nonempty,
+ AdelicModel.nonempty]
+  axioms in closure: [Quot.sound, Classical.choice, propext]
+closure cut at [AdelicModel.nonempty]: 97725
+  AdelicModel: read [toGaussianModel,
+ dense,
+ dist_truncate_sq_le,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ η_smul]; NOT read []
+    uses AdelicModel.mk
+  GaussianModel: read [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]; NOT read []
+    uses GaussianModel.mk
+  LocalLattices: read [place, toIntegralStructure, pow_le_annihilator, placeAction, isEquivariant]; NOT read []
+    uses LocalLattices.mk
+  Gaussian.LocalLogVolumeFamily: read []; NOT read [toGaussianLogVolume, Δ, hasOrderGE, sum_loss_mem_Icc]
+  Gaussian.GaussianLogVolume: read []; NOT read [toConvexLogVolume,
+ homogeneous,
+ pairLogVolume_zero_le,
+ le_pairLogVolume_sub]
+  Gaussian.ConvexLogVolume: read []; NOT read [toLogVolume, one, invariant, convexOn]
+  consumer GaussianModel.inner_copy_filtration: in closure; fields in its own closure: [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add]
+  consumer AdelicModel.fibre: in closure; fields in its own closure: [toGaussianModel,
+ lattices,
+ lattice_step_mem_uIcc,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ norm_sq_eq]
+  consumer FiltrationCone.dist_info_truncate_le: in closure; fields in its own closure: [toGaussianModel,
+ dense,
+ dist_truncate_sq_le,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_infKer_add_le,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+  consumer FiltrationCone.lipschitzHeight_condProj_le: in closure; fields in its own closure: [toGaussianModel,
+ dense,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ η_smul,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+  consumer DigitHeight.HeightScales.liouville_inequality_filtration: in closure; fields in its own closure: [toGaussianModel,
+ lattices,
+ η,
+ η_add,
+ η_infKer_add_le,
+ M,
+ action,
+ filtration,
+ filtration_smul]
+  consumer ModP.SpectralMeasure.exists_isTeichmullerAction: in closure; fields in its own closure: [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+  consumer LocalComparison.DistributionModel.translation_div_mem: in closure; fields in its own closure: []
+  consumer ModP.SpectralMeasure.exists_jetDuality: in closure; fields in its own closure: [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+  consumer WittVanishing.Atlas.exists_vanishingChain: in closure; fields in its own closure: [toGaussianModel,
+ dense,
+ dist_truncate_sq_le,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ η_smul,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+  consumer ModP.norm_info_sq: in closure; fields in its own closure: []
+  consumer AdelicModel.slope_inequality_row: in closure; fields in its own closure: [toGaussianModel,
+ lattices,
+ η,
+ η_add,
+ η_infKer_add_le,
+ M,
+ action,
+ filtration,
+ filtration_smul]
+  consumer Coalgebra.IsFrobenius: in closure; fields in its own closure: []
+  consumer FiltrationCone.lipschitzHeight_point: in closure; fields in its own closure: [toGaussianModel,
+ dense,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+=== Theorems.riemannHypothesis : RiemannHypothesis
+full closure: 119049
+  AdelicModel.nonempty: in env true, in closure true
+  Gaussian.LocalLogVolumeFamily.nonempty: in env true, in closure true
+  PrunedDefinition.nonempty: in env false, in closure false
+  WorkingDefinition.holds: in env false, in closure false
+  ShtukaDefinition.exists_gaussianLayer: in env false, in closure false
+  sorryAx: in env true, in closure false
+  Lean.ofReduceBool: in env false, in closure false
+  Lean.trustCompiler: in env false, in closure false
+  theorems in closure concluding Nonempty/∃ mentioning a model structure: [Gaussian.LocalLogVolumeFamily.nonempty,
+ AdelicModel.nonempty]
+  axioms in closure: [Quot.sound, Classical.choice, propext]
+closure cut at [AdelicModel.nonempty]: 109210
+  AdelicModel: read [toGaussianModel,
+ dense,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ η_smul]; NOT read [dist_truncate_sq_le]
+    uses AdelicModel.mk
+  GaussianModel: read [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]; NOT read []
+    uses GaussianModel.mk
+  LocalLattices: read [place, toIntegralStructure, pow_le_annihilator, placeAction, isEquivariant]; NOT read []
+    uses LocalLattices.mk
+  Gaussian.LocalLogVolumeFamily: read []; NOT read [toGaussianLogVolume, Δ, hasOrderGE, sum_loss_mem_Icc]
+  Gaussian.GaussianLogVolume: read []; NOT read [toConvexLogVolume,
+ homogeneous,
+ pairLogVolume_zero_le,
+ le_pairLogVolume_sub]
+  Gaussian.ConvexLogVolume: read []; NOT read [toLogVolume, one, invariant, convexOn]
+  consumer GaussianModel.inner_copy_filtration: in closure; fields in its own closure: [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add]
+  consumer AdelicModel.fibre: in closure; fields in its own closure: [toGaussianModel,
+ lattices,
+ lattice_step_mem_uIcc,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ norm_sq_eq]
+  consumer *dist_info_truncate_le: NOT in closure
+  consumer FiltrationCone.lipschitzHeight_condProj_le: in closure; fields in its own closure: [toGaussianModel,
+ dense,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ η_smul,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+  consumer *liouville_inequality_filtration: NOT in closure
+  consumer ModP.SpectralMeasure.exists_isTeichmullerAction: in closure; fields in its own closure: [M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
+  consumer *DistributionModel.translation_div_mem: NOT in closure
+  consumer *SpectralMeasure.exists_jetDuality: NOT in closure
+  consumer *Atlas.exists_vanishingChain: NOT in closure
+  consumer ModP.norm_info_sq: in closure; fields in its own closure: []
+  consumer AdelicModel.slope_inequality_row: in closure; fields in its own closure: [toGaussianModel,
+ lattices,
+ η,
+ η_add,
+ η_infKer_add_le,
+ M,
+ action,
+ filtration,
+ filtration_smul]
+  consumer FiltrationCone.SplittingHoms.IsFrobenius: in closure; fields in its own closure: []
+  consumer Coalgebra.IsFrobenius: in closure; fields in its own closure: []
+  consumer FiltrationCone.lipschitzHeight_point: in closure; fields in its own closure: [toGaussianModel,
+ dense,
+ lattices,
+ lattice_step_mem_uIcc,
+ η,
+ η_add,
+ η_infKer_add_le,
+ M,
+ action,
+ filtration,
+ filtration_smul,
+ filtration_nnreal_smul,
+ filtration_ofCoeffs_add,
+ norm_sq_eq]
