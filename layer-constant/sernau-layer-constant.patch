@@ -1,0 +1,1119 @@
+diff --git a/src/New/Model/Adelic/Defs.lean b/src/New/Model/Adelic/Defs.lean
+index e0d617d..e6e16a7 100644
+--- a/src/New/Model/Adelic/Defs.lean
++++ b/src/New/Model/Adelic/Defs.lean
+@@ -53,12 +53,15 @@ structure AdelicModel extends GaussianModel K where
+   /-- The steps generate the model: the definable subspaces are dense among all subspaces, for the
+   distance `dim (S + T) - dim (S ∩ T)`. Properties of steps then extend by continuity. -/
+   dense ι [Fintype ι] : Dense {A : M.Sub ι | IsDefinableFrom toGaussianModel.steps A}
++  /-- (Layer-constant patch.) The exponent `τ` of the tail constant `2 ^ (17 + τ)`; it is the
++  layer exponent of the log volume (`GaussianLogVolume.layerExp`), zero for Sernau's numerals. -/
++  tailExp : ℕ
+   /-- The tails are thin: moving the jumps of `F(x)` outside `[-r, r]` to the nearer end moves
+   `F(x)` by an exponentially small distance. The constants are not sharp; they come from Chernoff's
+   bound (`GaussianLogVolume.dist_truncate_sq_le`). Step 6(b) uses it to replace filtrations by ones
+   with bounded jumps, as the pencil laws need (`dist_info_truncate_le`). -/
+   dist_truncate_sq_le x (r : NNReal) : dist (filtration x) ((filtration x).truncate r) ^ 2 ≤
+-    Real.exp (2 ^ 17 * ‖filtration x‖ ^ 2 + 5 - r)
++    Real.exp (2 ^ (17 + tailExp) * ‖filtration x‖ ^ 2 + 5 - r)
+   /-- The lattices at the primes. -/
+   lattices : GlobalLattices toGaussianModel
+   /-- Let `ξ`, `η` be finitely supported families of real coefficients (this `η` is not the height),
+diff --git a/src/New/Model/Adelic/Main.lean b/src/New/Model/Adelic/Main.lean
+index 3fa51d9..f8011e4 100644
+--- a/src/New/Model/Adelic/Main.lean
++++ b/src/New/Model/Adelic/Main.lean
+@@ -73,16 +73,11 @@ open scoped NNReal
+ 
+ variable {K : Type} [Field K] [NumberField K]
+ 
+-variable (K) in
+-/-- **The adelic model.** Every number field has an adelic model: a Gaussian model that is generated
+-by its steps, with thin tails, equivariant lattices at all primes that keep the filtrations
+-additive modulo `π`, and a height on the definable subspaces that adds over direct sums, rises by at
+-most the size of `p` less its index when equations `p x = 0` are imposed, and is invariant under
+-local permutations. It is the analogue of a Hermitian vector bundle over `𝓞 K` with its Arakelov
+-degree. -/
+-theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
++/-- (Layer-constant patch.) The body of `AdelicModel.nonempty`, for a given family of local log
++volumes: its model has the tail exponent `tailExp = h.layerExp`. -/
++theorem AdelicModel.exists_of_localLogVolumeFamily (h : Gaussian.LocalLogVolumeFamily K) :
++    ∃ A : AdelicModel K, A.tailExp = h.layerExp := by
+   -- A log volume `J` of sums of lattices over `K` gives a Gaussian model.
+-  obtain ⟨h⟩ := Gaussian.LocalLogVolumeFamily.nonempty K
+   let G := h.model
+   let c := h.normalizingFactor
+   -- The log volumes `Δ 𝔭` give the lattices at the primes. They obey Hadamard's bound, which
+@@ -98,6 +93,7 @@ theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
+   exact ⟨{
+     toGaussianModel := G
+     dense := h.dense_isDefinableFrom
++    tailExp := h.layerExp
+     dist_truncate_sq_le x := h.dist_truncate_sq_le (c • x)
+     lattices := L
+     lattice_step_mem_uIcc 𝔭 ξ ζ a b := by
+@@ -106,4 +102,21 @@ theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
+     η
+     η_add := additive
+     η_infKer_add_le A _ _ p s n := by linarith [price _ _ _ (.infKer p s n)]
+-    η_smul := invariant }⟩
++    η_smul := invariant }, rfl⟩
++
++variable (K) in
++/-- **The adelic model.** Every number field has an adelic model: a Gaussian model that is generated
++by its steps, with thin tails, equivariant lattices at all primes that keep the filtrations
++additive modulo `π`, and a height on the definable subspaces that adds over direct sums, rises by at
++most the size of `p` less its index when equations `p x = 0` are imposed, and is invariant under
++local permutations. It is the analogue of a Hermitian vector bundle over `𝓞 K` with its Arakelov
++degree. -/
++theorem AdelicModel.exists_tailExp_eq_zero : ∃ A : AdelicModel K, A.tailExp = 0 := by
++  obtain ⟨h, h0⟩ := Gaussian.LocalLogVolumeFamily.exists_layerExp_eq_zero K
++  obtain ⟨A, hA⟩ := AdelicModel.exists_of_localLogVolumeFamily h
++  exact ⟨A, hA.trans h0⟩
++
++variable (K) in
++theorem AdelicModel.nonempty : Nonempty (AdelicModel K) :=
++  let ⟨A, _⟩ := AdelicModel.exists_tailExp_eq_zero K
++  ⟨A⟩
+diff --git a/src/New/Model/Gaussian/LogVolume/Basic.lean b/src/New/Model/Gaussian/LogVolume/Basic.lean
+index b4f36ec..2dd8392 100644
+--- a/src/New/Model/Gaussian/LogVolume/Basic.lean
++++ b/src/New/Model/Gaussian/LogVolume/Basic.lean
+@@ -145,6 +145,10 @@ structure GaussianLogVolume extends ConvexLogVolume O where
+   /-- A bound of Chernoff's type for the upper tail, `E max (X + β, 0) ≤ E exp (X + β)`: for
+   `a = (ξ, β)` the right side is `laplace a = exp (β + siteVariance ξ / 2)`. -/
+   pairLogVolume_zero_le : ∀ g a, toLogVolume.pairLogVolume (frame g a) 0 ≤ laplace a
++  /-- (Layer-constant patch.) The exponent `τ` of the layer: the lower bound below is
++  `exp (-5) / 2 ^ τ`. Sernau's numeral is `τ = 0`; any layer constant `c > 0` is `≥ exp (-5) / 2 ^ τ`
++  for some `τ`. -/
++  layerExp : ℕ
+   /-- Non-degeneracy, a lower bound for the lower tail: for the variance twelve,
+   `exp (-5) ≤ E max (X + 1, 0) - E max (X + 1, -5)`. The difference is at most `5 P (X < -1)`, so
+   `X` is not zero; this excludes the example with all `U(x) = o`. Its one use is
+@@ -153,6 +157,6 @@ structure GaussianLogVolume extends ConvexLogVolume O where
+   that the laws of ranks give in `Rank.Tails`; they are not sharp. -/
+   le_pairLogVolume_sub : ∀ g ξ, siteVariance ξ = 12 →
+     letI M := toLogVolume.pairLogVolume (frame g (ξ, 1))
+-    Real.exp (-5) ≤ M 0 - M (-5)
++    Real.exp (-5) ≤ 2 ^ layerExp * (M 0 - M (-5))
+ 
+ end Gaussian
+diff --git a/src/New/Model/Gaussian/Main.lean b/src/New/Model/Gaussian/Main.lean
+index 022a08b..99a12e6 100644
+--- a/src/New/Model/Gaussian/Main.lean
++++ b/src/New/Model/Gaussian/Main.lean
+@@ -131,8 +131,8 @@ over the ring of all algebraic integers, with these properties (`LocalLogVolumeF
+ The `Δ 𝔭` are defined over all algebraic integers so that `o / π o` becomes a module over the
+ algebraic closure of `𝔽_p`, for `𝔭` over `p` (`AdelicModel.fibre`). The Gaussian model of step 3 is
+ `GaussianLogVolume.model` of this `J`. -/
+-theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
+-    Nonempty (LocalLogVolumeFamily K) := by
++theorem LocalLogVolumeFamily.exists_layerExp_eq_zero (K : Type) [Field K] [NumberField K] :
++    ∃ h : LocalLogVolumeFamily K, h.layerExp = 0 := by
+   -- A family has a scale `t`, a Gaussian rank `N` over `K` and ranks `N_𝔭` at the primes. For a
+   -- generalised limit `μ` over the families, along `t → 0`, that respects Hadamard's bound, put
+   -- `J = μ ((N(t) - #rows) / t)` and `Δ 𝔭 = μ ((N_𝔭(t) - #rows) / t)`.
+@@ -146,7 +146,7 @@ theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
+     J with
+     Δ
+     hasOrderGE 𝔭 e a mem := congrArg μ (funext (·.hasOrderGE 𝔭 e a mem))
+-    sum_loss_mem_Icc P _ _ _ _ v hv p := ?_ }⟩
++    sum_loss_mem_Icc P _ _ _ _ v hv p := ?_ }, rfl⟩
+   -- The weighted sum of the `J - Δ 𝔭` is the mean of the weighted loss, as `μ` is linear.
+   have mean_eq : μ (weightedLoss P v p) = ∑ 𝔭 ∈ P, 𝔭.normalizedLogNorm *
+       (J.vol (v.mapAlgebraMap K) p - (Δ 𝔭).vol (v.mapAlgebraMap _) p) := by
+@@ -155,4 +155,9 @@ theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
+     hμ.le_apply (boundedAtFilter_weightedLoss p hv) (.of_forall (weightedLoss_nonneg p))
+   exact mean_eq ▸ ⟨nonneg, hadamard P hv p⟩
+ 
++theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
++    Nonempty (LocalLogVolumeFamily K) :=
++  let ⟨h, _⟩ := LocalLogVolumeFamily.exists_layerExp_eq_zero K
++  ⟨h⟩
++
+ end Gaussian
+diff --git a/src/New/Model/Gaussian/Model/OfLogVolume.lean b/src/New/Model/Gaussian/Model/OfLogVolume.lean
+index 29738a1..405c536 100644
+--- a/src/New/Model/Gaussian/Model/OfLogVolume.lean
++++ b/src/New/Model/Gaussian/Model/OfLogVolume.lean
+@@ -147,7 +147,7 @@ that the filtrations are not all zero. The constant is not sharp. For the varian
+ bound of a Gaussian log volume, `pairLogVolume_sub_le` and Chebyshev give
+ `exp (-5) ≤ E max (X + 1, 0) - E max (X + 1, -5) ≤ 5 ℙ (X < -1) ≤ 5 ‖F(x)‖ ^ 2`, and
+ `exp (-5) / 5 ≥ 12 / 2 ^ 18`. -/
+-theorem variance_le : siteVariance ξ ≤ 2 ^ 18 * ‖J.filtration (g • .ofCoeffs ξ)‖ ^ 2 := by
++theorem variance_le : siteVariance ξ ≤ 2 ^ (18 + J.layerExp) * ‖J.filtration (g • .ofCoeffs ξ)‖ ^ 2 := by
+   wlog variance : siteVariance ξ = 12 generalizing ξ
+   · -- Both sides are homogeneous.
+     obtain zero | pos := (siteVariance_nonneg (ξ := ξ)).eq_or_lt
+@@ -156,8 +156,8 @@ theorem variance_le : siteVariance ξ ≤ 2 ^ 18 * ‖J.filtration (g • .ofCoe
+     have square : (c : ℝ) ^ 2 = 12 / siteVariance ξ := Real.sq_sqrt (by positivity)
+     have scaled := this (c • ξ) (by simp [NNReal.smul_def, square, pos.ne'])
+     rw [← PartitionProfile.nnreal_smul_smul_ofCoeffs] at scaled
+-    simpa [J.filtration_smul, CatZeroCone.norm_smul, mul_pow, mul_left_comm (2 ^ 18 : ℝ),
+-      NNReal.smul_def, square, pos] using scaled
++    simpa [J.filtration_smul, CatZeroCone.norm_smul, mul_pow,
++      mul_left_comm (2 ^ (18 + J.layerExp) : ℝ), NNReal.smul_def, square, pos] using scaled
+   set x := g • PartitionProfile.ofCoeffs ξ
+   -- The probability `P` of `X < -1` is not small. Then use Chebyshev's inequality.
+   let F := J.filtration x
+@@ -165,18 +165,22 @@ theorem variance_le : siteVariance ξ ≤ 2 ^ 18 * ‖J.filtration (g • .ofCoe
+   have often := calc (3 ^ 5)⁻¹
+     _ ≤ Real.exp (-5) := by
+         grw [Real.exp_neg, ← Real.exp_one_lt_three, Real.exp_one_pow, Nat.cast_ofNat]
+-    _ ≤ J.pairLogVolume (x, 1) 0 - J.pairLogVolume (x, 1) (-5) :=
++    _ ≤ 2 ^ J.layerExp * (J.pairLogVolume (x, 1) 0 - J.pairLogVolume (x, 1) (-5)) :=
+         J.le_pairLogVolume_sub g ξ variance
+-    _ ≤ 5 * P := by
++    _ ≤ 2 ^ J.layerExp * (5 * P) := by
++        gcongr
+         simpa [P, F, filtration, dim_stepInClosure] using! J.pairLogVolume_sub_le (x, 1) 5
+   have chebyshev : P ≤ ‖F‖ ^ 2 := by simpa [P, tail_eq] using F.tail_mul_sq_le (-1)
+-  linarith
++  have T_pos : (0 : ℝ) < 2 ^ J.layerExp := by positivity
++  have mono : 2 ^ J.layerExp * (5 * P) ≤ 2 ^ J.layerExp * (5 * ‖F‖ ^ 2) := by gcongr
++  rw [variance, pow_add]
++  nlinarith
+ 
+ /-- **Error of truncation.** Moving the jumps of `F(x)` outside `[-r, r]` to the nearer end moves
+-`F(x)` by a squared distance of at most `exp (2 ^ 17 ‖F(x)‖ ^ 2 + 5 - r)`. Integration of the tails
+-gives `4 exp (Q / 2 + 1 - r)` for the variance `Q ≤ 2 ^ 18 ‖F(x)‖ ^ 2`, and `4 ≤ exp 4`. -/
++`F(x)` by a squared distance of at most `exp (2 ^ (17 + τ) ‖F(x)‖ ^ 2 + 5 - r)`. Integration of the
++tails gives `4 exp (Q / 2 + 1 - r)` for the variance `Q ≤ 2 ^ (18 + τ) ‖F(x)‖ ^ 2`, and `4 ≤ exp 4`. -/
+ theorem dist_truncate_sq_le (r : ℝ≥0) : dist (J.filtration x) ((J.filtration x).truncate r) ^ 2 ≤
+-    Real.exp (2 ^ 17 * ‖J.filtration x‖ ^ 2 + 5 - r) := by
++    Real.exp (2 ^ (17 + J.layerExp) * ‖J.filtration x‖ ^ 2 + 5 - r) := by
+   obtain ⟨g, ξ, rfl⟩ := x.exists_eq
+   calc _ ≤ 4 * Real.exp (siteVariance ξ / 2 + 1 - r) :=
+         RealFiltration.dist_truncate_sq_le _ (by exact J.tail_le g ξ) r
+@@ -185,7 +189,10 @@ theorem dist_truncate_sq_le (r : ℝ≥0) : dist (J.filtration x) ((J.filtration
+         linarith [Real.add_one_le_exp 4]
+     _ ≤ _ := by
+         rw [← Real.exp_add]
+-        exact Real.exp_le_exp.2 (by linarith [J.variance_le g ξ])
++        have two : (2 : ℝ) ^ (18 + J.layerExp) = 2 * 2 ^ (17 + J.layerExp) := by ring
++        have h := J.variance_le g ξ
++        rw [two, mul_assoc] at h
++        exact Real.exp_le_exp.2 (by linarith)
+ 
+ /-! ### The model -/
+ 
+@@ -194,7 +201,7 @@ is not zero, as its variance `log 2` is not zero. -/
+ theorem norm_filtration_coin_pos : 0 < ‖J.filtration (.block 1 {(2, 0)})‖ := by
+   refine (CatZeroCone.norm_nonneg _).lt_of_ne' fun zero => (Real.log_pos one_lt_two).not_ge ?_
+   calc Real.log 2
+-    _ ≤ 2 ^ 18 * ‖J.filtration (.block 1 {(2, 0)})‖ ^ 2 := by
++    _ ≤ 2 ^ (18 + J.layerExp) * ‖J.filtration (.block 1 {(2, 0)})‖ ^ 2 := by
+         simpa [siteVariance, Finsupp.indicator_singleton, PartitionProfile.block] using
+           J.variance_le 1 (.indicator {(2, 0)} fun _ _ => 1)
+     _ = 0 := by simp [zero]
+diff --git a/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean b/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
+index d4d81f1..81cb8aa 100644
+--- a/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
++++ b/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
+@@ -137,7 +137,9 @@ def gaussianMeanSlope : GaussianLogVolume K :=
+       refine (hμ.mono (bounded _) (const_boundedAtFilter ..) ?_).trans_eq (hμ.map_const _)
+       filter_upwards [eventually_scale_mem_Ioc] with i hi
+       simpa using! i.rank.pairLogVolume_le g a 0 hi
++    layerExp := 0
+     le_pairLogVolume_sub g ξ variance := by
++      rw [pow_zero, one_mul]
+       refine (hμ.le_apply ((bounded _).sub (bounded _)) ?_).trans_eq (map_sub ..)
+       exact eventually_scale_mem_Ioc.mono fun i => i.rank.le_pairLogVolume_sub g variance }
+ 
+diff --git a/src/New/WittVanishing/DigitHeight/DigitUniformTuple.lean b/src/New/WittVanishing/DigitHeight/DigitUniformTuple.lean
+index b467e60..04590e0 100644
+--- a/src/New/WittVanishing/DigitHeight/DigitUniformTuple.lean
++++ b/src/New/WittVanishing/DigitHeight/DigitUniformTuple.lean
+@@ -245,7 +245,11 @@ theorem dist_point_truncate_le (h : S.IsModerate A) :
+   have bounded (x) : (A x).1 ≤ (S.U * 2 : ℝ≥0) • .window n 2⁻¹ (3 / 2) := by
+     grw [show (A x).1 ≤ (S.U : ℝ≥0) • (low n n).1 from h.le x, low_le_smul_window, smul_smul]
+   refine ((E.hasFullNorm_weight A).dist_truncate_le bounded S.U ?_).trans_eq (by push_cast; ring)
+-  grw [h.card_le]
++  have tail : (2 : ℝ) ^ (18 + S.tailExp) ≤ 2 ^ 18 * S.L := by
++    rw [pow_add]
++    gcongr
++    exact_mod_cast S.two_pow_tailExp_le
++  grw [tail, h.card_le]
+   push_cast
+   exact S.scales.le_monomial
+ 
+diff --git a/src/New/WittVanishing/DigitHeight/ProjectionsAndTails.lean b/src/New/WittVanishing/DigitHeight/ProjectionsAndTails.lean
+index dac1dc3..9a01dcc 100644
+--- a/src/New/WittVanishing/DigitHeight/ProjectionsAndTails.lean
++++ b/src/New/WittVanishing/DigitHeight/ProjectionsAndTails.lean
+@@ -118,14 +118,14 @@ the filtrations jump are moved into `[-r, r]`) decays like `exp (-r / 2)`. The b
+ root of the tail bound for one filtration (`AdelicModel.dist_truncate_sq_le`). -/
+ theorem dist_info_truncate_le (hZ : Uniform Z) (r : ℝ≥0) :
+     dist (info A Z) ((info A Z).truncate r) ≤
+-      Real.exp ((2 ^ 17 * Real.log (Nat.card α) + 5 - r) / 2) := by
++      Real.exp ((2 ^ (17 + A.tailExp) * Real.log (Nat.card α) + 5 - r) / 2) := by
+   -- The point is the limit of a constant sequence, at a filtration `x` of the Gaussian model.
+   obtain ⟨g, I, reads⟩ := hZ.exists_ker_eq_ker_smul
+   let x := A.filtration (g • .block 1 I)
+   have limit : Represents (fun _ => x) (info A Z) := info_eq_point (X := A) reads ▸ .const x
+   have norm_eq : ‖x‖ ^ 2 = Real.log (Nat.card α) := by
+     simpa [hZ.norm_info_sq] using limit.tendsto_norm.pow 2
+-  have tail : dist x (x.truncate r) ^ 2 ≤ Real.exp (2 ^ 17 * ‖x‖ ^ 2 + 5 - r) :=
++  have tail : dist x (x.truncate r) ^ 2 ≤ Real.exp (2 ^ (17 + A.tailExp) * ‖x‖ ^ 2 + 5 - r) :=
+     A.dist_truncate_sq_le _ r
+   rw [← norm_eq, Real.exp_half]
+   exact le_of_tendsto' (limit.tendsto_dist (limit.truncate r)) fun _ => Real.le_sqrt_of_sq_le tail
+@@ -139,7 +139,7 @@ uniform to the weights `a` (`HasFullNorm`). A weight is a function of the digit
+ `2 |κ| n`. -/
+ theorem HasFullNorm.dist_truncate_le (h : A.HasFullNorm a V) {n : ℕ} {ϱ R : ℝ≥0}
+     (bounded : ∀ k, a k ≤ ϱ • .window n 2⁻¹ (3 / 2)) (t : ℕ)
+-    (le : ϱ * (2 ^ 18 * (Fintype.card κ * n) + 5 + 2 * t) ≤ (R : ℝ)) :
++    (le : ϱ * (2 ^ (18 + A.tailExp) * (Fintype.card κ * n) + 5 + 2 * t) ≤ (R : ℝ)) :
+     dist (A.digitPoint a V) ((A.digitPoint a V).truncate R) ≤ 2 * ϱ * Real.exp (-t) := by
+   -- Add the least representative `φ E` of an independent uniform residue `E`. The point `u` of the
+   -- sum has the projection zero given `V`, and `u ∔ ϱ info E` has the projection `ζ a V`.
+@@ -165,9 +165,12 @@ theorem HasFullNorm.dist_truncate_le (h : A.HasFullNorm a V) {n : ℕ} {ϱ R : 
+   have recovered : condProj V (u ∔ ϱ • f) = A.digitPoint a V :=
+     h.condProj_digitPoint_add_coneAdd_info fresh (.comp_left .rfl φ) .rfl le_const
+   -- The point `f = info E` is exponentially near its truncation at `r`, and `ϱ r ≤ R`.
+-  let r : ℝ≥0 := 2 ^ 18 * (Fintype.card κ * n) + 5 + 2 * t
++  let r : ℝ≥0 := 2 ^ (18 + A.tailExp) * (Fintype.card κ * n) + 5 + 2 * t
++  have scaled := mul_le_mul_of_nonneg_left entropy_le
++    (by positivity : (0 : ℝ) ≤ 2 ^ (17 + A.tailExp))
++  have two : (2 : ℝ) ^ (18 + A.tailExp) = 2 * 2 ^ (17 + A.tailExp) := by ring
+   have tail : dist f (f.truncate r) ≤ Real.exp (-t) :=
+-    (dist_info_truncate_le hE r).trans (Real.exp_le_exp.2 (by push_cast [r]; linarith))
++    (dist_info_truncate_le hE r).trans (Real.exp_le_exp.2 (by push_cast [r]; rw [two]; nlinarith))
+   -- So `ϱ • f` is near a point between the constants `-R` and `R`.
+   rw [← recovered]
+   calc _ ≤ 2 * dist (ϱ • f) (ϱ • f.truncate r) :=
+diff --git a/src/New/WittVanishing/DigitHeight/Scales.lean b/src/New/WittVanishing/DigitHeight/Scales.lean
+index 9992c69..45ca8a9 100644
+--- a/src/New/WittVanishing/DigitHeight/Scales.lean
++++ b/src/New/WittVanishing/DigitHeight/Scales.lean
+@@ -55,13 +55,16 @@ structure HeightScales extends FiltrationCone F where
+   J_le_exp : J ≤ exp (L ^ 2)
+   /-- The unit is at least `U ^ 4096 = L ^ (2 ^ 21 n)`, in the notation below. -/
+   le_J : L ^ (2 ^ 21 * n) ≤ J
++  /-- (Layer-constant patch.) The bound `L` is large against the tail constant of the model:
++  `2 ^ τ ≤ L` for its exponent `τ` (`AdelicModel.tailExp`). For Sernau's numerals `τ = 0`. -/
++  two_pow_tailExp_le : 2 ^ toFiltrationCone.tailExp ≤ L
+ 
+ /-- **Scales exist** for every large `J`. Let `n > 0` and `z ≥ 2 ^ 21 n`. If
+ `J ≥ (z (1 + log [F : ℚ])) ^ (2 ^ 21 n)`, then `J` is the unit of size of some `HeightScales` whose
+ bound `L` for logarithms is at least `z`. The cone comes from `AdelicModel.nonempty`. -/
+ theorem exists_heightScales {z : ℕ} {J : ℝ} (hn : 0 < n) (hz : 2 ^ 21 * n ≤ z)
+     (hJ : (z * (1 + log (finrank ℚ F))) ^ (2 ^ 21 * n) ≤ J) :
+-    ∃ S : HeightScales F n, z ≤ S.L ∧ S.J = J := by
++    ∃ S : HeightScales F n, z ≤ S.L ∧ S.J = J ∧ S.tailExp = 0 := by
+   -- Take for `L` the natural number with `L ^ N ≤ J < (L + 1) ^ N`, where `N = 2 ^ 21 n`.
+   set N := 2 ^ 21 * n
+   let L := N.nthRoot ⌊J⌋₊
+@@ -79,8 +82,10 @@ theorem exists_heightScales {z : ℕ} {J : ℝ} (hn : 0 < n) (hz : 2 ^ 21 * n 
+   have J_le := calc J
+     _ ≤ exp L ^ N := by grw [lt, Real.add_one_le_exp]
+     _ ≤ exp (L ^ 2) := by grw [← Real.exp_nat_mul, show N ≤ L from hz.trans z_le, sq]
+-  have ⟨A⟩ := AdelicModel.nonempty F
+-  exact ⟨⟨⟨A⟩, L, J, hn, by omega, log_le, J_le, le⟩, z_le, rfl⟩
++  have ⟨A, hA⟩ := AdelicModel.exists_tailExp_eq_zero F
++  exact ⟨⟨⟨A⟩, L, J, hn, by omega, log_le, J_le, le, by
++    change 2 ^ A.tailExp ≤ L
++    rw [hA]; omega⟩, z_le, rfl, hA⟩
+ 
+ namespace HeightScales
+ 
+diff --git a/src/New/WittVanishing/FiltrationLiouville/ModPrimes.lean b/src/New/WittVanishing/FiltrationLiouville/ModPrimes.lean
+index 0e18009..5ebebde 100644
+--- a/src/New/WittVanishing/FiltrationLiouville/ModPrimes.lean
++++ b/src/New/WittVanishing/FiltrationLiouville/ModPrimes.lean
+@@ -51,7 +51,11 @@ open HeightScales
+ 
+ /-- The degree scale `N = ρ / 2 ^ 30`: jet duality concerns polynomials of degree at most `N δ`,
+ where `δ` is the unit of the losses. -/
+-abbrev N : ℝ := X.errorRatio / 2 ^ 30
++abbrev N : ℝ := X.errorRatio / 2 ^ (30 + X.tailExp)
++
++/-- The degree scale is at most Sernau's `ρ / 2 ^ 30`. -/
++theorem N_le : X.N ≤ X.errorRatio / 2 ^ 30 :=
++  div_le_div_of_nonneg_left (by positivity) (by positivity) (pow_le_pow_right₀ one_le_two (by omega))
+ 
+ -- Uniform residues `X β`, `V β` at the stage `k`: the small integers plus independent noise.
+ local notation "𝐄" => X.smallIntegers.noise.uniformModel
+@@ -68,15 +72,19 @@ from suitable base values, the *corner*. One corner, of size at most `U`, serves
+ degrees, and all points `z` of `ℤ_p ^ C`. -/
+ theorem exists_corner_eventually_jetDuality : ∃ c : _ → ℝ, (∀ α, |c α| ≤ X.U) ∧
+     ∀ᶠ k : Stage F in 𝒰, ∃ᶠ δ : ℕ in atTop, ∀ z, Nonempty (JetDuality δ
+-      ((X.spectralMeasure k).distributionFiltrations (𝐄 k) c X.errorRatio) z) := by
++      ((X.spectralMeasure k).distributionFiltrations (𝐄 k) c X.errorRatio X.tailExp) z) := by
+   -- Take the corner on the grid `gridValue`, whose values are at most `ρ² ≤ U`. The grid is finite,
+   -- so the corner may depend on the stage and on the unit.
+   suffices stages : ∀ᶠ k : Stage F in 𝒰, ∀ a : ℕ, ∃ δ ≥ a, ∃ c : _ → Fin (X.errorRatio ^ 2), ∀ z,
+       Nonempty (JetDuality δ ((X.spectralMeasure k).distributionFiltrations (𝐄 k)
+-        (gridValue X.errorRatio <| c ·) X.errorRatio) z) by
++        (gridValue X.tailExp X.errorRatio <| c ·) X.errorRatio X.tailExp) z) by
+     obtain ⟨c, duality⟩ := Ultrafilter.eventually_exists_iff.1 <|
+       stages.mono fun k h => frequently_exists.1 (frequently_atTop.2 h)
+-    exact ⟨_, fun α => (abs_gridValue_le Fin.is_le').trans X.scales.le_monomial, duality⟩
++    refine ⟨_, fun α => (abs_gridValue_le Fin.is_le').trans ?_, duality⟩
++    have : (X.errorRatio : ℝ) ^ 2 / 2 ^ (30 + X.tailExp) ≤ X.errorRatio ^ 2 / 2 ^ 30 :=
++      div_le_div_of_nonneg_left (by positivity) (by positivity)
++        (pow_le_pow_right₀ one_le_two (by omega))
++    exact this.trans X.scales.le_monomial
+   -- At almost all stages the scale `(k.1)!` is a large multiple of `ρ`, and `p` is much larger.
+   filter_upwards [eventually_le_depth F n, eventually_le_depth F X.errorRatio,
+     eventually_le_depth F (X.errorRatio * (12 * n)),
+@@ -94,6 +102,7 @@ theorem exists_corner_eventually_jetDuality : ∃ c : _ → ℝ, (∀ α, |c α|
+   -- large; take `n + a`.
+   let P : Margins k.2.p C n :=
+     { nonempty := X.nonempty_wittIndex
++      τ := X.tailExp
+       ρ := X.errorRatio
+       mul_le_ρ := X.mul_le_errorRatio
+       Δ₀
+@@ -119,7 +128,7 @@ theorem abs_corner_le (α) : |X.corner α| ≤ X.U :=
+ /-- The filtrations by digits modulo the prime of the stage `k`, counted from the corner
+ (`SpectralMeasure.distributionFiltrations`). -/
+ abbrev distributionFiltrations (k : Stage F) :=
+-  (X.spectralMeasure k).distributionFiltrations (𝐄 k) X.corner X.errorRatio
++  (X.spectralMeasure k).distributionFiltrations (𝐄 k) X.corner X.errorRatio X.tailExp
+ 
+ end
+ 
+@@ -285,7 +294,8 @@ theorem residualHeight_shift_div_le {m : ℝ} (tight : residualHeight X.t₀ η
+     residualHeight X.t₀ η (T.shift (l / X.errorRatio)) ≤ ε 1 := by
+   have J_pos := X.J_pos
+   have index : |l / X.errorRatio| ≤ X.U ^ 2 := by
+-    grw [abs_div, Nat.abs_cast, div_le_self (abs_nonneg l) (by linarith [X.le_errorRatio]), hl]
++    grw [abs_div, Nat.abs_cast, div_le_self (abs_nonneg l) (by linarith [X.le_errorRatio]), hl,
++      X.N_le]
+     exact X.scales.le_monomial
+   calc _ ≤ m * X.J + X.J := by grw [residualHeight_shift_le index, tight]
+     _ ≤ ε 1 := by grw [← add_one_mul, le, pow_one]
+@@ -457,7 +467,7 @@ theorem hasSmallResidualHeight_distributionsAt (hκ : ∀ β, κ β ≤ X.maxExp
+     have level : |l| ≤ X.N + X.U := by
+       grw [abs_sub, abs_of_nonneg hθ.1, hθ.2, abs_corner_le]
+     have lt : 16 * (𝔟 * n) + 2 < X.errorRatio := by
+-      lia [X.mul_le_errorRatio, X.thousand_le_errorRatio]
++      lia [X.mul_le_errorRatio_113, X.thousand_le_errorRatio]
+     refine ⟨⟨_, (reducesWithNoise_linePoint eq).shift (l / X.errorRatio), ?_⟩,
+       fun k => (x_steps k β).shift _⟩
+     exact residualHeight_shift_div_le (residualHeight_linePoint_le hκ hi hN) (mod_cast lt) level
+@@ -529,6 +539,7 @@ theorem le_gain_sub_cost {ν g : ℝ} (le_ν : D - 1 ≤ ν) (hg : g ∈ Set.Icc
+     D ≤ g * ν - γ * D := by
+   have g_le := calc g
+     _ ≤ X.N := hg.2
++    _ ≤ X.errorRatio / 2 ^ 30 := X.N_le
+     _ ≤ X.J := X.scales.le_monomial
+     _ ≤ D := by simpa using X.pow_mul_J_le zero_le
+   linear_combination g_le + D * gap + mul_le_mul_of_nonneg_left le_ν hg.1
+@@ -747,7 +758,7 @@ theorem liouville (hγ : 0 ≤ γ) (hg : g ≤ X.N) (hj : 3 * 𝔟 ≤ j)
+     le_of_tendsto ((E_name.tendsto_relVal U_name).const_mul _) h.relVal_le
+   refine ((E_name.tendsto_relVal K_name).const_mul _).eventually_le_const ?_
+   have factor : 1 + 3 * X.N < X.errorRatio := by
+-    unfold N
++    have := X.N_le
+     linarith [X.le_errorRatio]
+   calc D * relVal T K₀
+     _ ≤ (1 + 3 * X.N) * (D * relVal T U₀) + 15 * ε (j + 3) :=
+diff --git a/src/New/WittVanishing/FiltrationLiouville/OneDigit.lean b/src/New/WittVanishing/FiltrationLiouville/OneDigit.lean
+index b80eb33..1ae97e5 100644
+--- a/src/New/WittVanishing/FiltrationLiouville/OneDigit.lean
++++ b/src/New/WittVanishing/FiltrationLiouville/OneDigit.lean
+@@ -44,29 +44,42 @@ theorem RealFiltration.neg_le_mean_add {L : Type*} [CompleteMetricLattice L]
+ Then `w` is below `-1 / 2 ^ 27` with probability (`relVal ⊤` of the step there) at least
+ `2 ^ (-46)`. The head of the file explains the constants. -/
+ theorem RealFiltration.le_relVal_step_of_dist_truncate_le {L : Type*} [CompleteMetricLattice L]
+-    (top_eq : val (⊤ : L) = 1) {w : RealFiltration L} (centred : w.mean = 0) (unit : ‖w‖ = 1)
+-    (near : dist w (w.truncate (2 ^ 20)) ≤ 2⁻¹) :
+-    (2 ^ 46)⁻¹ ≤ relVal ⊤ (w.step (-(1 / 2 ^ 27))) := by
++    (τ : ℕ) (top_eq : val (⊤ : L) = 1) {w : RealFiltration L} (centred : w.mean = 0) (unit : ‖w‖ = 1)
++    (near : dist w (w.truncate (2 ^ (20 + τ))) ≤ 2⁻¹) :
++    (2 ^ (46 + 2 * τ))⁻¹ ≤ relVal ⊤ (w.step (-(1 / 2 ^ (27 + τ)))) := by
+   -- The mean of the negative part `w⁻ = -(w ⊓ 0)` is small if low values are rare.
+-  set η := relVal ⊤ (w.step (-(1 / 2 ^ 27)))
+-  have spread : -(1 / 2 ^ 27) ≤ (w ⊓ 0).mean + √η := by
++  set η := relVal ⊤ (w.step (-(1 / 2 ^ (27 + τ))))
++  have spread : -(1 / 2 ^ (27 + τ)) ≤ (w ⊓ 0).mean + √η := by
+     -- Below `0` the steps of `w ⊓ 0` are those of `w`, and `‖w ⊓ 0‖ ≤ ‖w‖ = 1`.
+     grw [neg_le_mean_add top_eq (w ⊓ 0) (by positivity), norm_inf_le]
+     simp [η, unit, step_inf, step_zero]
+   -- It is also large. The truncation `w'` is near `w`, so `1 / 2 ≤ ⟪w', w⟫`.
+-  set w' := w.truncate (2 ^ 20)
++  set w' := w.truncate (2 ^ (20 + τ))
+   have correlated := calc (1 : ℝ)
+     _ = ⟪w, w⟫ := by rw [inner_self, unit, one_pow]
+     _ ≤ ⟪w', w⟫ + 2⁻¹ * ‖w‖ := inner_le_inner_add_of_dist_le ((dist_comm ..).trans_le near) w
+     _ = ⟪w', w⟫ + 2⁻¹ := by rw [unit, mul_one]
+-  -- By Hölder's inequality `⟪w', w⟫ ≤ 2 ^ 20 (𝔼 w⁺ + 𝔼 w⁻)`, and `𝔼 w⁺ = 𝔼 w⁻` as `𝔼 w = 0`.
+-  have hölder : ⟪w', w⟫ ≤ 2 ^ 20 * (relVal w 0 + relVal 0 w) := by
++  -- By Hölder's inequality `⟪w', w⟫ ≤ 2 ^ (20 + τ) (𝔼 w⁺ + 𝔼 w⁻)`, and `𝔼 w⁺ = 𝔼 w⁻`.
++  have hölder : ⟪w', w⟫ ≤ 2 ^ (20 + τ) * (relVal w 0 + relVal 0 w) := by
+     simpa [CatZeroCone.inner_zero_right] using! (w.isBounded_truncate _).inner_sub_inner_le w 0
+   have positive : relVal w 0 = -(w ⊓ 0).mean := by simp [relVal, val_eq_mean, centred]
+   have negative : relVal 0 w = -(w ⊓ 0).mean := by simp [relVal, val_eq_mean, mean_zero, inf_comm]
+-  -- So `1 / 2 ^ 22 ≤ 𝔼 w⁻ ≤ 1 / 2 ^ 27 + √η`.
+-  have root : (2 ^ 23)⁻¹ ≤ √η := by linarith [spread, correlated, hölder, positive, negative]
+-  linarith [(Real.le_sqrt' (by positivity)).1 root]
++  -- In the unit `T = 2 ^ τ`: `1 / 2 ^ 22 ≤ T 𝔼 w⁻ ≤ 1 / 2 ^ 27 + T √η`.
++  set T : ℝ := 2 ^ τ with hT
++  have T_pos : 0 < T := by positivity
++  have e20 : (2 : ℝ) ^ (20 + τ) = 2 ^ 20 * T := by rw [pow_add]
++  have hθ : T * (1 / 2 ^ (27 + τ)) = 1 / 2 ^ 27 := by rw [hT, pow_add]; field_simp
++  have scaled := mul_le_mul_of_nonneg_left spread T_pos.le
++  rw [mul_neg, hθ, mul_add] at scaled
++  rw [e20, positive, negative] at hölder
++  have key : 1 ≤ 2 ^ 23 * (T * √η) := by nlinarith
++  have root : (2 ^ (23 + τ))⁻¹ ≤ √η := by
++    rw [inv_eq_one_div, div_le_iff₀ (by positivity), pow_add]
++    linarith
++  have sq := (Real.le_sqrt' (by positivity)).1 root
++  calc (2 ^ (46 + 2 * τ) : ℝ)⁻¹ = ((2 ^ (23 + τ))⁻¹) ^ 2 := by
++        rw [inv_pow, ← pow_mul]; congr 2; ring
++    _ ≤ η := sq
+ 
+ variable {F : Type} [Field F] [NumberField F] {n : ℕ} {S : DigitHeight.HeightScales F n}
+ 
+@@ -75,10 +88,15 @@ digit-uniform random integer `G` (`DigitUniformTuple`). Read as a random variabl
+ `T` has thin tails: cutting its values at `± 2 ^ 20` moves it by less than `1 / 2` in `L²`. -/
+ theorem DigitHeight.HeightScales.DigitUniformTuple.dist_truncate_lt (G : S.DigitUniformTuple Unit) :
+     letI T := G.point fun _ => low n 1
+-    dist T (T.truncate (2 ^ 20)) < 2⁻¹ :=
++    dist T (T.truncate (2 ^ (20 + S.tailExp))) < 2⁻¹ :=
+   calc _ ≤ 2 * (2 : ℝ≥0) * Real.exp (-8) :=
+-        -- The cut `2 ^ 20` exceeds `2 (2 ^ 18 + 5 + 2 · 8)`.
+-        (G.hasFullNorm_weight _).dist_truncate_le (fun _ => low_le_smul_window) 8 (by norm_num)
++        -- The cut `2 ^ (20 + τ)` exceeds `2 (2 ^ (18 + τ) + 5 + 2 · 8)`.
++        (G.hasFullNorm_weight _).dist_truncate_le (fun _ => low_le_smul_window) 8 (by
++          have one_le : (1 : ℝ) ≤ 2 ^ S.tailExp := one_le_pow₀ one_le_two
++          push_cast
++          rw [pow_add, pow_add]
++          simp only [Fintype.card_unit, Nat.cast_one, mul_one]
++          nlinarith)
+     _ < 2⁻¹ := by
+         grw [Real.exp_neg, ← Real.add_one_le_exp]
+         norm_num
+@@ -88,7 +106,7 @@ variable (S) in
+ digit by the band has variance one, and it is below `-1 / 2 ^ 27` with probability at least
+ `2 ^ (-46)`. This is `HasStandardDigit` for the standard deviation `1`. -/
+ theorem DigitHeight.HeightScales.eventually_hasStandardDigit :
+-    ∀ᶠ k in stageUltrafilter F, (S.spectralMeasure k).HasStandardDigit band 1 := by
++    ∀ᶠ k in stageUltrafilter F, (S.spectralMeasure k).HasStandardDigit band S.tailExp 1 := by
+   -- The point `T` of one digit of a small integer reduces with noise to the filtrations `ξ k` of a
+   -- uniform digit. So these inherit its thin tails, and are often negative.
+   obtain ⟨G, -⟩ := S.exists_independent Unit (DependsOnFinite.const ())
+@@ -101,9 +119,11 @@ theorem DigitHeight.HeightScales.eventually_hasStandardDigit :
+     -- This is `reducesWithNoise_point` for the identity map.
+     simpa [Stage.linearMap] using! G.reducesWithNoise_point (g := .id) (det := by simp) le
+   -- Reduction keeps joins and meets with constants, hence truncations, and it keeps distances.
+-  have truncated : G.ReducesWithNoise (fun k => (ξ k).truncate (2 ^ 20)) (T.truncate (2 ^ 20)) :=
++  have truncated : G.ReducesWithNoise (fun k => (ξ k).truncate (2 ^ (20 + S.tailExp)))
++      (T.truncate (2 ^ (20 + S.tailExp))) :=
+     (reduces.inf (.const _)).sup (.const _)
+-  have tails : ∀ᶠ k in stageUltrafilter F, dist (ξ k) ((ξ k).truncate (2 ^ 20)) ≤ 2⁻¹ :=
++  have tails : ∀ᶠ k in stageUltrafilter F,
++      dist (ξ k) ((ξ k).truncate (2 ^ (20 + S.tailExp))) ≤ 2⁻¹ :=
+     (reduces.tendsto_dist truncated).eventually_le_const G.dist_truncate_lt
+   filter_upwards [tails, S.eventually_norm_sum_eq (isCompactlySupported A),
+     eventually_le_depth F 1] with k near norm_eq deep
+@@ -115,8 +135,9 @@ theorem DigitHeight.HeightScales.eventually_hasStandardDigit :
+   have unit := calc ‖ξ k‖
+     _ = profileNorm fun α => (A α : DigitProfile) := by simpa [ξ] using norm_eq
+     _ = 1 := by simp [profileInner, A, logInner_low S.depth_pos]
+-  have negative : (2 ^ 46)⁻¹ ≤ relVal ⊤ ((ξ k).step (-(1 / 2 ^ 27))) :=
+-    le_relVal_step_of_dist_truncate_le (RankModule.val_top_unit _) centred unit near
++  have negative : (2 ^ (46 + 2 * S.tailExp))⁻¹ ≤
++      relVal ⊤ ((ξ k).step (-(1 / 2 ^ (27 + S.tailExp)))) :=
++    le_relVal_step_of_dist_truncate_le S.tailExp (RankModule.val_top_unit _) centred unit near
+   -- Only the lowest digit has a weight, so `ξ k` is a value of the family `y` of one digit.
+   let y := σ.filtration 1 (.onAllDigits band)
+   have digit := calc ξ k
+diff --git a/src/New/WittVanishing/FiltrationLiouville/Points.lean b/src/New/WittVanishing/FiltrationLiouville/Points.lean
+index 9b6c59d..c5c111e 100644
+--- a/src/New/WittVanishing/FiltrationLiouville/Points.lean
++++ b/src/New/WittVanishing/FiltrationLiouville/Points.lean
+@@ -61,7 +61,7 @@ structure JetScales {F : Type} [Field F] [NumberField F] (R : Subring (𝓞 F))
+   nonempty_wittIndex : Nonempty (WittIndex C n)
+   /-- The ratio `ρ` is large against the number of Witt coordinates and digits
+   (`Margins.mul_le_ρ`). -/
+-  mul_le_errorRatio : 2 ^ 113 * (Fintype.card (WittIndex C n) * n) ≤ errorRatio
++  mul_le_errorRatio : 2 ^ (113 + 4 * tailExp) * (Fintype.card (WittIndex C n) * n) ≤ errorRatio
+   /-- Errors are `ρ ^ j J` with `j + 2 ≤ 10 b`, and the largest denominator has logarithm at least
+   `ρ ^ (20 b) J`. So relative errors are at most `ρ ^ (-10 b - 2)`, below the bound
+   `ρ ^ (-10 b) / (8 ρ)` of jet duality (`Margins.relLowerBound`, `NearlyContains.relVal_lt`). -/
+@@ -77,9 +77,13 @@ variable {F : Type} [Field F] [NumberField F] {R : Subring (𝓞 F)} {n : ℕ} {
+ The instances of `IsBoundedBy` (an absolute value is at most a monomial in the scales) let
+ `Magnitudes` compare the largest exponent and `ρ` with such monomials. -/
+ 
++/-- The bound with Sernau's numeral, `2 ^ 113 b n ≤ ρ`, which the larger tail factor implies. -/
++theorem mul_le_errorRatio_113 : 2 ^ 113 * (Fintype.card (WittIndex C n) * n) ≤ X.errorRatio :=
++  (Nat.mul_le_mul_right _ (Nat.pow_le_pow_right two_pos (by omega))).trans X.mul_le_errorRatio
++
+ /-- The error ratio is at least `1000` times the number of blocks. -/
+ theorem card_le_errorRatio : 1000 * Fintype.card (WittIndex C n) ≤ X.errorRatio := by
+-  grw [← X.mul_le_errorRatio, ← X.depth_pos.nat_succ_le]
++  grw [← X.mul_le_errorRatio_113, ← X.depth_pos.nat_succ_le]
+   lia
+ 
+ include X in
+diff --git a/src/New/WittVanishing/JetDuality/Annihilator.lean b/src/New/WittVanishing/JetDuality/Annihilator.lean
+index f704dfa..29b597f 100644
+--- a/src/New/WittVanishing/JetDuality/Annihilator.lean
++++ b/src/New/WittVanishing/JetDuality/Annihilator.lean
+@@ -350,6 +350,7 @@ its step at `-κ` does, for the lower corner. So the dimension `v` counts on all
+ bound is `v κ`. -/
+ def jetDuality (H : DistributionModel M S)
+     {P : WittVanishing.DistributionFiltrations p ι n (M.Sub Unit)} (ρ_eq : P.ρ = S.ρ)
++    (τ_eq : P.τ = S.τ)
+     (x_eq : ∀ β w, H.x β (ofPadicInt p _ w) = S.σ • P.x β w)
+     (y_eq : ∀ β, H.y β = S.σ • P.y β)
+     (large : S.relLowerBound ≤ relVal
+@@ -371,10 +372,11 @@ def jetDuality (H : DistributionModel M S)
+   have div_eq (θ : ℝ) : θ / P.ρ = θ * S.Δ / S.σ := by
+     rw [ρ_eq, S.coe_σ]
+     field
+-  have N_eq : P.ρ / 2 ^ 30 * S.Δ = S.N := by
+-    rw [ρ_eq, Margins.N, S.coe_σ]
++  have N_eq : P.ρ / 2 ^ (30 + P.τ) * S.Δ = S.N := by
++    rw [ρ_eq, τ_eq, Margins.N, S.coe_σ]
+     ring
+-  have low_eq : (P.ρ / 2 ^ 30 - 10 * b : ℝ) * S.Δ = S.N - 10 * b * S.Δ := by rw [sub_mul, N_eq]
++  have low_eq : (P.ρ / 2 ^ (30 + P.τ) - 10 * b : ℝ) * S.Δ = S.N - 10 * b * S.Δ := by
++    rw [sub_mul, N_eq]
+   have x_eq (t β w θ) : ((X t).x β (ofPadicInt p _ w)).step (-(θ * S.Δ)) =
+       (P.x β w).step (t - (θ - P.corner (.inl β)) / P.ρ) := by
+     rw [atCorner_x, step_shift, x_eq, step_smul S.σ_ne_zero, div_eq]
+diff --git a/src/New/WittVanishing/JetDuality/Cell.lean b/src/New/WittVanishing/JetDuality/Cell.lean
+index b6dca05..4947141 100644
+--- a/src/New/WittVanishing/JetDuality/Cell.lean
++++ b/src/New/WittVanishing/JetDuality/Cell.lean
+@@ -117,21 +117,27 @@ variables. The third, `b / ρ`, is the price of asking for `b` such digits in a
+ (`le_relVal_allButAtMost_add`). -/
+ theorem LocalComparison.Margins.chebyshev_add_unionBound_lt [NeZero p] (P : Margins p ι n) :
+     2 * (8 * b * n * P.ρ * P.σ ^ 2) / (P.ρ * P.N) ^ 2 +
+-      P.ρ ^ (6 * b) * (2 * P.relLowerBound) + b / P.ρ < (2 ^ 46)⁻¹ := by
+-  -- All three terms are `O(A / ρ)` for `A = 2 ^ 60 b n`.
++      P.ρ ^ (6 * b) * (2 * P.relLowerBound) + b / P.ρ < (2 ^ (46 + 2 * P.τ))⁻¹ := by
++  -- All three terms are `O(A / ρ)` for `A = 2 ^ (60 + 2 τ) b n`.
+   have := P.nonempty
+   have σ_pos := P.σ_pos
+   have one_le_ρ : (1 : ℝ) ≤ P.ρ := by linarith [P.le_ρ]
+-  let A : ℝ := 2 ^ 60 * (b * n)
++  set T : ℝ := 2 ^ (46 + 2 * P.τ) with hT
++  have T_pos : 0 < T := by positivity
++  let A : ℝ := 2 ^ (60 + 2 * P.τ) * (b * n)
+   have b_le : b ≤ A := by
+     unfold A
+     grw [← P.one_le_n, ← one_le_pow₀ one_le_two, one_mul, mul_one]
+-  have large : 2 ^ 53 * A ≤ P.ρ := by
+-    rw [← mul_assoc, ← pow_add]
++  have large : 2 ^ 7 * T * A ≤ P.ρ := by
++    have : (2 : ℝ) ^ 7 * T * A = 2 ^ (113 + 4 * P.τ) * (b * n) := by
++      simp only [hT, A]; ring
++    rw [this]
+     exact_mod_cast P.mul_le_ρ
+   have chebyshev : 2 * (8 * b * n * P.ρ * P.σ ^ 2) / (P.ρ * P.N) ^ 2 = 16 * A / P.ρ := by
+-    -- The variance cancels, as `N = σ / 2 ^ 30`.
++    -- The variance cancels, as `N = σ / 2 ^ (30 + τ)`.
+     unfold N A
++    have : (2 : ℝ) ^ (60 + 2 * P.τ) = (2 ^ (30 + P.τ)) ^ 2 := by ring
++    rw [this]
+     field
+   have unionBound : P.ρ ^ (6 * b) * (2 * P.relLowerBound) ≤ 2 / P.ρ :=
+     calc _ = (2 / P.ρ ^ (4 * b) : ℝ) := by
+@@ -140,9 +146,11 @@ theorem LocalComparison.Margins.chebyshev_add_unionBound_lt [NeZero p] (P : Marg
+       _ ≤ _ := by grw [← le_self_pow₀ one_le_ρ (by positivity)]
+   clear_value A
+   -- The numerators add up to at most `19 A`, and `19 < 2 ^ 7`.
+-  have budget : 16 * A + 2 + b < (2 ^ 46)⁻¹ * P.ρ := by linarith [P.one_le_b]
++  have one_le_A : 1 ≤ A := le_trans P.one_le_b b_le
++  have budget : T * (16 * A + 2 + b) < P.ρ := by nlinarith [P.one_le_b]
+   grw [chebyshev, unionBound, ← add_div, ← add_div]
+-  exact (div_lt_iff₀ (by positivity)).2 budget
++  rw [div_lt_iff₀ (by positivity), ← div_eq_inv_mul, lt_div_iff₀ T_pos]
++  linarith
+ 
+ open RealFiltration in
+ /-- **Choice of columns**, the step that puts an outcome into a cell. Read filtrations as random
+@@ -198,12 +206,14 @@ variable [Fact p.Prime] {W : GaussianModel 𝔽̄_[p]} {𝔥 : ℝ≥0} (S : Spe
+ function `γ`. Read it as a random variable of mean zero, with dimension as probability. The property
+ says that `w / σ` resembles a standard Gaussian variable: it has variance one and is often
+ well below zero. For the band it holds at almost all stages (`eventually_hasStandardDigit`). -/
+-structure HasStandardDigit (σ : ℝ) : Prop where
++structure HasStandardDigit (τ : ℕ) (σ : ℝ) : Prop where
+   /-- The variance of `w` is `σ²`. -/
+   norm_eq : ‖S.filtration 1 (onAllDigits γ)‖ = σ
+-  /-- It is below `-σ / 2 ^ 27` with probability at least `2 ^ (-46)`. These crude constants come
+-  from the tails of `w`. -/
+-  le_relVal Z : (2 ^ 46)⁻¹ ≤ relVal ⊤ ((S.filtration 1 (onAllDigits γ) Z).step (-(σ / 2 ^ 27)))
++  /-- It is below `-σ / 2 ^ (27 + τ)` with probability at least `2 ^ (-46 - 2 τ)`. These crude
++  constants come from the tails of `w`; `τ` is the tail exponent of the model (layer-constant
++  patch; Sernau's numerals are `τ = 0`). -/
++  le_relVal Z : (2 ^ (46 + 2 * τ))⁻¹ ≤
++    relVal ⊤ ((S.filtration 1 (onAllDigits γ) Z).step (-(σ / 2 ^ (27 + τ))))
+ 
+ -- The filtration `(ζ j) Z` by the `j` lowest digits of a residue `Z` modulo `p ^ n`, for `γ`.
+ local notation "ζ" j:max => S.filtration n (onLowDigits j γ)
+@@ -232,7 +242,7 @@ noncomputable def cellProbability (a : B ⊕ B → ℝ) : ℝ :=
+ variable {S γ P E}
+ 
+ /-- The filtration by the `j ≤ n` lowest digits of a residue has variance at most `n σ²`. -/
+-theorem HasStandardDigit.norm_sq_le {σ : ℝ} (digit : S.HasStandardDigit γ σ) {j : ℕ} (le : j ≤ n) :
++theorem HasStandardDigit.norm_sq_le {τ : ℕ} {σ : ℝ} (digit : S.HasStandardDigit γ τ σ) {j : ℕ} (le : j ≤ n) :
+     ‖ζ j‖ ^ 2 ≤ n * σ ^ 2 := by
+   grw [← inner_self, S.inner_filtration_onLowDigits le_rfl le, digit.norm_eq, le]
+ 
+@@ -243,7 +253,7 @@ filtrations `x` at `0`, `l` at `p ^ m` and `y` at infinity. Count orders and wei
+ `a ≥ -ρ N` (the corner, `atCorner`). Then the subspace of order zero at `0`, modulo the `highSpan`
+ for the values `a - Δ / 8`, has dimension at least `cellProbability` less `ρ ^ (-10 b)`. This gives
+ the hypothesis `large` of `DistributionModel.jetDuality`. -/
+-theorem cellProbability_le_relVal_highSpan (digit : S.HasStandardDigit γ P.σ)
++theorem cellProbability_le_relVal_highSpan (digit : S.HasStandardDigit γ P.τ P.σ)
+     {H : DistributionModel W.M P} (x_eq : ∀ β, H.x β 0 = x β)
+     (l_eq : ∀ β, H.x β (lastPoint p β) = l β) (y_eq : ∀ β, H.y β = y β) {a : B ⊕ B → ℝ}
+     (le : ∀ α, -(P.ρ * P.N) ≤ a α) : S.cellProbability γ P E a ≤
+@@ -324,10 +334,10 @@ variable {S γ P}
+ 
+ /-- If a digit is standard (`HasStandardDigit`), the lowest digit of a uniform residue is often
+ *low*, that is, below `-8 N = -σ / 2 ^ 27`. -/
+-theorem HasStandardDigit.le_relVal_step_lowestDigit (digit : S.HasStandardDigit γ P.σ)
++theorem HasStandardDigit.le_relVal_step_lowestDigit (digit : S.HasStandardDigit γ P.τ P.σ)
+     {Z : SampleSpace → ZMod (p ^ n)} (hZ : Uniform Z) :
+-    (2 ^ 46)⁻¹ ≤ relVal ⊤ (((ζ 1) Z).step (-(8 * P.N))) := by
+-  have level : 8 * P.N = P.σ / 2 ^ 27 := by
++    (2 ^ (46 + 2 * P.τ))⁻¹ ≤ relVal ⊤ (((ζ 1) Z).step (-(8 * P.N))) := by
++  have level : 8 * P.N = P.σ / 2 ^ (27 + P.τ) := by
+     rw [Margins.N]
+     ring
+   rw [S.filtration_onLowDigits_apply P.n_pos γ hZ, level]
+@@ -343,13 +353,13 @@ with `8 b n ρ σ²` for the total variance, plus the probabilities of the cells
+ of members `i β` for the `X`, distinct members `j β` for the `V` and grid values `k` for the corner.
+ These are written for any jointly uniform residues `E`, so they depend on `k` alone
+ (`cellProbability_congr`). -/
+-theorem relVal_le_add_sum_cellProbability (digit : S.HasStandardDigit γ P.σ)
++theorem relVal_le_add_sum_cellProbability (digit : S.HasStandardDigit γ P.τ P.σ)
+     {Q : SampleSpace → Option B × Fin P.ρ → ZMod (p ^ n)} (hQ : Uniform Q)
+     {E : SampleSpace → B ⊕ B → ZMod (p ^ n)} (hE : Uniform E) :
+     relVal ⊤ (allButAtMost b fun i => ((ζ 1) (Q · (none, i))).step (-(8 * P.N))) ≤
+       2 * (8 * b * n * P.ρ * P.σ ^ 2) / (P.ρ * P.N) ^ 2 +
+         ∑ ⟨_i, _j, k⟩ : (B → Fin P.ρ) × (B ↪ Fin P.ρ) × (B ⊕ B → Fin (P.ρ ^ 2)),
+-          S.cellProbability γ P E fun α => gridValue P.ρ (k α) * P.Δ := by
++          S.cellProbability γ P E fun α => gridValue P.τ P.ρ (k α) * P.Δ := by
+   have := P.nonempty
+   -- Each pool gives two rows of filtrations, which read `d` lowest digits: `x` and `h` for an `X`,
+   -- and `y` and `w` for the `V`. Let `u` list their entries and, at `none`, their sums.
+@@ -391,14 +401,20 @@ theorem relVal_le_add_sum_cellProbability (digit : S.HasStandardDigit γ P.σ)
+   have top_mem : ⊤ ∈ D := by simpa [step_zero] using flat.zero_mem 0
+   have H_mem : H ∈ D := allButAtMost_mem top_mem (mem w · _) b
+   -- Cut `[-ρ N, ρ N)` at the grid points `e k`.
+-  let e (k : ℕ) := gridValue P.ρ k * P.Δ
++  let e (k : ℕ) := gridValue P.τ P.ρ k * P.Δ
+   have ⟨first, last⟩ : e 0 = -(P.ρ * P.N) ∧ e (P.ρ ^ 2) = P.ρ * P.N := by
+     simp only [e, gridValue, Margins.N, P.coe_σ]
+     push_cast
+     constructor <;> ring
+   have next (k) : e (k + 1) ≤ e k + P.Δ / 16 := by
+-    simp only [e, gridValue, Nat.cast_succ]
+-    linarith [P.Δ_pos]
++    have step : e (k + 1) = e k + 2 * P.Δ / 2 ^ (30 + P.τ) := by
++      simp only [e, gridValue, Nat.cast_succ]
++      ring
++    have big : (32 : ℝ) ≤ 2 ^ (30 + P.τ) :=
++      le_trans (by norm_num) (pow_le_pow_right₀ one_le_two (by omega : 5 ≤ 30 + P.τ))
++    rw [step, div_eq_mul_inv, div_eq_mul_inv]
++    have : (2 ^ (30 + P.τ) : ℝ)⁻¹ ≤ 32⁻¹ := inv_anti₀ (by norm_num) big
++    nlinarith [P.Δ_pos]
+   have bounded (k : Fin (P.ρ ^ 2)) : -(P.ρ * P.N) ≤ e k ∧ e (k + 1) ≤ P.ρ * P.N :=
+     ⟨neg_le_of_abs_le (P.abs_gridValue_mul_le k.is_le'),
+       le_of_abs_le (P.abs_gridValue_mul_le k.isLt)⟩
+@@ -444,9 +460,9 @@ theorem relVal_le_add_sum_cellProbability (digit : S.HasStandardDigit γ P.σ)
+ for each variable (an `X` or a `V`) one of the `ρ²` equally spaced values `Δ · gridValue` in
+ `[-ρ N, ρ N)` so that, for all jointly uniform residues `E`, the cell with these values as its
+ corner (`cellProbability`) has probability at least `2 ρ ^ (-10 b)`. -/
+-theorem exists_le_cellProbability (digit : S.HasStandardDigit γ P.σ) :
++theorem exists_le_cellProbability (digit : S.HasStandardDigit γ P.τ P.σ) :
+     ∃ k : B ⊕ B → Fin (P.ρ ^ 2), ∀ E, Uniform E →
+-      2 * P.relLowerBound ≤ S.cellProbability γ P E fun α => gridValue P.ρ (k α) * P.Δ := by
++      2 * P.relLowerBound ≤ S.cellProbability γ P E fun α => gridValue P.τ P.ρ (k α) * P.Δ := by
+   -- Take pools `Q` of jointly uniform residues. Often more than `b` members of the last pool have a
+   -- low digit, that is, the event `H` fails.
+   classical
+@@ -454,7 +470,7 @@ theorem exists_le_cellProbability (digit : S.HasStandardDigit γ P.σ) :
+   obtain ⟨Q, hQ⟩ : ∃ Q : SampleSpace → Option B × Fin P.ρ → ZMod (p ^ n), Uniform Q :=
+     ⟨_, uniform_uniformVariable _⟩
+   let H := allButAtMost b fun i => ((ζ 1) (Q · (none, i))).step (-(8 * P.N))
+-  have often : (2 ^ 46)⁻¹ ≤ relVal ⊤ H + b / P.ρ := by
++  have often : (2 ^ (46 + 2 * P.τ))⁻¹ ≤ relVal ⊤ H + b / P.ρ := by
+     simpa only [Fintype.card_fin] using le_relVal_allButAtMost_add W.M.val_top_unit
+       (fun i => digit.le_relVal_step_lowestDigit (hQ.apply (none, i))) b
+   -- The outcomes where `H` fails are covered by the cells of few choices `t`.
+@@ -465,7 +481,7 @@ theorem exists_le_cellProbability (digit : S.HasStandardDigit γ P.σ) :
+     exact le_of_eq (by ring)
+   have hE₀ := uniform_uniformVariable (B ⊕ B → ZMod (p ^ n))
+   let cell (t : T) :=
+-    S.cellProbability γ P (uniformVariable _) fun α => gridValue P.ρ (t.2.2 α) * P.Δ
++    S.cellProbability γ P (uniformVariable _) fun α => gridValue P.τ P.ρ (t.2.2 α) * P.Δ
+   have cover : relVal ⊤ H ≤ 2 * (8 * b * n * P.ρ * P.σ ^ 2) / (P.ρ * P.N) ^ 2 + ∑ t, cell t :=
+     relVal_le_add_sum_cellProbability digit hQ hE₀
+   -- If all cells were rare, this would contradict the error budget.
+diff --git a/src/New/WittVanishing/JetDuality/Defs.lean b/src/New/WittVanishing/JetDuality/Defs.lean
+index ff5f24c..efd4476 100644
+--- a/src/New/WittVanishing/JetDuality/Defs.lean
++++ b/src/New/WittVanishing/JetDuality/Defs.lean
+@@ -138,6 +138,8 @@ structure DistributionFiltrations (p : ℕ) [Fact p.Prime] (ι : Type) (n : ℕ)
+   /-- The scale, a large integer in use (`Margins`): a change of order or weight by `d` is a change
+   of the values of `x β`, `y β` by `d / ρ`. -/
+   ρ : ℕ
++  /-- (Layer-constant patch.) The tail exponent `τ`: the degree bound is `N = ρ / 2 ^ (30 + τ)`. -/
++  τ : ℕ := 0
+ 
+ namespace DistributionFiltrations
+ 
+@@ -251,7 +253,7 @@ variable {p : ℕ} [Fact p.Prime] {ι : Type} [Fintype ι] [DecidableEq ι] {n :
+   {L : Type*} [CompleteMetricLattice L] (P : DistributionFiltrations p ι n L)
+ 
+ local notation "b" => Fintype.card (WittIndex ι n)
+-local notation "N" => (DistributionFiltrations.ρ P : ℝ) / 2 ^ 30
++local notation "N" => (DistributionFiltrations.ρ P : ℝ) / 2 ^ (30 + DistributionFiltrations.τ P)
+ 
+ /-- **Jet duality** at the point `z`: the filtrations of `P` act like distributions on polynomials
+ over `𝔽̄_p` in the Witt coordinates. The facts (1) to (4) of the head are
+diff --git a/src/New/WittVanishing/JetDuality/Main.lean b/src/New/WittVanishing/JetDuality/Main.lean
+index e88b83b..fa7ce35 100644
+--- a/src/New/WittVanishing/JetDuality/Main.lean
++++ b/src/New/WittVanishing/JetDuality/Main.lean
+@@ -40,12 +40,12 @@ namespace ModP.SpectralMeasure
+ variable {p : ℕ} [Fact p.Prime] {W : GaussianModel 𝔽̄_[p]} {𝔥 : ℝ≥0}
+ 
+ /-- Scaling the weight function by `q ≠ 0` turns a standard digit into one of deviation `q`. -/
+-theorem HasStandardDigit.smul {S : SpectralMeasure W 𝔥} {γ : Profile}
+-    (h : S.HasStandardDigit γ 1) {q : ℝ≥0} (ne : q ≠ 0) : S.HasStandardDigit (q • γ) q := by
++theorem HasStandardDigit.smul {S : SpectralMeasure W 𝔥} {γ : Profile} {τ : ℕ}
++    (h : S.HasStandardDigit γ τ 1) {q : ℝ≥0} (ne : q ≠ 0) : S.HasStandardDigit (q • γ) τ q := by
+   have scaled : S.filtration 1 (.onAllDigits (q • γ)) = q • S.filtration 1 (.onAllDigits γ) :=
+     S.filtration_smul (a := .onAllDigits γ)
+   refine ⟨by simp [scaled, CatZeroCone.norm_smul, h.norm_eq], fun Z => ?_⟩
+-  have level : -(q / 2 ^ 27 : ℝ) / q = -(1 / 2 ^ 27) := by field
++  have level : -(q / 2 ^ (27 + τ) : ℝ) / q = -(1 / 2 ^ (27 + τ)) := by field
+   rw [scaled, CenteredFamily.nnreal_smul_apply, RealFiltration.step_smul ne, level]
+   exact h.le_relVal Z
+ 
+@@ -59,20 +59,21 @@ function `band` on the `d` lowest digits and zero on the others. The corner `c`
+ `A β`, `B β` from which one counts: the order at `w` is `A - ρ x` and the weight is `ρ y - B`. -/
+ noncomputable abbrev distributionFiltrations (D : SpectralMeasure W 𝔥) {ι : Type} {m n : ℕ}
+     (E : SampleSpace → WittIndex ι n ⊕ WittIndex ι n → ZMod (p ^ m))
+-    (c : WittIndex ι n ⊕ WittIndex ι n → ℝ) (ρ : ℕ) :
++    (c : WittIndex ι n ⊕ WittIndex ι n → ℝ) (ρ : ℕ) (τ : ℕ := 0) :
+     WittVanishing.DistributionFiltrations p ι n (W.M.Sub Unit) where
+   x β w := D.filtration m (low n (blockDepth β))
+     fun ω => E ω (.inl β) + toZModPow m w * E ω (.inr β)
+   y β := D.filtration m (low n n) (E · (.inr β))
+   corner := c
+   ρ := ρ
++  τ := τ
+ 
+ /-- Let `n ≤ m` and let `z` be a point. Reduce uniform residues `(X, V)` modulo `p ^ n` and pass to
+ `(X + z V, V)`. The filtrations of these at `w` are those of `(X, V)` at `z + w`. -/
+ theorem distributionFiltrations_shear_cast (D : SpectralMeasure W 𝔥) {ι : Type} {m n : ℕ}
+     (n_le : n ≤ m) {E : SampleSpace → WittIndex ι n ⊕ WittIndex ι n → ZMod (p ^ m)}
+-    (hE : Uniform E) (c ρ) (z : ι → ℤ_[p]) : letI P := D.distributionFiltrations E c ρ
+-    D.distributionFiltrations (shear (toZModPow n <| z ·.1) ∘ (ZMod.cast ∘ E ·)) c ρ =
++    (hE : Uniform E) (c ρ τ) (z : ι → ℤ_[p]) : letI P := D.distributionFiltrations E c ρ τ
++    D.distributionFiltrations (shear (toZModPow n <| z ·.1) ∘ (ZMod.cast ∘ E ·)) c ρ τ =
+       { P with x β w := P.x β (z β.1 + w) } := by
+   -- For `d ≤ n` the `d` lowest digits depend only on the residue modulo `p ^ d`, so the reduction
+   -- keeps their filtration.
+@@ -114,10 +115,10 @@ indices `c < ρ²`, two for each block, such that the filtrations by the digits
+ `JetDuality` in the unit `Δ` at each point `z` of `ℤ_p ^ ι`. -/
+ theorem exists_jetDuality (D : SpectralMeasure W 𝔥) {ι : Type} [Fintype ι]
+     [DecidableEq ι] {m n : ℕ} (P : Margins p ι n) (σ_eq : P.σ = p ^ P.a * 𝔥) (n_le : n ≤ m)
+-    (standard : D.HasStandardDigit band 1)
++    (standard : D.HasStandardDigit band P.τ 1)
+     {E : SampleSpace → WittIndex ι n ⊕ WittIndex ι n → ZMod (p ^ m)} (hE : Uniform E) :
+     ∃ c : _ ⊕ _ → Fin (P.ρ ^ 2), ∀ z, Nonempty (WittVanishing.JetDuality P.Δ
+-      (D.distributionFiltrations E (gridValue P.ρ <| c ·) P.ρ) z) := by
++      (D.distributionFiltrations E (gridValue P.τ P.ρ <| c ·) P.ρ P.τ) z) := by
+   -- The digit for `σ` times the band is often of order `-σ`, so some corner `c` on the grid has a
+   -- likely cell, for all uniform residues modulo `p ^ n`.
+   have digit := standard.smul P.σ_ne_zero
+@@ -126,7 +127,7 @@ theorem exists_jetDuality (D : SpectralMeasure W 𝔥) {ι : Type} [Fintype ι]
+   -- Pass to `G = (X + z V, V)` modulo `p ^ n`, so that `z` becomes the origin.
+   let G := shear (toZModPow n <| z ·.1) ∘ (ZMod.cast ∘ E ·)
+   have uniform : Uniform G := (hE.comp (.piMap fun _ => isBalanced_reduction n_le)).comp_equiv _
+-  let Q := D.distributionFiltrations G (gridValue P.ρ <| c ·) P.ρ
++  let Q := D.distributionFiltrations G (gridValue P.τ P.ρ <| c ·) P.ρ P.τ
+   suffices origin : Nonempty (WittVanishing.JetDuality P.Δ Q 0) by
+     unfold Q at origin
+     rw [D.distributionFiltrations_shear_cast n_le hE] at origin
+@@ -141,7 +142,7 @@ theorem exists_jetDuality (D : SpectralMeasure W 𝔥) {ι : Type} [Fintype ι]
+   have scaled : (p ^ P.a : ℝ≥0) • 𝔥 • band = P.σ • band := by rw [σ_eq, mul_smul]
+   obtain ⟨H, x_eq, y_eq⟩ := D.exists_distributionModel P uniform full scaled
+   -- Above the corner the joint step has a definite dimension modulo `highSpan`.
+-  let a (α) := gridValue P.ρ (c α) * P.Δ
++  let a (α) := gridValue P.τ P.ρ (c α) * P.Δ
+   let rel := relVal ((H.atCorner a).distributionsAt .univ 0 0) (H.atCorner (a · - P.Δ / 8)).highSpan
+   have large : P.relLowerBound ≤ rel := by
+     -- The cell is made of the filtrations of `H` at `0`, at the last point and at infinity.
+@@ -157,7 +158,7 @@ theorem exists_jetDuality (D : SpectralMeasure W 𝔥) {ι : Type} [Fintype ι]
+     simp [x_eq, Q, coe_low (blockDepth_le β), DigitProfile.onLowDigits_smul, filtration_smul]
+   have y_scaled (β) : H.y β = P.σ • Q.y β := by
+     simp [y_eq, Q, coe_low, DigitProfile.onLowDigits_smul, filtration_smul]
+-  exact ⟨H.jetDuality rfl x_scaled y_scaled large⟩
++  exact ⟨H.jetDuality rfl rfl x_scaled y_scaled large⟩
+ 
+ end ModP.SpectralMeasure
+ 
+diff --git a/src/New/WittVanishing/JetDuality/Margins.lean b/src/New/WittVanishing/JetDuality/Margins.lean
+index f68877a..34ac6b2 100644
+--- a/src/New/WittVanishing/JetDuality/Margins.lean
++++ b/src/New/WittVanishing/JetDuality/Margins.lean
+@@ -44,13 +44,17 @@ margins between the scales `b n`, `ρ` and `p`. -/
+ structure Margins (p : ℕ) (ι : Type) [Fintype ι] (n : ℕ) where
+   /-- There is at least one block. -/
+   nonempty : Nonempty (WittIndex ι n)
++  /-- (Layer-constant patch.) The tail exponent `τ` of the model: one digit is below `-σ / 2 ^ (27 + τ)`
++  with probability at least `2 ^ (-46 - 2 τ)` (`HasStandardDigit`), so the degree scale is
++  `N = σ / 2 ^ (30 + τ)`. Sernau's numerals are `τ = 0`. -/
++  τ : ℕ
+   /-- The error ratio: errors are measured against `σ = ρ Δ`. It is also the number of independent
+   residues among which `JetDuality.Cell` chooses the blocks. -/
+   ρ : ℕ
+   /-- For sums of `ρ` independent digits, Chebyshev's bound `16 · 2 ^ 60 b n / ρ` for large
+   values is below `2 ^ (-46)`, the lower bound for the probability that one digit is below `-8 N`
+   (`chebyshev_add_unionBound_lt`). -/
+-  mul_le_ρ : 2 ^ 113 * (Fintype.card (WittIndex ι n) * n) ≤ ρ
++  mul_le_ρ : 2 ^ (113 + 4 * τ) * (Fintype.card (WittIndex ι n) * n) ≤ ρ
+   /-- The error `Δ` before it is multiplied by `p ^ a`. -/
+   Δ₀ : ℕ
+   /-- A translation operator is estimated as a product of six operators, each with a rounding error
+@@ -72,11 +76,13 @@ of `[-ρ N, ρ N)`. They are the candidates for the *corner*, the base values `A
+ block `β` from which orders and weights are counted (`DistributionFiltrations`). There are finitely
+ many, so the pigeonhole principle picks a likely one (`JetDuality.Cell`), and one corner serves many
+ primes. -/
+-def gridValue (ρ i : ℕ) : ℝ := (2 * i - ρ ^ 2) / 2 ^ 30
++def gridValue (τ ρ i : ℕ) : ℝ := (2 * i - ρ ^ 2) / 2 ^ (30 + τ)
+ 
+-theorem abs_gridValue_le {ρ i : ℕ} (le : i ≤ ρ ^ 2) : |gridValue ρ i| ≤ ρ ^ 2 / 2 ^ 30 := by
++theorem abs_gridValue_le {τ ρ i : ℕ} (le : i ≤ ρ ^ 2) : |gridValue τ ρ i| ≤ ρ ^ 2 / 2 ^ (30 + τ) := by
+   rify at le
+-  rw [gridValue, abs_le]
++  rw [gridValue, abs_div, abs_of_pos (by positivity : (0 : ℝ) < 2 ^ (30 + τ))]
++  gcongr
++  rw [abs_le]
+   constructor <;> linarith [i.cast_nonneg (α := ℝ)]
+ 
+ namespace Margins
+@@ -96,7 +102,7 @@ def σ : ℝ≥0 := S.ρ * S.Δ
+ /-- The degree scale `N = σ / 2 ^ 30`: jet duality sees the polynomials of degree at most
+ `N - 10 b Δ`. The factor is chosen so that one digit is below `-8 N = -σ / 2 ^ 27` with
+ probability at least `2 ^ (-46)` (`HasStandardDigit`), which the choice of a cell needs. -/
+-def N : ℝ := S.σ / 2 ^ 30
++def N : ℝ := S.σ / 2 ^ (30 + S.τ)
+ 
+ /-- The number `v = ρ ^ (-10 b)`, the lower bound for relative dimensions (`relVal`) in the choice
+ of the corner. A cell is one of at most `ρ ^ (6 b)` choices (one of `ρ` residues and one of `ρ²`
+@@ -121,6 +127,13 @@ theorem one_le_n : (1 : ℝ) ≤ n := Nat.one_le_cast.2 S.n_pos
+ theorem mul_mul_le_ρ : 2 ^ 58 * (b * n : ℝ) ≤ S.ρ := mod_cast
+   S.mul_le_ρ.trans' (Nat.mul_le_mul_right _ (Nat.pow_le_pow_right two_pos (by omega)))
+ 
++/-- The ratio is large against the tail factor: `2 ^ (30 + τ) ≤ ρ`. -/
++theorem two_pow_le_ρ : (2 : ℝ) ^ (30 + S.τ) ≤ S.ρ := by
++  have h : 2 ^ (30 + S.τ) ≤ 2 ^ (113 + 4 * S.τ) * (b * n) :=
++    (Nat.pow_le_pow_right two_pos (by omega)).trans
++      (Nat.le_mul_of_pos_right _ (Nat.mul_pos (Fintype.card_pos_iff.2 S.nonempty) S.n_pos))
++  exact_mod_cast h.trans S.mul_le_ρ
++
+ theorem le_ρ : (2 ^ 58 : ℝ) ≤ S.ρ := by nlinarith [S.mul_mul_le_ρ, S.one_le_n, S.one_le_b]
+ 
+ theorem relLowerBound_pos : 0 < S.relLowerBound := inv_pos.2 (by positivity [S.le_ρ])
+@@ -141,7 +154,7 @@ theorem a_le_Δ (hp : 1 < p) : S.a ≤ S.Δ :=
+ 
+ /-- In absolute values the grid of corners lies in `[-ρ N, ρ N]`. -/
+ theorem abs_gridValue_mul_le {i : ℕ} (le : i ≤ S.ρ ^ 2) :
+-    |gridValue S.ρ i * S.Δ| ≤ S.ρ * S.N := by
++    |gridValue S.τ S.ρ i * S.Δ| ≤ S.ρ * S.N := by
+   grw [abs_mul, abs_gridValue_le le, Nat.abs_cast, N, coe_σ]
+   exact le_of_eq (by ring)
+ 
+@@ -167,14 +180,17 @@ theorem σ_ne_zero : S.σ ≠ 0 := NNReal.coe_ne_zero.1 S.σ_pos.ne'
+ theorem N_pos : 0 < S.N := div_pos S.σ_pos (by positivity)
+ 
+ theorem Δ_le_N : S.Δ ≤ S.N := by
+-  rw [N, coe_σ]
+-  nlinarith [S.le_ρ, S.Δ_pos]
++  rw [N, coe_σ, le_div_iff₀ (by positivity)]
++  nlinarith [S.two_pow_le_ρ, S.Δ_pos]
+ 
+ /-- The grid of corners ends far below the last level, as `ρ σ ≤ ρ v p ^ (a + 1)` and `ρ v ≤ 1`. -/
+ theorem mul_add_le_pow_div_two : S.ρ * S.N + S.N ≤ p ^ (S.a + 1) / 2 :=
+   calc S.ρ * S.N + S.N
+     _ ≤ S.ρ * S.σ / 2 := by
+-        rw [N]
++        have four : (4 : ℝ) ≤ 2 ^ (30 + S.τ) :=
++          le_trans (by norm_num) (pow_le_pow_right₀ one_le_two (by omega : 2 ≤ 30 + S.τ))
++        have N_le : S.N ≤ S.σ / 4 := by
++          rw [N]; exact div_le_div_of_nonneg_left S.σ_pos.le (by norm_num) four
+         nlinarith [S.le_ρ, S.σ_pos]
+     _ ≤ p ^ (S.a + 1) / 2 := by grw [S.σ_le, ← mul_assoc, S.mul_relLowerBound_le, one_mul]
+ 
+diff --git a/src/New/WittVanishing/OneDenominator/Main.lean b/src/New/WittVanishing/OneDenominator/Main.lean
+index 7e8930f..f963f8b 100644
+--- a/src/New/WittVanishing/OneDenominator/Main.lean
++++ b/src/New/WittVanishing/OneDenominator/Main.lean
+@@ -26,13 +26,15 @@ namespace WittVanishing
+ 
+ /-- If `k` is large against the number `w ≥ n` of Witt coordinates, then `k ^ (4 s + 11)` is as
+ large against `w n` as an error ratio has to be (`JetScales.mul_le_errorRatio`). -/
+-private theorem mul_le_pow_of_mul_le {s n w k : ℕ} (w_pos : 0 < w) (n_le : n ≤ w)
+-    (hk : 2 ^ 12 * w ≤ k) : 2 ^ 113 * (w * n) ≤ k ^ (4 * s + 11) := calc
+-  _ ≤ 2 ^ 113 * w ^ 2 := by grw [n_le, sq]
+-  _ ≤ 2 ^ (12 * 11) * w ^ 11 := Nat.mul_le_mul (Nat.pow_le_pow_right two_pos (by omega))
++private theorem mul_le_pow_of_mul_le {s n w k τ : ℕ} (w_pos : 0 < w) (n_le : n ≤ w)
++    (hk : 2 ^ (12 + τ) * w ≤ k) : 2 ^ (113 + 4 * τ) * (w * n) ≤ k ^ (4 * s + 11) := calc
++  _ ≤ 2 ^ (113 + 4 * τ) * w ^ 2 := by grw [n_le, sq]
++  _ ≤ 2 ^ ((12 + τ) * 11) * w ^ 11 := Nat.mul_le_mul (Nat.pow_le_pow_right two_pos (by omega))
+       (Nat.pow_le_pow_right w_pos (by omega))
+   _ ≤ k ^ 11 := by grw [pow_mul, ← mul_pow, hk]
+-  _ ≤ _ := Nat.pow_le_pow_right (by omega) le_add_self
++  _ ≤ _ := Nat.pow_le_pow_right (by
++      have : 0 < 2 ^ (12 + τ) * w := Nat.mul_pos (by positivity) w_pos
++      omega) le_add_self
+ 
+ /-- **Witt vanishing theorem for one denominator.** Let the subring `R` of `𝓞 F` have small
+ interpolants for the scales `S` of heights (`HeightScales`), with unit `J` and degree bound `W`. Let
+@@ -65,7 +67,7 @@ logarithm about `k³ e J`, where `k³ e ≤ W`, and the constants are small agai
+ `k³ e Λ ≤ J`. The proof takes `t = t₀ ^ (e W⁴)`, so the field `ScaledSolution.e` is `e W⁴`. -/
+ theorem hasVanishing_of_smallInterpolants {F : Type} [Field F] [NumberField F]
+     {R : Subring (𝓞 F)} {a s n k e : ℕ} {Λ : ℝ} {S : DigitHeight.HeightScales F n}
+-    (interpolants : S.SmallInterpolants R) (hk : 2 ^ 13 * (s + 3) * a * n ≤ k)
++    (interpolants : S.SmallInterpolants R) (hk : 2 ^ (13 + S.tailExp) * (s + 3) * a * n ≤ k)
+     (le_e : k ^ (160 * ((s + 3) ^ 2 * a * n)) ≤ e) (le_W : k ^ 3 * e ≤ S.W)
+     (Λ_le : Λ ≤ S.J / (k ^ 3 * e : ℕ))
+     {M : 𝓞 F} (M_mem : M ∈ R.logHouseBall (k * (e * S.J) - 1)) (ne_zero : M ≠ 0) :
+@@ -91,7 +93,13 @@ theorem hasVanishing_of_smallInterpolants {F : Type} [Field F] [NumberField F]
+   have w_le : w ≤ 2 * (s + 3) * a * n := by
+     grw [show w = _ from D.card_wittIndex, Fintype.card_option, variables_le]
+     exact Nat.mul_le_mul_right _ (by nlinarith only [a_pos])
++  have h2 : 2 ^ 13 ≤ 2 ^ (13 + S.tailExp) := Nat.pow_le_pow_right two_pos (by omega)
++  have hk0 : 2 ^ 13 * (s + 3) * a * n ≤ k := le_trans (by gcongr) hk
+   have mul_card_le : 2 ^ 12 * w ≤ k := by linarith
++  have mul_card_le' : 2 ^ (12 + S.tailExp) * w ≤ k := calc
++    _ ≤ 2 ^ (12 + S.tailExp) * (2 * (s + 3) * a * n) := by gcongr
++    _ = 2 ^ (13 + S.tailExp) * (s + 3) * a * n := by ring
++    _ ≤ k := hk
+   have w_pos : 0 < w := S.depth_pos.trans_le D.n_le_card_wittIndex
+   have k_pos : 0 < k := D.k_pos
+   -- So `ε` can serve as the error ratio, as `ε ^ (20 w) ≤ k³ e`.
+@@ -105,6 +113,8 @@ theorem hasVanishing_of_smallInterpolants {F : Type} [Field F] [NumberField F]
+     _ ≤ e := le_e
+     _ ≤ k ^ 3 * e := Nat.le_mul_of_pos_left e (pow_pos k_pos 3)
+   -- Add to the scales `S` the error ratio and the largest denominator `t ^ k³`, a power of `t₀`.
++  have two_pow_le : 2 ^ S.tailExp ≤ k := le_trans (Nat.le_mul_of_pos_right _ w_pos)
++    (le_trans (Nat.mul_le_mul_right _ (Nat.pow_le_pow_right two_pos (by omega))) mul_card_le')
+   let X : JetScales R n D.Coordinate :=
+     { S with
+       interpolants, t₀, log_mem
+@@ -112,7 +122,7 @@ theorem hasVanishing_of_smallInterpolants {F : Type} [Field F] [NumberField F]
+       maxExponent_le := by grw [le_W, ← pow_succ']
+       errorRatio := ε
+       nonempty_wittIndex := Fintype.card_pos_iff.1 w_pos
+-      mul_le_errorRatio := mul_le_pow_of_mul_le w_pos D.n_le_card_wittIndex mul_card_le
++      mul_le_errorRatio := mul_le_pow_of_mul_le w_pos D.n_le_card_wittIndex mul_card_le'
+       pow_le := by grw [pow_le] }
+   -- The solution fits these scales, so it has vanishing chains.
+   have M_mem' : M ∈ R.logHouseBall (k * Real.log t - 1) :=
+@@ -122,6 +132,7 @@ theorem hasVanishing_of_smallInterpolants {F : Type} [Field F] [NumberField F]
+     { X with
+       e := e * S.W ^ 4, exponent_eq := mul_assoc ..
+       mul_card_le, le_errorRatio := le_rfl
++      two_pow_tailExp_le_k := two_pow_le
+       y, z, isSolution := solution.mono Λ_le'
+       denValue := M, ne_zero, coprime, denValue_mem := M_mem' }
+   exact scaled.hasVanishingChain
+diff --git a/src/New/WittVanishing/OneDenominator/Negligible.lean b/src/New/WittVanishing/OneDenominator/Negligible.lean
+index 52f99ab..03e3028 100644
+--- a/src/New/WittVanishing/OneDenominator/Negligible.lean
++++ b/src/New/WittVanishing/OneDenominator/Negligible.lean
+@@ -92,10 +92,13 @@ theorem roundExponent_mul_add_le_N (hi : i ≤ s) :
+     grw [roundExponent, ratio_le, Nat.pow_le_pow_right (by positivity) hi]
+     exact le_of_eq (by ring)
+   have loss_le : 10 * 𝔟 ≤ K := by lia [S.mul_card_le, Nat.le_self_pow (n := 4 * s + 5) (by lia) k]
+-  have le := calc (D.roundExponent i * (11 * D.formDegree) + 10 * 𝔟) * 2 ^ 30
+-    _ ≤ (22 * K + K) * 2 ^ 30 := by gcongr
+-    _ ≤ K * (2 ^ 6) ^ 6 := by lia
+-    _ ≤ K * k ^ 6 := by gcongr
++  have large12 : 2 ^ 12 ≤ k := by lia [S.mul_card_le, S.card_pos]
++  have le := calc (D.roundExponent i * (11 * D.formDegree) + 10 * 𝔟) * 2 ^ (30 + S.tailExp)
++    _ ≤ (22 * K + K) * 2 ^ (30 + S.tailExp) := by gcongr
++    _ = K * (23 * 2 ^ 30) * 2 ^ S.tailExp := by ring
++    _ ≤ K * (2 ^ 12) ^ 5 * k :=
++        Nat.mul_le_mul (Nat.mul_le_mul_left _ (by norm_num)) S.two_pow_tailExp_le_k
++    _ ≤ K * k ^ 5 * k := by gcongr
+     _ = k ^ (4 * s + 11) := by ring
+     _ ≤ S.errorRatio := S.le_errorRatio
+   exact (le_div_iff₀ (by positivity)).2 (mod_cast le)
+@@ -408,7 +411,7 @@ theorem distributionsAt_le_of_line (b) {y l T θ U} (heavy : (P Y.stage).weightG
+   simp only [padicEval, point, Function.comp_update, map_natCast] at order ⊢
+   -- This is the zero estimate on a line: the ratio `N` of weight to order is at most `errorRatio`.
+   have weight_le : G ∈ weightLE _ (normalizedWeight _ 1) (S.errorRatio * Y.unit : ℕ) :=
+-    weightLE_mono (by grw [Nat.cast_mul, div_le_self (by positivity) (by norm_num)]) degree
++    weightLE_mono (by grw [Nat.cast_mul, div_le_self (by positivity) (one_le_pow₀ one_le_two)]) degree
+   exact eval_eq_zero_of_vanishingOrderGE_on_line S.depth_pos
+     (by positivity [D.k_pos, S.thousand_le_errorRatio]) Y.unit_pos (many.trans_le le_prime)
+     degree_le weight_le fun a ha ↦ order ⟨a, ha.trans_lt many⟩
+diff --git a/src/New/WittVanishing/OneDenominator/SolutionAtPrime.lean b/src/New/WittVanishing/OneDenominator/SolutionAtPrime.lean
+index 67348ae..76b63cf 100644
+--- a/src/New/WittVanishing/OneDenominator/SolutionAtPrime.lean
++++ b/src/New/WittVanishing/OneDenominator/SolutionAtPrime.lean
+@@ -194,6 +194,8 @@ structure ScaledSolution (R : Subring (𝓞 F)) extends JetScales R n D.Coordina
+   /-- The degree `k` is large against the number `𝔟` of Witt components; `2 ^ 12` is a crude factor
+   for the comparisons of `k` and `k²` with `n` and `𝔟`. -/
+   mul_card_le : 2 ^ 12 * Fintype.card (WittIndex D.Coordinate n) ≤ k
++  /-- (Layer-constant patch.) The degree is large against the tail factor `2 ^ τ` of the model. -/
++  two_pow_tailExp_le_k : 2 ^ tailExp ≤ k
+   /-- So `t₀ ^ maxExponent = t ^ β`, with `β = formDegree`. -/
+   exponent_eq : maxExponent = D.formDegree * e
+   /-- The duality between polynomials and filtrations (`JetDuality`) serves degrees up to
+diff --git a/src/New/WittVanishing/Range.lean b/src/New/WittVanishing/Range.lean
+index 266d2e2..060c081 100644
+--- a/src/New/WittVanishing/Range.lean
++++ b/src/New/WittVanishing/Range.lean
+@@ -172,7 +172,7 @@ polynomials of about their size (`SmallInterpolants`), as `hasVanishing_of_small
+ requires. -/
+ theorem exists_heightScales {Q : ℕ} (hQ : Q = Y ^ (2 ^ 12 * ((s + 3) ^ 2 * a * n))) {J : ℝ}
+     (H_le : H ≤ Q * J) : Q * Λ ≤ J ∧ ∃ S : DigitHeight.HeightScales F n,
+-      S.J = J ∧ Q ≤ S.W ∧ Nonempty (S.SmallInterpolants R.toSubring) := by
++      S.J = J ∧ Q ≤ S.W ∧ Nonempty (S.SmallInterpolants R.toSubring) ∧ S.tailExp = 0 := by
+   -- A bound `Q x ≤ H` gives `x ≤ J`. So the lower bounds for `H` give the lower bounds for `J` that
+   -- `DigitHeight.exists_heightScales` and `SmallInterpolantsAbove` ask.
+   have Y_pos := range.size_pos
+@@ -199,7 +199,7 @@ theorem exists_heightScales {Q : ℕ} (hQ : Q = Y ^ (2 ^ 12 * ((s + 3) ^ 2 * a *
+           gcongr _ ^ (?_ * _) * _
+           exacts [mod_cast Y_pos, by norm_num]
+       _ ≤ H := range.degree_le
+-  obtain ⟨S, z_le, rfl⟩ : ∃ S : DigitHeight.HeightScales F n, z ≤ S.L ∧ S.J = J :=
++  obtain ⟨S, z_le, rfl, hτ⟩ : ∃ S : DigitHeight.HeightScales F n, z ≤ S.L ∧ S.J = J ∧ S.tailExp = 0 :=
+     DigitHeight.exists_heightScales hn (by nlinarith only [le_z, hn]) pow_le_J
+   have Q_le := calc Q
+     _ ≤ S.L ^ n := Q_eq ▸ Nat.pow_le_pow_left z_le n
+@@ -227,7 +227,7 @@ theorem exists_heightScales {Q : ℕ} (hQ : Q = Y ^ (2 ^ 12 * ((s + 3) ^ 2 * a *
+     _ ≤ H := range.magnitudes.le_monomial
+     _ ≤ Q * S.J := H_le
+     _ ≤ S.W * S.J := mul_le_mul_of_nonneg_right (mod_cast Q_le) S.J_pos.le
+-  exact ⟨Λ_le, S, rfl, Q_le, interpolants S discr_le E_le⟩
++  exact ⟨Λ_le, S, rfl, Q_le, interpolants S discr_le E_le, hτ⟩
+ 
+ /-- **In the vanishing range the theorem for one denominator holds.** Let `M ≠ 0` in `R` have log
+ house at most `Y ^ 12 H - 1`. Then there is a natural number `t` with `log t` about `H / Y ^ 8` (see
+@@ -263,14 +263,15 @@ theorem exists_hasVanishing {M : 𝓞 F} (M_mem : M ∈ R.logHouseBall (Y ^ 12 *
+     _ ≤ Y ^ 12 * H := range.magnitudes.le_monomial
+     _ = (k * e : ℕ) * J := by rw [size_eq, Nat.cast_mul, mul_assoc]
+     _ ≤ Q * J := by grw [Nat.le_self_pow three_ne_zero k, le_Q]
+-  obtain ⟨mul_le, S, rfl, le_W, ⟨interpolants⟩⟩ := range.exists_heightScales rfl H_le
++  obtain ⟨mul_le, S, rfl, le_W, ⟨interpolants⟩, hτ⟩ := range.exists_heightScales rfl H_le
+   -- At these scales the constants and the denominator `M` are small enough.
+   have Λ_le : Λ ≤ S.J / (k ^ 3 * e : ℕ) := by
+     grw [le_div_iff₀' (by positivity), le_Q, mul_le]
+     exact range.coeffSize_nonneg
+   have M_small : M ∈ R.logHouseBall (k * (e * S.J) - 1) := size_eq ▸ M_mem
+   rw [unit_eq]
+-  exact hasVanishing_of_smallInterpolants interpolants le_k le_rfl (le_Q.trans le_W) Λ_le M_small
++  exact hasVanishing_of_smallInterpolants interpolants (by rw [hτ]; exact le_k) le_rfl
++    (le_Q.trans le_W) Λ_le M_small
+     ne_zero
+ 
+ end InVanishingRange
