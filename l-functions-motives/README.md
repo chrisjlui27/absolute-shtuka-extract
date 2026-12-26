@@ -7,3 +7,8 @@ Build: `lake build AbsoluteShtuka.LFunctions.ModularDegree` (11,681 jobs, comple
 `lake env lean l-functions-motives/Axioms.lean` prints only propext, Classical.choice, Quot.sound.
 
 Numerics: `python3 frey.py` (needs `pip install cypari2`), then `resid.py`.
+
+Dec 26 follow-up: the modularity hypothesis is discharged with OpenAI's compiled modularity theorem in
+`src/AbsoluteShtuka/LFunctions/Unconditional.lean` (setup and closure in `modularity/README.md`):
+`modularDegree_le_unconditional`, `modularDegree_le_conductor_semistable`,
+`modularDegree_le_conductor_of_newformFact`. Build: `lake build AbsoluteShtuka.LFunctions.Unconditional`.
