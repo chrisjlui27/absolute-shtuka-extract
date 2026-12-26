@@ -1,0 +1,2 @@
+root Theorems.serre_uniformity: closure 128791 constants
+modules touched at decl level: 3878

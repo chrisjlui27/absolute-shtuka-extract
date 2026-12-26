@@ -1,0 +1,2465 @@
+{
+ "AbcInequalityFields": {
+  "closure": 42178,
+  "cnt": {
+   "Frobenius": 105,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "AbcInequalityRationals": {
+  "closure": 30576,
+  "cnt": {
+   "Frobenius": 21,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.sIdentity_5"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "AbcInequalityRelative.AllDegrees": {
+  "closure": 36583,
+  "cnt": {
+   "Frobenius": 100,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "AbcInequalityRelative.RelativeForm": {
+  "closure": 39707,
+  "cnt": {
+   "Frobenius": 98,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "ArtinHolomorphy": {
+  "closure": 49409,
+  "cnt": {
+   "artinL": 13545,
+   "LSeries": 43,
+   "Gamma": 41,
+   "dedekindZeta": 33,
+   "complexAnalysis": 79,
+   "Frobenius": 724,
+   "riemannZeta": 25,
+   "mellin/fourier": 21,
+   "EulerFactor": 3,
+   "chebyshev": 10,
+   "vonMangoldt": 14
+  },
+  "ex": {
+   "artinL": [
+    "ArtinHolomorphy.ArtinLSeries.ArtinConjecture",
+    "ArtinHolomorphy.ArtinLSeries.IsEulerFactor",
+    "ArtinHolomorphy.ArtinLSeries.IsFrobeniusAt",
+    "ArtinHolomorphy.ArtinLSeries.inertiaInvariants",
+    "ArtinLSeries.AbsMaxSubMaxLeAbsOneLtExpIffTheory.expPos_4",
+    "ArtinLSeries.AbsMaxSubMaxLeAbsOneLtExpIffTheory.iffMulOneOneMul",
+    "ArtinLSeries.AbsNonposIffToExtTheory.distLeSubmoduleSubfield",
+    "ArtinLSeries.AbsNonposIffToExtTheory.matrixLeSubmoduleSubfield"
+   ],
+   "LSeries": [
+    "LSeries",
+    "LSeries.abscissaOfAbsConv",
+    "LSeries.abscissaOfAbsConv_le_of_le_const",
+    "LSeries.eq_1",
+    "LSeries.logMul",
+    "LSeries.norm_term_eq",
+    "LSeries.norm_term_le",
+    "LSeries.term"
+   ],
+   "Gamma": [
+    "Complex.Gamma",
+    "Complex.GammaSeq",
+    "Complex.GammaSeq.eq_1",
+    "Complex.GammaSeq_tendsto_Gamma",
+    "Complex.Gamma_conj",
+    "Complex.Gamma_ne_zero_of_re_pos",
+    "Complex.Gamma_zero",
+    "Complex.Gamma\u2102"
+   ],
+   "dedekindZeta": [
+    "NumberField.dedekindZeta",
+    "NumberField.dedekindZeta._proof_1",
+    "NumberField.dedekindZeta_residue",
+    "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticOrderAt_ne_top",
+    "AnalyticAt.congr",
+    "AnalyticAt.continuousAt",
+    "AnalyticAt.deriv"
+   ],
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_eq_inv_sub_mul",
+    "riemannZeta_ne_zero_of_one_le_re",
+    "riemannZeta_residue_one",
+    "riemannZeta\u2081"
+   ],
+   "mellin/fourier": [
+    "FourierTransform.fourier",
+    "FourierTransformInv.fourierInv",
+    "HasMellin",
+    "MellinConvergent",
+    "Real.fourierChar",
+    "Real.fourierChar_apply",
+    "Real.fourierInv_eq'",
+    "Real.fourierInv_eq_fourier_neg"
+   ],
+   "EulerFactor": [
+    "ArtinHolomorphy.ArtinLSeries.IsEulerFactor",
+    "ArtinLSeries.GalIsDedekindDomainTheory.existsIsEulerFactor",
+    "ArtinLSeries.IsEulerFactor"
+   ],
+   "chebyshev": [
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_ge'",
+    "Chebyshev.theta_le_log4_mul_x",
+    "Chebyshev.theta_mono"
+   ],
+   "vonMangoldt": [
+    "ArithmeticFunction.LSeriesSummable_vonMangoldt",
+    "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div",
+    "ArithmeticFunction.vonMangoldt",
+    "ArithmeticFunction.vonMangoldt_apply_pow",
+    "ArithmeticFunction.vonMangoldt_apply_prime",
+    "ArithmeticFunction.vonMangoldt_le_log",
+    "ArithmeticFunction.vonMangoldt_ne_zero_iff",
+    "ArithmeticFunction.vonMangoldt_nonneg"
+   ]
+  }
+ },
+ "BogomolovMiyaokaYau": {
+  "closure": 67137,
+  "cnt": {
+   "Frobenius": 33,
+   "chebyshev": 6,
+   "Gamma": 1,
+   "complexAnalysis": 4
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.CurveReduction.EffectiveFormImpl.keySupportFrobenius",
+    "Arithmetic.MilnorWood.Field.iterateFrobeniusInProof",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2"
+   ],
+   "chebyshev": [
+    "Polynomial.Chebyshev.T",
+    "Polynomial.Chebyshev.T_derivative_eq_U",
+    "Polynomial.Chebyshev.U",
+    "Polynomial.Chebyshev.leadingCoeff_T",
+    "Polynomial.Chebyshev.natDegree_T"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_mul",
+    "AnalyticAt.fun_pow",
+    "AnalyticAt.hasStrictDerivAt",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "BombieriLangConjecture.BombieriLangBound": {
+  "closure": 37418,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "BombieriLangConjecture.LangVojtaFiniteness": {
+  "closure": 44127,
+  "cnt": {
+   "Frobenius": 30,
+   "complexAnalysis": 300,
+   "Gamma": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.cexp",
+    "AnalyticAt.comp",
+    "AnalyticAt.congr",
+    "AnalyticAt.const_smul",
+    "AnalyticAt.contDiffAt"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ]
+  }
+ },
+ "BombieriLangHeights.ExplicitlyComputed": {
+  "closure": 45453,
+  "cnt": {
+   "Frobenius": 30,
+   "complexAnalysis": 300,
+   "Gamma": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.cexp",
+    "AnalyticAt.comp",
+    "AnalyticAt.congr",
+    "AnalyticAt.const_smul",
+    "AnalyticAt.contDiffAt",
+    "AnalyticAt.continuousAt"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ]
+  }
+ },
+ "BombieriLangHeights.FromEquations": {
+  "closure": 60615,
+  "cnt": {
+   "Frobenius": 30,
+   "complexAnalysis": 536,
+   "Gamma": 1,
+   "artinL": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderNatAt_eq_iff",
+    "AnalyticAt.cexp",
+    "AnalyticAt.comp",
+    "AnalyticAt.congr"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "artinL": [
+    "UniformBounds.ArtinLSeriesImpl",
+    "UniformBounds.IsLowerSetToDegLexTheory.uniformBoundsArtinLSeries",
+    "UniformBounds.Top.uniformBoundsArtinLSeries_2"
+   ]
+  }
+ },
+ "BombieriLangHeights.WithForms": {
+  "closure": 37427,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "BombieriLangHypersurface": {
+  "closure": 55490,
+  "cnt": {
+   "Frobenius": 30,
+   "complexAnalysis": 398,
+   "Gamma": 1,
+   "artinL": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderNatAt_eq_iff",
+    "AnalyticAt.cexp",
+    "AnalyticAt.comp",
+    "AnalyticAt.congr",
+    "AnalyticAt.const_smul"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "artinL": [
+    "UniformBounds.ArtinLSeriesImpl",
+    "UniformBounds.IsLowerSetToDegLexTheory.uniformBoundsArtinLSeries",
+    "UniformBounds.Top.uniformBoundsArtinLSeries_2"
+   ]
+  }
+ },
+ "ClassGroupsAndFields": {
+  "closure": 34443,
+  "cnt": {
+   "Frobenius": 21,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.sIdentity_5"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "DedekindConjecture.Compositum": {
+  "closure": 49441,
+  "cnt": {
+   "artinL": 13575,
+   "LSeries": 44,
+   "Gamma": 41,
+   "dedekindZeta": 41,
+   "complexAnalysis": 79,
+   "Frobenius": 723,
+   "riemannZeta": 25,
+   "mellin/fourier": 21,
+   "EulerFactor": 2,
+   "chebyshev": 10,
+   "vonMangoldt": 14
+  },
+  "ex": {
+   "artinL": [
+    "ArtinLSeries.AbsMaxSubMaxLeAbsOneLtExpIffTheory.expPos_4",
+    "ArtinLSeries.AbsMaxSubMaxLeAbsOneLtExpIffTheory.iffMulOneOneMul",
+    "ArtinLSeries.AbsNonposIffToExtTheory.distLeSubmoduleSubfield",
+    "ArtinLSeries.AbsNonposIffToExtTheory.matrixLeSubmoduleSubfield",
+    "ArtinLSeries.AbsNonposIffToExtTheory.subLeDist_3",
+    "ArtinLSeries.AbsNonposIffToExtTheory.subMassEq",
+    "ArtinLSeries.AddBoundThinThinData_2",
+    "ArtinLSeries.AddLeftCancelDivLtDivOfLtOfDvdTheory.bijectiveZMod_4"
+   ],
+   "LSeries": [
+    "LSeries",
+    "LSeries.abscissaOfAbsConv",
+    "LSeries.abscissaOfAbsConv_le_of_le_const",
+    "LSeries.eq_1",
+    "LSeries.logMul",
+    "LSeries.norm_term_eq",
+    "LSeries.norm_term_le",
+    "LSeries.term"
+   ],
+   "Gamma": [
+    "Complex.Gamma",
+    "Complex.GammaSeq",
+    "Complex.GammaSeq.eq_1",
+    "Complex.GammaSeq_tendsto_Gamma",
+    "Complex.Gamma_conj",
+    "Complex.Gamma_ne_zero_of_re_pos",
+    "Complex.Gamma_zero",
+    "Complex.Gamma\u2102"
+   ],
+   "dedekindZeta": [
+    "NumberField.dedekindZeta",
+    "NumberField.dedekindZeta._proof_1",
+    "NumberField.dedekindZeta_residue",
+    "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticOrderAt_ne_top",
+    "AnalyticAt.congr",
+    "AnalyticAt.continuousAt",
+    "AnalyticAt.deriv"
+   ],
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_eq_inv_sub_mul",
+    "riemannZeta_ne_zero_of_one_le_re",
+    "riemannZeta_residue_one",
+    "riemannZeta\u2081"
+   ],
+   "mellin/fourier": [
+    "FourierTransform.fourier",
+    "FourierTransformInv.fourierInv",
+    "HasMellin",
+    "MellinConvergent",
+    "Real.fourierChar",
+    "Real.fourierChar_apply",
+    "Real.fourierInv_eq'",
+    "Real.fourierInv_eq_fourier_neg"
+   ],
+   "EulerFactor": [
+    "ArtinLSeries.GalIsDedekindDomainTheory.existsIsEulerFactor",
+    "ArtinLSeries.IsEulerFactor"
+   ],
+   "chebyshev": [
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_ge'",
+    "Chebyshev.theta_le_log4_mul_x",
+    "Chebyshev.theta_mono"
+   ],
+   "vonMangoldt": [
+    "ArithmeticFunction.LSeriesSummable_vonMangoldt",
+    "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div",
+    "ArithmeticFunction.vonMangoldt",
+    "ArithmeticFunction.vonMangoldt_apply_pow",
+    "ArithmeticFunction.vonMangoldt_apply_prime",
+    "ArithmeticFunction.vonMangoldt_le_log",
+    "ArithmeticFunction.vonMangoldt_ne_zero_iff",
+    "ArithmeticFunction.vonMangoldt_nonneg"
+   ]
+  }
+ },
+ "DedekindConjecture.Quotient": {
+  "closure": 49429,
+  "cnt": {
+   "artinL": 13565,
+   "LSeries": 43,
+   "Gamma": 41,
+   "dedekindZeta": 38,
+   "complexAnalysis": 79,
+   "Frobenius": 723,
+   "riemannZeta": 25,
+   "mellin/fourier": 21,
+   "EulerFactor": 2,
+   "chebyshev": 10,
+   "vonMangoldt": 14
+  },
+  "ex": {
+   "artinL": [
+    "ArtinLSeries.AbsMaxSubMaxLeAbsOneLtExpIffTheory.expPos_4",
+    "ArtinLSeries.AbsMaxSubMaxLeAbsOneLtExpIffTheory.iffMulOneOneMul",
+    "ArtinLSeries.AbsNonposIffToExtTheory.distLeSubmoduleSubfield",
+    "ArtinLSeries.AbsNonposIffToExtTheory.matrixLeSubmoduleSubfield",
+    "ArtinLSeries.AbsNonposIffToExtTheory.subLeDist_3",
+    "ArtinLSeries.AbsNonposIffToExtTheory.subMassEq",
+    "ArtinLSeries.AddBoundThinThinData_2",
+    "ArtinLSeries.AddLeftCancelDivLtDivOfLtOfDvdTheory.bijectiveZMod_4"
+   ],
+   "LSeries": [
+    "LSeries",
+    "LSeries.abscissaOfAbsConv",
+    "LSeries.abscissaOfAbsConv_le_of_le_const",
+    "LSeries.eq_1",
+    "LSeries.logMul",
+    "LSeries.norm_term_eq",
+    "LSeries.norm_term_le",
+    "LSeries.term"
+   ],
+   "Gamma": [
+    "Complex.Gamma",
+    "Complex.GammaSeq",
+    "Complex.GammaSeq.eq_1",
+    "Complex.GammaSeq_tendsto_Gamma",
+    "Complex.Gamma_conj",
+    "Complex.Gamma_ne_zero_of_re_pos",
+    "Complex.Gamma_zero",
+    "Complex.Gamma\u2102"
+   ],
+   "dedekindZeta": [
+    "NumberField.dedekindZeta",
+    "NumberField.dedekindZeta._proof_1",
+    "NumberField.dedekindZeta_residue",
+    "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticOrderAt_ne_top",
+    "AnalyticAt.congr",
+    "AnalyticAt.continuousAt",
+    "AnalyticAt.deriv"
+   ],
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_eq_inv_sub_mul",
+    "riemannZeta_ne_zero_of_one_le_re",
+    "riemannZeta_residue_one",
+    "riemannZeta\u2081"
+   ],
+   "mellin/fourier": [
+    "FourierTransform.fourier",
+    "FourierTransformInv.fourierInv",
+    "HasMellin",
+    "MellinConvergent",
+    "Real.fourierChar",
+    "Real.fourierChar_apply",
+    "Real.fourierInv_eq'",
+    "Real.fourierInv_eq_fourier_neg"
+   ],
+   "EulerFactor": [
+    "ArtinLSeries.GalIsDedekindDomainTheory.existsIsEulerFactor",
+    "ArtinLSeries.IsEulerFactor"
+   ],
+   "chebyshev": [
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_ge'",
+    "Chebyshev.theta_le_log4_mul_x",
+    "Chebyshev.theta_mono"
+   ],
+   "vonMangoldt": [
+    "ArithmeticFunction.LSeriesSummable_vonMangoldt",
+    "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div",
+    "ArithmeticFunction.vonMangoldt",
+    "ArithmeticFunction.vonMangoldt_apply_pow",
+    "ArithmeticFunction.vonMangoldt_apply_prime",
+    "ArithmeticFunction.vonMangoldt_le_log",
+    "ArithmeticFunction.vonMangoldt_ne_zero_iff",
+    "ArithmeticFunction.vonMangoldt_nonneg"
+   ]
+  }
+ },
+ "EffectiveFaltings": {
+  "closure": 34842,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveFaltingsCosets": {
+  "closure": 35465,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveMordell": {
+  "closure": 34509,
+  "cnt": {
+   "Frobenius": 32,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.MilnorWood.Field.iterateFrobeniusInProof",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveMordellSharp.AllDegrees": {
+  "closure": 38281,
+  "cnt": {
+   "Frobenius": 101,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveMordellSharp.Special": {
+  "closure": 32853,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveRidout": {
+  "closure": 32596,
+  "cnt": {
+   "Frobenius": 23,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqS",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveRoth": {
+  "closure": 30604,
+  "cnt": {
+   "Frobenius": 20,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.sIdentity_5"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveShafarevich": {
+  "closure": 36157,
+  "cnt": {
+   "Frobenius": 32,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.CurveReduction.EffectiveFormImpl.keySupportFrobenius",
+    "Arithmetic.MilnorWood.Field.iterateFrobeniusInProof",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "EffectiveSubspace": {
+  "closure": 31599,
+  "cnt": {
+   "Frobenius": 20,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.sIdentity_5"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "ErdosSzemeredi": {
+  "closure": 38731,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "ExtendedRiemannHypothesis": {
+  "closure": 32188,
+  "cnt": {
+   "dedekindZeta": 17,
+   "Gamma": 14,
+   "artinL": 14,
+   "RH_proj": 5,
+   "LSeries": 23,
+   "complexAnalysis": 42,
+   "mellin/fourier": 14,
+   "Frobenius": 712,
+   "chebyshev": 8,
+   "vonMangoldt": 6,
+   "riemannZeta": 23
+  },
+  "ex": {
+   "dedekindZeta": [
+    "NumberField.dedekindZeta",
+    "NumberField.dedekindZeta._proof_1",
+    "NumberField.dedekindZeta_residue",
+    "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT"
+   ],
+   "Gamma": [
+    "Complex.Gamma",
+    "Complex.Gamma_ne_zero_of_re_pos",
+    "Complex.Gamma\u2102",
+    "Complex.Gamma\u211d",
+    "Complex.Gamma\u211d_eq_zero_iff",
+    "Complex.Gamma\u211d_ne_zero_of_re_pos",
+    "Complex.differentiable_Gamma\u211d_inv",
+    "Real.GammaIntegral_convergent"
+   ],
+   "artinL": [
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.differentiableDiscrGamma",
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.discrGamma",
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.discrGammaEqZero",
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.discrGammaNeZero",
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.discrNeZero_2",
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.GammaZeroMulGammaTheory.gammaNeZero",
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.extendedRiemannHypothesis",
+    "ArtinLSeries.NumberFieldDifferentiableCondition_2"
+   ],
+   "RH_proj": [
+    "ArtinLSeries.FiniteDimensionalSubalgebraCondition.extendedRiemannHypothesis",
+    "ArtinLSeries.RepresentationGalTheory.extendedRiemannHypothesis",
+    "ArtinLSeries.extendedRiemannHypothesis_2",
+    "ExtendedRiemannHypothesis.Statement",
+    "ExtendedRiemannHypothesisProofB.theoremProved"
+   ],
+   "LSeries": [
+    "LSeries",
+    "LSeries.abscissaOfAbsConv",
+    "LSeries.abscissaOfAbsConv_le_of_le_const",
+    "LSeries.eq_1",
+    "LSeries.logMul",
+    "LSeries.norm_term_eq",
+    "LSeries.norm_term_le",
+    "LSeries.term"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.congr",
+    "AnalyticAt.continuousAt",
+    "AnalyticAt.deriv",
+    "AnalyticAt.div",
+    "AnalyticAt.fun_mul",
+    "AnalyticAt.neg"
+   ],
+   "mellin/fourier": [
+    "FourierTransform.fourier",
+    "FourierTransformInv.fourierInv",
+    "MellinConvergent",
+    "Real.fourierChar",
+    "Real.fourierChar_apply",
+    "Real.fourierInv_eq'",
+    "Real.instFourierTransformInv",
+    "SchwartzMap.instFourierTransform"
+   ],
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing"
+   ],
+   "chebyshev": [
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_ge'",
+    "Chebyshev.theta_le_log4_mul_x",
+    "Chebyshev.theta_mono"
+   ],
+   "vonMangoldt": [
+    "ArithmeticFunction.LSeriesSummable_vonMangoldt",
+    "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div",
+    "ArithmeticFunction.vonMangoldt",
+    "ArithmeticFunction.vonMangoldt_apply_pow",
+    "ArithmeticFunction.vonMangoldt_apply_prime",
+    "ArithmeticFunction.vonMangoldt_ne_zero_iff"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_eq_inv_sub_mul",
+    "riemannZeta_ne_zero_of_one_le_re",
+    "riemannZeta_residue_one",
+    "riemannZeta\u2081"
+   ]
+  }
+ },
+ "FourTermEquation": {
+  "closure": 46599,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "FueterPolyaConjecture.IntegerStatement": {
+  "closure": 41017,
+  "cnt": {
+   "Frobenius": 30,
+   "chebyshev": 2,
+   "DirichletChar": 29,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "chebyshev": [
+    "Chebyshev.psi_sub_theta_le",
+    "Chebyshev.sum_PrimePow_eq_sum_sum",
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_le_log4_mul_x"
+   ],
+   "DirichletChar": [
+    "DirichletCharacter"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticAt.fun_mul",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "FueterPolyaConjecture.RationalCase": {
+  "closure": 45053,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "FueterPolyaExplicit": {
+  "closure": 33173,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "HeightConjecture": {
+  "closure": 55908,
+  "cnt": {
+   "Frobenius": 120,
+   "complexAnalysis": 240,
+   "modularForm": 28,
+   "mellin/fourier": 3,
+   "Gamma": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.add",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.existsCharZeroIsAlgClosed",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.mono",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.mprInProof",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.mul",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AevalAevalIdentityCondition",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AevalAevalIdentityCondition.add"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.comp",
+    "AnalyticAt.congr",
+    "AnalyticAt.contDiffAt",
+    "AnalyticAt.continuousAt",
+    "AnalyticAt.deriv"
+   ],
+   "modularForm": [
+    "jacobiTheta\u2082",
+    "jacobiTheta\u2082_functional_equation",
+    "jacobiTheta\u2082_term",
+    "jacobiTheta\u2082_term._proof_1",
+    "jacobiTheta\u2082_term.eq_1",
+    "norm_jacobiTheta\u2082_term",
+    "summable_jacobiTheta\u2082_term_iff",
+    "summable_pow_mul_jacobiTheta\u2082_term_bound"
+   ],
+   "mellin/fourier": [
+    "Real.fourierChar",
+    "Real.vector_fourierIntegral_eq_integral_exp_smul",
+    "VectorFourier.fourierIntegral",
+    "VectorFourier.norm_fourierIntegral_le_integral_norm",
+    "VectorFourier.pow_mul_norm_iteratedFDeriv_fourierIntegral_le"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ]
+  }
+ },
+ "LangSilvermanConjecture": {
+  "closure": 73196,
+  "cnt": {
+   "Frobenius": 197,
+   "complexAnalysis": 687,
+   "modularForm": 30,
+   "artinL": 1,
+   "mellin/fourier": 3,
+   "Gamma": 1,
+   "chebyshev": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.add",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.existsCharZeroIsAlgClosed",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.mono",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.mprInProof",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AddSubmonoidTotalDegreeCondition.mul",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AevalAevalIdentityCondition",
+    "Arithmetic.AbelianHeights.DependentFrobeniusDefTheory.AevalAevalIdentityCondition.add"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.clog",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.congr"
+   ],
+   "modularForm": [
+    "jacobiTheta\u2082",
+    "jacobiTheta\u2082_functional_equation",
+    "jacobiTheta\u2082_term",
+    "jacobiTheta\u2082_term._proof_1",
+    "jacobiTheta\u2082_term.eq_1",
+    "norm_jacobiTheta\u2082_term",
+    "summable_jacobiTheta\u2082_term_iff",
+    "summable_pow_mul_jacobiTheta\u2082_term_bound"
+   ],
+   "artinL": [
+    "CanonicalHeights.P.MatrixFilterCondition.uniformBoundsArtinLSeries"
+   ],
+   "mellin/fourier": [
+    "Real.fourierChar",
+    "Real.vector_fourierIntegral_eq_integral_exp_smul",
+    "VectorFourier.fourierIntegral",
+    "VectorFourier.norm_fourierIntegral_le_integral_norm",
+    "VectorFourier.pow_mul_norm_iteratedFDeriv_fourierIntegral_le"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "chebyshev": [
+    "Chebyshev.two_pow_le_mul_lcmUpto"
+   ]
+  }
+ },
+ "MordellPlaneCurves": {
+  "closure": 31917,
+  "cnt": {
+   "Frobenius": 21,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ofPerfectRing",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.sIdentity_5"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "PolynomialValues.FewValues": {
+  "closure": 41015,
+  "cnt": {
+   "Frobenius": 30,
+   "chebyshev": 2,
+   "DirichletChar": 29,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "chebyshev": [
+    "Chebyshev.psi_sub_theta_le",
+    "Chebyshev.sum_PrimePow_eq_sum_sum",
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_le_log4_mul_x"
+   ],
+   "DirichletChar": [
+    "DirichletCharacter"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticAt.fun_mul",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "PolynomialValues.Sectors": {
+  "closure": 41186,
+  "cnt": {
+   "Frobenius": 30,
+   "chebyshev": 2,
+   "DirichletChar": 29,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "chebyshev": [
+    "Chebyshev.psi_sub_theta_le",
+    "Chebyshev.sum_PrimePow_eq_sum_sum",
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_le_log4_mul_x"
+   ],
+   "DirichletChar": [
+    "DirichletCharacter"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticAt.fun_mul",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "SerreUniformityQuestion.LargeImageAbove": {
+  "closure": 39992,
+  "cnt": {
+   "Frobenius": 102,
+   "modularForm": 1312,
+   "complexAnalysis": 130,
+   "riemannZeta": 12,
+   "chebyshev": 3,
+   "Gamma": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "modularForm": [
+    "CuspForm",
+    "CuspForm.discriminant",
+    "EisensteinSeries.eisSummand",
+    "EisensteinSeries.linear_right_summable",
+    "EisensteinSeries.qExpansion_identity",
+    "EisensteinSeries.summable_norm_eisSummand",
+    "EisensteinSeries.summable_one_div_norm_rpow",
+    "ModularForm"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticOrderAt_sub_eq_one_of_deriv_ne_zero",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.congr"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_four",
+    "riemannZeta_two_mul_nat"
+   ],
+   "chebyshev": [
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_ge",
+    "Chebyshev.theta_ge'",
+    "Chebyshev.theta_le_log4_mul_x"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ]
+  }
+ },
+ "SerreUniformityQuestion.SerreUniformity": {
+  "closure": 37845,
+  "cnt": {
+   "Frobenius": 30,
+   "modularForm": 555,
+   "complexAnalysis": 199,
+   "Gamma": 1,
+   "riemannZeta": 8
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "modularForm": [
+    "EisensteinSeries.eisSummand",
+    "EisensteinSeries.qExpansion_identity",
+    "EisensteinSeries.summable_norm_eisSummand",
+    "EisensteinSeries.summable_one_div_norm_rpow",
+    "ModularForm",
+    "ModularForm.E\u2084",
+    "ModularForm.E\u2086",
+    "ModularForm.SLAction"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticAt_localInverse",
+    "AnalyticAt.analyticOrderAt_eq_one_of_zero_deriv_ne_zero",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.const_smul"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_four",
+    "riemannZeta_two_mul_nat"
+   ]
+  }
+ },
+ "SerreUniformityQuestion.SerreUniformityRatAbove": {
+  "closure": 35812,
+  "cnt": {
+   "Frobenius": 26,
+   "modularForm": 1384,
+   "complexAnalysis": 131,
+   "chebyshev": 3,
+   "riemannZeta": 12,
+   "Gamma": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqS",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq"
+   ],
+   "modularForm": [
+    "CuspForm",
+    "CuspForm.discriminant",
+    "EisensteinSeries.eisSummand",
+    "EisensteinSeries.linear_right_summable",
+    "EisensteinSeries.qExpansion_identity",
+    "EisensteinSeries.summable_norm_eisSummand",
+    "EisensteinSeries.summable_one_div_norm_rpow",
+    "ModularForm"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticOrderAt_sub_eq_one_of_deriv_ne_zero",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.congr"
+   ],
+   "chebyshev": [
+    "Chebyshev.theta",
+    "Chebyshev.theta_eq_sum_primesLE_log",
+    "Chebyshev.theta_ge",
+    "Chebyshev.theta_le_log4_mul_x"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_four",
+    "riemannZeta_two_mul_nat"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ]
+  }
+ },
+ "SerreUniformityQuestion.StrongUniformity": {
+  "closure": 40472,
+  "cnt": {
+   "Frobenius": 30,
+   "modularForm": 1316,
+   "complexAnalysis": 241,
+   "riemannZeta": 17,
+   "chebyshev": 2,
+   "Gamma": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "modularForm": [
+    "CuspForm",
+    "CuspForm.discriminant",
+    "EisensteinSeries.eisSummand",
+    "EisensteinSeries.linear_right_summable",
+    "EisensteinSeries.qExpansion_identity",
+    "EisensteinSeries.summable_norm_eisSummand",
+    "EisensteinSeries.summable_one_div_norm_rpow",
+    "ModularForm"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticOrderAt_sub_eq_one_of_deriv_ne_zero",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.congr"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_four",
+    "riemannZeta_two_mul_nat"
+   ],
+   "chebyshev": [
+    "Chebyshev.theta",
+    "Chebyshev.theta_ge",
+    "Chebyshev.theta_le_log4_mul_x"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ]
+  }
+ },
+ "ShafarevichVarieties.Hypersurfaces": {
+  "closure": 58430,
+  "cnt": {
+   "Frobenius": 107,
+   "complexAnalysis": 477,
+   "Gamma": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.cexp",
+    "AnalyticAt.comp",
+    "AnalyticAt.congr",
+    "AnalyticAt.const_smul",
+    "AnalyticAt.contDiffAt"
+   ],
+   "Gamma": [
+    "Real.Gamma",
+    "Real.GammaIntegral_convergent",
+    "Real.Gamma_eq_integral",
+    "Real.Gamma_nat_eq_factorial"
+   ]
+  }
+ },
+ "ShafarevichVarieties.Varieties": {
+  "closure": 66986,
+  "cnt": {
+   "Frobenius": 107,
+   "complexAnalysis": 747,
+   "Gamma": 1,
+   "artinL": 4
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.cexp",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.congr",
+    "AnalyticAt.const_smul"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "artinL": [
+    "UniformBounds.AlgebrConditionArtinLSeriesCondition",
+    "UniformBounds.ArtinLSeriesImpl",
+    "UniformBounds.IsLowerSetToDegLexTheory.uniformBoundsArtinLSeries",
+    "UniformBounds.Top.uniformBoundsArtinLSeries_2"
+   ]
+  }
+ },
+ "SharpMordellConjecture": {
+  "closure": 74315,
+  "cnt": {
+   "Frobenius": 33,
+   "complexAnalysis": 250,
+   "Gamma": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.CurveReduction.EffectiveFormImpl.keySupportFrobenius",
+    "Arithmetic.MilnorWood.Field.iterateFrobeniusInProof",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_ne_top",
+    "AnalyticAt.analyticOrderNatAt_eq_iff",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.const_smul"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ]
+  }
+ },
+ "SkolemPositivity": {
+  "closure": 33176,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "SkolemProblem": {
+  "closure": 34718,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "SzpiroConjecture.OverField": {
+  "closure": 33369,
+  "cnt": {
+   "Frobenius": 30,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_mul",
+    "AnalyticAt.fun_pow",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "SzpiroConjecture.OverRationals": {
+  "closure": 32544,
+  "cnt": {
+   "Frobenius": 23,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqS",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_mul",
+    "AnalyticAt.fun_pow",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "SzpiroConjectureSharp.OverField": {
+  "closure": 40764,
+  "cnt": {
+   "Frobenius": 100,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticAt.fun_mul",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "SzpiroConjectureSharp.OverRationals": {
+  "closure": 32552,
+  "cnt": {
+   "Frobenius": 23,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "ArithmeticProofFramework.BinaryForms.Frobenius",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.Q",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembership",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqOne",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.ackMembershipEqS",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.down",
+    "ArithmeticProofFramework.BinaryForms.Frobenius.inftyCommuteEq"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_mul",
+    "AnalyticAt.fun_pow",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "TorsionConjecture": {
+  "closure": 51302,
+  "cnt": {
+   "Frobenius": 107,
+   "complexAnalysis": 550,
+   "modularForm": 20,
+   "mellin/fourier": 3,
+   "Gamma": 1,
+   "chebyshev": 1
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.clog",
+    "AnalyticAt.comp",
+    "AnalyticAt.comp_of_eq",
+    "AnalyticAt.congr"
+   ],
+   "modularForm": [
+    "jacobiTheta\u2082",
+    "jacobiTheta\u2082_functional_equation",
+    "jacobiTheta\u2082_term",
+    "jacobiTheta\u2082_term._proof_1",
+    "jacobiTheta\u2082_term.eq_1",
+    "norm_jacobiTheta\u2082_term",
+    "summable_jacobiTheta\u2082_term_iff",
+    "summable_pow_mul_jacobiTheta\u2082_term_bound"
+   ],
+   "mellin/fourier": [
+    "Real.fourierChar",
+    "Real.vector_fourierIntegral_eq_integral_exp_smul",
+    "VectorFourier.fourierIntegral",
+    "VectorFourier.norm_fourierIntegral_le_integral_norm",
+    "VectorFourier.pow_mul_norm_iteratedFDeriv_fourierIntegral_le"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "chebyshev": [
+    "Chebyshev.two_pow_le_mul_lcmUpto"
+   ]
+  }
+ },
+ "UniformBombieriLang": {
+  "closure": 54294,
+  "cnt": {
+   "Frobenius": 30,
+   "complexAnalysis": 113,
+   "Gamma": 1,
+   "artinL": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4",
+    "ArithmeticProofFramework.BinaryForms.Frobenius"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderNatAt_eq_iff",
+    "AnalyticAt.comp",
+    "AnalyticAt.const_smul",
+    "AnalyticAt.contDiffAt",
+    "AnalyticAt.continuousAt"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "artinL": [
+    "UniformBounds.ArtinLSeriesImpl",
+    "UniformBounds.IsLowerSetToDegLexTheory.uniformBoundsArtinLSeries",
+    "UniformBounds.Top.uniformBoundsArtinLSeries_2"
+   ]
+  }
+ },
+ "UniformMordellCount": {
+  "closure": 40855,
+  "cnt": {
+   "Frobenius": 31,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.MilnorWood.Field.iterateFrobeniusInProof",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticAt.fun_mul",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "UniformMordellCountSharp.Count": {
+  "closure": 43651,
+  "cnt": {
+   "Frobenius": 31,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.MilnorWood.Field.iterateFrobeniusInProof",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "UniformMordellCountSharp.Model": {
+  "closure": 38954,
+  "cnt": {
+   "Frobenius": 31,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.MilnorWood.Field.iterateFrobeniusInProof",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.coeffIff_21",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.idealIffCoeff_4",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.isAdicCompleteIdeal_3",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.sMODIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorEqCoeff_30",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_2",
+    "Arithmetic.VerschiebungFrobeniusExistsEqPowTheory.wittVectorIffCoeff_4"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.fun_add",
+    "AnalyticAt.fun_mul",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "VojtaConjecture": {
+  "closure": 45931,
+  "cnt": {
+   "Frobenius": 107,
+   "Gamma": 1,
+   "complexAnalysis": 3
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "Gamma": [
+    "Real.GammaIntegral_convergent"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt.rexp'",
+    "AnalyticOnNhd",
+    "AnalyticOnNhd.eq_of_eventuallyEq",
+    "AnalyticOnNhd.mul"
+   ]
+  }
+ },
+ "ZilberPinkConjecture": {
+  "closure": 117679,
+  "cnt": {
+   "Frobenius": 5639,
+   "LSeries": 90,
+   "dedekindZeta": 50,
+   "complexAnalysis": 2437,
+   "Gamma": 67,
+   "DirichletChar": 7,
+   "vonMangoldt": 64,
+   "chebyshev": 14,
+   "mellin/fourier": 19,
+   "modularForm": 21,
+   "artinL": 27,
+   "riemannZeta": 23
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "LSeries": [
+    "DirichletCharacter.LFunction",
+    "DirichletCharacter.LFunction_eq_LSeries",
+    "DirichletCharacter.differentiableAt_LFunction",
+    "LSeries",
+    "LSeries.abscissaOfAbsConv",
+    "LSeries.abscissaOfAbsConv_le_of_forall_lt_LSeriesSummable",
+    "LSeries.abscissaOfAbsConv_le_of_le_const",
+    "LSeries.eq_1"
+   ],
+   "dedekindZeta": [
+    "NumberField.dedekindZeta",
+    "NumberField.dedekindZeta._proof_1",
+    "NumberField.dedekindZeta_residue",
+    "NumberField.dedekindZeta_residue_pos",
+    "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.aeval_polynomial",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticWithinAt",
+    "AnalyticAt.cexp"
+   ],
+   "Gamma": [
+    "Complex.Gamma",
+    "Complex.GammaSeq",
+    "Complex.GammaSeq.eq_1",
+    "Complex.GammaSeq_eq_approx_Gamma_integral",
+    "Complex.GammaSeq_tendsto_Gamma",
+    "Complex.Gamma_conj",
+    "Complex.Gamma_ne_zero_of_re_pos",
+    "Complex.Gamma\u2102"
+   ],
+   "DirichletChar": [
+    "DirichletCharacter",
+    "DirichletCharacter.LFunction",
+    "DirichletCharacter.LFunction_eq_LSeries",
+    "DirichletCharacter.differentiableAt_LFunction",
+    "DirichletCharacter.fintype",
+    "DirichletCharacter.norm_le_one",
+    "DirichletCharacter.sum_characters_eq"
+   ],
+   "vonMangoldt": [
+    "ArithmeticFunction.LSeriesSummable_vonMangoldt",
+    "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div",
+    "ArithmeticFunction.vonMangoldt",
+    "ArithmeticFunction.vonMangoldt_apply_one",
+    "ArithmeticFunction.vonMangoldt_apply_pow",
+    "ArithmeticFunction.vonMangoldt_apply_prime",
+    "ArithmeticFunction.vonMangoldt_eq_zero_iff",
+    "ArithmeticFunction.vonMangoldt_le_log"
+   ],
+   "chebyshev": [
+    "Chebyshev.psi",
+    "Chebyshev.psi_eq_sum_Icc",
+    "Chebyshev.psi_eq_zero_of_lt_two",
+    "Chebyshev.psi_le",
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_eq_sum_Icc",
+    "Chebyshev.theta_eq_zero_of_lt_two"
+   ],
+   "mellin/fourier": [
+    "FourierTransform.fourier",
+    "FourierTransformInv.fourierInv",
+    "MellinConvergent",
+    "Real.fourierChar",
+    "Real.fourierChar_apply",
+    "Real.fourierInv_eq'",
+    "Real.fourier_eq",
+    "Real.instFourierTransformInv"
+   ],
+   "modularForm": [
+    "jacobiTheta\u2082",
+    "jacobiTheta\u2082_functional_equation",
+    "jacobiTheta\u2082_term",
+    "jacobiTheta\u2082_term.eq_1",
+    "norm_jacobiTheta\u2082_term",
+    "summable_jacobiTheta\u2082_term_iff",
+    "summable_pow_mul_jacobiTheta\u2082_term_bound"
+   ],
+   "artinL": [
+    "MixedShimura.J.artinLSeries_22",
+    "MixedShimura.RankTransposeToCTheory.artinLSeriesCutOutInWeight",
+    "MixedSiegelBounds.ThetaHeightBounds.ArtinLSeriesImpl",
+    "MixedSiegelBounds.ThetaHeightBounds.uniformBoundsArtinLSeries",
+    "OptimalSubvarieties.ThetaGaloisOrbits.ArtinLSeriesCarrier",
+    "OptimalSubvarieties.ThetaGaloisOrbits.ExpLieCondition.ArtinLSeriesCarrier_2",
+    "PureShimura.AdicIndexBounds.WeilRestrictionEmbeddings.artinLSeries_25",
+    "PureShimura.FrobeniusDivisibility.artinLSeriesFilter"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_eq_inv_sub_mul",
+    "riemannZeta_ne_zero_of_one_le_re",
+    "riemannZeta_residue_one",
+    "riemannZeta\u2081"
+   ]
+  }
+ },
+ "ZilberPinkHeights": {
+  "closure": 115762,
+  "cnt": {
+   "Frobenius": 5618,
+   "LSeries": 90,
+   "dedekindZeta": 50,
+   "complexAnalysis": 2412,
+   "Gamma": 67,
+   "DirichletChar": 7,
+   "vonMangoldt": 64,
+   "chebyshev": 14,
+   "mellin/fourier": 19,
+   "modularForm": 21,
+   "artinL": 27,
+   "riemannZeta": 23
+  },
+  "ex": {
+   "Frobenius": [
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_80",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_81",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_82",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ArithmeticAllDegreesFormCondition_99",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.ConstantFamilyComparisonConstant",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepConstantFamilyCondition_2",
+    "Arithmetic.AllDegreesForm.CMFieldPropertiesImpl.DepFrobeniusTheory.DepPrimeCondition"
+   ],
+   "LSeries": [
+    "DirichletCharacter.LFunction",
+    "DirichletCharacter.LFunction_eq_LSeries",
+    "DirichletCharacter.differentiableAt_LFunction",
+    "LSeries",
+    "LSeries.abscissaOfAbsConv",
+    "LSeries.abscissaOfAbsConv_le_of_forall_lt_LSeriesSummable",
+    "LSeries.abscissaOfAbsConv_le_of_le_const",
+    "LSeries.eq_1"
+   ],
+   "dedekindZeta": [
+    "NumberField.dedekindZeta",
+    "NumberField.dedekindZeta._proof_1",
+    "NumberField.dedekindZeta_residue",
+    "NumberField.dedekindZeta_residue_pos",
+    "NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT"
+   ],
+   "complexAnalysis": [
+    "AnalyticAt",
+    "AnalyticAt.add",
+    "AnalyticAt.aeval_mvPolynomial",
+    "AnalyticAt.aeval_polynomial",
+    "AnalyticAt.analyticOrderAt_eq_natCast",
+    "AnalyticAt.analyticOrderAt_eq_zero",
+    "AnalyticAt.analyticWithinAt",
+    "AnalyticAt.cexp"
+   ],
+   "Gamma": [
+    "Complex.Gamma",
+    "Complex.GammaSeq",
+    "Complex.GammaSeq.eq_1",
+    "Complex.GammaSeq_eq_approx_Gamma_integral",
+    "Complex.GammaSeq_tendsto_Gamma",
+    "Complex.Gamma_conj",
+    "Complex.Gamma_ne_zero_of_re_pos",
+    "Complex.Gamma\u2102"
+   ],
+   "DirichletChar": [
+    "DirichletCharacter",
+    "DirichletCharacter.LFunction",
+    "DirichletCharacter.LFunction_eq_LSeries",
+    "DirichletCharacter.differentiableAt_LFunction",
+    "DirichletCharacter.fintype",
+    "DirichletCharacter.norm_le_one",
+    "DirichletCharacter.sum_characters_eq"
+   ],
+   "vonMangoldt": [
+    "ArithmeticFunction.LSeriesSummable_vonMangoldt",
+    "ArithmeticFunction.LSeries_vonMangoldt_eq_deriv_riemannZeta_div",
+    "ArithmeticFunction.vonMangoldt",
+    "ArithmeticFunction.vonMangoldt_apply_one",
+    "ArithmeticFunction.vonMangoldt_apply_pow",
+    "ArithmeticFunction.vonMangoldt_apply_prime",
+    "ArithmeticFunction.vonMangoldt_eq_zero_iff",
+    "ArithmeticFunction.vonMangoldt_le_log"
+   ],
+   "chebyshev": [
+    "Chebyshev.psi",
+    "Chebyshev.psi_eq_sum_Icc",
+    "Chebyshev.psi_eq_zero_of_lt_two",
+    "Chebyshev.psi_le",
+    "Chebyshev.theta",
+    "Chebyshev.theta.eq_1",
+    "Chebyshev.theta_eq_sum_Icc",
+    "Chebyshev.theta_eq_zero_of_lt_two"
+   ],
+   "mellin/fourier": [
+    "FourierTransform.fourier",
+    "FourierTransformInv.fourierInv",
+    "MellinConvergent",
+    "Real.fourierChar",
+    "Real.fourierChar_apply",
+    "Real.fourierInv_eq'",
+    "Real.fourier_eq",
+    "Real.instFourierTransformInv"
+   ],
+   "modularForm": [
+    "jacobiTheta\u2082",
+    "jacobiTheta\u2082_functional_equation",
+    "jacobiTheta\u2082_term",
+    "jacobiTheta\u2082_term.eq_1",
+    "norm_jacobiTheta\u2082_term",
+    "summable_jacobiTheta\u2082_term_iff",
+    "summable_pow_mul_jacobiTheta\u2082_term_bound"
+   ],
+   "artinL": [
+    "MixedShimura.J.artinLSeries_22",
+    "MixedShimura.RankTransposeToCTheory.artinLSeriesCutOutInWeight",
+    "MixedSiegelBounds.ThetaHeightBounds.ArtinLSeriesImpl",
+    "MixedSiegelBounds.ThetaHeightBounds.uniformBoundsArtinLSeries",
+    "OptimalSubvarieties.ThetaGaloisOrbits.ArtinLSeriesCarrier",
+    "OptimalSubvarieties.ThetaGaloisOrbits.ExpLieCondition.ArtinLSeriesCarrier_2",
+    "PureShimura.AdicIndexBounds.WeilRestrictionEmbeddings.artinLSeries_25",
+    "PureShimura.FrobeniusDivisibility.artinLSeriesFilter"
+   ],
+   "riemannZeta": [
+    "riemannZeta",
+    "riemannZeta_eq_inv_sub_mul",
+    "riemannZeta_ne_zero_of_one_le_re",
+    "riemannZeta_residue_one",
+    "riemannZeta\u2081"
+   ]
+  }
+ }
+}

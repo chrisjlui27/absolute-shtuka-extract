@@ -1,0 +1,2 @@
+root Theorems.abc: closure 108604 constants
+modules touched at decl level: 3321
