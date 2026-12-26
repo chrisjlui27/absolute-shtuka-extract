@@ -8,6 +8,7 @@ import PairingBound.CarryTriangle
 import PairingBound.MuxReduction
 import PairingBound.MuxIdentities
 import PairingBound.MuxFlat
+import PairingBound.UnionAngle
 
 /-! Axiom report for the pairing bounds. -/
 
@@ -107,3 +108,8 @@ import PairingBound.MuxFlat
 #print axioms MuxIdentities.q_le_half_of_superadditive
 #print axioms MuxIdentities.q_eq_half_iff
 #print axioms MuxIdentities.tee_of_q_eq_half
+-- Union angle is a metric (Dec 26): angle paths through any auxiliary variables never beat Theorem A.
+#check @PairingBound.UnionAngle.unionAngle_triangle
+#print axioms PairingBound.UnionAngle.key
+#print axioms PairingBound.UnionAngle.unionAngle_triangle
+#print axioms PairingBound.UnionAngle.unionAngle_nested

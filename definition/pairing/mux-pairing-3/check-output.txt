@@ -1,0 +1,15 @@
+@PairingBound.UnionAngle.unionAngle_triangle : ∀ {a b c Jab Jbc Jac : ℝ},
+  0 < a →
+    0 < b →
+      0 < c →
+        a ≤ Jab →
+          b ≤ Jab →
+            b ≤ Jbc →
+              c ≤ Jbc →
+                a ≤ Jac →
+                  Jac ≤ Jab + Jbc - b →
+                    PairingBound.UnionAngle.unionAngle a c Jac ≤
+                      PairingBound.UnionAngle.unionAngle a b Jab + PairingBound.UnionAngle.unionAngle b c Jbc
+'PairingBound.UnionAngle.key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.UnionAngle.unionAngle_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairingBound.UnionAngle.unionAngle_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
