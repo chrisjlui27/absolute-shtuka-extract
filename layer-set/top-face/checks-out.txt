@@ -1,0 +1,32 @@
+G(12) = 0.8805952767040636
+R=  0.5: G=0.025127  dG/ds=0.146763
+R=    2: G=0.199638  dG/ds=0.310647
+R=    6: G=0.551792  dG/ds=0.347182
+R=   12: G=0.880595  dG/ds=0.293645
+R=   20: G=1.142309  dG/ds=0.226895
+R=   50: G=1.569434  dG/ds=0.116640
+Rademacher var 12: 1.2320508075688772
+V=1.05log2 p=0.01 s=2: logLHS=-8.09 logRHS=-1.52 violated=False
+V=1.05log2 p=0.01 s=4: logLHS=-12.78 logRHS=-6.10 violated=False
+V=1.05log2 p=0.01 s=8: logLHS=-30.79 logRHS=-24.40 violated=False
+V=1.05log2 p=0.01 s=12: logLHS=-60.28 logRHS=-54.90 violated=False
+V=1.05log2 p=0.01 s=20: logLHS=-153.93 logRHS=-152.49 violated=False
+V=1.05log2 p=0.01 s=40: logLHS=-591.30 logRHS=-609.97 violated=True
+V=1.2log2 p=0.01 s=2: logLHS=-8.31 logRHS=-1.94 violated=False
+V=1.2log2 p=0.01 s=4: logLHS=-13.66 logRHS=-7.76 violated=False
+V=1.2log2 p=0.01 s=8: logLHS=-34.18 logRHS=-31.05 violated=False
+V=1.2log2 p=0.01 s=12: logLHS=-67.83 logRHS=-69.87 violated=True
+V=1.2log2 p=0.01 s=20: logLHS=-174.79 logRHS=-194.08 violated=True
+V=1.2log2 p=0.01 s=40: logLHS=-674.54 logRHS=-776.32 violated=True
+V=1.5log2 p=0.01 s=2: logLHS=-8.77 logRHS=-2.77 violated=False
+V=1.5log2 p=0.01 s=4: logLHS=-15.40 logRHS=-11.09 violated=False
+V=1.5log2 p=0.01 s=8: logLHS=-40.94 logRHS=-44.36 violated=True
+V=1.5log2 p=0.01 s=12: logLHS=-82.91 logRHS=-99.81 violated=True
+V=1.5log2 p=0.01 s=20: logLHS=-216.49 logRHS=-277.26 violated=True
+V=1.5log2 p=0.01 s=40: logLHS=-841.01 logRHS=-1109.04 violated=True
+radial t=0.5: 0.4402976383520318
+W~U[0,1]: 0.5090437701330901
+weights (1, 1) c = 0.8805952767040636
+weights (1, 0.8) c = 0.7687673203969667
+weights (1, 0.5) c = 0.5517917869221208
+weights (1, 0.1) c = 0.10744570802877348
