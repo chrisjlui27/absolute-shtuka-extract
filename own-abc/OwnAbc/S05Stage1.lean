@@ -205,4 +205,113 @@ theorem taylor_split (v : Fin 3) (e : Fin r) (N k G : ℕ) (g : ℝ) (P : idealM
 
 end Split
 
+section Stage1
+variable (K : Type) [Field K] (r m : ℕ)
+
+theorem wt_lin {σ : Type*} (w₁ w₂ : σ → ℝ) (a b : ℝ) (s : σ →₀ ℕ) :
+    wt (fun v => a * w₁ v + b * w₂ v) s = a * wt w₁ s + b * wt w₂ s := by
+  unfold wt; simp only [Finsupp.sum, Finset.mul_sum, ← Finset.sum_add_distrib]
+  exact Finset.sum_congr rfl fun _ _ => by ring
+
+/-- `118` (renaming `a, b` into the encoding variables) preserves weights. -/
+theorem rename_mem (τ : EncodingVar r → ℝ) {γ : ℝ} {P : idealMvPowerSeries K (depInProof 2 (m + 1))}
+    (hP : P ∈ submoduleDep p _ K (fun i => τ (.inl i)) γ) :
+    mvPolynomialInProof_118 p K r m P ∈ submoduleDep p _ K τ γ := by
+  rw [mem_submoduleDep_iff] at hP ⊢
+  have := ev_mem K (polyFil _ K (wW p (fun _ : EncodingVar r => m + 1) τ)) (fun c => C_mem_polyF _ c) _ 1 zero_le_one
+    (fun i => WE p K r m (.inl i)) (fun i => by
+      simpa using aevalIdentity_digitsIn p (fun _ : EncodingVar r => m + 1) K τ (.inl i)) hP
+  rw [one_mul] at this; exact this
+
+theorem rename_mem_one {γ : ℝ} {P : idealMvPowerSeries K (depInProof 2 (m + 1))}
+    (hP : P ∈ submoduleDep p _ K 1 γ) : mvPolynomialInProof_118 p K r m P ∈ submoduleDep p _ K 1 γ :=
+  rename_mem K r m 1 hP
+
+/-- The two-variable inequality behind the `τ`-weight of stage 1. -/
+theorem tau_ineq {ta tb A B N D : ℝ} (hta : 0 ≤ ta ∧ ta ≤ 1 / 4) (htb : 0 ≤ tb ∧ tb ≤ 1 / 4) (hA : 0 ≤ A) (hB : 0 ≤ B)
+    (hAB : A + B ≤ N) (hA' : A ≤ N - D) (hB' : B ≤ N - D) (hDN : 2 * D ≤ N) :
+    ta * A + tb * B ≤ (ta + tb) * D + (N - 2 * D) / 4 := by
+  rcases le_total D A with h1 | h1 <;> rcases le_total D B with h2 | h2
+  · nlinarith [mul_le_mul_of_nonneg_left h1 hta.1, mul_nonneg (sub_nonneg.2 hta.2) (sub_nonneg.2 h1),
+      mul_nonneg (sub_nonneg.2 htb.2) (sub_nonneg.2 h2)]
+  · nlinarith [mul_nonneg (sub_nonneg.2 hta.2) (sub_nonneg.2 h1), mul_nonneg htb.1 (sub_nonneg.2 h2)]
+  · nlinarith [mul_nonneg (sub_nonneg.2 htb.2) (sub_nonneg.2 h2), mul_nonneg hta.1 (sub_nonneg.2 h1)]
+  · nlinarith [mul_nonneg hta.1 (sub_nonneg.2 h1), mul_nonneg htb.1 (sub_nonneg.2 h2)]
+
+theorem tau_mem (D N : ℕ) (τ : EncodingVar r → ℝ) (hτ : ∀ l, 0 ≤ τ l ∧ τ l ≤ 1 / 4) (hDN : 2 * D ≤ N)
+    {P : idealMvPowerSeries K (depInProof 2 (m + 1))} (hN : P ∈ submoduleDep p _ K 1 N)
+    (hi : ∀ i : Fin 2, P ∈ submoduleDep p _ K (valuationLtOne_2 {i}) ((N : ℝ) - D)) :
+    P ∈ submoduleDep p _ K (fun i => τ (.inl i)) (stageDegreeBound D N κ τ 0) := by
+  have h0 := hi 0
+  have h1 := hi 1
+  rw [mem_submoduleDep_iff, mem_polyF] at hN h0 h1 ⊢
+  intro s hs
+  have hsplit : wW p (depInProof 2 (m + 1)) (fun i => τ (.inl i)) =
+      fun v => τ (.inl 0) * wW p _ (valuationLtOne_2 {0}) v + τ (.inl 1) * wW p _ (valuationLtOne_2 {1}) v := by
+    funext v; unfold wW valuationLtOne_2
+    rcases Fin.exists_fin_two.1 ⟨v.1.1, rfl⟩ with h | h <;> simp [h]
+  have hone : wW p (depInProof 2 (m + 1)) 1 =
+      fun v => 1 * wW p _ (valuationLtOne_2 {0}) v + 1 * wW p _ (valuationLtOne_2 {1}) v := by
+    funext v; unfold wW valuationLtOne_2
+    rcases Fin.exists_fin_two.1 ⟨v.1.1, rfl⟩ with h | h <;> simp [h]
+  have hN' := hN s hs
+  rw [hone, wt_lin] at hN'
+  rw [hsplit, wt_lin]
+  have hnn : ∀ i : Fin 2, 0 ≤ wt (wW p (depInProof 2 (m + 1)) (valuationLtOne_2 {i})) s := fun i =>
+    Finsupp.sum_nonneg fun t _ => mul_nonneg (Nat.cast_nonneg _) (by
+      unfold wW valuationLtOne_2; split_ifs <;> simp [natDegreeBound_nonneg p _ t])
+  have hDN' : (2 * D : ℝ) ≤ N := by exact_mod_cast hDN
+  simp only [stageDegreeBound]
+  exact tau_ineq (hτ _) (hτ _) (hnn 0) (hnn 1) (by linarith) (h0 s hs) (h1 s hs) hDN'
+
+end Stage1
+
+section Stage1Main
+variable (K : Type) [Field K] (r m : ℕ)
+
+theorem mem_span_one_mul {ι : Type} {dep : ι → ℕ} {k : ℝ} {x : idealMvPowerSeries K dep}
+    (hx : x ∈ submoduleDep p dep K 1 k) : x ∈ Submodule.span K {(1 : idealMvPowerSeries K dep)} * submoduleDep p dep K 1 k := by
+  have := Submodule.mul_mem_mul (Submodule.subset_span (Set.mem_singleton (1 : idealMvPowerSeries K dep))) hx
+  rwa [one_mul] at this
+
+/-- **Stage 1** (our version of the local-resolution step). -/
+theorem stage1 (D N κ k : ℕ) (τ : EncodingVar r → ℝ) (hm : 1 ≤ m) (hDN : 2 * D ≤ N) (hk : minSize r N κ ≤ k)
+    (hτ : ∀ l, 0 ≤ τ l ∧ τ l ≤ 1 / 4) (P : idealMvPowerSeries K (depInProof 2 (m + 1)))
+    (hP : P ∈ submoduleInProof_171 p K r m D N) :
+    mvPolynomialInProof_118 p K r m P ∈ submoduleInProof_89 p K r m D N κ k τ 1 := by
+  simp only [submoduleInProof_171, Submodule.mem_inf, Submodule.mem_iInf] at hP
+  obtain ⟨⟨hN, hi⟩, h122⟩ := hP
+  have hk3 : (r + 2) ^ 3 * (N + 1) ≤ k := le_trans (by unfold minSize; omega) hk
+  have hNk : N ≤ k := le_trans (le_trans (Nat.le_succ N) (Nat.le_mul_of_pos_left _ (by positivity))) hk3
+  have hW : mvPolynomialInProof_118 p K r m P ∈ submoduleDep p _ K 1 k :=
+    W_mono (by exact_mod_cast hNk) (rename_mem_one K r m hN)
+  unfold submoduleInProof_89 null
+  refine Submodule.mem_sup_right ⟨⟨hW, ?_⟩, ?_⟩
+  · exact rename_mem K r m τ (tau_mem K r m D N τ hτ hDN hN hi)
+  · rw [SetLike.mem_coe, Submodule.mem_iInf]
+    intro f
+    rcases f with ⟨v, e⟩ | i
+    · simp only [stageFactor, stageMultiplicity, map_X]
+      by_cases hG : (e : ℕ) * D - 4 * (m + 1) ^ 2 * ((e : ℕ) + 1) = 0
+      · rw [hG, pow_zero]
+        exact mem_mul_mono le_sup_left le_rfl (mem_mul_mono le_sup_left le_rfl (mem_span_one_mul K hW))
+      · have hlt : 4 * (m + 1) ^ 2 * ((e : ℕ) + 1) < (e : ℕ) * D := by omega
+        have he1 : 1 ≤ (e : ℕ) := by
+          rcases Nat.eq_zero_or_pos (e : ℕ) with h | h
+          · rw [h, zero_mul] at hlt; omega
+          · exact h
+        have hr : (e : ℕ) + 1 ≤ r := e.2
+        have h1 := h122 v ((e : ℕ) + 1) (by omega) hr
+        have hsplit := taylor_split K r m v e N k _ _ P hk3 hN h1 (by
+          rw [Nat.cast_sub hlt.le]
+          push_cast
+          have hm' : (1 : ℝ) ≤ m := by exact_mod_cast hm
+          have he' : (1 : ℝ) ≤ (e : ℕ) := by exact_mod_cast he1
+          nlinarith [mul_le_mul he' hm' zero_le_one (by linarith)])
+        exact mem_mul_mono le_sup_left le_rfl hsplit
+    · simp only [stageFactor, stageMultiplicity, pow_zero]
+      exact mem_mul_mono le_sup_left le_rfl (mem_mul_mono le_sup_left le_rfl (mem_span_one_mul K hW))
+
+end Stage1Main
+
 end OwnAbc.Stage1
