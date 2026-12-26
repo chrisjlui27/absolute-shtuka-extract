@@ -1,0 +1,75 @@
+import P.SzpiroConjecture.MinimalDiscriminants.HComp
+import P.SzpiroConjecture.MinimalDiscriminants.NaturalRadicalCastNonneg
+import P.SzpiroConjecture.MinimalDiscriminants.VolumeWeierstrassPMatrix
+import P.SzpiroConjecture.MinimalDiscriminants.ClosedBallIndicator
+import P.SzpiroConjecture.MinimalDiscriminants.NotLtLeAntisymm
+import P.SzpiroConjecture.MinimalDiscriminants.AddIdentityLinearCombination
+import P.SzpiroConjecture.MinimalDiscriminants.WeierstrassCurveVariableChange
+import P.SzpiroConjecture.MinimalDiscriminants.MaxEqZeroOrPos
+import P.SzpiroConjecture.MinimalDiscriminants.FinrankFinrankPos
+import P.SzpiroConjecture.MinimalDiscriminants.MaxLogLog
+import P.SzpiroConjecture.MinimalDiscriminants.IsCoprimeIsCoprimeIffCoprime
+import P.SzpiroConjecture.MinimalDiscriminants.CastRingHomHsize
+import P.SzpiroConjecture.MinimalDiscriminants.MinMinLeRight
+import P.SzpiroConjecture.MinimalDiscriminants.Corollaries2
+import P.SzpiroConjecture.MinimalDiscriminants.HsizeLeMaxOfLeLeft
+import P.SerreUniformityBounds.WeierstrassPFunction.WeierstrassPExceptAnalyticAt
+import P.SzpiroConjecture.MinimalDiscriminants.LogLogNonneg
+import P.SzpiroConjecture.MinimalDiscriminants.JInvFinrank
+import P.SzpiroConjecture.MinimalDiscriminants.LogExp
+import P.SzpiroConjecture.MinimalDiscriminants.LogMaxHDMax
+import P.SzpiroConjecture.MinimalDiscriminants.HcontContinuous
+import P.SzpiroConjecture.MinimalDiscriminants.MaxMaxPos
+import P.SzpiroConjecture.MinimalDiscriminants.MaxLeMaxOfLeLeft
+import P.SzpiroConjecture.MinimalDiscriminants.CRelationLinearCombination
+import P.SerreUniformityBounds.WeierstrassPFunction.DerivWeierstrassPDerivWeierstrass
+import P.SzpiroConjecture.MinimalDiscriminants.AbcStatementQualitativeNaturalAbc
+import P.SzpiroConjecture.MinimalDiscriminants.HWMinDiscOrd
+import P.SzpiroConjecture.MinimalDiscriminants.IsModelAtDivAt
+import P.SzpiroConjecture.MinimalDiscriminants.JInvHxdef
+import P.SzpiroConjecture.MinimalDiscriminants.HeightOneSpectrumLog
+
+section
+
+namespace Corollaries
+
+theorem corollariesInProof_317 : WeierstrassCurveMaxCondition_2 :=
+  corollariesInProof_303 closedBallIndicator notLtLeAntisymm
+
+theorem corollariesInProof_81 : WeierstrassCurvePeriodPairCondition_4 :=
+  corollariesInProof_193 weierstrassPExceptAnalyticAt maxLeMaxOfLeLeft hsizeLeMaxOfLeLeft
+
+theorem hcontContinuous_5 : QualitativeNaturalAbcCondition_6 :=
+  corollariesInProof_305 closedBallIndicator notLtLeAntisymm hcontContinuous
+    maxMaxPos weierstrassPExceptAnalyticAt maxLeMaxOfLeLeft maxEqZeroOrPos
+    oneBound_96 logMaxHDMax
+
+theorem uniformCondition_22 : UniformCondition_5 :=
+  uniformCondition_7 closedBallIndicator notLtLeAntisymm finrankFinrankPos_20
+    hWMinDiscOrd isModelAtDivAt jInvHxdef heightOneSpectrumLog_2
+    jInvFinrank logExp_5 maxLogLog
+
+theorem logExp_9 : CorollariesCondition_129 :=
+  hCompInProof_3 closedBallIndicator notLtLeAntisymm finrankFinrankPos_20
+    hWMinDiscOrd isModelAtDivAt jInvHxdef heightOneSpectrumLog_2
+    jInvFinrank logExp_5 maxLogLog
+
+theorem corollariesInProof_113 : NaturalInequalityAtWeierstrass_3 :=
+  corollariesInProof_277 closedBallIndicator notLtLeAntisymm gcdGcdPosOfNeZeroLeft
+    subNeZeroOneLeIffNeZero cRelationKey onePosFindGreatest castRingHomHsize
+
+theorem corollariesInProof_470 : QualitativeNaturalAbcCondition_16 :=
+  corollariesInProof_189 closedBallIndicator notLtLeAntisymm addIdentityLinearCombination
+    minMinLeRight_2 isCoprimeIsCoprimeIffCoprime naturalRadicalCastNonneg
+
+theorem abcStatementIff : AbcStatement.QualitativeNaturalAbc ↔ WeierstrassCurveIsGloballyMinimal_5 :=
+  qualitativeNaturalAbcIff hcontContinuous_5 corollariesInProof_470
+
+theorem corollariesInProof_500 : WeierstrassCurvePeriodPairCondition_16 :=
+  corollariesInProof_338 derivWeierstrassPDerivWeierstrass volumeWeierstrassPMatrix
+
+theorem hCompInProof_7 : NumberFieldWeierstrassCurveCondition_79 :=
+  hCompInProof_4 closedBallIndicator notLtLeAntisymm addIdentityLinearCombination
+    logLogNonneg_3
+
+end Corollaries

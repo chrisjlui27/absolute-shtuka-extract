@@ -1,0 +1,5 @@
+import AbsoluteShtuka.LFunctions.ModularDegree
+#print axioms AbsoluteShtuka.LFunctions.modularDegree_le
+#print axioms AbsoluteShtuka.LFunctions.lValue_bounds
+#print axioms AbsoluteShtuka.LFunctions.modularDegree_le_conductor
+#print axioms AbsoluteShtuka.LFunctions.modularDegree_le_height
