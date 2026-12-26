@@ -49,3 +49,7 @@ srcDir = "zilber-pink-nebot"
 [[lean_lib]]
 name = "LayerCompactness"
 srcDir = "layer-compactness"
+
+[[lean_lib]]
+name = "FFSeed"
+srcDir = "ff-seed"
