@@ -5,9 +5,9 @@ Dec 26 2026. Thread "Define Kato heights for the triple". Big project (b) of §6
 directly, not to the Frey motive, and test the "half a match" with clause 1 of the Definition
 (`definition-statement-v3.md`).
 
-**Marks.** **[P]** proved here on paper (short, complete proof given). **[N]** checked numerically
+**Marks.** **[L]** compiled Lean (`src/AbsoluteShtuka/LFunctions/KatoTriple.lean`, standard axioms only). **[P]** proved here on paper (short, complete proof given). **[N]** checked numerically
 (`kato_triple.py`, `kato_triple-out.txt`, PARI 2.x via cypari2, 28 triples). **[K]** in the
-literature (cited). **[R]** our reading. No Lean in this round.
+literature (cited). **[R]** our reading.
 
 **Sources.** Kato, *Heights of mixed motives*, arXiv 1306.5693 (local heights h_{w,d,v}, d-th root,
 Kummer example 3.7.1, Bloch–Kato specialisation formula 5.4–5.5). Kato, *Height functions for
@@ -209,9 +209,17 @@ replaces H♠ by the relation a + b = c and the Witt-depth comparison of rank an
 
 ## 8. Not checked / next steps
 
-- No Lean. The §3 estimate is elementary (triangle inequality on a normed quotient) and the §7
-  scalar index is a one-line length computation. Both could be compiled in a few dozen lines
-  against Mathlib if wanted.
+- Lean (added after the first draft, `src/AbsoluteShtuka/LFunctions/KatoTriple.lean`, builds with
+  `lake build AbsoluteShtuka.LFunctions.KatoTriple`; `#print axioms` = propext, Classical.choice,
+  Quot.sound for all five theorems). The cocharacter space is any seminormed real vector space V
+  with ea + eb + ec = 0, so the result covers every polarisation and every seminorm.
+  - `finitePart_eq`: Σ_{p | abc} log p·‖N_p‖ = ‖ea‖ log a + ‖eb‖ log b + ‖ec‖ log c (coprime a + b = c).
+  - `katoHeight_bounds`: κ log c − 2‖eb‖ log 2 ≤ H ≤ κ log c for 0 < a ≤ b (sharper than the memo's
+    |E| ≤ 2κ log 2: the error is never positive).
+  - `monodromy_nonconst_iff`: (v_p a, v_p b, v_p c) is non-constant (N_p ≠ 0 mod the diagonal) iff p | abc.
+  - `conductor_eq_rad`, `log_conductor_eq`: ∏_{p | abc} p^{f_p} = rad(abc), with f_p = 1 iff N_p ≠ 0.
+  Not formalised: "conductor exponent = rank of tame unipotent monodromy" (Galois theory) and the
+  §7 lattice-index computation.
 - The conductor computation at ℓ = p (semistable, crystalline iff N_p = 0) is standard for Kummer
   1-motives but was not written out in p-adic Hodge theory here.
 - Kato's (i)–(ii) conditions (ℓ-independence, positivity) are trivially satisfied for this rank-3
