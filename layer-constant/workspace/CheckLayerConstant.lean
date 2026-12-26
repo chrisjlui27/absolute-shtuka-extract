@@ -30,9 +30,9 @@ elab "#layer_check" : command => do
     ``LayerConstant.abc_of_workingDefinition, ``LayerConstant.abc_of_gaussianLayerWith]
   logInfo m!"closure: {full.size} constants"
   for n in [``AdelicModel.nonempty, ``AdelicModel.exists_tailExp_eq_zero,
-      ``Gaussian.LocalLogVolumeFamily.nonempty, ``Gaussian.LocalLogVolumeFamily.exists_layerExp_eq_zero,
+      ``Gaussian.LocalLogVolumeFamily.nonempty,
       ``DigitHeight.exists_heightScales, ``DigitHeight.exists_heightScales_of_definition,
-      ``AdelicModel.exists_of_localLogVolumeFamily, ``Gaussian.GaussianLogVolume.layerExp] do
+      ``AdelicModel.exists_of_localLogVolumeFamily, ``Gaussian.GaussianLogVolume.layerExp, ``Gaussian.layerScale] do
     logInfo m!"contains {n}: {full.contains n}"
 
 #layer_check

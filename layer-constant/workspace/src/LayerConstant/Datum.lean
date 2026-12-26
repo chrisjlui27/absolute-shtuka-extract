@@ -9,7 +9,7 @@ Copy of `ShtukaDefinition.Basic` for the layer-constant patch of Sernau's tree (
 `exp (-5) / 2 ^ τ` for an exponent `τ : ℕ` (`GaussianLayerAt τ`), and every constant `c > 0` is of
 this form for some `τ` (`exists_layerExp`).
 
-In the patched tree a `LocalLogVolumeFamily` carries its exponent (`layerExp`), and the adelic model
+In the patched tree a family at exponent `τ` is a `LocalLogVolumeFamily K τ`, and the adelic model
 built from it carries the tail exponent `tailExp = layerExp`: the truncation bound of the model
 becomes `2 ^ (17 + τ)` instead of `2 ^ 17`. `nonempty_adelicModelAt` is Sernau's step 4 with the
 datum in place of the existence theorem. It does not use `LocalLogVolumeFamily.nonempty`.
@@ -76,14 +76,13 @@ theorem GaussianLayerWith.exists_gaussianLayerAt {D : SchmidtDatum K} {c : ℝ} 
   exact ⟨τ, fun g ξ h => hτ.trans (mul_le_mul_of_nonneg_left (layer g ξ h) (by positivity))⟩
 
 /-- A datum with a Gaussian layer at exponent `τ` is a family of local log volumes (of the patched
-tree) with `layerExp = τ`. -/
+tree) at the exponent `τ`. -/
 def toLocalLogVolumeFamily (D : SchmidtDatum K) (τ : ℕ) (layer : D.GaussianLayerAt τ) :
-    LocalLogVolumeFamily K where
+    LocalLogVolumeFamily K τ where
   toConvexLogVolume := D.J
   homogeneous := D.homogeneous
   pairLogVolume_zero_le := D.pairLogVolume_zero_le
-  layerExp := τ
-  le_pairLogVolume_sub := layer
+  le_pairLogVolume_sub g ξ h := by simpa only [Gaussian.layerScale_eq] using layer g ξ h
   Δ := D.Δ
   hasOrderGE := D.hasOrderGE
   sum_loss_mem_Icc := D.sum_loss_mem_Icc

@@ -1,0 +1,3 @@
+'FFSeed.int_cast_not_injective' depends on axioms: [propext]
+'FFSeed.exists_eq_sum_of_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FFSeed.exact_thinApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]

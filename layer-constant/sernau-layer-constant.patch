@@ -1,5 +1,5 @@
 diff --git a/src/New/Model/Adelic/Defs.lean b/src/New/Model/Adelic/Defs.lean
-index e0d617d..e6e16a7 100644
+index e0d617d..3ddd17a 100644
 --- a/src/New/Model/Adelic/Defs.lean
 +++ b/src/New/Model/Adelic/Defs.lean
 @@ -53,12 +53,15 @@ structure AdelicModel extends GaussianModel K where
@@ -8,7 +8,7 @@ index e0d617d..e6e16a7 100644
    dense ι [Fintype ι] : Dense {A : M.Sub ι | IsDefinableFrom toGaussianModel.steps A}
 +  /-- (Layer-constant patch.) The exponent `τ` of the tail constant `2 ^ (17 + τ)`; it is the
 +  layer exponent of the log volume (`GaussianLogVolume.layerExp`), zero for Sernau's numerals. -/
-+  tailExp : ℕ
++  tailExp : ℕ := 0
    /-- The tails are thin: moving the jumps of `F(x)` outside `[-r, r]` to the nearer end moves
    `F(x)` by an exponentially small distance. The constants are not sharp; they come from Chernoff's
    bound (`GaussianLogVolume.dist_truncate_sq_le`). Step 6(b) uses it to replace filtrations by ones
@@ -19,8 +19,34 @@ index e0d617d..e6e16a7 100644
    /-- The lattices at the primes. -/
    lattices : GlobalLattices toGaussianModel
    /-- Let `ξ`, `η` be finitely supported families of real coefficients (this `η` is not the height),
+diff --git a/src/New/Model/Adelic/Lattices/Hadamard.lean b/src/New/Model/Adelic/Lattices/Hadamard.lean
+index 1f58711..8563f35 100644
+--- a/src/New/Model/Adelic/Lattices/Hadamard.lean
++++ b/src/New/Model/Adelic/Lattices/Hadamard.lean
+@@ -35,7 +35,7 @@ namespace Gaussian.LocalLogVolumeFamily
+ 
+ open ConvexLogVolume GaussianModel.Definable
+ 
+-variable {K ι : Type} [Field K] [NumberField K] [Fintype ι] (h : LocalLogVolumeFamily K)
++variable {K ι : Type} [Field K] [NumberField K] [Fintype ι] {τ : ℕ} (h : LocalLogVolumeFamily K τ)
+ 
+ /-! ### The trivial valuation -/
+ 
+diff --git a/src/New/Model/Adelic/Lattices/StepLattice.lean b/src/New/Model/Adelic/Lattices/StepLattice.lean
+index 54de083..4d19b08 100644
+--- a/src/New/Model/Adelic/Lattices/StepLattice.lean
++++ b/src/New/Model/Adelic/Lattices/StepLattice.lean
+@@ -37,7 +37,7 @@ noncomputable section
+ namespace Gaussian.LocalLogVolumeFamily
+ 
+ variable {K ρ κ : Type} [Field K] [NumberField K] [Fintype ρ] [Fintype κ]
+-  (h : LocalLogVolumeFamily K) (𝔭 : HeightOneSpectrum (𝓞 K)) (s : Finset (HeightOneSpectrum (𝓞 K)))
++  {τ : ℕ} (h : LocalLogVolumeFamily K τ) (𝔭 : HeightOneSpectrum (𝓞 K)) (s : Finset (HeightOneSpectrum (𝓞 K)))
+ 
+ /-- The count defect measures how much easier congruences are to meet at the primes of `s` than for
+ the trivial valuation of `K`. Let `X` be a lattice for the trivial valuation and `Y 𝔭` one at each
 diff --git a/src/New/Model/Adelic/Main.lean b/src/New/Model/Adelic/Main.lean
-index 3fa51d9..f8011e4 100644
+index 3fa51d9..c3c4cad 100644
 --- a/src/New/Model/Adelic/Main.lean
 +++ b/src/New/Model/Adelic/Main.lean
 @@ -73,16 +73,11 @@ open scoped NNReal
@@ -37,7 +63,7 @@ index 3fa51d9..f8011e4 100644
 -theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
 +/-- (Layer-constant patch.) The body of `AdelicModel.nonempty`, for a given family of local log
 +volumes: its model has the tail exponent `tailExp = h.layerExp`. -/
-+theorem AdelicModel.exists_of_localLogVolumeFamily (h : Gaussian.LocalLogVolumeFamily K) :
++theorem AdelicModel.exists_of_localLogVolumeFamily {τ : ℕ} (h : Gaussian.LocalLogVolumeFamily K τ) :
 +    ∃ A : AdelicModel K, A.tailExp = h.layerExp := by
    -- A log volume `J` of sums of lattices over `K` gives a Gaussian model.
 -  obtain ⟨h⟩ := Gaussian.LocalLogVolumeFamily.nonempty K
@@ -52,7 +78,7 @@ index 3fa51d9..f8011e4 100644
      dist_truncate_sq_le x := h.dist_truncate_sq_le (c • x)
      lattices := L
      lattice_step_mem_uIcc 𝔭 ξ ζ a b := by
-@@ -106,4 +102,21 @@ theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
+@@ -106,4 +102,22 @@ theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
      η
      η_add := additive
      η_infKer_add_le A _ _ p s n := by linarith [price _ _ _ (.infKer p s n)]
@@ -66,76 +92,79 @@ index 3fa51d9..f8011e4 100644
 +most the size of `p` less its index when equations `p x = 0` are imposed, and is invariant under
 +local permutations. It is the analogue of a Hermitian vector bundle over `𝓞 K` with its Arakelov
 +degree. -/
-+theorem AdelicModel.exists_tailExp_eq_zero : ∃ A : AdelicModel K, A.tailExp = 0 := by
-+  obtain ⟨h, h0⟩ := Gaussian.LocalLogVolumeFamily.exists_layerExp_eq_zero K
-+  obtain ⟨A, hA⟩ := AdelicModel.exists_of_localLogVolumeFamily h
-+  exact ⟨A, hA.trans h0⟩
++theorem AdelicModel.nonempty : Nonempty (AdelicModel K) := by
++  obtain ⟨h⟩ := Gaussian.LocalLogVolumeFamily.nonempty K
++  obtain ⟨A, _⟩ := AdelicModel.exists_of_localLogVolumeFamily h
++  exact ⟨A⟩
 +
 +variable (K) in
-+theorem AdelicModel.nonempty : Nonempty (AdelicModel K) :=
-+  let ⟨A, _⟩ := AdelicModel.exists_tailExp_eq_zero K
-+  ⟨A⟩
++/-- (Layer-constant patch.) Sernau's model has the tail exponent `0`. -/
++theorem AdelicModel.exists_tailExp_eq_zero : ∃ A : AdelicModel K, A.tailExp = 0 := by
++  obtain ⟨h⟩ := Gaussian.LocalLogVolumeFamily.nonempty K
++  exact AdelicModel.exists_of_localLogVolumeFamily h
 diff --git a/src/New/Model/Gaussian/LogVolume/Basic.lean b/src/New/Model/Gaussian/LogVolume/Basic.lean
-index b4f36ec..2dd8392 100644
+index b4f36ec..8936151 100644
 --- a/src/New/Model/Gaussian/LogVolume/Basic.lean
 +++ b/src/New/Model/Gaussian/LogVolume/Basic.lean
-@@ -145,6 +145,10 @@ structure GaussianLogVolume extends ConvexLogVolume O where
-   /-- A bound of Chernoff's type for the upper tail, `E max (X + β, 0) ≤ E exp (X + β)`: for
-   `a = (ξ, β)` the right side is `laplace a = exp (β + siteVariance ξ / 2)`. -/
-   pairLogVolume_zero_le : ∀ g a, toLogVolume.pairLogVolume (frame g a) 0 ≤ laplace a
-+  /-- (Layer-constant patch.) The exponent `τ` of the layer: the lower bound below is
-+  `exp (-5) / 2 ^ τ`. Sernau's numeral is `τ = 0`; any layer constant `c > 0` is `≥ exp (-5) / 2 ^ τ`
-+  for some `τ`. -/
-+  layerExp : ℕ
-   /-- Non-degeneracy, a lower bound for the lower tail: for the variance twelve,
-   `exp (-5) ≤ E max (X + 1, 0) - E max (X + 1, -5)`. The difference is at most `5 P (X < -1)`, so
-   `X` is not zero; this excludes the example with all `U(x) = o`. Its one use is
-@@ -153,6 +157,6 @@ structure GaussianLogVolume extends ConvexLogVolume O where
+@@ -130,12 +130,23 @@ theorem ConvexLogVolume.raise (J : ConvexLogVolume O) {v : Matrix ρ κ O} (hv :
+     (J.convexOn hv g).apply_add_eq_of_le_on_line line a
+   simpa [f, e, frames.eq_unfold, frame] using! parallel
+ 
++/-- (Layer-constant patch.) `layerScale τ x = 2 ^ τ * x`, written by recursion so that
++`layerScale 0 x` is `x` by definition: Sernau's numeral `τ = 0` then gives his field verbatim. -/
++def layerScale : ℕ → ℝ → ℝ
++  | 0, x => x
++  | n + 1, x => 2 * layerScale n x
++
++theorem layerScale_eq (n : ℕ) (x : ℝ) : layerScale n x = 2 ^ n * x := by
++  induction n with
++  | zero => simp [layerScale]
++  | succ n ih => rw [layerScale, ih, pow_succ]; ring
++
+ variable (O) in
+ /-- **Gaussian log volume.** A convex log volume that is homogeneous, and for which the variable `X`
+ of the profile with coefficients `ξ` has about the size of a Gaussian variable of the variance
+ `siteVariance ξ = ∑ ξₙ ^ 2 log qₙ`. Over a field such a log volume has a Gaussian model
+ (`GaussianLogVolume.model`). -/
+-structure GaussianLogVolume extends ConvexLogVolume O where
++structure GaussianLogVolume (τ : ℕ := 0) extends ConvexLogVolume O where
+   /-- Multiplying all profiles and shifts by `c > 0` multiplies the value on surjective matrices by
+   `c`. In the picture this holds if `R` is a ring of series in `π` over the field `O`: all nonzero
+   entries are units, and `π ↦ π ^ c` is a symmetry. It fails for the local log volume at a prime, as
+@@ -153,6 +164,17 @@ structure GaussianLogVolume extends ConvexLogVolume O where
    that the laws of ranks give in `Rank.Tails`; they are not sharp. -/
    le_pairLogVolume_sub : ∀ g ξ, siteVariance ξ = 12 →
      letI M := toLogVolume.pairLogVolume (frame g (ξ, 1))
 -    Real.exp (-5) ≤ M 0 - M (-5)
-+    Real.exp (-5) ≤ 2 ^ layerExp * (M 0 - M (-5))
- 
- end Gaussian
-diff --git a/src/New/Model/Gaussian/Main.lean b/src/New/Model/Gaussian/Main.lean
-index 022a08b..99a12e6 100644
---- a/src/New/Model/Gaussian/Main.lean
-+++ b/src/New/Model/Gaussian/Main.lean
-@@ -131,8 +131,8 @@ over the ring of all algebraic integers, with these properties (`LocalLogVolumeF
- The `Δ 𝔭` are defined over all algebraic integers so that `o / π o` becomes a module over the
- algebraic closure of `𝔽_p`, for `𝔭` over `p` (`AdelicModel.fibre`). The Gaussian model of step 3 is
- `GaussianLogVolume.model` of this `J`. -/
--theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
--    Nonempty (LocalLogVolumeFamily K) := by
-+theorem LocalLogVolumeFamily.exists_layerExp_eq_zero (K : Type) [Field K] [NumberField K] :
-+    ∃ h : LocalLogVolumeFamily K, h.layerExp = 0 := by
-   -- A family has a scale `t`, a Gaussian rank `N` over `K` and ranks `N_𝔭` at the primes. For a
-   -- generalised limit `μ` over the families, along `t → 0`, that respects Hadamard's bound, put
-   -- `J = μ ((N(t) - #rows) / t)` and `Δ 𝔭 = μ ((N_𝔭(t) - #rows) / t)`.
-@@ -146,7 +146,7 @@ theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
-     J with
-     Δ
-     hasOrderGE 𝔭 e a mem := congrArg μ (funext (·.hasOrderGE 𝔭 e a mem))
--    sum_loss_mem_Icc P _ _ _ _ v hv p := ?_ }⟩
-+    sum_loss_mem_Icc P _ _ _ _ v hv p := ?_ }, rfl⟩
-   -- The weighted sum of the `J - Δ 𝔭` is the mean of the weighted loss, as `μ` is linear.
-   have mean_eq : μ (weightedLoss P v p) = ∑ 𝔭 ∈ P, 𝔭.normalizedLogNorm *
-       (J.vol (v.mapAlgebraMap K) p - (Δ 𝔭).vol (v.mapAlgebraMap _) p) := by
-@@ -155,4 +155,9 @@ theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
-     hμ.le_apply (boundedAtFilter_weightedLoss p hv) (.of_forall (weightedLoss_nonneg p))
-   exact mean_eq ▸ ⟨nonneg, hadamard P hv p⟩
- 
-+theorem LocalLogVolumeFamily.nonempty (K : Type) [Field K] [NumberField K] :
-+    Nonempty (LocalLogVolumeFamily K) :=
-+  let ⟨h, _⟩ := LocalLogVolumeFamily.exists_layerExp_eq_zero K
-+  ⟨h⟩
++    Real.exp (-5) ≤ layerScale τ (M 0 - M (-5))
 +
++/-- (Layer-constant patch.) The exponent `τ` of the layer, a parameter of the type with default
++`0`: the lower bound of the layer is `exp (-5) / 2 ^ τ`. `GaussianLogVolume O` (with no `τ`) is
++Sernau's structure verbatim; any layer constant `c > 0` is `≥ exp (-5) / 2 ^ τ` for some `τ`. -/
++abbrev GaussianLogVolume.layerExp {τ : ℕ} (_ : GaussianLogVolume O τ) : ℕ := τ
++
++theorem GaussianLogVolume.le_two_pow_mul_pairLogVolume_sub {τ : ℕ} (J : GaussianLogVolume O τ)
++    (g ξ) (h : siteVariance ξ = 12) :
++    letI M := J.toLogVolume.pairLogVolume (frame g (ξ, 1))
++    Real.exp (-5) ≤ 2 ^ J.layerExp * (M 0 - M (-5)) := by
++  simpa only [layerScale_eq] using J.le_pairLogVolume_sub g ξ h
+ 
  end Gaussian
 diff --git a/src/New/Model/Gaussian/Model/OfLogVolume.lean b/src/New/Model/Gaussian/Model/OfLogVolume.lean
-index 29738a1..405c536 100644
+index 29738a1..7d7421c 100644
 --- a/src/New/Model/Gaussian/Model/OfLogVolume.lean
 +++ b/src/New/Model/Gaussian/Model/OfLogVolume.lean
+@@ -36,8 +36,8 @@ namespace Gaussian.GaussianLogVolume
+ 
+ open RealFiltration
+ 
+-variable {K ρ κ : Type} [Field K] [Fintype ρ] [Fintype κ]
+-  (J : GaussianLogVolume K) (x : PartitionProfile) (g : LocalPerm) (ξ : Site →₀ ℝ)
++variable {K ρ κ : Type} [Field K] [Fintype ρ] [Fintype κ] {τ : ℕ}
++  (J : GaussianLogVolume K τ) (x : PartitionProfile) (g : LocalPerm) (ξ : Site →₀ ℝ)
+ 
+ /-! ### The rays that the steps generate -/
+ 
 @@ -147,7 +147,7 @@ that the filtrations are not all zero. The constant is not sharp. For the varian
  bound of a Gaussian log volume, `pairLogVolume_sub_le` and Chebyshev give
  `exp (-5) ≤ E max (X + 1, 0) - E max (X + 1, -5) ≤ 5 ℙ (X < -1) ≤ 5 ‖F(x)‖ ^ 2`, and
@@ -161,9 +190,10 @@ index 29738a1..405c536 100644
      _ ≤ Real.exp (-5) := by
          grw [Real.exp_neg, ← Real.exp_one_lt_three, Real.exp_one_pow, Nat.cast_ofNat]
 -    _ ≤ J.pairLogVolume (x, 1) 0 - J.pairLogVolume (x, 1) (-5) :=
-+    _ ≤ 2 ^ J.layerExp * (J.pairLogVolume (x, 1) 0 - J.pairLogVolume (x, 1) (-5)) :=
-         J.le_pairLogVolume_sub g ξ variance
+-        J.le_pairLogVolume_sub g ξ variance
 -    _ ≤ 5 * P := by
++    _ ≤ 2 ^ J.layerExp * (J.pairLogVolume (x, 1) 0 - J.pairLogVolume (x, 1) (-5)) :=
++        J.le_two_pow_mul_pairLogVolume_sub g ξ variance
 +    _ ≤ 2 ^ J.layerExp * (5 * P) := by
 +        gcongr
          simpa [P, F, filtration, dim_stepInClosure] using! J.pairLogVolume_sub_le (x, 1) 5
@@ -206,20 +236,50 @@ index 29738a1..405c536 100644
          simpa [siteVariance, Finsupp.indicator_singleton, PartitionProfile.block] using
            J.variance_le 1 (.indicator {(2, 0)} fun _ _ => 1)
      _ = 0 := by simp [zero]
-diff --git a/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean b/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
-index d4d81f1..81cb8aa 100644
---- a/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
-+++ b/src/New/Model/Gaussian/ProductFormula/MeanSlope.lean
-@@ -137,7 +137,9 @@ def gaussianMeanSlope : GaussianLogVolume K :=
-       refine (hμ.mono (bounded _) (const_boundedAtFilter ..) ?_).trans_eq (hμ.map_const _)
-       filter_upwards [eventually_scale_mem_Ioc] with i hi
-       simpa using! i.rank.pairLogVolume_le g a 0 hi
-+    layerExp := 0
-     le_pairLogVolume_sub g ξ variance := by
-+      rw [pow_zero, one_mul]
-       refine (hμ.le_apply ((bounded _).sub (bounded _)) ?_).trans_eq (map_sub ..)
-       exact eventually_scale_mem_Ioc.mono fun i => i.rank.le_pairLogVolume_sub g variance }
+diff --git a/src/New/Model/Gaussian/Model/Steps.lean b/src/New/Model/Gaussian/Model/Steps.lean
+index 2d5c28a..8baccf2 100644
+--- a/src/New/Model/Gaussian/Model/Steps.lean
++++ b/src/New/Model/Gaussian/Model/Steps.lean
+@@ -305,7 +305,7 @@ theorem tendsto_conditions {D : J.placeModule.Sub ρ} (deep : B n ρ ≤ D) :
+   simpa only [← same, box, box'] using! (continuous.tendsto _).comp limit
  
+ /-- For a Gaussian log volume, counts of conditions on `o ^ κ` are homogeneous in the labels. -/
+-theorem _root_.Gaussian.GaussianLogVolume.conditions_ball_smul (J : GaussianLogVolume O) {c : ℝ≥0}
++theorem _root_.Gaussian.GaussianLogVolume.conditions_ball_smul {τ : ℕ} (J : GaussianLogVolume O τ) {c : ℝ≥0}
+     (pos : 0 < c) (q : ρ → Label) :
+     (J.placeModule.ball 0 κ).conditions v (.box (J.lattice ∘ (c • q))) =
+       c * (J.placeModule.ball 0 κ).conditions v (.box (J.lattice ∘ q)) := by
+@@ -320,7 +320,7 @@ that `v x ≡ 0` modulo `π ^ n` imposes on the product of the lattices `stepLat
+ `n`, that is, the length of the product modulo the solutions in it. Then `N (m n) = m N n` for
+ `m ≠ 0`. -/
+ theorem _root_.Gaussian.GaussianLogVolume.conditions_mul_depth
+-    (J : GaussianLogVolume O) {m : ℕ} (ne : m ≠ 0) (n : ℕ) :
++    {τ : ℕ} (J : GaussianLogVolume O τ) {m : ℕ} (ne : m ≠ 0) (n : ℕ) :
+     ((Sub.box fun i => J.step (p i)).1 (m * n)).conditions v (J.placeModule.ball (m * n : ℕ) ρ) =
+       m * ((Sub.box fun i => J.step (p i)).1 n).conditions v (J.placeModule.ball n ρ) := by
+   -- Both numbers are limits of counts on `o ^ κ ∩ ∏ U(t pᵢ)`.
+@@ -348,7 +348,7 @@ theorem _root_.Gaussian.GaussianLogVolume.conditions_mul_depth
+ (`GaussianLogVolume`), so that `J (c p) = c J p` for `c > 0`. Let `Vᵢ` be the subspace `step pᵢ` and
+ `vᵢ` the columns of `v`. Then `v x ≡ 0` modulo `π ^ n` imposes `n dim (∑ vᵢ Vᵢ)` conditions on the
+ product of the step lattices, as it does on the product of the lattices `Vᵢ ⊗ K⟦π⟧`. -/
+-theorem _root_.Gaussian.GaussianLogVolume.conditions_eq_mul (J : GaussianLogVolume O) (n : ℕ) :
++theorem _root_.Gaussian.GaussianLogVolume.conditions_eq_mul {τ : ℕ} (J : GaussianLogVolume O τ) (n : ℕ) :
+     ((Sub.box fun i => J.step (p i)).1 n).conditions v (J.placeModule.ball n ρ) =
+       n * dim ((Sub.box fun i => J.step (p i)).map v) := by
+   -- The count is linear in the depth `m`, and its growth rate is the dimension.
+diff --git a/src/New/Model/Gaussian/ProductFormula/Defs.lean b/src/New/Model/Gaussian/ProductFormula/Defs.lean
+index 5b32c58..7f7cbc4 100644
+--- a/src/New/Model/Gaussian/ProductFormula/Defs.lean
++++ b/src/New/Model/Gaussian/ProductFormula/Defs.lean
+@@ -134,7 +134,7 @@ with the labels `(0, 0)`, `(0, -R)`, `R ≥ 0`. Then `J = max (0, -R) = 0`, and
+ uniformiser `π`. All algebraic integers act, so that `o / π o` becomes a module over the algebraic
+ closure of `𝔽_p` (`AdelicModel.fibre`); the construction chooses extensions of `ord_𝔭` to them
+ (`exists_valuedPoint_val_eq_exp_ord`). -/
+-structure LocalLogVolumeFamily [NumberField K] extends GaussianLogVolume K where
++structure LocalLogVolumeFamily [NumberField K] (τ : ℕ := 0) extends GaussianLogVolume K τ where
+   /-- The convex log volume at a prime. -/
+   Δ (𝔭 : HeightOneSpectrum (𝓞 K)) : ConvexLogVolume (𝓞 (AlgebraicClosure K))
+   /-- For `a ∈ 𝔭 ^ e` the row `(a 1)` with the labels `(0, 0)`, `(0, -e)` has the same log volume as
 diff --git a/src/New/WittVanishing/DigitHeight/DigitUniformTuple.lean b/src/New/WittVanishing/DigitHeight/DigitUniformTuple.lean
 index b467e60..04590e0 100644
 --- a/src/New/WittVanishing/DigitHeight/DigitUniformTuple.lean
