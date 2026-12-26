@@ -3,6 +3,8 @@ import OwnAbc.S02Encoding
 import OwnAbc.S05Admissible
 import OwnAbc.S05Parameters
 import OwnAbc.S05Count
+import OwnAbc.S05Cutoff
+import P.AbcPolynomialMethod.TowerConstants.AbcStatementTowerCondition
 import P.AbcPolynomialMethod.AbcOverRationals.TripleLogb
 import P.AbcPolynomialMethod.TowerConstants.AbcInequality
 
@@ -65,5 +67,9 @@ theorem count_iff : OwnAbc.Count.CountClosesAtLevel ↔ Arithmetic.RationalAbc.C
 /-- The Siegel count closes at the level parameters, as the release states it, proved by our
 `Count.countClosesAtLevel`. -/
 theorem countingFits : Arithmetic.RationalAbc.CardConditionLogCondition_2 := OwnAbc.Count.countClosesAtLevel
+
+/-- The cutoffs sit below the tower, as the release states it, proved by our `Cutoff.cutoff_le_tower`. -/
+theorem cutoff_le_tower : Arithmetic.AbcPolynomialMethod.LamIdentityAbcStatementCondition := fun j hj => by
+  rw [← tower_eq]; exact OwnAbc.Cutoff.cutoff_le_tower j hj
 
 end OwnAbc.Bridge

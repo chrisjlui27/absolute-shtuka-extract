@@ -25,7 +25,7 @@ to-do list for an independent proof.
 | 5e | assembly at the level-`j` parameters | ours | `radicalBound_of_budget` |
 | 5f | the level-`j` parameters are admissible (depth `2^(4j − ⌊j/11⌋ − 2)`) | ours | `Params.parametersAdmissible` |
 | 5g | the Siegel count closes at those parameters (harmonic Witt gain) | ours | `Count.countClosesAtLevel` |
-| 5h | the geometry's cutoffs sit below `tower 2 (12j + 65)` | imported | `cutoff_le_tower` |
+| 5h | the geometry's cutoffs sit below `tower 2 (12j + 65)` | ours | `Cutoff.cutoff_le_tower` |
 | 6 | the datum: one `ArithmeticGaussianGeometry` | the stated input | `Datum` |
 | 7 | datum ⇒ good primes ⇒ criterion budget | imported | `criterionBudget_of_geometry` |
 | 8–11 | existence of the datum | imported | `AbsoluteShtuka.Chain.existence` |
@@ -53,7 +53,7 @@ theorem abc_of_datum (A : Datum) : AbcStatement.AbcInequality :=
   (Bridge.abcInequality_iff).mp <| abc_of_radicalBounds _
     (radicalBound_of_budget Bridge.countingFits Bridge.parametersAdmissible stageSpaceNonzero Bridge.encodingPolynomialsAdmissible
       certificate_mem_nullSpace geometryBudget (criterionBudget_of_geometry A))
-    (fun j hj => by rw [Bridge.tower_eq]; exact cutoff_le_tower j hj)
+    (fun j hj => by rw [Bridge.tower_eq]; exact Bridge.cutoff_le_tower j hj)
 
 /-- **abc**, with the existence of the datum imported (steps 8–11). -/
 theorem abc : AbcStatement.AbcInequality := AbsoluteShtuka.Chain.existence.elim abc_of_datum
