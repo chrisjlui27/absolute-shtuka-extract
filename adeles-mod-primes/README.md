@@ -38,3 +38,11 @@ Build: `lake exe cache get` inside `.lake/packages/mathlib`, then `lake build` (
 | `DeltaInfinity` | δ_∞ x = x log|x|: Leibniz, unique continuous Leibniz map, limit of rescaled Buium δ_p as p→1, addition defect = entropy carry, W_∞ identities. |
 | `CatCarrier` | rigidity arithmetic at ℤ/4; directions at D not graph-like (no 2-dim CAT(1) carrier); exact carrier identities for 10 of 14 partitions in tripod ∗ S². |
 | `PrimeLevelCone` | tree no-go criterion and at every m ≥ 4 (prime too); no independent pairs at prime levels; pair law (angle form); 4-step chains not tree-like. |
+
+## Round 5
+| Module | Content |
+|---|---|
+| `SplitLayer` | arithmetic classification on ℤ/m (H = log d, I = log gcd), explicit flat layer v_d on p-adic digit coordinates, Gram PSD, ω(d)/rad support; forced angles for any metric-cone layer on arithmetic variables. |
+| `CarryInfinity` | relaxed leg invariance: third-leg condition ⇔ drad(x+y) ∣ C; forced carry ≥ cofactor; exact-residue gluing fails for every ε < 1 (`exactGlue_fails`). |
+| `FullCarrier` | chain cosines multiply; A-direction at D cannot fit the tripod ∗ S² link (3⁵ < 2⁸ core). |
+| `CoherenceSheaf` | W3_p = ab(q_p(b) − q_p(a)) (Fermat quotients) off S; unit digits per leg; `exact_glue_iff`; function-field Wronskians rescale coherently; no coherent family over ℤ (`no_coherent_family`). |
