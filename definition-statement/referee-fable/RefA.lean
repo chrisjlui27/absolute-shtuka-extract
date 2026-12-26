@@ -1,0 +1,7 @@
+import PrunedDefinition
+import ShtukaThreadedRH
+import Common
+#print axioms PrunedDefinition.abc
+#print axioms ShtukaThreadedRH.riemannHypothesis_of_workingDefinition
+#ref_report PrunedDefinition.abc cut ShtukaThreadedQ.HasDefinitionAt.nonempty_adelicModel
+#ref_report ShtukaThreadedRH.riemannHypothesis_of_workingDefinition cut ShtukaThreadedQ.HasDefinitionAt.nonempty_adelicModel
