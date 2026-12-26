@@ -45,3 +45,7 @@ leanOptions = { autoImplicit = false }
 [[lean_lib]]
 name = "ZPNeBot"
 srcDir = "zilber-pink-nebot"
+
+[[lean_lib]]
+name = "LayerCompactness"
+srcDir = "layer-compactness"
