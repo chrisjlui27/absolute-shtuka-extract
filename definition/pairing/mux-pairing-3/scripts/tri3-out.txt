@@ -1,0 +1,6 @@
+(np.int64(2), np.int64(2), np.int64(2)) viol deg 1.7075472925031877e-06
+ hA hB hC hAB hBC hAC hABC [1. 1. 1. 1. 1. 1. 1.]
+(np.int64(2), np.int64(2), np.int64(3)) viol deg 1.0553222641648285e-06
+ hA hB hC hAB hBC hAC hABC [1. 1. 1. 1. 1. 1. 1.]
+(np.int64(2), np.int64(2), np.int64(3)) viol deg 8.540133600070734e-07
+ hA hB hC hAB hBC hAC hABC [1. 1. 1. 1. 1. 1. 1.]

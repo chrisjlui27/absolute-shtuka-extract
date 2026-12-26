@@ -1,0 +1,39 @@
+CheckPruned.lean:11:0: 'PrunedDefinition.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckPruned.lean:12:0: 'PrunedDefinition.sernauAbc' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckPruned.lean:13:0: 'PrunedDefinition.toFamily_ofFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckPruned.lean:14:0: 'PrunedDefinition.normalize_layerConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckPruned.lean:15:0: 'PrunedDefinition.ofFamily_toFamily_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckPruned.lean:16:0: 'PrunedDefinition.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckPruned.lean:75:0: closure of PrunedDefinition.abc: 98736 constants
+CheckPruned.lean:75:0: existence AdelicModel.nonempty (in env: true) in closure: false
+CheckPruned.lean:75:0: existence Gaussian.LocalLogVolumeFamily.nonempty (in env: true) in closure: false
+CheckPruned.lean:75:0: existence PrunedDefinition.nonempty (in env: true) in closure: false
+CheckPruned.lean:75:0: existence WorkingDefinition.holds (in env: true) in closure: false
+CheckPruned.lean:75:0: --- clause 3
+CheckPruned.lean:75:0: Discrete.Uniform.inner_info_le (in env: true) in closure: true
+CheckPruned.lean:75:0: ModP.EntropyCone.centered_subset_closure (in env: true) in closure: true
+CheckPruned.lean:75:0: ModP.DependsOnVar.inner_info_coneAdd_nonneg (in env: true) in closure: true
+CheckPruned.lean:75:0: --- clause F (Frobenius–affine law); statement mentions the datum?
+CheckPruned.lean:75:0: ParabolicBundle.RationalMap.pow: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: ParabolicBundle.RationalMap.hasFibres_pow_char: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: ParabolicBundle.RationalMap.le_multiplicity_pow_char: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: OnePoint.map_pow_primeFieldPoint: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: ParabolicBundle.mul_localParabolicDegree_le_pullback: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: ParabolicBundle.LimitBundleFiltration.HasFiniteDegree.sum_sub_le_parabolicDegree_pullback: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: ParabolicBundle.fibre_hnFiltration_pullback: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: ModP.CenteredFamily.leastSaturating_pow_smul: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: ModP.CenteredFamily.pencilFibre_smul_leAlong: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: ModP.Indicator.keepArc_inf_keepArc_le: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: ModP.SpectralMeasure.hasOrbit_line: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: ModP.SpectralMeasure.reflection_mem_hom: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: WittVector.exists_ringHom_teichmuller: in closure true; statement mentions datum: []
+CheckPruned.lean:75:0: ModP.SpectralMeasure.exists_isTeichmullerAction: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: FiltrationCone.IsPeriodSum.red_digitPoint: in closure true; statement mentions datum: [AdelicModel, GaussianModel]
+CheckPruned.lean:75:0: ModP.exists_spectralMeasure: in closure true; statement mentions datum: [GaussianModel]
+CheckPruned.lean:75:0: --- clause 8 (counted-prime Frobenius), expected absent
+CheckPruned.lean:75:0: FiltrationCone.SplittingHoms.IsFrobenius (in env: true) in closure: false
+CheckPruned.lean:75:0: FiltrationCone.SplittingHoms.IsFrobenius.inner_red_coneAdd_le_swap (in env: false) in closure: false
+CheckPruned.lean:75:0: FiltrationCone.SplittingHoms.IsFrobenius.samePairing_polygon (in env: false) in closure: false
+CheckPruned.lean:75:0: FiltrationCone.eventually_isFrobenius (in env: true) in closure: false
+CheckPruned.lean:75:0: ParabolicBundle.LimitBundleFiltration.HasFiniteDegree.mul_parabolicDegree_le_pullback_pow (in env: false) in closure: false
