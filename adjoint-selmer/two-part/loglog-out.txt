@@ -1,0 +1,5 @@
+within-N R2=0.300  E2extra:+0.091 Tam:+0.130 rank:+0.224 LL:+0.396 v2(2k-8):+0.885 log c:+0.168
+within-N R2=0.292  E2extra:+0.090 Tam:+0.125 rank:+0.194 LL:+0.547 v2(2k-8):+0.954 sum log exponents:-0.144
+within-N R2=0.345  E2extra:+0.054 Tam:+0.070 rank:+0.259 LL:+0.764 v2(2k-8):+0.912 sum log exponents:-0.691 log c:+0.505
+all R2=0.323  const:+0.882 E2extra:+0.158 Tam:+0.279 rank:+0.519 LL:+0.352 v2(2k-8):+0.941 sum log exponents:-0.226 log N:+0.096
+all R2=0.358  const:+0.949 E2extra:+0.118 Tam:+0.251 rank:+0.569 LL:+0.605 v2(2k-8):+0.874 sum log exponents:-0.808 log c:+0.501 log N:-0.054

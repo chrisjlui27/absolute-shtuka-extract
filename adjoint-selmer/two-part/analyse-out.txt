@@ -1,0 +1,12 @@
+n = 27935   AL lower bound violations: 0
+share of log deg at 2 (sum): 0.5873724179283726
+omega=1 n=    1 v2 mean 0.00 min 0 max 0  minus AL bound: mean 1.00  E2 mean 4.00 Tam mean 2.00
+omega=2 n=   93 v2 mean 2.70 min 0 max 12  minus AL bound: mean 3.11  E2 mean 5.26 Tam mean 1.68
+omega=3 n= 1851 v2 mean 6.26 min 1 max 18  minus AL bound: mean 5.25  E2 mean 5.69 Tam mean 2.21
+omega=4 n= 9110 v2 mean 9.08 min 4 max 21  minus AL bound: mean 7.10  E2 mean 6.51 Tam mean 3.15
+omega=5 n=12642 v2 mean 11.75 min 7 max 22  minus AL bound: mean 8.77  E2 mean 7.65 Tam mean 3.93
+omega=6 n= 4238 v2 mean 14.36 min 10 max 23  minus AL bound: mean 10.35  E2 mean 8.80 Tam mean 4.61
+omega only  R2=0.471 const:-1.724 omega:+2.692
+rad-type  R2=0.625 const:-2.714 omega:+1.930 E2=sum v2(q-a_q):+0.219 Tam=sum v2(c_q):+0.545 f2:+0.286 t2:+0.197 rank:+0.641
+rad-type + log c + log N  R2=0.640 const:-5.751 omega:+1.760 E2=sum v2(q-a_q):+0.204 Tam=sum v2(c_q):+0.509 f2:+0.375 t2:+0.143 rank:+0.623 log c:+0.142 log N:+0.254
+omega + log c  R2=0.480 const:-2.751 omega:+2.601 log c:+0.200
