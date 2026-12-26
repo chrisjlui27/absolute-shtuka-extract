@@ -53,3 +53,9 @@ srcDir = "layer-compactness"
 [[lean_lib]]
 name = "FFSeed"
 srcDir = "ff-seed"
+
+[[lean_lib]]
+name = "OwnAbc"
+srcDir = "own-abc"
+globs = ["OwnAbc.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
