@@ -1,0 +1,220 @@
+/home/user/work/step3/Consume.lean:59:16: warning: Variable name `env` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _env
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/user/work/step3/Consume.lean:118:29: warning: Variable name `fuel` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _fuel
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+closure size 108603
+[in closure] GaussianModel.norm_sq_eq: [GaussianModel.norm_sq_eq]
+[in closure] AdelicModel.dist_truncate_sq_le: [AdelicModel.dist_truncate_sq_le]
+[in closure] AdelicModel.lattice_step_mem_uIcc: [AdelicModel.lattice_step_mem_uIcc]
+[in closure] AdelicModel.η_infKer_add_le: [AdelicModel.η_infKer_add_le]
+[in closure] AdelicModel.η_smul: [AdelicModel.η_smul]
+[in closure] AdelicModel.nonempty: [AdelicModel.nonempty]
+[in closure] GaussianModel.filtration_smul: [GaussianModel.filtration_smul]
+[in closure] GaussianModel.filtration_ofCoeffs_add: [GaussianModel.filtration_ofCoeffs_add]
+[in closure] exists_isTeichmullerAction: [ModP.SpectralMeasure.exists_isTeichmullerAction]
+[in closure] pow_eq_zero_of_add_eq_one: [ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one]
+[in closure] exists_ringHom_teichmuller: [WittVector.exists_ringHom_teichmuller]
+[in closure] reflection_mem_hom: [ModP.SpectralMeasure.reflection_mem_hom]
+[in closure] translation_div_mem: [LocalComparison.DistributionModel.translation_div_mem]
+[in closure] measurePairing: [LocalComparison.DistributionModel.measurePairing]
+[in closure] exists_jetDuality: [ModP.SpectralMeasure.exists_jetDuality]
+[in closure] hasseDeriv_moment: [Finsupp.hasseDeriv_moment]
+[in closure] WittJet.hasseDeriv: [WittJet.hasseDeriv]
+[in closure] hasseDeriv_mul_of_mem_supported: [WittJet.hasseDeriv_mul_of_mem_supported]
+[in closure] hasseDeriv_mul_pow_char_pow_of_lt: [WittJet.hasseDeriv_mul_pow_char_pow_of_lt]
+[in closure] jet_elimination: [WittJet.jet_elimination]
+[in closure] exists_vanishingChain: [WittVanishing.Atlas.exists_vanishingChain]
+[in closure] coneAdd_comm: [Discrete.Independent.coneAdd_coneAdd_coneAdd_comm, CatZeroCone.coneAdd_comm]
+[in closure] exists_distributionModel: [ModP.SpectralMeasure.exists_distributionModel]
+[in closure] torus_mem_moving: [LocalComparison.DistributionModel.torus_mem_moving]
+[in closure] eventually_hasStandardDigit: [DigitHeight.HeightScales.eventually_hasStandardDigit]
+[in closure] norm_info_sq: [Discrete.Uniform.norm_info_sq, ModP.norm_info_sq]
+[in closure] norm_one_sq: [ModP.norm_one_sq]
+[in closure] EntropyCone.norm_point_sq: [ModP.EntropyCone.norm_point_sq]
+[in closure] exists_heightScales: [DigitHeight.exists_heightScales, WittVanishing.InVanishingRange.exists_heightScales]
+[in closure] liouville_inequality_filtration: [DigitHeight.HeightScales.liouville_inequality_filtration]
+[in closure] eventually_mem_pointIdeal: [WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal]
+[in closure] JetDuality.le_relVal: [WittVanishing.JetDuality.le_relVal]
+[in closure] exists_imitatesDifferential: [Abc.SlopeOne.exists_imitatesDifferential]
+[in closure] mul_absLogHeight₁_lt_mul_logRadical_add: [Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add]
+[in closure] filtration_add_mul_coneAdd: [ModP.SpectralMeasure.filtration_add_mul_coneAdd]
+[in closure] exists_sqrt_entropy_add_sub_le: [Discrete.DependsOnFinite.exists_sqrt_entropy_add_sub_le]
+[in closure] WittVector.teichmuller: [WittVector.teichmuller]
+[uses GaussianModel.norm_sq_eq] 907 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:true ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:true ModP.SpectralMeasure.exists_distributionModel:true LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:true DigitHeight.HeightScales.eventually_hasStandardDigit:true DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:true 
+   by folder: [(New.Lift.Adelic, 2),
+ (New.Lift.DigitPoint, 110),
+ (New.Lift.FiltrationCone, 46),
+ (New.Lift.FullNorm, 40),
+ (New.Lift.Height, 8),
+ (New.Lift.Pencil, 30),
+ (New.Lift.Residue, 19),
+ (New.ModP.Arc, 34),
+ (New.ModP.CenteredPoint, 15),
+ (New.ModP.Saturation, 55),
+ (New.ModP.SpectralMeasure, 215),
+ (New.Model.Adelic, 6),
+ (New.Model.Gaussian, 1),
+ (New.Vojta.Abc, 7),
+ (New.WittVanishing.DigitHeight, 46),
+ (New.WittVanishing.FiltrationLiouville, 83),
+ (New.WittVanishing.FractionHeight, 62),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.JetDuality, 31),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[uses AdelicModel.dist_truncate_sq_le] 143 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:false ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:false ModP.SpectralMeasure.exists_distributionModel:false LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:false DigitHeight.HeightScales.eventually_hasStandardDigit:true DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(New.Model.Adelic, 1),
+ (New.Vojta.Abc, 7),
+ (New.WittVanishing.DigitHeight, 3),
+ (New.WittVanishing.FiltrationLiouville, 28),
+ (New.WittVanishing.FractionHeight, 7),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[uses exists_isTeichmullerAction] 276 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:true ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:false ModP.SpectralMeasure.exists_distributionModel:true LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:true DigitHeight.HeightScales.eventually_hasStandardDigit:true DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(New.Lift.DigitPoint, 5),
+ (New.Lift.FullNorm, 30),
+ (New.Lift.Height, 2),
+ (New.Lift.Pencil, 2),
+ (New.Lift.Residue, 5),
+ (New.ModP.SpectralMeasure, 10),
+ (New.Vojta.Abc, 7),
+ (New.WittVanishing.DigitHeight, 22),
+ (New.WittVanishing.FiltrationLiouville, 61),
+ (New.WittVanishing.FractionHeight, 33),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.JetDuality, 2),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[uses AdelicModel.η_infKer_add_le] 459 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:false ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:false ModP.SpectralMeasure.exists_distributionModel:false LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:false DigitHeight.HeightScales.eventually_hasStandardDigit:true DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:true WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(New.Lift.Adelic, 4),
+ (New.Lift.DigitPoint, 28),
+ (New.Lift.FibreHeight, 1),
+ (New.Lift.FiltrationCone, 23),
+ (New.Lift.FullNorm, 38),
+ (New.Lift.Height, 37),
+ (New.Lift.Pencil, 22),
+ (New.Lift.Residue, 18),
+ (New.Model.Adelic, 23),
+ (New.Vojta.Abc, 7),
+ (New.WittVanishing.DigitHeight, 38),
+ (New.WittVanishing.FiltrationLiouville, 77),
+ (New.WittVanishing.FractionHeight, 46),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[uses AdelicModel.nonempty] 49 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:false ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:false ModP.SpectralMeasure.exists_distributionModel:false LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:false DigitHeight.HeightScales.eventually_hasStandardDigit:false DigitHeight.exists_heightScales:true WittVanishing.InVanishingRange.exists_heightScales:true DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:false WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(New.Model.Adelic, 1),
+ (New.Vojta.Abc, 7),
+ (New.WittVanishing.DigitHeight, 1),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.Range, 2),
+ (Theorems.Abc, 1)]
+[uses pow_eq_zero_of_add_eq_one] 277 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:true ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:true ModP.SpectralMeasure.exists_distributionModel:true LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:true DigitHeight.HeightScales.eventually_hasStandardDigit:true DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(New.Lift.DigitPoint, 5),
+ (New.Lift.FullNorm, 30),
+ (New.Lift.Height, 2),
+ (New.Lift.Pencil, 2),
+ (New.Lift.Residue, 5),
+ (New.ModP.SpectralMeasure, 11),
+ (New.Vojta.Abc, 7),
+ (New.WittVanishing.DigitHeight, 22),
+ (New.WittVanishing.FiltrationLiouville, 61),
+ (New.WittVanishing.FractionHeight, 33),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.JetDuality, 2),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[uses WittJet.hasseDeriv] 177 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:false ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:false ModP.SpectralMeasure.exists_distributionModel:false LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:true DigitHeight.HeightScales.eventually_hasStandardDigit:false DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:true WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(Lib.WittJet.Disc, 4),
+ (Lib.WittJet.Hasse, 10),
+ (New.Vojta.Abc, 8),
+ (New.WittVanishing.FiltrationLiouville, 24),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.JetDuality, 11),
+ (New.WittVanishing.JetElimination, 23),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[uses translation_div_mem] 141 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:false ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:false ModP.SpectralMeasure.exists_distributionModel:false LocalComparison.DistributionModel.translation_div_mem:true ModP.SpectralMeasure.exists_jetDuality:true DigitHeight.HeightScales.eventually_hasStandardDigit:false DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(New.Vojta.Abc, 7),
+ (New.WittVanishing.FiltrationLiouville, 24),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.JetDuality, 13),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[uses reflection_mem_hom] 278 closure consts; ModP.SpectralMeasure.exists_isTeichmullerAction:true ModP.SpectralMeasure.pow_eq_zero_of_add_eq_one:true ModP.SpectralMeasure.exists_distributionModel:true LocalComparison.DistributionModel.translation_div_mem:false ModP.SpectralMeasure.exists_jetDuality:true DigitHeight.HeightScales.eventually_hasStandardDigit:true DigitHeight.exists_heightScales:false WittVanishing.InVanishingRange.exists_heightScales:false DigitHeight.HeightScales.liouville_inequality_filtration:false WittVanishing.PolynomialSystem.SolutionWithDuality.IsNegligible.eventually_mem_pointIdeal:true WittJet.jet_elimination:false WittVanishing.Atlas.exists_vanishingChain:true Abc.SlopeOne.exists_imitatesDifferential:false Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add:true Discrete.Uniform.norm_info_sq:false ModP.norm_info_sq:false ModP.SpectralMeasure.filtration_add_mul_coneAdd:false 
+   by folder: [(New.Lift.DigitPoint, 5),
+ (New.Lift.FullNorm, 30),
+ (New.Lift.Height, 2),
+ (New.Lift.Pencil, 2),
+ (New.Lift.Residue, 5),
+ (New.ModP.SpectralMeasure, 12),
+ (New.Vojta.Abc, 7),
+ (New.WittVanishing.DigitHeight, 22),
+ (New.WittVanishing.FiltrationLiouville, 61),
+ (New.WittVanishing.FractionHeight, 33),
+ (New.WittVanishing.Gluing, 35),
+ (New.WittVanishing.JetDuality, 2),
+ (New.WittVanishing.Main, 2),
+ (New.WittVanishing.OneDenominator, 58),
+ (New.WittVanishing.Range, 1),
+ (Theorems.Abc, 1)]
+[frontier] 31 theorems use AdelicModel.nonempty with no model type in the statement (direct mention only)
+[New.Vojta.Abc.Rational :: Abc.absLogHeight₁_le_logRadical_rat,
+ New.Vojta.Abc.Rational :: Abc.le_exp_mul_radical_rpow,
+ New.Vojta.Abc.Rational :: Abc.log_le_of_add_eq,
+ New.Vojta.Abc.SlopeOne :: Abc.SlopeOne.mul_absLogHeight₁_sub_logRadical_lt,
+ New.Vojta.Abc.SlopeOne :: Abc.abc_inequality_slope_one,
+ New.Vojta.Abc.WittVanishingOnLine :: Abc.FormBounds.mul_absLogHeight₁_lt,
+ New.Vojta.Abc.WittVanishingOnLine :: Abc.FormBounds.mul_absLogHeight₁_lt_mul_logRadical_add,
+ New.WittVanishing.DigitHeight.Scales :: DigitHeight.exists_heightScales,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.Partition.mem,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.Partition.mul_eq,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.Partition.sum_eq,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.hasVanishing,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.le_mul_log,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.log_mem,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.log_pos,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.mul_log_le_surplus,
+ New.WittVanishing.Gluing.Defs :: WittVanishing.Gluing.nonempty_partition,
+ New.WittVanishing.Gluing.GluedSystem :: WittVanishing.Gluing.aeval_relation_eq_zero,
+ New.WittVanishing.Gluing.GluedSystem :: WittVanishing.Gluing.denomExponent_mem,
+ New.WittVanishing.Gluing.GluedSystem :: WittVanishing.Gluing.denomExponent_partitionTerm_le,
+ New.WittVanishing.Gluing.GluedSystem :: WittVanishing.Gluing.hasVanishingChain,
+ New.WittVanishing.Gluing.GluedSystem :: WittVanishing.Gluing.isSolution_gluedSystem,
+ New.WittVanishing.Gluing.GluedSystem :: WittVanishing.Gluing.value_mem,
+ New.WittVanishing.Gluing.Pullback :: WittVanishing.Gluing.clearsPoles_gluedSystem_of_clearsPoles,
+ New.WittVanishing.Gluing.Pullback :: WittVanishing.Gluing.ghostComponent_base_pow_mul_mem_ball,
+ New.WittVanishing.Gluing.Pullback :: WittVanishing.Gluing.ghostComponent_summand_pow_mul_mem_ball,
+ New.WittVanishing.Main :: WittVanishing.Atlas.affineAbsLogHeight_lt,
+ New.WittVanishing.Main :: WittVanishing.Atlas.exists_vanishingChain,
+ New.WittVanishing.Range :: WittVanishing.InVanishingRange.exists_hasVanishing,
+ New.WittVanishing.Range :: WittVanishing.InVanishingRange.exists_heightScales,
+ Theorems.Abc :: Theorems.abc_explicit]
+
+real	1m40.739s
+user	1m38.217s
+sys	0m1.762s
