@@ -1,0 +1,19 @@
+excess e = v2 - (3*omega_odd + f2 - 7): min 0 mean 4.74 max 18
+distribution: [(0, 372), (1, 1567), (2, 2952), (3, 4235), (4, 4808), (5, 4398), (6, 3631), (7, 2484), (8, 1572), (9, 907), (10, 512), (11, 244), (12, 143), (13, 62), (14, 31), (15, 7), (16, 6), (17, 3), (18, 1)]
+quality [0.3,0.5) n= 4579 excess mean 3.62 max 13  odd-part logdeg/logN 0.388  logdeg/logN 0.953
+quality [0.5,0.7) n=16022 excess mean 4.75 max 18  odd-part logdeg/logN 0.428  logdeg/logN 1.061
+quality [0.7,0.9) n= 6674 excess mean 5.44 max 17  odd-part logdeg/logN 0.512  logdeg/logN 1.204
+quality [0.9,1.1) n=  569 excess mean 5.10 max 13  odd-part logdeg/logN 0.512  logdeg/logN 1.269
+quality [1.1,2) n=   91 excess mean 4.40 max 12  odd-part logdeg/logN 0.520  logdeg/logN 1.272
+log c [0,5) n= 2057 excess mean 3.28 max 12
+log c [5,7) n=10710 excess mean 4.31 max 15
+log c [7,8) n= 6332 excess mean 4.87 max 18
+log c [8,9) n= 4598 excess mean 5.44 max 16
+log c [9,10) n= 3136 excess mean 5.48 max 17
+log c [10,11) n= 1100 excess mean 5.80 max 17
+log c [11,40) n=    2 excess mean 4.50 max 6
+R2=0.247  const:+3.525 E2extra:+0.157 Tam:+0.551 t2:-1.593 rank:+0.547
+R2=0.264  const:+1.527 E2extra:+0.143 Tam:+0.499 t2:-1.108 rank:+0.557 log c:+0.212 log N:+0.016
+R2=0.249  const:+2.491 E2extra:+0.152 Tam:+0.545 t2:-1.582 rank:+0.531 log N:+0.091
+within-N (same conductor, 16211 curves, 4528 conductors): slope of excess on log c = 0.404
+  controlling Tam: [0.24408877 0.41193132]
