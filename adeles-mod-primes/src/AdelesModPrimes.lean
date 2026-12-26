@@ -3,3 +3,8 @@ import AdelesModPrimes.ProductFormula
 import AdelesModPrimes.CommutativeNoGo
 import AdelesModPrimes.MeterHaar
 import AdelesModPrimes.SemilocalTrace
+import AdelesModPrimes.AffineCarry
+import AdelesModPrimes.P1Truncated
+import AdelesModPrimes.SharedMeter
+import AdelesModPrimes.AffineLayer
+import AdelesModPrimes.LefschetzCount
