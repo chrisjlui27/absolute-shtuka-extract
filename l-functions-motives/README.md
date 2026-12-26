@@ -1,0 +1,9 @@
+# abc through L-functions and motives
+
+Memo: `memo.md`. Lean: `src/AbsoluteShtuka/LFunctions/ModularDegree.lean` plus the 248 orphan files of release project 10
+listed in `orphan-files.txt` (copied into `src/P/SzpiroConjecture/` with `demodule.py`, which strips module-system syntax).
+
+Build: `lake build AbsoluteShtuka.LFunctions.ModularDegree` (11,681 jobs, completed Dec 26 with the Mathlib cache).
+`lake env lean l-functions-motives/Axioms.lean` prints only propext, Classical.choice, Quot.sound.
+
+Numerics: `python3 frey.py` (needs `pip install cypari2`), then `resid.py`.

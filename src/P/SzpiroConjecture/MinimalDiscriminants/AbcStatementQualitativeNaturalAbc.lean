@@ -1,0 +1,34 @@
+import P.SzpiroConjecture.MinimalDiscriminants.QualitativeNaturalAbc
+import P.SzpiroConjecture.MinimalDiscriminants.GcdGcdPosOfNeZeroLeft
+import P.SzpiroConjecture.MinimalDiscriminants.SubNeZeroMax
+import P.SzpiroConjecture.MinimalDiscriminants.AddPos
+import P.SzpiroConjecture.MinimalDiscriminants.SubNeZeroOneLeIffNeZero
+import P.SzpiroConjecture.MinimalDiscriminants.DivLtIffMax
+import P.SzpiroConjecture.MinimalDiscriminants.CRelationKey
+import P.SzpiroConjecture.MinimalDiscriminants.OnePosFindGreatest
+import P.SzpiroConjecture.MinimalDiscriminants.DivPosDivLtIff
+import P.SzpiroConjecture.MinimalDiscriminants.LeTransMax
+import P.SzpiroConjecture.MinimalDiscriminants.OnePosFiniteIcc
+import P.SzpiroConjecture.MinimalDiscriminants.OnePosFinrank
+
+section
+
+namespace Corollaries
+
+theorem oneBoundAddPos : QualitativeNaturalAbcCondition_17 :=
+  oneBound_148 gcdGcdPosOfNeZeroLeft subNeZeroMax addPos_6
+
+theorem oneBound_152 : QualitativeNaturalAbcCondition_31 :=
+  oneBound_236 gcdGcdPosOfNeZeroLeft subNeZeroOneLeIffNeZero divLtIffMax
+
+theorem oneBound_96 : QualitativeNaturalAbcCondition :=
+  oneBound_172 gcdGcdPosOfNeZeroLeft subNeZeroOneLeIffNeZero cRelationKey
+    onePosFindGreatest divPosDivLtIff
+
+theorem oneBound_451 : QualitativeNaturalAbcCondition_21 :=
+  corollariesInProof_331 oneBound_96 leTransMax
+
+theorem abcStatementQualitativeNaturalAbc : AbcStatement.QualitativeNaturalAbc → WeierstrassCurveIsGloballyMinimal_21 :=
+  qualitativeNaturalAbc_15 oneBound_96 onePosFiniteIcc
+
+end Corollaries

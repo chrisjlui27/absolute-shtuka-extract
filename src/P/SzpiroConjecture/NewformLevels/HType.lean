@@ -1,0 +1,43 @@
+import P.SzpiroConjecture.NewformLevels.CuspForm
+import P.SzpiroConjecture.NewformLevels.LeAntisymmSupLe
+import P.SzpiroConjecture.NewformLevels.PosOfNeZeroDvdMulRight
+import P.SzpiroConjecture.NewformLevels.PosPowTwo
+import P.SzpiroConjecture.NewformLevels.NeZeroZMod
+import P.SzpiroConjecture.NewformLevels.NeZeroHzero
+import P.SzpiroConjecture.NewformLevels.UnfoldReduceIte
+import P.SzpiroConjecture.NewformLevels.HllMulDivCancelLeft
+import P.SzpiroConjecture.NewformLevels.NeZeroHterm
+import P.SzpiroConjecture.NewformLevels.FormHeightNeZero
+import P.SzpiroConjecture.NewformLevels.HgoodDvdPowSelf
+import P.SzpiroConjecture.NewformLevels.NeZeroSubgroup
+import P.SzpiroConjecture.NewformLevels.PiNeZeroDivMulCancel
+import P.SzpiroConjecture.NewformLevels.LtOrGeNeZero
+import P.SzpiroConjecture.NewformLevels.FactorialPrimeTwo
+import P.SzpiroConjecture.NewformLevels.DenomUniqueEq
+import P.SzpiroConjecture.NewformLevels.HCPowDivisibility
+
+section
+
+namespace Corollaries
+
+theorem hTypeInProof (hCoeffInProof_11 : WeierstrassCurvePrimeCondition) (hTypeInProof_18 : PrimeEquivCondition)
+    (ihxInProof : CuspFormPrimeCondition) (hTypeInProof_15 : CorollariesCondition_32) : WeierstrassCurvePrimeCondition_2 :=
+  have filterInProof_55 := posOfNeZeroDvdMulRight cuspFormInProof leAntisymmSupLe hTypeInProof_18
+  have argumentInProof_33 := posPowTwo cuspFormInProof leAntisymmSupLe
+  have hType := neZeroHzero neZeroZMod
+  have hHType := formHeightNeZero unfoldReduceIte hllMulDivCancelLeft
+    neZeroHterm hType
+  factorialPrimeTwo hCoeffInProof_11 filterInProof_55 argumentInProof_33 neZeroZMod
+    (hgoodDvdPowSelf hType hHType filterInProof_55 argumentInProof_33 ihxInProof cuspFormInProof
+      leAntisymmSupLe)
+    (ltOrGeNeZero (neZeroSubgroup hTypeInProof_15) piNeZeroDivMulCancel)
+
+theorem hTypeInProof_2 (hCoeffInProof_11 : WeierstrassCurvePrimeCondition) (hTypeInProof_18 : PrimeEquivCondition)
+    (ihxInProof : CuspFormPrimeCondition) (hTypeInProof_15 : CorollariesCondition_32) (hTypeInProof_10 : WeierstrassCurvePeriodPairCondition)
+    (hCoeffInProof_10 : WeierstrassCurveIsGloballyMinimal) (hTypeInProof_11 : WeierstrassCurveCuspFormCondition) (hCoeffInProof_17 : WeierstrassCurveMaxCondition)
+    (dualInProof_85 : QualitativeNaturalAbcCondition_3) (argumentInProof_23 : QualitativeNaturalAbcCondition_4) : QualitativeNaturalAbcCondition_34 := fun hCompInProof_11 hMod =>
+  hCPowDivisibility hTypeInProof_10 hCoeffInProof_10 denomUniqueEq hTypeInProof_11
+    (hTypeInProof hCoeffInProof_11 hTypeInProof_18 ihxInProof hTypeInProof_15) hCoeffInProof_17 (argumentInProof_23 hCompInProof_11).2.2.2
+    (dualInProof_85 hCompInProof_11) (argumentInProof_23 hCompInProof_11).1 hMod
+
+end Corollaries
