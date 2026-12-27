@@ -86,3 +86,17 @@ ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue: closure 26024 consta
 OwnAbc.criterionBudget_of_datum: closure 110945 constants; repository non-theorem constants 12536; repository theorems 16026
 OwnAbc.abc_of_datum: closure 112262 constants; repository non-theorem constants 12642; repository theorems 16039
 OwnAbc.abc: closure 134780 constants; repository non-theorem constants 22046; repository theorems 24531
+(Dec 28, after the 5a+3b glue became ours; same import context as Check:)
+'OwnAbc.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.abc_of_datum' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.Glue.split_mem: closure 15922 constants; repository non-theorem constants 17; repository theorems 0
+OwnAbc.Glue.grpOver_mem: closure 10784 constants; repository non-theorem constants 9; repository theorems 0
+OwnAbc.Glue.D_D_span: closure 14336 constants; repository non-theorem constants 12; repository theorems 0
+OwnAbc.Glue.D_mem_122: closure 15965 constants; repository non-theorem constants 25; repository theorems 0
+OwnAbc.Glue.sizeValue_own: closure 25684 constants; repository non-theorem constants 46; repository theorems 0
+OwnAbc.Step3.D_D_mem: closure 14325 constants; repository non-theorem constants 12; repository theorems 0
+OwnAbc.Step3.wittElimination_own: closure 41516 constants; repository non-theorem constants 343; repository theorems 125
+OwnAbc.Step3.wittInterpolation_own: closure 37858 constants; repository non-theorem constants 328; repository theorems 124
+OwnAbc.criterionBudget_of_datum: closure 110946 constants; repository non-theorem constants 12536; repository theorems 16026
+OwnAbc.abc_of_datum: closure 112276 constants; repository non-theorem constants 12632; repository theorems 16027
+OwnAbc.abc: closure 134794 constants; repository non-theorem constants 22036; repository theorems 24519

@@ -3,6 +3,7 @@ import OwnAbc.S05Certificate
 import OwnAbc.S04Assembly
 import OwnAbc.S03Assembly
 import OwnAbc.S05A
+import OwnAbc.S05Glue
 import AbsoluteShtuka.Chain
 
 /-!
@@ -19,10 +20,11 @@ to-do list for an independent proof.
 | 1 | radical bounds above tower cutoffs ⇒ abc | ours | `abc_of_radicalBound`, `abc_of_radicalBounds` |
 | 2a | grouping prime powers | ours | `primePowerGrouping` |
 | 2b | small radical ⇒ encoded point with high multiplicities | ours | `smallRadicalEncoding` |
-| 3a | Witt interpolation on a box | ours except the elimination engine (E1, E2 imported) | `Step3.wittInterpolation_own`, inside `criterionBudget_of_datum` |
-| 3b | Witt derivative elimination (needs Witt, not jets) | partly ours (E3, homogeneous extraction); E1, E2, ideal-power descent, descent from `K̄` imported | `Step3.wittElimination_own`, inside `abc_of_datum` |
+| 3a | Witt interpolation on a box | ours except E1 | `Step3.wittInterpolation_own`, inside `criterionBudget_of_datum` |
+| 3b | Witt derivative elimination (needs Witt, not jets) | ours except E1 and the reduction lemma `varArithmeticHouse` | `Step3.wittElimination_own`, inside `abc_of_datum` |
 | 4 | coprime-divisor budget ⇒ integer criterion budget | ours | `Step4.criterionBudget_of_coprime` |
 | 5a | Siegel count: an auxiliary form exists (weighted Siegel, Witt tails, charts) | ours | `Step5A.auxiliaryForm_own` |
+| 5a+3b | glue: the auxiliary form and the elimination give the vanishing statement | ours | `Glue.sizeValue_own` |
 | 5b | certificate `(X₁(X₀+X₁))^(2κ+1)` in the stage-2 null space | ours | `Certificate.certificate` |
 | 5c | encoding polynomials have small degree and coefficients | ours | `encodingPolynomialsAdmissible` |
 | 5d | contradiction: good prime vs small radical | ours | `contradiction` |
@@ -53,17 +55,17 @@ theorem abc_of_radicalBounds (B : ℕ → ℕ) (hR : ∀ j, 2 ≤ j → RadicalB
   rwa [show 12 * n + 89 + 1 = 12 * n + 90 by ring] at h
 
 /-- **From the datum to a criterion budget**: step 7 imported (good primes ⇒ rule budget), step 3a partly ours
-(`Step3.wittInterpolation_own`: everything but the elimination engine E1, E2 ours), step 4 ours. -/
+(`Step3.wittInterpolation_own`: everything but E1 ours), step 4 ours. -/
 theorem criterionBudget_of_datum (A : Datum) : CriterionBudget geometryBudget :=
   Step4.criterionBudget_of_coprime _
     (coprimeBudget_of_ruleBudget Step3.wittInterpolation_own _
       (ruleBudget_of_goodPrimes digitModelPinch _ (goodPrimeSelection_of_geometry A)))
 
-/-- **abc from the datum.** Ours: steps 1, 2, 4, 5a–5h and this assembly. Imported: the rest (see the table). -/
+/-- **abc from the datum.** Ours: steps 1, 2, 4, 5a–5h, the 5a+3b glue, 3a and 3b except E1 and the reduction lemma, and this assembly. Imported: the rest (see the table). -/
 theorem abc_of_datum (A : Datum) : AbcStatement.AbcInequality :=
   (Bridge.abcInequality_iff).mp <| abc_of_radicalBounds _
     (radicalBound_of_budget Bridge.countingFits Bridge.parametersAdmissible
-      (ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue Step5A.auxiliaryForm_own Step3.wittElimination_own)
+      (Glue.sizeValue_own Step5A.auxiliaryForm_own Step3.wittElimination_own)
       Bridge.encodingPolynomialsAdmissible
       Certificate.certificate geometryBudget (criterionBudget_of_datum A))
     (fun j hj => by rw [Bridge.tower_eq]; exact Bridge.cutoff_le_tower j hj)

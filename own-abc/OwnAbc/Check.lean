@@ -57,7 +57,11 @@ import OwnAbc.Audit
 #audit_ours AbsoluteShtuka.Proof.auxiliaryForm
 #audit_ours AbsoluteShtuka.Proof.wittElimination
 #audit_ours AbsoluteShtuka.Proof.stageSpaceNonzero
-#audit_ours ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue
+#audit_ours OwnAbc.Glue.split_mem
+#audit_ours OwnAbc.Glue.grpOver_mem
+#audit_ours OwnAbc.Glue.D_D_span
+#audit_ours OwnAbc.Glue.D_mem_122
+#audit_ours OwnAbc.Glue.sizeValue_own
 #audit_ours AbsoluteShtuka.Proof.certificate_mem_nullSpace
 #audit_ours AbsoluteShtuka.Proof.wittInterpolation
 #audit_ours OwnAbc.Step3.wittInterpolation_own

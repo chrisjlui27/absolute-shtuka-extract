@@ -209,9 +209,12 @@ theorem D_eq_zero_of_not_mem {Q : idealMvPowerSeries K dep} {J : ProjectiveVarie
     (h : J ∉ (isRelPrimeBind p dep K Q).support) : D p K J Q = 0 := by
   rw [D_apply]; exact MvPolynomial.notMem_support_iff.1 h
 
-/-- **Taylor of Taylor** (T1): `D_J (D_I P)` lies in the ideal of the `D_L P` with `wv L = wv J + wv I`. -/
-theorem D_D_mem (P : idealMvPowerSeries K dep) (I J : ProjectiveVarietiesCondition dep) :
-    D p K J (D p K I P) ∈ Ideal.span {Q | ∃ L, wv p L = wv p J + wv p I ∧ Q = D p K L P} := by
+/-- **Taylor of Taylor**, as a formula: `D_J (D_I P) = Σ_L D_L P · c_L`, with `c_L` the coefficient of `y^J y'^I` in
+`(y + y')^L`. -/
+theorem D_D_eq (P : idealMvPowerSeries K dep) (I J : ProjectiveVarietiesCondition dep) :
+    D p K J (D p K I P) = ∑ L ∈ (isRelPrimeBind p dep K P).support, D p K L P *
+      (ev K dep (Yl (p := p) (dep := dep) K + Yr (p := p) (dep := dep) K) (monomial L 1)).coeff
+        (J.mapDomain Sum.inl + I.mapDomain Sum.inr) := by
   classical
   set m0 : (elimInr dep ⊕ elimInr dep) →₀ ℕ := J.mapDomain Sum.inl + I.mapDomain Sum.inr with hm0
   have hassoc : ev K dep ((X0 (p := p) K + Yl (p := p) (dep := dep) K) + Yr (p := p) (dep := dep) K) P =
@@ -249,6 +252,13 @@ theorem D_D_mem (P : idealMvPowerSeries K dep) (I J : ProjectiveVarietiesConditi
     refine Finset.sum_congr rfl fun L _ => ?_
     rw [ev_X0, coeff_C_mul]
   rw [← hL, hassoc, hR]
+
+/-- **Taylor of Taylor** (T1): `D_J (D_I P)` lies in the ideal of the `D_L P` with `wv L = wv J + wv I`. -/
+theorem D_D_mem (P : idealMvPowerSeries K dep) (I J : ProjectiveVarietiesCondition dep) :
+    D p K J (D p K I P) ∈ Ideal.span {Q | ∃ L, wv p L = wv p J + wv p I ∧ Q = D p K L P} := by
+  classical
+  rw [D_D_eq]
+  set m0 : (elimInr dep ⊕ elimInr dep) →₀ ℕ := J.mapDomain Sum.inl + I.mapDomain Sum.inr with hm0
   refine Ideal.sum_mem _ fun L _ => ?_
   by_cases hc : (ev K dep (Yl (p := p) (dep := dep) K + Yr (p := p) (dep := dep) K) (monomial L 1)).coeff m0 = 0
   · rw [hc, mul_zero]; exact zero_mem _
