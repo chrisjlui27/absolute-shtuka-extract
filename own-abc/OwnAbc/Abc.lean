@@ -2,6 +2,7 @@ import OwnAbc.S05Assembly
 import OwnAbc.S05Certificate
 import OwnAbc.S04Assembly
 import OwnAbc.S03Assembly
+import OwnAbc.S05A
 import AbsoluteShtuka.Chain
 
 /-!
@@ -21,7 +22,7 @@ to-do list for an independent proof.
 | 3a | Witt interpolation on a box | ours except the elimination engine (E1, E2 imported) | `Step3.wittInterpolation_own`, inside `criterionBudget_of_datum` |
 | 3b | Witt derivative elimination (needs Witt, not jets) | partly ours (E3, homogeneous extraction); E1, E2, ideal-power descent, descent from `K̄` imported | `Step3.wittElimination_own`, inside `abc_of_datum` |
 | 4 | coprime-divisor budget ⇒ integer criterion budget | ours | `Step4.criterionBudget_of_coprime` |
-| 5a | Siegel count: an auxiliary form exists | imported | inside `stageSpaceNonzero` |
+| 5a | Siegel count: an auxiliary form exists (weighted Siegel, Witt tails, charts) | ours | `Step5A.auxiliaryForm_own` |
 | 5b | certificate `(X₁(X₀+X₁))^(2κ+1)` in the stage-2 null space | ours | `Certificate.certificate` |
 | 5c | encoding polynomials have small degree and coefficients | ours | `encodingPolynomialsAdmissible` |
 | 5d | contradiction: good prime vs small radical | ours | `contradiction` |
@@ -58,11 +59,11 @@ theorem criterionBudget_of_datum (A : Datum) : CriterionBudget geometryBudget :=
     (coprimeBudget_of_ruleBudget Step3.wittInterpolation_own _
       (ruleBudget_of_goodPrimes digitModelPinch _ (goodPrimeSelection_of_geometry A)))
 
-/-- **abc from the datum.** Ours: steps 1, 2, 4, 5b–5h and this assembly. Imported: the rest (see the table). -/
+/-- **abc from the datum.** Ours: steps 1, 2, 4, 5a–5h and this assembly. Imported: the rest (see the table). -/
 theorem abc_of_datum (A : Datum) : AbcStatement.AbcInequality :=
   (Bridge.abcInequality_iff).mp <| abc_of_radicalBounds _
     (radicalBound_of_budget Bridge.countingFits Bridge.parametersAdmissible
-      (ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue auxiliaryForm Step3.wittElimination_own)
+      (ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue Step5A.auxiliaryForm_own Step3.wittElimination_own)
       Bridge.encodingPolynomialsAdmissible
       Certificate.certificate geometryBudget (criterionBudget_of_datum A))
     (fun j hj => by rw [Bridge.tower_eq]; exact Bridge.cutoff_le_tower j hj)
