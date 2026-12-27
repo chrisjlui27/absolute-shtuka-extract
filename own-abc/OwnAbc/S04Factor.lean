@@ -34,11 +34,15 @@ theorem coeff_zero_aeval {S : Type*} [CommRing S] {σ : Type*} (x : σ → WittV
 section
 variable (K : Type) [Field K] [CharP K p] {ι' : Type} [Fintype ι'] [DecidableEq ι'] (n : ℕ)
 
+/-- `grpOver` unfolded (by `rfl`, so that no release equation lemma is used). -/
+theorem grpOver_def : grpOver p (fun _ : ι' => n) K =
+    aeval fun l => (aevalIdentity p (fun _ : ι' => n) K l).coeff 0 ^ p ^ ((fun _ : ι' => n) l - 1) := rfl
+
 /-- **`grpOver` of an integer polynomial is a Frobenius power of a first digit.** -/
 theorem grpOver_int (P : MvPolynomial ι' ℤ) :
     grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) P) =
       ((aeval (aevalIdentity p (fun _ : ι' => n) K) P).coeff 0) ^ (p ^ (n - 1)) := by
-  rw [grpOver, ← algebraMap_int_eq, aeval_map_algebraMap, coeff_zero_aeval, frob_aeval]; rfl
+  rw [grpOver_def, ← algebraMap_int_eq, aeval_map_algebraMap, coeff_zero_aeval, frob_aeval]; rfl
 
 end
 

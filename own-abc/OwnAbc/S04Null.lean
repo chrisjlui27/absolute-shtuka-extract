@@ -35,7 +35,7 @@ variable (K : Type) [Field K] [CharP K p] {ι' : Type} [Fintype ι'] [DecidableE
 
 theorem gr_X (l : ι') :
     grpOver p (fun _ : ι' => n) K (X l) = X (⟨(l, 0), hn⟩ : elimInr (fun _ : ι' => n)) ^ p ^ (n - 1) := by
-  rw [grpOver, aeval_X, aevalIdentity_coeff, dif_pos hn]; rfl
+  rw [grpOver_def, aeval_X, aevalIdentity_coeff, dif_pos hn]; rfl
 
 include hn in
 theorem gr_X_mem (l : ι') :
@@ -54,7 +54,7 @@ include hn in
 theorem gr_mem_deg (P : MvPolynomial ι' ℤ) :
     grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) P) ∈
       polyF (wW p (fun _ : ι' => n) (fun _ => 1)) P.totalDegree := by
-  rw [grpOver, ← algebraMap_int_eq, aeval_map_algebraMap]
+  rw [grpOver_def, ← algebraMap_int_eq, aeval_map_algebraMap]
   have h := aeval_mem (polyFil _ K (wW p (fun _ : ι' => n) (fun _ => 1)))
     (fun r => by rw [eq_intCast, ← map_intCast (C : K →+* idealMvPowerSeries K (fun _ : ι' => n))]
                  exact C_mem_polyF _ _)
@@ -67,7 +67,7 @@ theorem gr_mem_deg (P : MvPolynomial ι' ℤ) :
     (fun l => (aevalIdentity p (fun _ : ι' => n) K l).coeff 0 ^ p ^ (n - 1)) (fun l => by
       rw [mul_one]
       have := gr_X_mem K n hn l
-      rwa [grpOver, aeval_X] at this)
+      rwa [grpOver_def, aeval_X] at this)
   rwa [one_mul] at h
 
 end
