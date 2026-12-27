@@ -75,7 +75,7 @@ theorem H_mem (ω : ι' → ℝ) (hω : ∀ l, 0 ≤ ω l) {β : ℝ} (N : ℕ) 
 section Gen
 open Classical
 
-theorem σ1_eq_one : σ1 K n hn tv = one (K := K) (t0 n hn tv) :=
+theorem σ1_eq_one [DecidableEq (elimInr (fun _ : ι' => n))] : σ1 K n hn tv = one (K := K) (t0 n hn tv) :=
   congrArg aeval (_root_.funext fun v => by split_ifs <;> first | rfl | (exfalso; tauto))
 
 variable {κ : Type} (rt : κ → WittVector p (idealMvPowerSeries K (fun _ : ι' => n))) (Dk : κ → ℕ) (Dmax : ℕ)
