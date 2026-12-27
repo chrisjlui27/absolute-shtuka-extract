@@ -4,6 +4,7 @@ import OwnAbc.S03E2
 import OwnAbc.S03I17
 import OwnAbc.S03Red
 import OwnAbc.S03Tau
+import OwnAbc.S03Box
 import P.AbcPolynomialMethod.DerivativeIdealElimination.Elim
 
 /-!
@@ -29,7 +30,7 @@ open Arithmetic.WittCoordinateVanishing
 
 /-- E1, imported (the release's chain, as wired in `Elim.lean`). -/
 theorem e1_imported : PrimeInfiniteCondition_4 :=
-  hshiftHcoeff (mvPolynomialPolynomial_6 mvPolynomialMvPolynomial asSumSumMembership dvd_supported
+  hshiftHcoeff (mvPolynomialPolynomial_6 Box.box_division asSumSumMembership dvd_supported
     (hnormHcomapEq Proj.trdeg_own Proj.proj_own)) tau_own
 
 /-- E2: ours, from E1 (imported) and input 17 (ours). -/
