@@ -209,6 +209,92 @@ theorem bezout_div (S' L : Submodule K (idealMvPowerSeries K (fun _ : ι' => n))
     have : (0 : ℝ) ≤ g := Nat.cast_nonneg _
     linarith
 
+/-- **A top-level piece of stage `j + 1` maps into the extended stage `j + 1` piece.** -/
+theorem top_stage (k k' Dmax : ℕ) (ρ : κ → MvPolynomial ι ℤ) (D : κ → ℕ) (τ : ι → ℝ) (γ : ℕ → ℝ)
+    (u : ℕ → φ → MvPolynomial ι ℤ) (g : ℕ → φ → ℕ) (Du : ℕ → φ → ℕ)
+    (r' : κ' → WittVector p (idealMvPowerSeries K (fun _ : ι' => n))) (τ' : ι' → ℝ) (γ' : ℕ → ℝ)
+    (x0 x1 : ℕ → φ → ι') (E : ℕ) {dmax δ' BN Bc : ℝ}
+    (hwe : ∀ l, w' (emb l) = d l) (hwt : w' tv = 1) (hemb : ∀ l, emb l ≠ tv)
+    (hd : ∀ l, (d l : ℝ) ≤ dmax) (hdmax : 0 ≤ dmax)
+    (hD : ∀ i, ∀ a ∈ (ρ i).support, Finsupp.weight d a ≤ D i) (hDmax : ∀ i, D i ≤ Dmax)
+    (hDu : ∀ j f, ∀ a ∈ (u j f).support, Finsupp.weight d a ≤ Du j f)
+    (hS : ∀ w : ℝ, 1 ≤ w → w ≤ k → ∀ G ∈ RM (p := p) K n (rHom (p := p) K n emb tv d D ρ) w,
+      G ∈ submoduleInProof_15 p K n k' r')
+    (hRg : ∀ j f, grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K)
+      (homogenize emb tv d (Du j f) (u j f) - X (x0 j f) * X (x1 j f))) ∈ submoduleInProof_15 p K n k' r')
+    (hδ : ∀ j f, ((homogenize emb tv d (Du j f) (u j f) - X (x0 j f) * X (x1 j f)).totalDegree : ℝ) ≤ δ')
+    (hδ2 : 2 ≤ δ')
+    (hF1 : ∀ j f, (dmax + ((n - 1 : ℕ) : ℝ)) * k + g j f * Du j f ≤ E * ((p : ℝ) / (p : ℝ) ^ n))
+    (hI1 : ((n - 1 : ℕ) : ℝ) * k + (dmax + ((n - 1 : ℕ) : ℝ)) * k + Dmax * k ≤ E * ((p : ℝ) / (p : ℝ) ^ n))
+    (hBc1 : ∀ j f, (g j f : ℝ) + n * k + E * ((p : ℝ) / (p : ℝ) ^ n) ≤ Bc)
+    (hBc2 : ∀ j f, (g j f : ℝ) * δ' + n * k + E * ((p : ℝ) / (p : ℝ) ^ n) ≤ Bc)
+    (hBc3 : ((n - 1 : ℕ) : ℝ) * k + n * k + E * ((p : ℝ) / (p : ℝ) ^ n) ≤ Bc)
+    (hBN : BN ≤ Bc) (j : ℕ)
+    (IH : ∀ ν ∈ null p K n k (rOrig (p := p) K n ρ) τ γ
+        (fun j f => grpOver p (fun _ : ι => n) K (MvPolynomial.map (Int.castRingHom K) (u j f)) ^ g j f) j,
+      ∀ c ∈ submoduleDep p (fun _ : ι => n) K 1 k,
+      H (dw (p := p) n w') (t0 n hn tv) E (Φ (p := p) K n emb tv d (ν * c)) ∈
+        null p K n k' r' τ' γ'
+          (fun j f => grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) (X (x0 j f))) ^ g j f) j *
+        submoduleDep p (fun _ : ι' => n) K 1 BN)
+    (x2 x3 : ℕ → φ → ι')
+    (hRb : ∀ f, grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K)
+      (X (x2 j f) * X tv + X (x3 j f) * X (x0 j f) - 1)) ∈ submoduleInProof_15 p K n k' r')
+    {c β : ℝ} (hc : 0 ≤ c) (hdc : ∀ l, (d l : ℝ) ≤ c * τ l + 1) (hβ : 0 ≤ β)
+    (hτe : ∀ l, τ' (emb l) = β * d l) (hτt : τ' tv = β) (N a : ℕ) (hE : E = N + a * p ^ (n - 1))
+    (hNb : c * γ j + n * k ≤ N * ((p : ℝ) / (p : ℝ) ^ n))
+    (hγ' : β * (N * ((p : ℝ) / (p : ℝ) ^ n)) ≤ γ' j)
+    (hk0 : (n : ℝ) * k + N * ((p : ℝ) / (p : ℝ) ^ n) ≤ k')
+    (hk1 : ∀ f, Bc + ((a + g j f : ℕ) : ℝ) * 2 + a ≤ k')
+    (hk2 : ∀ f, (g j f : ℝ) + ((a + g j f : ℕ) : ℝ) * 2 + ((n : ℝ) * k + N * ((p : ℝ) / (p : ℝ) ^ n)) ≤ k')
+    {π : idealMvPowerSeries K (fun _ : ι => n)}
+    (hπ : π ∈ submoduleDep p (fun _ : ι => n) K 1 k ⊓ submoduleDep p (fun _ : ι => n) K τ (γ j) ⊓
+      ⨅ f, (Submodule.span K {grpOver p (fun _ : ι => n) K (MvPolynomial.map (Int.castRingHom K) (u j f)) ^ g j f}
+        ⊔ submoduleInProof_15 p K n k (rOrig (p := p) K n ρ) ⊔
+        null p K n k (rOrig (p := p) K n ρ) τ γ
+          (fun j f => grpOver p (fun _ : ι => n) K (MvPolynomial.map (Int.castRingHom K) (u j f)) ^ g j f) j) *
+        submoduleDep p (fun _ : ι => n) K 1 k) :
+    H (dw (p := p) n w') (t0 n hn tv) N (Φ (p := p) K n emb tv d π) ∈
+      submoduleDep p (fun _ : ι' => n) K 1 k' ⊓ submoduleDep p (fun _ : ι' => n) K τ' (γ' j) ⊓
+      ⨅ f, (Submodule.span K {grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) (X (x0 j f))) ^ g j f}
+        ⊔ submoduleInProof_15 p K n k' r' ⊔
+        null p K n k' r' τ' γ'
+          (fun j f => grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) (X (x0 j f))) ^ g j f) j) *
+        submoduleDep p (fun _ : ι' => n) K 1 k' := by
+  obtain ⟨⟨hπ1, hπτ⟩, hπf⟩ := hπ
+  have hπ1' := hπ1
+  rw [SetLike.mem_coe, mem_submoduleDep_iff] at hπ1 hπτ
+  have hdw : Φ (p := p) K n emb tv d π ∈ polyF (wEc (p := p) n w') (N * ((p : ℝ) / (p : ℝ) ^ n)) :=
+    (polyFil _ K _).mono hNb (Φ_dw_tau K n hn emb tv d w' hwe hwt τ hc hdc hπ1 hπτ)
+  have hW1 := Φ_W1 K n hn emb tv d hπ1
+  have hT : H (dw (p := p) n w') (t0 n hn tv) N (Φ (p := p) K n emb tv d π) ∈
+      polyF (wW p (fun _ : ι' => n) (fun _ => 1)) (n * k + N * ((p : ℝ) / (p : ℝ) ^ n)) := by
+    have := H_mem K n hn tv w' (fun _ => 1) (fun _ => zero_le_one) N hW1
+    rwa [one_mul] at this
+  refine ⟨⟨?_, ?_⟩, ?_⟩
+  · rw [SetLike.mem_coe, mem_submoduleDep_iff]; exact (polyFil _ K _).mono hk0 hT
+  · rw [SetLike.mem_coe, mem_submoduleDep_iff]
+    refine (polyFil _ K _).mono hγ' (H_tau K n hn tv w' τ' hβ hτt N (fun a ha => ?_) hdw)
+    set ω₂ : ι' → ℝ := fun v => |τ' v - β * w' v|
+    have hz := Φ_zero_on K n emb tv d ω₂ (fun _ => abs_nonneg _)
+      (fun l => by simp [ω₂, hτe, hwe]) (by simp [ω₂, hτt, hwt]) π
+    have h0 := (mem_polyF _ _ _).1 hz a ha
+    have hpt : ∀ v, wW p (fun _ : ι' => n) τ' v ≤
+        β * wW p (fun _ : ι' => n) (fun l => (w' l : ℝ)) v + 1 * wW p (fun _ : ι' => n) ω₂ v :=
+      wW_comb (fun _ : ι' => n) (fun l => by
+        simp only [ω₂, one_mul]; linarith [le_abs_self (τ' l - β * w' l)])
+    have hle := wt_mono hpt a
+    rw [Stage1.wt_lin] at hle
+    linarith
+  · refine (Submodule.mem_iInf _).2 fun f => ?_
+    have hcomb := comb_stage K n hn emb tv d w' k k' Dmax ρ D τ γ u g Du r' τ' γ' x0 x1 E hwe hwt hemb hd hdmax hD
+      hDmax hDu hS hRg hδ hδ2 hF1 hI1 hBc1 hBc2 hBc3 hBN j f IH ((Submodule.mem_iInf _).1 hπf f)
+    have hshift := H_shift (dw (p := p) n w') (t0 n hn tv) (Φ (p := p) K n emb tv d π) (dw_le_of_mem K n w' hdw)
+      (a * p ^ (n - 1))
+    rw [← hE] at hshift
+    rw [hshift] at hcomb
+    exact bezout_div K n hn tv _ _ (x0 j f) (x2 j f) (x3 j f) (g j f) a (hRb f) hcomb hT (hk1 f) (hk2 f)
+
 end
 
 end OwnAbc.Step4
