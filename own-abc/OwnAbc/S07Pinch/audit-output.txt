@@ -1,0 +1,125 @@
+S07Pinch audit output (part B, step 7), 2026-12-27. Each file run with: lake env lean own-abc/OwnAbc/S07Pinch/<File>.lean
+None of the files has errors or sorry in its final run. Only the summary lines are kept below; the full logs are in /tmp/pinches/*.out.
+
+Definitions:
+  raw         = release theorems in the closure (the #audit_ours count).
+  proof-added = release theorems the proof adds beyond the closure of the statement's constants,
+                not counting Prop-structure field projections and .eq_N equation lemmas.
+  Assembly.lean was rerun (as2.out) with the single-walk helper. That helper's 'raw' leaves out .eq_N lemmas,
+  so it differs a little from #audit_ours: pinch_of_inputs 1000 vs 1043, primeConditionDepCoeff 4039 vs 4286.
+  The proof-added counts are identical in both runs.
+
+== rb.out
+OwnAbc.S07Pinch.ruleBudget_of_pinch: closure 34594 constants; repository non-theorem constants 200; repository theorems 102: [Arithmetic.AbcPolynomialMethod.PrimesSubNormFinrankData.nonneg,
+OwnAbc.S07Pinch.Check.ruleBudget_of_goodPrimes_ours: closure 34595 constants; repository non-theorem constants 200; repository theorems 102: [Arithmetic.AbcPolynomialMethod.PrimesSubNormFinrankData.nonneg,
+Arithmetic.AbcPolynomialMethod.cardLeSelfPow: closure 34595 constants; repository non-theorem constants 203; repository theorems 112: [Arithmetic.AbcPolynomialMethod.PrimesSubNormFinrankData.nonneg,
+OwnAbc.S07Pinch.ruleBudget_of_pinch: raw repository theorems 99; proof-added release theorems 0 (field projections 15): []
+Arithmetic.AbcPolynomialMethod.cardLeSelfPow: raw repository theorems 109; proof-added release theorems 10 (field projections 15): [Arithmetic.AbcPolynomialMethod.cardLeSelfPow,
+'OwnAbc.S07Pinch.ruleBudget_of_pinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== as2.out
+OwnAbc.S07Pinch.pinch_of_inputs: raw repository theorems 1000; proof-added release theorems 0 (field projections 0): []
+OwnAbc.S07Pinch.Check.pinch_imported: raw repository theorems 4037; proof-added release theorems 3658 (field projections 295): (list omitted)
+Arithmetic.AbcPolynomialMethod.primeConditionDepCoeff: raw repository theorems 4039; proof-added release theorems 3660 (field projections 295): (list omitted)
+Arithmetic.AbcPolynomialMethod.prodIdentityStep_2: raw repository theorems 919; proof-added release theorems 1 (field projections 0): [Arithmetic.AbcPolynomialMethod.prodIdentityStep_2]
+Arithmetic.AbcPolynomialMethod.primeCondition_11: raw repository theorems 319; proof-added release theorems 268 (field projections 51): (list omitted)
+Arithmetic.AbcPolynomialMethod.measurableSetSubring_7: raw repository theorems 262; proof-added release theorems 91 (field projections 6): (list omitted)
+Arithmetic.AbcPolynomialMethod.traceFilterUpwards: raw repository theorems 330; proof-added release theorems 142 (field projections 23): (list omitted)
+Arithmetic.AbcPolynomialMethod.depLiftIdentity: raw repository theorems 514; proof-added release theorems 454 (field projections 59): (list omitted)
+Arithmetic.AbcPolynomialMethod.depMvPolynomial_4: raw repository theorems 41; proof-added release theorems 4 (field projections 7): [Arithmetic.AbcPolynomialMethod.depMvPolynomial_4,
+Arithmetic.AbcPolynomialMethod.depCoeff_3: raw repository theorems 207; proof-added release theorems 182 (field projections 25): (list omitted)
+Arithmetic.AbcPolynomialMethod.subRel_2: raw repository theorems 85; proof-added release theorems 1 (field projections 3): [Arithmetic.AbcPolynomialMethod.subRel_2]
+Arithmetic.AbcPolynomialMethod.arithmeticInProof_251: raw repository theorems 1; proof-added release theorems 1 (field projections 0): [Arithmetic.AbcPolynomialMethod.arithmeticInProof_251]
+Arithmetic.AbcPolynomialMethod.toNNRealHVdef: raw repository theorems 1; proof-added release theorems 1 (field projections 0): [Arithmetic.AbcPolynomialMethod.toNNRealHVdef]
+Arithmetic.AbcPolynomialMethod.scaleDep_2: raw repository theorems 9; proof-added release theorems 3 (field projections 5): [Arithmetic.AbcPolynomialMethod.scaleDep_2,
+Arithmetic.AbcPolynomialMethod.scaleDep: raw repository theorems 134; proof-added release theorems 18 (field projections 14): [Arithmetic.AbcPolynomialMethod.scaleDep,
+Arithmetic.AbcPolynomialMethod.shiftLen: raw repository theorems 168; proof-added release theorems 46 (field projections 20): [Arithmetic.AbcPolynomialMethod.shiftLen,
+Arithmetic.AbcPolynomialMethod.lenSignIdentity: raw repository theorems 119; proof-added release theorems 9 (field projections 8): [Arithmetic.AbcPolynomialMethod.lenSignIdentity,
+Arithmetic.AbcPolynomialMethod.scaleLen: raw repository theorems 185; proof-added release theorems 56 (field projections 25): [Arithmetic.AbcPolynomialMethod.scaleLen,
+Arithmetic.AbcPolynomialMethod.boxBlock: raw repository theorems 146; proof-added release theorems 30 (field projections 12): [Arithmetic.AbcPolynomialMethod.boxBlock,
+Arithmetic.AbcPolynomialMethod.scaleSignIdentity: raw repository theorems 117; proof-added release theorems 3 (field projections 12): [Arithmetic.AbcPolynomialMethod.scaleSignIdentity,
+Arithmetic.AbcPolynomialMethod.depLinearMap_2: raw repository theorems 23; proof-added release theorems 21 (field projections 2): [Arithmetic.AbcPolynomialMethod.depLinearMap_2,
+Arithmetic.AbcPolynomialMethod.hdistLog: raw repository theorems 122; proof-added release theorems 13 (field projections 7): [Arithmetic.AbcPolynomialMethod.hdistLog,
+Arithmetic.AbcPolynomialMethod.scaleLen_2: raw repository theorems 131; proof-added release theorems 21 (field projections 6): [Arithmetic.AbcPolynomialMethod.scaleLen_2,
+Arithmetic.AbcPolynomialMethod.depUniv_5: raw repository theorems 63; proof-added release theorems 61 (field projections 2): (list omitted)
+Arithmetic.AbcPolynomialMethod.depConstantTuple: raw repository theorems 55; proof-added release theorems 53 (field projections 2): [Arithmetic.AbcPolynomialMethod.depConstantTuple,
+Arithmetic.AbcPolynomialMethod.depSqrtLog: raw repository theorems 2; proof-added release theorems 1 (field projections 0): [Arithmetic.AbcPolynomialMethod.depSqrtLog]
+Arithmetic.AbcPolynomialMethod.hzeroDepDepHcont: raw repository theorems 3307; proof-added release theorems 2276 (field projections 112): (list omitted)
+'OwnAbc.S07Pinch.pinch_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07Pinch.Check.pinch_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== ip.out
+own-abc/OwnAbc/S07Pinch/Interpolation.lean:196:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+own-abc/OwnAbc/S07Pinch/Interpolation.lean:187:0: warning: automatically included section variable(s) unused in theorem `OwnAbc.S07Pinch.mul_mem_ge`:
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+own-abc/OwnAbc/S07Pinch/Interpolation.lean:210:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+own-abc/OwnAbc/S07Pinch/Interpolation.lean:200:0: warning: automatically included section variable(s) unused in theorem `OwnAbc.S07Pinch.mul_mem_gt`:
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+own-abc/OwnAbc/S07Pinch/Interpolation.lean:228:0: warning: automatically included section variable(s) unused in theorem `OwnAbc.S07Pinch.mem_ge_zero`:
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+OwnAbc.S07Pinch.constCoeff_translate: raw repository theorems 0; proof-added release theorems 0 (field projections 0): []
+OwnAbc.S07Pinch.interpolation: raw repository theorems 2; proof-added release theorems 0 (field projections 2): []
+OwnAbc.S07Pinch.interpolation_imported: raw repository theorems 9; proof-added release theorems 7 (field projections 2): [ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.degreeNonneg,
+Arithmetic.AbcPolynomialMethod.depLinearMap_2: raw repository theorems 23; proof-added release theorems 21 (field projections 2): [Arithmetic.AbcPolynomialMethod.depLinearMap_2,
+Arithmetic.AbcPolynomialMethod.depUniv_5: raw repository theorems 63; proof-added release theorems 61 (field projections 2): (list omitted)
+'OwnAbc.S07Pinch.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07Pinch.localInverse: raw repository theorems 0; proof-added release theorems 0 (field projections 0): []
+'OwnAbc.S07Pinch.localInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07Pinch.localInverse_imported: raw repository theorems 52; proof-added release theorems 50 (field projections 2): [ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.DepWittVectorTheory.addIdentity_15,
+ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.depMembership_16: raw repository theorems 46; proof-added release theorems 44 (field projections 2): [ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.DepWittVectorTheory.addIdentity_15,
+ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.trdegIdentity_2: raw repository theorems 9; proof-added release theorems 9 (field projections 0): [ArithmeticProofFramework.PrimePowerModules.WittCoordinatePolynomials.DepWittVectorTheory.aevalIdentityIdentity,
+
+== lo.out
+OwnAbc.S07Pinch.rank_loss_le_rel: raw repository theorems 103; proof-added release theorems 0 (field projections 0): []
+OwnAbc.S07Pinch.lowerPinch: raw repository theorems 108; proof-added release theorems 0 (field projections 4): []
+OwnAbc.S07Pinch.Check.lowerPinch_imported: raw repository theorems 128; proof-added release theorems 18 (field projections 6): [ArithmeticProofFramework.CompLeftFromRowsTheory.inrIff_8,
+Arithmetic.AbcPolynomialMethod.scaleLen_2: raw repository theorems 131; proof-added release theorems 21 (field projections 6): [Arithmetic.AbcPolynomialMethod.scaleLen_2,
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.subIdentity_6: raw repository theorems 113; proof-added release theorems 10 (field projections 0): [ArithmeticProofFramework.CompLeftFromRowsTheory.inrIff_8,
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.strictMono_rank: raw repository theorems 53; proof-added release theorems 42 (field projections 6): [ArithmeticProofFramework.FiniteMassSubmoduleSystem.strictMono_rank,
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.subCardEq: raw repository theorems 82; proof-added release theorems 1 (field projections 0): [ArithmeticProofFramework.FiniteMassSubmoduleSystem.subCardEq]
+ArithmeticProofFramework.SubmoduleSystem.Sub.galoisConnectionSub: raw repository theorems 36; proof-added release theorems 1 (field projections 0): [ArithmeticProofFramework.SubmoduleSystem.Sub.galoisConnectionSub]
+ArithmeticProofFramework.PrimePowerModules.WittCellGeometry.SubalgebraEndIdemSupportIdentityData.sBoundSubLe: raw repository theorems 110; proof-added release theorems 7 (field projections 2): [ArithmeticProofFramework.CompLeftFromRowsTheory.comapIdentity_12,
+ArithmeticProofFramework.RealValuedLattice.relBound_2: raw repository theorems 7; proof-added release theorems 5 (field projections 2): [ArithmeticProofFramework.RealValuedLattice.relBound_2,
+ArithmeticProofFramework.RealValuedLattice.relBound_3: raw repository theorems 5; proof-added release theorems 3 (field projections 2): [ArithmeticProofFramework.RealValuedLattice.relBound_3,
+'OwnAbc.S07Pinch.lowerPinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== gl.out
+own-abc/OwnAbc/S07Pinch/Glue.lean:129:6: warning: Variable name `Q` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07Pinch/Glue.lean:129:11: warning: Variable name `a` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07Pinch/Glue.lean:133:6: warning: Variable name `Q` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07Pinch/Glue.lean:133:11: warning: Variable name `a` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07Pinch/Glue.lean:138:6: warning: Variable name `Q` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07Pinch/Glue.lean:138:11: warning: Variable name `a` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+OwnAbc.S07Pinch.glue: raw repository theorems 922; proof-added release theorems 0 (field projections 3): []
+OwnAbc.S07Pinch.Check.glue_imported: raw repository theorems 3295; proof-added release theorems 2267 (field projections 109): (list omitted)
+'OwnAbc.S07Pinch.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== up.out
+OwnAbc.S07Pinch.upperPinch: raw repository theorems 107; proof-added release theorems 0 (field projections 5): []
+OwnAbc.S07Pinch.Check.upperPinch_imported: raw repository theorems 120; proof-added release theorems 12 (field projections 6): [ArithmeticProofFramework.CompLeftFromRowsTheory.comapIdentity_12,
+Arithmetic.AbcPolynomialMethod.hdistLog: raw repository theorems 122; proof-added release theorems 13 (field projections 7): [Arithmetic.AbcPolynomialMethod.hdistLog,
+'OwnAbc.S07Pinch.upperPinch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== sz2.out
+union of 24 constants: 4037 repository theorems
+union of 47 constants: 4013 repository theorems
+union of 1 constants: 3211 repository theorems
+union of 46 constants: 1810 repository theorems
+union of 19 constants: 1782 repository theorems
+union of 27 constants: 1056 repository theorems
+ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.subringBGtSubmodule: raw repository theorems 2660; proof-added release theorems 1776 (field projections 75): (list omitted)

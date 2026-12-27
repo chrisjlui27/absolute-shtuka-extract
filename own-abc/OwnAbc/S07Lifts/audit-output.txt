@@ -1,0 +1,80 @@
+# Audit output, step 7 part A (lift family). Lean 4.34.1, `lake env lean <file>` from the repo root, Dec 27 2026.
+# Both files: exit 0, no errors, no sorry. #audit_ours lines give the counts (the full theorem lists are the
+# vocabulary/closure lists, several MB, omitted). #audit_direct lines are given in full.
+
+## LiftFamily.lean
+own-abc/OwnAbc/S07Lifts/LiftFamily.lean:239:77: warning: Variable name `hσ0` is not explicitly referenced.
+own-abc/OwnAbc/S07Lifts/LiftFamily.lean:286:5: warning: Variable name `K` is not explicitly referenced.
+own-abc/OwnAbc/S07Lifts/LiftFamily.lean:543:50: warning: Variable name `d` is not explicitly referenced.
+OwnAbc.S07Lifts.dyadic: closure 7191 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.S07Lifts.floorExpHalf: closure 15852 constants; repository non-theorem constants 2; repository theorems 0
+OwnAbc.S07Lifts.errRec: closure 10956 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.S07Lifts.degRec: closure 10956 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.S07Lifts.cover: closure 16064 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.S07Lifts.kappa_bounds: closure 15899 constants; repository non-theorem constants 4; repository theorems 0
+OwnAbc.S07Lifts.params: closure 26942 constants; repository non-theorem constants 22; repository theorems 2
+OwnAbc.S07Lifts.degBudget: closure 11216 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.S07Lifts.isRatVal_mono: closure 49954 constants; repository non-theorem constants 194; repository theorems 230
+OwnAbc.S07Lifts.levelInduction: closure 50200 constants; repository non-theorem constants 240; repository theorems 235
+OwnAbc.S07Lifts.liftFamily_of: closure 60737 constants; repository non-theorem constants 769; repository theorems 771
+OwnAbc.S07Lifts.logScaleData_of: closure 15884 constants; repository non-theorem constants 4; repository theorems 0
+OwnAbc.S07Lifts.rootPrimeData_of: closure 59818 constants; repository non-theorem constants 507; repository theorems 576
+OwnAbc.S07Lifts.params: direct: repository vocabulary leaves 19; repository theorems cited 0: []; full-closure repository theorems 2, of which outside the statement's own closure 2
+OwnAbc.S07Lifts.isRatVal_mono: direct: repository vocabulary leaves 39; repository theorems cited 0: []; full-closure repository theorems 230, of which outside the statement's own closure 4
+OwnAbc.S07Lifts.levelInduction: direct: repository vocabulary leaves 78; repository theorems cited 0: []; full-closure repository theorems 235, of which outside the statement's own closure 9
+OwnAbc.S07Lifts.liftFamily_of: direct: repository vocabulary leaves 107; repository theorems cited 0: []; full-closure repository theorems 771, of which outside the statement's own closure 9
+OwnAbc.S07Lifts.logScaleData_of: direct: repository vocabulary leaves 4; repository theorems cited 0: []; full-closure repository theorems 0, of which outside the statement's own closure 0
+OwnAbc.S07Lifts.rootPrimeData_of: direct: repository vocabulary leaves 45; repository theorems cited 0: []; full-closure repository theorems 576, of which outside the statement's own closure 3
+OwnAbc.S07Lifts.liftFamily_imported: direct: repository vocabulary leaves 122; repository theorems cited 56: [Arithmetic.E.DenseGeometryEstimates.accAdm, Arithmetic.E.DenseGeometryEstimates.admRound, Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl, Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl_2, Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl_3, Arithmetic.E.DenseGeometryEstimates.boxBox, Arithmetic.E.DenseGeometryEstimates.casesZero_2, Arithmetic.E.DenseGeometryEstimates.dependsOnInProof_7, Arithmetic.E.DenseGeometryEstimates.hEInd, Arithmetic.E.DenseGeometryEstimates.hGStep, Arithmetic.E.DenseGeometryEstimates.hGStep_2, Arithmetic.E.DenseGeometryEstimates.hbaseOrder, Arithmetic.E.DenseGeometryEstimates.hcInjective, Arithmetic.E.DenseGeometryEstimates.hunifAckMembership, Arithmetic.E.DenseGeometryEstimates.hxShiftZMod, Arithmetic.E.DenseGeometryEstimates.hyZMod, Arithmetic.E.DenseGeometryEstimates.hyZMod_2, Arithmetic.E.DenseGeometryEstimates.insertNameValuePos, Arithmetic.E.DenseGeometryEstimates.lamBound_25, Arithmetic.E.DenseGeometryEstimates.locHat, Arithmetic.E.DenseGeometryEstimates.locLoc_2, Arithmetic.E.DenseGeometryEstimates.namesSubmoduleSize, Arithmetic.E.DenseGeometryEstimates.neZeroSupportMonomial, Arithmetic.E.DenseGeometryEstimates.orderPowBound, Arithmetic.E.DenseGeometryEstimates.powZeroOneMul, Arithmetic.E.DenseGeometryEstimates.preHx, Arithmetic.E.DenseGeometryEstimates.spanIdentityNotMemErase, Arithmetic.E.DenseGeometryEstimates.submoduleLam, Arithmetic.E.DenseGeometryEstimates.submoduleZMod_54, Arithmetic.E.DenseGeometryEstimates.succPre, Arithmetic.E.DenseGeometryEstimates.tEqSupport, Arithmetic.E.DenseGeometryEstimates.toNNRealToNNRealCoe, Arithmetic.E.DenseGeometryEstimates.topIdentity_10, Arithmetic.E.DenseGeometryEstimates.valuationIdentitySize, Arithmetic.E.DenseGeometryEstimates.zModAbel, Arithmetic.E.DenseGeometryEstimates.zModLoc, Arithmetic.E.DenseGeometryEstimates.zModLoc_2, Arithmetic.E.DenseGeometryEstimates.zModLoc_3, Arithmetic.E.WidthExponentTheory.algebraicClosureZMod_3, Arithmetic.E.WidthExponentTheory.arithmeticLeRfl_4, Arithmetic.E.WidthExponentTheory.arithmeticLeRfl_5, Arithmetic.E.WidthExponentTheory.distInProof_4, Arithmetic.E.WidthExponentTheory.evalIdentity_9, Arithmetic.E.WidthExponentTheory.fibreWide, Arithmetic.E.WidthExponentTheory.haveILeRfl, Arithmetic.E.WidthExponentTheory.htposFactorialBound, Arithmetic.E.WidthExponentTheory.logBoundLtOfLtOfLe, Arithmetic.E.WidthExponentTheory.logBoundPlaceForm, Arithmetic.E.WidthExponentTheory.logBoundRed, Arithmetic.E.WidthExponentTheory.logBoundUnfold, Arithmetic.E.WidthExponentTheory.numSucc, Arithmetic.E.WidthExponentTheory.sizesResPrimes, Arithmetic.E.WidthExponentTheory.submoduleEvalIff, Arithmetic.E.WidthExponentTheory.submoduleHj, Arithmetic.E.WidthExponentTheory.unfoldCons, Arithmetic.ScaleRegime.arithmeticInProof_30]; full-closure repository theorems 11765, of which outside the statement's own closure 11192
+OwnAbc.S07Lifts.rootPrimeData_imported: direct: repository vocabulary leaves 161; repository theorems cited 66: [Arithmetic.E.DenseGeometryEstimates.accAdm, Arithmetic.E.DenseGeometryEstimates.admRound, Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl, Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl_2, Arithmetic.E.DenseGeometryEstimates.arithmeticLeRfl_3, Arithmetic.E.DenseGeometryEstimates.boxBox, Arithmetic.E.DenseGeometryEstimates.casesZero_2, Arithmetic.E.DenseGeometryEstimates.dependsOnInProof_7, Arithmetic.E.DenseGeometryEstimates.hEInd, Arithmetic.E.DenseGeometryEstimates.hGStep, Arithmetic.E.DenseGeometryEstimates.hGStep_2, Arithmetic.E.DenseGeometryEstimates.hbaseOrder, Arithmetic.E.DenseGeometryEstimates.hcInjective, Arithmetic.E.DenseGeometryEstimates.hunifAckMembership, Arithmetic.E.DenseGeometryEstimates.hxShiftZMod, Arithmetic.E.DenseGeometryEstimates.hyZMod, Arithmetic.E.DenseGeometryEstimates.hyZMod_2, Arithmetic.E.DenseGeometryEstimates.insertNameValuePos, Arithmetic.E.DenseGeometryEstimates.lamBound_25, Arithmetic.E.DenseGeometryEstimates.locHat, Arithmetic.E.DenseGeometryEstimates.locLoc_2, Arithmetic.E.DenseGeometryEstimates.namesSubmoduleSize, Arithmetic.E.DenseGeometryEstimates.neZeroSupportMonomial, Arithmetic.E.DenseGeometryEstimates.orderPowBound, Arithmetic.E.DenseGeometryEstimates.powZeroOneMul, Arithmetic.E.DenseGeometryEstimates.preHx, Arithmetic.E.DenseGeometryEstimates.spanIdentityNotMemErase, Arithmetic.E.DenseGeometryEstimates.submoduleLam, Arithmetic.E.DenseGeometryEstimates.submoduleZMod_54, Arithmetic.E.DenseGeometryEstimates.succPre, Arithmetic.E.DenseGeometryEstimates.tEqSupport, Arithmetic.E.DenseGeometryEstimates.toNNRealToNNRealCoe, Arithmetic.E.DenseGeometryEstimates.topIdentity_10, Arithmetic.E.DenseGeometryEstimates.valuationIdentitySize, Arithmetic.E.DenseGeometryEstimates.zModAbel, Arithmetic.E.DenseGeometryEstimates.zModLoc, Arithmetic.E.DenseGeometryEstimates.zModLoc_2, Arithmetic.E.DenseGeometryEstimates.zModLoc_3, Arithmetic.E.LeFloorIffPrimesTheory.PairMemDomUpperData.ZetaCarrier.logTpos, Arithmetic.E.LeFloorIffPrimesTheory.PairMemDomUpperData.castNonnegLog, Arithmetic.E.LeFloorIffPrimesTheory.PairMemDomUpperData.hzCastNonneg, Arithmetic.E.LeFloorIffPrimesTheory.PairMemDomUpperData.hzErr, Arithmetic.E.LeFloorIffPrimesTheory.PairMemDomUpperData.logPowBound, Arithmetic.E.LeFloorIffPrimesTheory.PairMemDomUpperData.powBoundLog, Arithmetic.E.LeFloorIffPrimesTheory.primesRes, Arithmetic.E.WidthExponentTheory.algebraicClosureZMod_3, Arithmetic.E.WidthExponentTheory.arithmeticLeRfl_4, Arithmetic.E.WidthExponentTheory.arithmeticLeRfl_5, Arithmetic.E.WidthExponentTheory.distInProof_4, Arithmetic.E.WidthExponentTheory.evalIdentity_9, Arithmetic.E.WidthExponentTheory.fibreWide, Arithmetic.E.WidthExponentTheory.haveILeRfl, Arithmetic.E.WidthExponentTheory.htposFactorialBound, Arithmetic.E.WidthExponentTheory.logBoundLtOfLtOfLe, Arithmetic.E.WidthExponentTheory.logBoundPlaceForm, Arithmetic.E.WidthExponentTheory.logBoundRed, Arithmetic.E.WidthExponentTheory.logBoundUnfold, Arithmetic.E.WidthExponentTheory.numSucc, Arithmetic.E.WidthExponentTheory.sizesResPrimes, Arithmetic.E.WidthExponentTheory.submoduleEvalIff, Arithmetic.E.WidthExponentTheory.submoduleHj, Arithmetic.E.WidthExponentTheory.unfoldCons, Arithmetic.ScaleRegime.arithmeticInProof_30, ExplicitBounds.leTransPrimes, ExplicitBounds.oneLePowLeTrans_2, ExplicitBounds.partsDep_2]; full-closure repository theorems 11971, of which outside the statement's own closure 11971
+OwnAbc.S07Lifts.LevelZeroLift: closure 49960 constants; repository non-theorem constants 203; repository theorems 226
+Arithmetic.E.WidthExponentTheory.ArithmeticCondition_76: closure 49972 constants; repository non-theorem constants 217; repository theorems 226
+Arithmetic.E.WidthExponentTheory.MaxLogCondition: closure 59754 constants; repository non-theorem constants 471; repository theorems 573
+Arithmetic.AbcPolynomialMethod.LogCardCondition_4: closure 15846 constants; repository non-theorem constants 17; repository theorems 0
+OwnAbc.S07Lifts.liftFamily_imported: closure 95888 constants; repository non-theorem constants 7445; repository theorems 11765
+OwnAbc.S07Lifts.rootPrimeData_imported: closure 96509 constants; repository non-theorem constants 7645; repository theorems 11971
+OwnAbc.S07Lifts.primesRes_imported: closure 59815 constants; repository non-theorem constants 480; repository theorems 602
+OwnAbc.S07Lifts.cardSizes_imported: closure 71818 constants; repository non-theorem constants 1494; repository theorems 2457
+'OwnAbc.S07Lifts.levelInduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07Lifts.liftFamily_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07Lifts.rootPrimeData_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07Lifts.liftFamily_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07Lifts.rootPrimeData_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## LeafAudit.lean
+OwnAbc.S07LiftsLeaves.dense_num: closure 27077 constants; repository non-theorem constants 50; repository theorems 30
+OwnAbc.S07LiftsLeaves.dense_zero: closure 89761 constants; repository non-theorem constants 5742; repository theorems 9493
+OwnAbc.S07LiftsLeaves.dense_succ: closure 90664 constants; repository non-theorem constants 6064; repository theorems 10054
+OwnAbc.S07LiftsLeaves.dense_small: closure 77482 constants; repository non-theorem constants 2596; repository theorems 4469
+Arithmetic.E.WidthExponentTheory.numSucc: closure 89314 constants; repository non-theorem constants 5598; repository theorems 9595
+Arithmetic.E.WidthExponentTheory.distInProof_4: closure 49175 constants; repository non-theorem constants 210; repository theorems 467
+Arithmetic.E.WidthExponentTheory.logBoundUnfold: closure 61721 constants; repository non-theorem constants 1001; repository theorems 1721
+Arithmetic.E.WidthExponentTheory.algebraicClosureZMod_3: closure 60565 constants; repository non-theorem constants 718; repository theorems 1188
+Arithmetic.E.WidthExponentTheory.evalIdentity_9: closure 70288 constants; repository non-theorem constants 1154; repository theorems 1965
+Arithmetic.E.WidthExponentTheory.submoduleHj: closure 87369 constants; repository non-theorem constants 5042; repository theorems 8698
+Arithmetic.E.WidthExponentTheory.unfoldCons: closure 61999 constants; repository non-theorem constants 1011; repository theorems 1979
+Arithmetic.E.WidthExponentTheory.htposFactorialBound: closure 58464 constants; repository non-theorem constants 413; repository theorems 570
+Arithmetic.E.WidthExponentTheory.submoduleEvalIff: closure 60349 constants; repository non-theorem constants 541; repository theorems 809
+Arithmetic.E.WidthExponentTheory.logBoundLtOfLtOfLe: closure 16088 constants; repository non-theorem constants 29; repository theorems 9
+Arithmetic.E.WidthExponentTheory.arithmeticLeRfl_5: closure 15898 constants; repository non-theorem constants 24; repository theorems 12
+Arithmetic.E.WidthExponentTheory.arithmeticLeRfl_4: closure 59838 constants; repository non-theorem constants 632; repository theorems 1201
+Arithmetic.E.WidthExponentTheory.haveILeRfl: closure 61187 constants; repository non-theorem constants 817; repository theorems 1215
+Arithmetic.E.WidthExponentTheory.logBoundRed: closure 71155 constants; repository non-theorem constants 1217; repository theorems 1913
+Arithmetic.E.WidthExponentTheory.logBoundPlaceForm: closure 67590 constants; repository non-theorem constants 729; repository theorems 1072
+Arithmetic.E.WidthExponentTheory.fibreWide: closure 64048 constants; repository non-theorem constants 1387; repository theorems 2538
+Arithmetic.E.WidthExponentTheory.sizesResPrimes: closure 91967 constants; repository non-theorem constants 6242; repository theorems 10522
+Arithmetic.ScaleRegime.arithmeticInProof_30: closure 58558 constants; repository non-theorem constants 469; repository theorems 842
+Arithmetic.E.LeFloorIffPrimesTheory.primesRes: closure 59811 constants; repository non-theorem constants 480; repository theorems 602
+Arithmetic.E.LeFloorIffPrimesTheory.PairMemDomUpperData.castNonnegLog: closure 59799 constants; repository non-theorem constants 522; repository theorems 584
+Arithmetic.E.WidthExponentTheory.leastSymDistinct: closure 58735 constants; repository non-theorem constants 516; repository theorems 880
+Arithmetic.E.WidthExponentTheory.topSizes: closure 60535 constants; repository non-theorem constants 763; repository theorems 763
+Arithmetic.E.WidthExponentTheory.arithmeticInProof_60: closure 95876 constants; repository non-theorem constants 7455; repository theorems 11771
+Arithmetic.AbcPolynomialMethod.arithmeticCondition_10: closure 71862 constants; repository non-theorem constants 1525; repository theorems 2470
+
+## Repository theorems in the closure of our theorems that are outside the closure of their own statements
+## (separate run, `#extras`; all are field projections of Prop-valued structures in the hypotheses)
+OwnAbc.S07Lifts.params: [Arithmetic.ScaleRegime.subringInProof.hBeBound, Arithmetic.ScaleRegime.Bd.le]
+OwnAbc.S07Lifts.isRatVal_mono: [IsRat.mean, IsRat.ht, IsRat.range, IsRat.fin]
+OwnAbc.S07Lifts.levelInduction: [NatAbsMinCondition.order/.ok/.exponent, IsRat.mean/.ht/.range/.fin, subringInProof.hBeBound, Bd.le]
+OwnAbc.S07Lifts.liftFamily_of: (same 9 as levelInduction)
+OwnAbc.S07Lifts.rootPrimeData_of: [LogBoundLogScaleData.hJBound, .hBBound_2, .hPowBound_14]
