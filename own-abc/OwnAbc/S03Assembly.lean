@@ -1,5 +1,6 @@
 import OwnAbc.S03Iter
 import OwnAbc.S03Xi
+import OwnAbc.S03Extract
 import P.AbcPolynomialMethod.DerivativeIdealElimination.Elim
 
 /-!
@@ -33,5 +34,11 @@ theorem e2_imported : PrimeIsAlgClosedCondition_5 :=
 /-- **Step 3a**, with everything but E1 and E2 ours. -/
 theorem wittInterpolation_own : PrimeIsAlgClosedCondition arithmeticExplicitInequalities :=
   xi_comp (slicing (g1_of_elim (e3_of e1_imported e2_imported)))
+
+/-- **Step 3b**, with E3 and the homogeneous extraction ours; the ideal-power descent (and the reduction lemma it
+uses), and the descent from the algebraic closure, imported. Wiring as in `Elim.lean`'s `detRem`. -/
+theorem wittElimination_own : MvPolynomialCertIsHomogeneousData :=
+  algebraicClosureCharP (evalGtLow (e3_of e1_imported e2_imported)
+    (primeOut (varArithmeticHouse cardinalMkLeTrdegMvPolynomial finiteDimensionalIffFg)) extract)
 
 end OwnAbc.Step3

@@ -34,6 +34,7 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Step3.e3_of
 #audit_ours OwnAbc.Step3.slicing
 #audit_ours OwnAbc.Step3.xi_comp
+#audit_ours OwnAbc.Step3.extract
 
 -- imported: the size of what each brings in (repository theorems in its closure)
 #audit_ours AbsoluteShtuka.Proof.countingFits
@@ -44,6 +45,7 @@ import OwnAbc.Audit
 #audit_ours AbsoluteShtuka.Proof.certificate_mem_nullSpace
 #audit_ours AbsoluteShtuka.Proof.wittInterpolation
 #audit_ours OwnAbc.Step3.wittInterpolation_own
+#audit_ours OwnAbc.Step3.wittElimination_own
 #audit_ours OwnAbc.Step3.e1_imported
 #audit_ours OwnAbc.Step3.e2_imported
 #audit_ours Arithmetic.WittCoordinateVanishing.hGGHspan

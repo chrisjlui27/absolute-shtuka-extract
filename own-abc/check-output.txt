@@ -57,3 +57,6 @@ AbsoluteShtuka.Chain.step11_existence_of_flat: closure 86132 constants; reposito
 AbsoluteShtuka.Chain.existence: closure 97064 constants; repository non-theorem constants 10495; repository theorems 10496
 OwnAbc.abc_of_datum: closure 112008 constants; repository non-theorem constants 12969; repository theorems 16204
 OwnAbc.abc: closure 134525 constants; repository non-theorem constants 22373; repository theorems 24696
+OwnAbc.Step3.extract: closure 16339 constants; repository non-theorem constants 18; repository theorems 0: []
+OwnAbc.Step3.wittElimination_own: closure 40586 constants; repository non-theorem constants 427; repository theorems 206: […]
+(Dec 27 re-audit after 3b's extraction: OwnAbc.abc_of_datum 16179, OwnAbc.abc 24671 repository theorems.)
