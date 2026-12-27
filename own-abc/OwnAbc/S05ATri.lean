@@ -345,6 +345,85 @@ theorem chartImpl_own : PrimeCharPCondition_97 := by
       linarith
     exact_mod_cast this
 
+/-! ## Standalone level statements, for the existence step -/
+
+section Levels
+variable [CharP K p]
+
+private theorem c0' : Monotone fun _ : ℕ => (0 : ℝ) := monotone_const
+private theorem c1' : Monotone fun _ : ℕ => (1 : ℝ) := monotone_const
+private theorem cm' : Monotone fun _ : ℕ => (-1 : ℝ) := monotone_const
+
+/-- The action keeps the total degree, both ways. -/
+theorem action_deg (B' : Matrix (Fin 2) (Fin 2) (WittVector p K)) {γ : ℝ} {Q : R2} (hQ : Q ∈ polyF (wDeg p m) γ) :
+    arithmeticActionAevalIdentity p K m B' Q ∈ polyF (wDeg p m) γ :=
+  action_mem (wDeg p m) c1' (fun l j hj => by simp [wDeg, lev]) B' hQ
+
+theorem action_deg_neg (B' : Matrix (Fin 2) (Fin 2) (WittVector p K)) {γ : ℝ} {Q : R2}
+    (hQ : Q ∈ polyF (fun v => -wDeg p m v) γ) :
+    arithmeticActionAevalIdentity p K m B' Q ∈ polyF (fun v => -wDeg p m v) γ :=
+  action_mem _ cm' (fun l j hj => by simp [wDeg, lev]) B' hQ
+
+theorem action_idx (B' : Matrix (Fin 2) (Fin 2) (WittVector p K)) {γ : ℝ} {Q : R2} (hQ : Q ∈ polyF (wIdx p m) γ) :
+    arithmeticActionAevalIdentity p K m B' Q ∈ polyF (wIdx p m) γ :=
+  action_mem (wIdx p m) Nat.mono_cast (fun l j hj => by simp [wIdx, lev]) B' hQ
+
+/-- The chart keeps the index weight. -/
+theorem chart_idx (e : ℕ) {γ : ℝ} {Q : R2} (hQ : Q ∈ polyF (wIdx p m) γ) : chartImpl p K m e Q ∈ polyF (wIdx p m) γ :=
+  chart_mem e (wIdx p m) (wIdx p m) (lev p fun j => (j : ℝ)) (lev p fun j => (j : ℝ))
+    (chart0_at _ (lam₁ := fun j => (j : ℝ)) (lam₂ := fun j => (j : ℝ)) Nat.mono_cast Nat.mono_cast (by norm_num)
+      (fun i k => by push_cast; exact le_rfl) (fun i k => by push_cast; exact le_rfl)
+      (by simp [wIdx, lev, x0v]) (fun j hj hj0 => by simp [wIdx, lev]) e)
+    (ident_at _ _ 1 fun j hj => by simp [wIdx, lev])
+    (fun t => by
+      obtain ⟨⟨l, j⟩, hj⟩ := t
+      rcases Fin.exists_fin_two.1 ⟨l, rfl⟩ with rfl | rfl <;> simp [wIdx, lev]) hQ
+
+/-- The chart turns a lower bound on the `x`-degree into a lower bound on the exponent of `x_0`. -/
+theorem chart_x0_lower (e : ℕ) {γ : ℝ} {Q : R2} (hQ : Q ∈ polyF (fun t => -wDegL p m 0 t) γ) :
+    chartImpl p K m e Q ∈ polyF (fun t => -wX0 m t) γ :=
+  chart_mem e (fun t => -wDegL p m 0 t) (fun t => -wX0 m t) (lev p fun _ => -1) (lev p fun _ => 0)
+    (chart0_at _ (lam₁ := fun _ => -1) (lam₂ := fun _ => 0) c0' cm' le_rfl (fun _ _ => by norm_num)
+      (fun _ _ => by norm_num) (by simp [wX0, lev, x0v]) (fun j hj hj0 => by simp [wX0, lev, hj0.ne']) e)
+    (ident_at _ _ 1 fun j hj => by simp [wX0, lev])
+    (fun t => by
+      obtain ⟨⟨l, j⟩, hj⟩ := t
+      rcases Fin.exists_fin_two.1 ⟨l, rfl⟩ with rfl | rfl <;> simp [wDegL, lev]) hQ
+
+/-- `x_0`-exponent plus `y`-degree of the image is the total degree of the source, upper bound. -/
+theorem chart_tot (e : ℕ) {γ : ℝ} {Q : R2} (hQ : Q ∈ polyF (wDeg p m) γ) :
+    chartImpl p K m e Q ∈ polyF (fun t => wX0 m t + wDegL p m 1 t) γ :=
+  chart_mem e (wDeg p m) (fun t => wX0 m t + wDegL p m 1 t) (lev p fun _ => 1) (lev p fun _ => 1)
+    (chart0_at _ (lam₁ := fun _ => 1) (lam₂ := fun _ => 0) c0' c1' le_rfl (fun _ _ => by norm_num)
+      (fun _ _ => by norm_num) (by simp [wX0, wDegL, lev, x0v]) (fun j hj hj0 => by simp [wX0, wDegL, lev, hj0.ne']) e)
+    (ident_at _ _ 1 fun j hj => by simp [wX0, wDegL, lev])
+    (fun t => by
+      obtain ⟨⟨l, j⟩, hj⟩ := t
+      rcases Fin.exists_fin_two.1 ⟨l, rfl⟩ with rfl | rfl <;> simp [wDeg, lev]) hQ
+
+theorem chart_tot_neg (e : ℕ) {γ : ℝ} {Q : R2} (hQ : Q ∈ polyF (fun t => -wDeg p m t) γ) :
+    chartImpl p K m e Q ∈ polyF (fun t => -(wX0 m t + wDegL p m 1 t)) γ :=
+  chart_mem e (fun t => -wDeg p m t) (fun t => -(wX0 m t + wDegL p m 1 t)) (lev p fun _ => -1) (lev p fun _ => -1)
+    (chart0_at _ (lam₁ := fun _ => -1) (lam₂ := fun _ => 0) c0' cm' le_rfl (fun _ _ => by norm_num)
+      (fun _ _ => by norm_num) (by simp [wX0, wDegL, lev, x0v]) (fun j hj hj0 => by simp [wX0, wDegL, lev, hj0.ne']) e)
+    (ident_at _ _ 1 fun j hj => by simp [wX0, wDegL, lev])
+    (fun t => by
+      obtain ⟨⟨l, j⟩, hj⟩ := t
+      rcases Fin.exists_fin_two.1 ⟨l, rfl⟩ with rfl | rfl <;> simp [wDeg, lev]) hQ
+
+/-- The chart with `e = 1`: `mdeg_x(b) ≤ 2 b(x_0)` for every monomial of the image of anything. -/
+theorem chart_one (Q : R2) : chartImpl p K m 1 Q ∈ polyF (fun t => wDegL p m 0 t - 2 * wX0 m t) 0 :=
+  chart_mem 1 (fun _ => 0) (fun t => wDegL p m 0 t - 2 * wX0 m t) (lev p fun _ => 0) (lev p fun _ => 0)
+    (chart0_one_at _ (lam₁ := fun _ => -1) (lam₂ := fun _ => 1) c0' (by norm_num) (fun _ _ => by norm_num)
+      (by simp [wDegL, wX0, lev, x0v]; norm_num) (fun j hj hj0 => by simp [wDegL, wX0, lev, hj0.ne']))
+    (ident_at _ _ 1 fun j hj => by simp [wDegL, wX0, lev])
+    (fun t => by
+      obtain ⟨⟨l, j⟩, hj⟩ := t
+      rcases Fin.exists_fin_two.1 ⟨l, rfl⟩ with rfl | rfl <;> simp [lev])
+    (mem_polyF_zero Q)
+
+end Levels
+
 end Setup
 
 end OwnAbc.Step5A
