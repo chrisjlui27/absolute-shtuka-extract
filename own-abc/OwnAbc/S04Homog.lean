@@ -49,4 +49,59 @@ theorem eval_rescale_eq_zero (wt : σ → ℕ) (v₀ : σ) (N : ℕ) (F : MvPoly
   rw [h] at key
   exact (mul_eq_zero.1 key).resolve_left (pow_ne_zero _ hc)
 
+/-! ## Linearity and multiplicativity of `H` -/
+
+theorem H_eq_sum_of_subset (wt : σ → ℕ) (v₀ : σ) (N : ℕ) (F : MvPolynomial σ K)
+    {S : Finset (σ →₀ ℕ)} (hS : F.support ⊆ S) :
+    H wt v₀ N F = ∑ a ∈ S, monomial (a + Finsupp.single v₀ (N - Finsupp.weight wt a)) (F.coeff a) := by
+  rw [H]
+  refine sum_subset hS fun a _ ha => ?_
+  rw [notMem_support_iff.1 ha, monomial_zero]
+
+theorem H_add (wt : σ → ℕ) (v₀ : σ) (N : ℕ) (F G : MvPolynomial σ K) :
+    H wt v₀ N (F + G) = H wt v₀ N F + H wt v₀ N G := by
+  classical
+  rw [H_eq_sum_of_subset wt v₀ N (F + G) (S := F.support ∪ G.support) support_add,
+    H_eq_sum_of_subset wt v₀ N F (S := F.support ∪ G.support) subset_union_left,
+    H_eq_sum_of_subset wt v₀ N G (S := F.support ∪ G.support) subset_union_right, ← sum_add_distrib]
+  refine sum_congr rfl fun a _ => ?_
+  rw [show (F + G).coeff a = F.coeff a + G.coeff a by simp, map_add]
+
+theorem H_zero (wt : σ → ℕ) (v₀ : σ) (N : ℕ) : H wt v₀ N (0 : MvPolynomial σ K) = 0 := by
+  simp [H]
+
+theorem H_monomial (wt : σ → ℕ) (v₀ : σ) (N : ℕ) (a : σ →₀ ℕ) (r : K) :
+    H wt v₀ N (monomial a r) = monomial (a + Finsupp.single v₀ (N - Finsupp.weight wt a)) r := by
+  classical
+  rw [H_eq_sum_of_subset wt v₀ N _ (S := {a}) support_monomial_subset, sum_singleton, coeff_monomial,
+    if_pos rfl]
+
+theorem H_sum {α : Type*} (wt : σ → ℕ) (v₀ : σ) (N : ℕ) (s : Finset α) (F : α → MvPolynomial σ K) :
+    H wt v₀ N (∑ i ∈ s, F i) = ∑ i ∈ s, H wt v₀ N (F i) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp [H_zero]
+  | insert i s hi ih => rw [sum_insert hi, sum_insert hi, H_add, ih]
+
+/-- `H` is multiplicative when the weights fit under the two budgets. -/
+theorem H_mul (wt : σ → ℕ) (v₀ : σ) {N₁ N₂ : ℕ} (F G : MvPolynomial σ K)
+    (hF : ∀ a ∈ F.support, Finsupp.weight wt a ≤ N₁) (hG : ∀ b ∈ G.support, Finsupp.weight wt b ≤ N₂) :
+    H wt v₀ (N₁ + N₂) (F * G) = H wt v₀ N₁ F * H wt v₀ N₂ G := by
+  classical
+  conv_lhs => rw [F.as_sum, G.as_sum, sum_mul_sum]
+  simp only [H_sum]
+  rw [show H wt v₀ N₁ F = ∑ a ∈ F.support,
+      monomial (a + Finsupp.single v₀ (N₁ - Finsupp.weight wt a)) (F.coeff a) from rfl,
+    show H wt v₀ N₂ G = ∑ b ∈ G.support,
+      monomial (b + Finsupp.single v₀ (N₂ - Finsupp.weight wt b)) (G.coeff b) from rfl, sum_mul_sum]
+  refine sum_congr rfl fun a ha => sum_congr rfl fun b hb => ?_
+  rw [monomial_mul, H_monomial, monomial_mul, map_add]
+  congr 1
+  have h1 := hF a ha; have h2 := hG b hb
+  have e : N₁ + N₂ - (Finsupp.weight wt a + Finsupp.weight wt b) =
+      (N₁ - Finsupp.weight wt a) + (N₂ - Finsupp.weight wt b) := by omega
+  rw [e, Finsupp.single_add]
+  congr 1
+  abel
+
 end OwnAbc.Step4
