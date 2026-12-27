@@ -1,4 +1,5 @@
 import OwnAbc.S05Assembly
+import OwnAbc.S05Certificate
 import AbsoluteShtuka.Chain
 
 /-!
@@ -19,7 +20,7 @@ to-do list for an independent proof.
 | 3b | Witt derivative elimination (needs Witt, not jets) | imported | inside `stageSpaceNonzero` |
 | 4 | coprime-divisor budget ⇒ integer criterion budget | imported | inside `criterionBudget_of_geometry` |
 | 5a | Siegel count: an auxiliary form exists | imported | inside `stageSpaceNonzero` |
-| 5b | certificate `(X₁(X₀+X₁))^(2κ+1)` in the stage-2 null space | imported | `certificate_mem_nullSpace` |
+| 5b | certificate `(X₁(X₀+X₁))^(2κ+1)` in the stage-2 null space | ours | `Certificate.certificate` |
 | 5c | encoding polynomials have small degree and coefficients | ours | `encodingPolynomialsAdmissible` |
 | 5d | contradiction: good prime vs small radical | ours | `contradiction` |
 | 5e | assembly at the level-`j` parameters | ours | `radicalBound_of_budget` |
@@ -48,11 +49,11 @@ theorem abc_of_radicalBounds (B : ℕ → ℕ) (hR : ∀ j, 2 ≤ j → RadicalB
     (hR (n + 2) (by omega))
   rwa [show 12 * n + 89 + 1 = 12 * n + 90 by ring] at h
 
-/-- **abc from the datum.** Ours: steps 1, 2, 5c, 5d, 5e, 5f, 5g and this assembly. Imported: the rest (see the table). -/
+/-- **abc from the datum.** Ours: steps 1, 2, 5b–5h and this assembly. Imported: the rest (see the table). -/
 theorem abc_of_datum (A : Datum) : AbcStatement.AbcInequality :=
   (Bridge.abcInequality_iff).mp <| abc_of_radicalBounds _
     (radicalBound_of_budget Bridge.countingFits Bridge.parametersAdmissible stageSpaceNonzero Bridge.encodingPolynomialsAdmissible
-      certificate_mem_nullSpace geometryBudget (criterionBudget_of_geometry A))
+      Certificate.certificate geometryBudget (criterionBudget_of_geometry A))
     (fun j hj => by rw [Bridge.tower_eq]; exact Bridge.cutoff_le_tower j hj)
 
 /-- **abc**, with the existence of the datum imported (steps 8–11). -/

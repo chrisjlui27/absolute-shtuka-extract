@@ -24,6 +24,9 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Bridge.smallRadicalEncoding
 #audit_ours OwnAbc.Bridge.encodingPolynomialsAdmissible
 #audit_ours OwnAbc.Bridge.parametersAdmissible
+#audit_ours OwnAbc.Cutoff.cutoff_le_tower
+#audit_ours OwnAbc.Bridge.cutoff_le_tower
+#audit_ours OwnAbc.Certificate.certificate
 
 -- imported: the size of what each brings in (repository theorems in its closure)
 #audit_ours AbsoluteShtuka.Proof.countingFits

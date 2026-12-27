@@ -95,7 +95,7 @@ theorem single_mem_S (v : Fin 3) (k : ℕ) (I : ProjectiveVarietiesCondition (de
   classical
   set i₀ := (![0, 1, 0] : Fin 3 → Fin 2) v
   set y : Pt p (Fin 2) (RE K r m) := Pi.single i₀ (placeCarrier p K r m v)
-  by_cases hsupp : ∀ w ∈ I.support, w.1.1 = i₀
+  rcases Classical.em (∀ w ∈ I.support, w.1.1 = i₀) with hsupp | hsupp
   · set J := Finsupp.mapDomain (toPlace m v) I
     refine ⟨monomial J 1, ⟨?_, ?_⟩, ?_⟩
     · show monomial J 1 ∈ submoduleDep_3 p _ K 1 1
@@ -238,7 +238,7 @@ theorem tau_ineq {ta tb A B N D : ℝ} (hta : 0 ≤ ta ∧ ta ≤ 1 / 4) (htb : 
   · nlinarith [mul_nonneg (sub_nonneg.2 htb.2) (sub_nonneg.2 h2), mul_nonneg hta.1 (sub_nonneg.2 h1)]
   · nlinarith [mul_nonneg hta.1 (sub_nonneg.2 h1), mul_nonneg htb.1 (sub_nonneg.2 h2)]
 
-theorem tau_mem (D N : ℕ) (τ : EncodingVar r → ℝ) (hτ : ∀ l, 0 ≤ τ l ∧ τ l ≤ 1 / 4) (hDN : 2 * D ≤ N)
+theorem tau_mem (D N κ : ℕ) (τ : EncodingVar r → ℝ) (hτ : ∀ l, 0 ≤ τ l ∧ τ l ≤ 1 / 4) (hDN : 2 * D ≤ N)
     {P : idealMvPowerSeries K (depInProof 2 (m + 1))} (hN : P ∈ submoduleDep p _ K 1 N)
     (hi : ∀ i : Fin 2, P ∈ submoduleDep p _ K (valuationLtOne_2 {i}) ((N : ℝ) - D)) :
     P ∈ submoduleDep p _ K (fun i => τ (.inl i)) (stageDegreeBound D N κ τ 0) := by
@@ -287,7 +287,7 @@ theorem stage1 (D N κ k : ℕ) (τ : EncodingVar r → ℝ) (hm : 1 ≤ m) (hDN
     W_mono (by exact_mod_cast hNk) (rename_mem_one K r m hN)
   unfold submoduleInProof_89 null
   refine Submodule.mem_sup_right ⟨⟨hW, ?_⟩, ?_⟩
-  · exact rename_mem K r m τ (tau_mem K r m D N τ hτ hDN hN hi)
+  · exact rename_mem K r m τ (tau_mem K r m D N κ τ hτ hDN hN hi)
   · rw [SetLike.mem_coe, Submodule.mem_iInf]
     intro f
     rcases f with ⟨v, e⟩ | i

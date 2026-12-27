@@ -1,6 +1,7 @@
 # Our own abc proof, level 2: the ledger
 
-*Dec 26 2026. Thread "Build our own abc proof in Lean". Lean 4.34.1, Mathlib d13f23b, the archive tree of this repo.*
+*Dec 26 2026, updated Dec 27 (steps 5h and 5b made ours). Thread "Make understood abc steps our own". Lean 4.34.1,
+Mathlib d13f23b, the archive tree of this repo.*
 
 **What this is.** abc, compiled along the project's 11-step readable chain, with every step marked **ours** or
 **imported**. The top theorem is `OwnAbc.abc_of_datum : Datum → AbcStatement.AbcInequality` (the datum is one
@@ -27,9 +28,29 @@ so they are visible in the statements, not hidden in the closure.
 | 5e | assembly at the level-`j` parameters, and monotonicity of the criterion in its thresholds | `S05Assembly.radicalBound_of_budget`, `criterion_mono` | vocabulary only (69 defs) |
 | 5f | the level-`j` parameters are admissible; this is where the depth exponent `4j − ⌊j/11⌋` comes from | `S05Parameters.parametersAdmissible` | none |
 | 5g | the Siegel count closes at those parameters: the harmonic Witt gain `T·H_m` pays the `20th` the depth costs | `S05Count.countClosesAtLevel` | none |
+| 5h | the geometry's composite cutoffs sit below `tower 2 (12j + 65)` (Mathlib copies of the budget composite, bounded by hand) | `S05Cutoff.cutoff_le_tower`, `Bridge.cutoff_le_tower` | none (Mathlib only; equal to the release's by `rfl`) |
+| 5b | the certificate `(X₁(X₀+X₁))^(2κ+1)` lies in the stage-2 null space for every `p > k` | `S05Certificate.certificate` (proves the release's `PrimePlaceCarrierCondition_3`) | vocabulary only (58 defs: Witt coordinates, `D`, `grpOver`, the null spaces) |
 
-Every row above compiles against Mathlib alone except 5d and 5e, which need the release's definitions to state the
-criterion.
+Every row above compiles against Mathlib alone except 5b, 5d and 5e, which need the release's definitions to state
+their propositions.
+
+**How 5b is proved (ours).** Six files, each audited at 0 release theorems:
+* `WittWeight`: a weight calculus for Witt vectors. A filtered ring, polynomials filtered by weighted degree, and
+  "digits at level `c`" (`x_i` has weight `≤ c·p^i`); Witt addition, subtraction and multiplication preserve digit
+  levels (`c + c'` for products), via the weights of Mathlib's `wittStructureRat`.
+* `WittTaylor`: the release's weight filtration is ours (`submoduleDep` = `polyF`); **Taylor along Witt
+  addition**, `P(x + y) = Σ_I (D_I P)(x)·y^I`, and `D_I P` has weight `≤ γ − wt I`.
+* `S05Encoding`: the substitution `ψ` (`t₀ ↦` the other coordinate, `t₁ ↦ u_{v,e}`, `t₂ ↦ c_v ∏_{e'≠e} u_{v,e'}^(e'+1)`)
+  scales weights by `≤ r² + 1` and turns `t₁`-vanishing into divisibility by `u₀^(p^m G)`; the split
+  `(a, b) = ψ(sig v (e+1)) + ρ` with `ρ` the place carrier in one slot (exact, up to the digits that are read).
+* `S05Stage1`: the Taylor split of `P(a, b)`: terms with `wt I < 1` are divisible by `u₀^(p^m G)`, terms with
+  `1 ≤ wt I ≤ N` lie in the place-carrier ideal, terms with `wt I > N` vanish; with the `τ`-weight inequality this
+  puts the factor evaluations in the stage-1 null space.
+* `S05Binary` (Mathlib only): binary forms. If every monomial of `F` (degree `d`) is divisible by `X₁^a`, `h ≠ 0`
+  has degree `δ ≤ a` and `M + δ ≤ d + 1`, then `F ∈ h·Hom + X₁^M·Hom` (triangularity); for `ℓ = X₀ + X₁` by a change
+  of coordinates. So `(b(a+b))^(2κ+1) = h·A + ℓ^(3κ+2)·B`.
+* `S05Certificate`: Frobenius-lifting commutes with renaming and turns degree into weight; assembly into the
+  stage-2 null space.
 
 ## Imported (the to-do list for level 3)
 
@@ -44,8 +65,6 @@ proof closure (`#audit_ours`, `check-output.txt`).
 | 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` | paper (§3, track 48, lift-elimination memo) | 288 |
 | 5a | Siegel count: a nonzero auxiliary form with the prescribed vanishing exists | `auxiliaryForm` | paper (§5; the closing inequality is now ours, 5g) | 225 |
 | 5a+3b | count + elimination give a nonzero `h` in the stage spaces | `stageSpaceNonzero` | paper | 420 |
-| 5b | the certificate `(X₁(X₀+X₁))^(2κ+1)` lies in the stage-2 null space for every `p > k` (Taylor split of the factor evaluations) | `certificate_mem_nullSpace` | paper, outline (§5) | 130 |
-| 5h | the geometry's cutoffs sit below `tower 2 (12j + 65)` | `cutoff_le_tower` | bookkeeping (arithmetic of the composite budget) | 10 |
 | 4 | coprime-divisor budget ⇒ integer criterion budget (two primes `q` then `p`, `q`-adic rescaling) | `criterionBudget_of_coprime` | paper (§4) | 138 |
 | 7 | the datum gives the criterion budget: Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,144 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
 | 8 | crossings are not cheap (`dualNumber_3`) | `AbsoluteShtuka.Chain.step8_dualNumber` | parity endgame ours (earlier threads, 9 decls); universality (≈3,185 decls) **no** | 2,530 |
@@ -74,8 +93,8 @@ on paper removed.
 4. **Step 10's two named gaps**: CN (the EG curvature inequality for valuation metrics, used by four-point ⇒ flat,
    the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound.
 
-Understood on paper but not yet written by us in Lean (next to make ours, cheapest first): 5h tower bookkeeping,
-5b certificate, 3a interpolation, 4 coprime ⇒ criterion, 5a count, 3b elimination.
+Understood on paper but not yet written by us in Lean (next to make ours, cheapest first): 3a interpolation,
+4 coprime ⇒ criterion, 5a count, 3b elimination. (5h and 5b were made ours on Dec 27.)
 
 ## What this does not claim
 
@@ -86,6 +105,12 @@ Understood on paper but not yet written by us in Lean (next to make ours, cheape
   1 and 2 were not opened in this thread; the statement of the release's private lemma behind
   `ev_grpOver_wittVector` was seen before ours was written, and ours uses only Mathlib's `constantCoeff` where the
   release uses its own lemmas.
+- Step 5b follows the same plan as the release (Taylor split of the factor evaluations, then the binary-form step).
+  The plan was ours on paper (track 38, human proof §5), but before writing it we read the release's statements of
+  the intermediate steps (`PrimeSubmoduleDepCondition_3`, `PrimePlaceCarrierCondition`, `PrimeLocalResolutionDataCondition`)
+  and, in the previous phase, the top of its proof (`hkLeSelfPow`, `finrankBoundLeMulOfPosLeft`). Every lemma in our
+  proof was written here; none of the release's proofs of those steps is used or transcribed. Step 5h copies the
+  release's *definitions* of the budget composite (to state it in Mathlib) and bounds them by our own arithmetic.
 - The datum is the release's `ArithmeticGaussianGeometry`, not Definition v4's adelic model, which the release does
   not read (v4 §5).
 
