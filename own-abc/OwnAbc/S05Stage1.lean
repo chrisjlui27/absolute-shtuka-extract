@@ -99,7 +99,7 @@ theorem single_mem_S (v : Fin 3) (k : ℕ) (I : ProjectiveVarietiesCondition (de
   · set J := Finsupp.mapDomain (toPlace m v) I
     refine ⟨monomial J 1, ⟨?_, ?_⟩, ?_⟩
     · show monomial J 1 ∈ submoduleDep_3 p _ K 1 1
-      unfold submoduleDep_3; rw [mem_restrictSupport_iff]; intro s hs
+      rw [submoduleDep_3_def, mem_restrictSupport_iff]; intro s hs
       rw [Finset.mem_singleton.1 (support_monomial_subset hs)]
       show 1 ≤ asIdealEqP p 1 J
       rw [asIdealEqP_eq, wt_toPlace]; exact h1
@@ -108,7 +108,7 @@ theorem single_mem_S (v : Fin 3) (k : ℕ) (I : ProjectiveVarietiesCondition (de
       rw [Finset.mem_singleton.1 (support_monomial_subset hs)]
       show asIdealEqP p 1 J ≤ k
       rw [asIdealEqP_eq, wt_toPlace]; exact hk
-    · simp only [AlgHom.toLinearMap_apply, ev, aeval_monomial, map_one, one_mul]
+    · simp only [AlgHom.toLinearMap_apply, ev_def, aeval_monomial, map_one, one_mul]
       rw [Finsupp.prod_mapDomain_index (fun _ => pow_zero _) (fun _ _ _ => pow_add _ _ _)]
       refine Finset.prod_congr rfl fun w hw => ?_
       have : y w.1.1 = placeCarrier p K r m v := by rw [hsupp w hw]; exact Pi.single_eq_same _ _
@@ -117,7 +117,7 @@ theorem single_mem_S (v : Fin 3) (k : ℕ) (I : ProjectiveVarietiesCondition (de
   · push_neg at hsupp
     obtain ⟨w, hw, hne⟩ := hsupp
     have : ev K (depInProof 2 (m + 1)) y (monomial I 1) = 0 := by
-      simp only [ev, aeval_monomial, map_one, one_mul]
+      simp only [ev_def, aeval_monomial, map_one, one_mul]
       refine Finset.prod_eq_zero hw ?_
       have hy : y w.1.1 = 0 := Pi.single_eq_of_ne hne _
       show (y w.1.1).coeff w.1.2 ^ I w = 0

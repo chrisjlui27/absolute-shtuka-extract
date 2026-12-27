@@ -56,7 +56,7 @@ theorem RM_digit (i : κ) {j : ℕ} (hj : j < n) :
     (rt i).coeff j ∈ RM (p := p) K n rt ((p : ℝ) ^ (j + 1) / (p : ℝ) ^ n) := by
   refine ⟨Finsupp.single (⟨(i, j), hj⟩ : elimInr (fun _ : κ => n)) 1, 1, ?_, ?_⟩
   · rw [relWt]; erw [wt_single]; simp only [wW, natDegreeBound]; push_cast; ring
-  · rw [ev, aeval_monomial, map_one, one_mul]
+  · rw [ev_def, aeval_monomial, map_one, one_mul]
     erw [Finsupp.prod_single_index (by simp)]; rw [pow_one]
 
 theorem RM_prod {α : Type*} (s : Finset α) (f : α → idealMvPowerSeries K (fun _ : σ => n)) (w : α → ℝ)

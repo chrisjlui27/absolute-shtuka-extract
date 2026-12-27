@@ -36,7 +36,7 @@ theorem ev_map {S S' : Type} [CommRing S] [CommRing S'] [Algebra K S] [Algebra K
     ev K dep (Pt.map (f : S →+* S') z) P = f (ev K dep z P) := by
   have : ev K dep (Pt.map (f : S →+* S') z) = f.comp (ev K dep z) := by
     apply MvPolynomial.algHom_ext; intro v
-    simp [ev, Pt.map, WittVector.map_coeff]
+    simp [ev_def, Pt.map, WittVector.map_coeff]
   rw [this]; rfl
 
 theorem ev_congr {S : Type} [CommRing S] [Algebra K S] {n : ℕ} {z z' : Pt p ι S}
@@ -44,7 +44,7 @@ theorem ev_congr {S : Type} [CommRing S] [Algebra K S] {n : ℕ} {z z' : Pt p ι
     ev K _ z P = ev K _ z' P := by
   have : ev K (fun _ : ι => n) z = ev K _ z' := by
     apply MvPolynomial.algHom_ext; intro v
-    simp only [ev, aeval_X]
+    simp only [ev_def, aeval_X]
     exact coeff_eq_of_truncate p (h v.1.1) v.2
   rw [this]
 
@@ -232,7 +232,7 @@ theorem ψ_mem {γ : ℝ} {Q : idealMvPowerSeries K (depInProof 3 (m + 1))}
     (fun l => by simpa using zψ_digits p K r m v e l) hQ
 
 theorem ψ_X : ψ p K r m v e (X (succPos m)) = X ⟨(.inr (.inr (v, e)), 0), Nat.succ_pos m⟩ := by
-  simp only [ψ, ev, aeval_X]
+  simp only [ψ, ev_def, aeval_X]
   show (zψ p K r m v e 1).coeff 0 = _
   simp [zψ, aevalIdentity_coeff]
 

@@ -28,7 +28,7 @@ theorem monomial_mem_S (M : elimInr (fun _ : κ' => n) →₀ ℕ) (c : K) (h1 :
     ev K (fun _ : κ' => n) r' (monomial M c) ∈ submoduleInProof_15 p K n k' r' := by
   classical
   refine ⟨monomial M c, ⟨?_, ?_⟩, rfl⟩
-  · rw [SetLike.mem_coe, submoduleDep_3, mem_restrictSupport_iff (R := K)]
+  · rw [SetLike.mem_coe, submoduleDep_3_def, mem_restrictSupport_iff (R := K)]
     intro a ha
     have := support_monomial_subset ha
     rw [Finset.mem_singleton] at this
@@ -60,7 +60,7 @@ theorem RM_mem_S (rt : κ → WittVector p (idealMvPowerSeries K (fun _ : σ => 
   obtain ⟨M, c, hM, rfl⟩ := hG
   have he : ev K (fun _ : κ => n) rt (monomial M c) =
       ev K (fun _ : κ' => n) r' (monomial (Finsupp.mapDomain (renR n f) M) c) := by
-    simp only [ev, aeval_monomial]
+    simp only [ev_def, aeval_monomial]
     rw [Finsupp.prod_mapDomain_index (fun _ => pow_zero _) (fun _ _ _ => pow_add _ _ _)]
     simp only [renR, hf]
   rw [he]
@@ -75,7 +75,7 @@ theorem grpOver_mem_S (hn : 0 < n) (hk' : 1 ≤ k') (ρ' : κ' → MvPolynomial 
   rw [grpOver_int, ← hr]
   set v : elimInr (fun _ : κ' => n) := ⟨(i, 0), hn⟩
   have he : ((r' i).coeff 0) ^ (p ^ (n - 1)) = ev K (fun _ : κ' => n) r' (monomial (Finsupp.single v (p ^ (n - 1))) 1) := by
-    simp only [ev, aeval_monomial, map_one, one_mul]
+    simp only [ev_def, aeval_monomial, map_one, one_mul]
     exact (Finsupp.prod_single_index (h := fun (x : elimInr (fun _ : κ' => n)) (k : ℕ) =>
       ((r' x.1.1).coeff x.1.2) ^ k) (a := v) (b := p ^ (n - 1)) (pow_zero _)).symm
   have hw : relWt (p := p) n (Finsupp.single v (p ^ (n - 1))) = 1 := by

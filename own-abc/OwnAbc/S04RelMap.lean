@@ -91,7 +91,7 @@ theorem truncate_map_Φ (l : ι) :
       truncate n (aevalIdentity p (fun _ : ι' => n) K (emb l) * invPow (tail (p := p) K n tv) n (d l)) := by
   refine truncate_eq p n fun j hj => ?_
   rw [WittVector.map_coeff, aevalIdentity_coeff, dif_pos hj]
-  rw [RingHom.coe_coe, Φ, ev]
+  rw [RingHom.coe_coe, Φ, ev_def]
   erw [aeval_X]
 
 /-- **`Φ` on the relation digits** (§4.3). -/

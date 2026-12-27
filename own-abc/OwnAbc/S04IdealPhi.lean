@@ -51,7 +51,7 @@ theorem Φ_monomial_mem (hwt : w' tv = 1) (hω1 : ∀ l, 0 ≤ ω1 l) (hω1t : �
     Φ (p := p) K n emb tv d (ev K (fun _ : κ => n) (rOrig (p := p) K n ρ) (monomial m c)) ∈
       Gd (p := p) K n (rHom (p := p) K n emb tv d D ρ) (σ1 K n hn tv) (wEc (p := p) n w')
         (wW p (fun _ : ι' => n) ω1) ((n - 1 : ℕ) : ℝ) (relWt (p := p) n m) := by
-  rw [ev, aeval_monomial, map_mul, AlgHom.commutes, ← Algebra.smul_def, Finsupp.prod, map_prod]
+  rw [ev_def, aeval_monomial, map_mul, AlgHom.commutes, ← Algebra.smul_def, Finsupp.prod, map_prod]
   refine Submodule.smul_mem _ c ?_
   have h := Gd_prod K n (rHom (p := p) K n emb tv d D ρ) (σ1 K n hn tv) (wEc (p := p) n w')
     (wW p (fun _ : ι' => n) ω1) ((n - 1 : ℕ) : ℝ) m.support

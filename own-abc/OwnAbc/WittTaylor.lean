@@ -52,6 +52,14 @@ theorem aevalIdentity_coeff (K : Type) [CommRing K] (l : ι) (j : ℕ) :
       (if h : j < dep l then X (⟨(l, j), h⟩ : elimInr dep) else 0 : idealMvPowerSeries K dep) := by
   rfl
 
+/-- `ev` unfolded (stated by `rfl`, so that no release equation lemma is used). -/
+theorem ev_def (K : Type) [CommRing K] {S : Type} [CommRing S] [Algebra K S] (z : Pt p ι S) :
+    ev K dep z = aeval fun v : elimInr dep => (z v.1.1).coeff v.1.2 := rfl
+
+/-- `submoduleDep_3` unfolded (by `rfl`). -/
+theorem submoduleDep_3_def (K : Type) [CommRing K] (ω : ι → ℝ) (γ : ℝ) :
+    submoduleDep_3 p dep K ω γ = restrictSupport K {a | γ ≤ asIdealEqP p ω a} := rfl
+
 /-- The digits of the identity Witt point. -/
 theorem aevalIdentity_digitsIn (K : Type) [CommRing K] (ω : ι → ℝ) (l : ι) :
     DigitsIn p (polyFil (elimInr dep) K (wW p dep ω)) (ω l * ((p : ℝ) / (p : ℝ) ^ dep l))

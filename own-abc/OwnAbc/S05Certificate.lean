@@ -36,7 +36,7 @@ theorem rename_grpOver (f : MvPolynomial (Fin 2) K) :
     simp only [AlgHom.comp_apply, rename_X]
     rw [grpOver_X K m (ι := Fin 2) i, grpOver_X K m (ι := EncodingVar r), map_pow]
     congr 1
-    simp only [mvPolynomialInProof_118, ev, aeval_X, aevalIdentity_coeff]
+    simp only [mvPolynomialInProof_118, ev_def, aeval_X, aevalIdentity_coeff]
     exact (aeval_X (R := K) _ _).trans (by simp)
   exact congrArg (fun φ => φ f) this
 

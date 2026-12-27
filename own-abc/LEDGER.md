@@ -1,6 +1,6 @@
 # Our own abc proof, level 2: the ledger
 
-*Dec 26 2026, updated Dec 27 (steps 5h and 5b made ours). Thread "Make understood abc steps our own". Lean 4.34.1,
+*Dec 26 2026, updated Dec 27 (steps 5h, 5b and 4 made ours). Thread "Make understood abc steps our own". Lean 4.34.1,
 Mathlib d13f23b, the archive tree of this repo.*
 
 **What this is.** abc, compiled along the project's 11-step readable chain, with every step marked **ours** or
@@ -30,8 +30,9 @@ so they are visible in the statements, not hidden in the closure.
 | 5g | the Siegel count closes at those parameters: the harmonic Witt gain `T·H_m` pays the `20th` the depth costs | `S05Count.countClosesAtLevel` | none |
 | 5h | the geometry's composite cutoffs sit below `tower 2 (12j + 65)` (Mathlib copies of the budget composite, bounded by hand) | `S05Cutoff.cutoff_le_tower`, `Bridge.cutoff_le_tower` | none (Mathlib only; equal to the release's by `rfl`) |
 | 5b | the certificate `(X₁(X₀+X₁))^(2κ+1)` lies in the stage-2 null space for every `p > k` | `S05Certificate.certificate` (proves the release's `PrimePlaceCarrierCondition_3`) | vocabulary only (58 defs: Witt coordinates, `D`, `grpOver`, the null spaces) |
+| 4 | a coprime-divisor budget gives an integer criterion budget: extend the system by `t` and four gadget variables per stage factor, apply the coprime budget at `J' = 4kJ`, `k' = 1000k⁸`, rescale at the first prime `q` (`L = ⌈J/(c log q)⌉`), then map the original null space into the extended one (`H_E ∘ Φ`) and transfer the vanishing back from `z' ≡ y/q^e (mod p^n)` | `S04Assembly.criterionBudget_of_coprime` (21 files `S04*`) | vocabulary only (32 defs: the criterion, the coprime condition, the null spaces, Witt coordinates, `grpOver`, `ev`) |
 
-Every row above compiles against Mathlib alone except 5b, 5d and 5e, which need the release's definitions to state
+Every row above compiles against Mathlib alone except 4, 5b, 5d and 5e, which need the release's definitions to state
 their propositions.
 
 **How 5b is proved (ours).** Six files, each audited at 0 release theorems:
@@ -52,6 +53,30 @@ their propositions.
 * `S05Certificate`: Frobenius-lifting commutes with renaming and turns degree into weight; assembly into the
   stage-2 null space.
 
+**How 4 is proved (ours).** Plain math in `research/own-abc-level2/step4-math.md`. Files, each in the audit of
+`criterionBudget_of_coprime` (0 release theorems):
+* `S04Witt` (Mathlib only): the finite inverse `(1 + T)^(−d)` of a Witt vector with zero first digit, Teichmüller
+  scaling, and "integers congruent mod `p^n` have the same first `n` digits".
+* `S04Homog`, `S04HomogOne`, `S04Homogenize`: re-homogenization `H_N` at the digit `t₀`, its rules (sum, product,
+  shift, the unit `one`), and weighted homogenization of integer polynomials with `ρ(x·u^(−d)) = u^(−D)·ρ̃(x, u)`.
+* `S04Transfer`: the substitution `Φ: x_l ↦ x̃_l·t^(−d_l)` and the **transfer**: if `H_N(Φ P)` vanishes at a Witt
+  point `y` with `y_t` a unit and `y_{x̃_l} ≡ z_l·y_t^(d_l)`, then `P(z) = 0`.
+* `S04Weight`, `S04WittHom`, `S04RelHom`, `S04RelMap`: the weight cost of `Φ`; the relation ideal maps to the
+  homogenized relations.
+* `S04Ideal`, `S04IdealH`, `S04IdealPhi`: `H_E ∘ Φ` maps the relation part `S` into `S'·W'`.
+* `S04Factor`, `S04BezoutW`, `S04Null`, `S04NullMap`: the factor rule (`grpOver(ũ)^g = grpOver(X₀)^g·grpOver(X₁)^g + R·Q`),
+  the Bezout division by the `t₀` padding (gadget `X₂t + X₃X₀ = 1`), and the stage induction `null_map`.
+* `S04Height`, `S04Sizes` (Mathlib only): integer log heights, the size of a polynomial value, `log q ≤ J/(40k⁶)`
+  for `q ≤ 2(4kJ)^10`, and every size check of the extended system.
+* `S04System`, `S04Members`, `S04Assembly`: the extended system (`Ext = ι ⊕ {t} ⊕ (Fin s × φ × Fin 4)`), its
+  relations vanish at `y/q^e`, their relation pieces lie in `S'`, and the assembly.
+
+**Release proofs read for step 4.** The two-prime plan and the `q`-adic rescaling were ours on paper (human proof
+§4, track 38). The Bezout gadget `X₂t + X₃X₀ − 1` (needed to divide out the `t₀` padding) was **learned from the
+release**: before writing §4.4 of the memo we read the release's proofs of `mvPolynomialInProof_512`,
+`constantTuple_2` and `maxInProof_61`. Everything in the Lean was written here; no release proof is used or
+transcribed, and the closure contains none.
+
 ## Imported (the to-do list for level 3)
 
 Ordered along the chain. "Understood" says what our plain-math write-ups cover: **paper** = a written proof exists
@@ -65,16 +90,17 @@ proof closure (`#audit_ours`, `check-output.txt`).
 | 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` | paper (§3, track 48, lift-elimination memo) | 288 |
 | 5a | Siegel count: a nonzero auxiliary form with the prescribed vanishing exists | `auxiliaryForm` | paper (§5; the closing inequality is now ours, 5g) | 225 |
 | 5a+3b | count + elimination give a nonzero `h` in the stage spaces | `stageSpaceNonzero` | paper | 420 |
-| 4 | coprime-divisor budget ⇒ integer criterion budget (two primes `q` then `p`, `q`-adic rescaling) | `criterionBudget_of_coprime` | paper (§4) | 137 |
-| 7 | the datum gives the criterion budget: Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,143 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
+| 7 | the datum gives the coprime budget (with 3a): Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,143 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
 | 8 | crossings are not cheap (`dualNumber_3`) | `AbsoluteShtuka.Chain.step8_dualNumber` | parity endgame ours (earlier threads, 9 decls); universality (≈3,185 decls) **no** | 2,530 |
 | 9–10 | LB ⇔ a flat exists; LB gives a Liouville flat certificate | `step10_flat_of_lowerBound` | TFAE and compactness paper; duality paper given a toolkit; four-point ⇒ flat sketch (gap: CN for valuation metrics); gadget bound sketch (rigidity lemma) | 989 |
 | 11 | a flat certificate gives the datum | `step11_existence_of_flat` | ℓ-adic price paper; rank as far-field slope, Gaussian chain law, assembly of the 34 fields (≈5,900 decls) **no** | 7,218 |
 
-Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,272, of which step 7 alone
-is 16,143; `Chain.existence` 10,496; `abc` 24,764 (was 24,795 before 5h and 5b became ours). Our own steps add none.
-(Several release counts dropped by one on Dec 27: the auto-generated equation lemma `aevalIdentity.eq_1` used to be
-created by our own `simp` calls and then counted; our proofs now state those digits by `rfl` instead.) Steps 3–5's imported pieces together are
+Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,206 (was 16,272 before
+step 4 became ours), of which steps 7 and 3a together are 16,077 (`criterionBudget_of_datum`); `Chain.existence` 10,496;
+`abc` 24,698 (24,795 before 5h and 5b, 24,764 before 4). Our own steps add none.
+(Release counts dropped by a few on Dec 27: auto-generated equation lemmas such as `aevalIdentity.eq_1`, `grpOver.eq_1`,
+`ev.eq_1` and `submoduleDep_3.eq_1` used to be created by our own `rw`/`simp` calls and then counted, sometimes only
+when every module is loaded; our proofs now state those unfoldings as our own `rfl` lemmas instead.) Steps 3–5's imported pieces together are
 under 1,000. So the readable half (steps 1–5) is now almost entirely ours or understood on paper, and the weight sits
 in step 7 and in existence. For comparison, the release's own proof of 5g (`countingFits`) has 2 repository
 theorems; ours replaces it with 0.
@@ -96,7 +122,7 @@ on paper removed.
    the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound.
 
 Understood on paper but not yet written by us in Lean (next to make ours, cheapest first): 3a interpolation,
-4 coprime ⇒ criterion, 5a count, 3b elimination. (5h and 5b were made ours on Dec 27.)
+5a count, 3b elimination. (5h, 5b and 4 were made ours on Dec 27.)
 
 ## What this does not claim
 

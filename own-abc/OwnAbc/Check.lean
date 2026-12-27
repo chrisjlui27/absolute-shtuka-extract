@@ -27,6 +27,7 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Cutoff.cutoff_le_tower
 #audit_ours OwnAbc.Bridge.cutoff_le_tower
 #audit_ours OwnAbc.Certificate.certificate
+#audit_ours OwnAbc.Step4.criterionBudget_of_coprime
 
 -- imported: the size of what each brings in (repository theorems in its closure)
 #audit_ours AbsoluteShtuka.Proof.countingFits
@@ -47,6 +48,7 @@ import OwnAbc.Audit
 #audit_ours AbsoluteShtuka.Proof.scaleChoice
 #audit_ours AbsoluteShtuka.Proof.goodPrimeSelection_of_geometry
 #audit_ours AbsoluteShtuka.Proof.criterionBudget_of_geometry
+#audit_ours OwnAbc.criterionBudget_of_datum
 #audit_ours AbsoluteShtuka.Chain.step8_dualNumber
 #audit_ours AbsoluteShtuka.Chain.step10_flat_of_lowerBound
 #audit_ours AbsoluteShtuka.Chain.step11_existence_of_flat

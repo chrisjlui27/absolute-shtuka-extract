@@ -87,7 +87,7 @@ theorem RM_hom (hrt : ∀ i j, IsWeightedHomogeneous (dw (p := p) n w') ((rt i).
     ∃ W : ℕ, IsWeightedHomogeneous (dw (p := p) n w') G W ∧ (W : ℝ) * ((p : ℝ) / (p : ℝ) ^ n) ≤ Dmax * w := by
   obtain ⟨M, c, hM, rfl⟩ := hG
   refine ⟨∑ v ∈ M.support, M v * (Dk v.1.1 * p ^ v.1.2), ?_, ?_⟩
-  · rw [ev, aeval_monomial, Finsupp.prod, algebraMap_eq]
+  · rw [ev_def, aeval_monomial, Finsupp.prod, algebraMap_eq]
     refine IsWeightedHomogeneous.C_mul ?_ _
     refine IsWeightedHomogeneous.prod _ _ _ fun v _ => ?_
     have := (hrt v.1.1 v.1.2).pow (M v)
