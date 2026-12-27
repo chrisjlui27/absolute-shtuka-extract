@@ -54,6 +54,16 @@ srcDir = "layer-compactness"
 name = "FFSeed"
 srcDir = "ff-seed"
 
+# Unmodified copies of the 1,462 modules of github.com/openai/math @ 25d68c07 (lean/OAI,
+# Apache-2.0) that `OAI.NumberTheory.RankCircuits.LT.Coda` (modularity) and
+# `OAI.NumberTheory.Transcendence.Modularity.GalEC.EulerProof` (Mathlib L-function as an Euler
+# product over ℚ_p) import. Used by `AbsoluteShtuka.LFunctions.Unconditional`.
+[[lean_lib]]
+name = "OAIModularity"
+srcDir = "modularity"
+globs = ["OAI.+"]
+leanOptions = { autoImplicit = false }
+
 [[lean_lib]]
 name = "OwnAbc"
 srcDir = "own-abc"
