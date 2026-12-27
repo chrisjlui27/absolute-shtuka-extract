@@ -28,7 +28,7 @@ open Arithmetic.WittCoordinateVanishing
 
 /-- E1, imported (the release's chain, as wired in `Elim.lean`). -/
 theorem e1_imported : PrimeInfiniteCondition_4 :=
-  hshiftHcoeff (mvPolynomialPolynomial_6 mvPolynomialMvPolynomial asSumSumMembership leftNeZeroOfMulRightNeZeroOfMul_2
+  hshiftHcoeff (mvPolynomialPolynomial_6 mvPolynomialMvPolynomial asSumSumMembership dvd_supported
     (hnormHcomapEq Proj.trdeg_own Proj.proj_own)) coeffCMapDomainZero
 
 /-- E2: ours, from E1 (imported) and input 17 (ours). -/
