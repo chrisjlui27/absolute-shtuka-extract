@@ -32,6 +32,7 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Step3.primeCharPCondition_64
 #audit_ours OwnAbc.Step3.g1_of_elim
 #audit_ours OwnAbc.Step3.e3_of
+#audit_ours OwnAbc.Step3.slicing
 
 -- imported: the size of what each brings in (repository theorems in its closure)
 #audit_ours AbsoluteShtuka.Proof.countingFits
