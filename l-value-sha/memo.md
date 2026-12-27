@@ -86,3 +86,22 @@ L-value bound (convexity, or Lindelöf under RH).
 `lake build AbsoluteShtuka.LFunctions.ShaBound` (11,675 jobs, Lean 4.34.1, Mathlib d13f23b, Mathlib cache) succeeds;
 `lake env lean l-value-sha/Axioms.lean` prints only `propext, Classical.choice, Quot.sound` for all seven theorems
 (`axioms-out.txt`). Fresh-container rebuild of the chain took about 1 h 45 min on 4 cores.
+
+## 6. Update: modularity discharged (27 Dec, using PR 97)
+
+Sibling thread "Make the modular degree bound unconditional" compiled OpenAI's modularity into the
+release's cusp-form format (`Unconditional.modularity`, PR 97) and applied the release's own proof of
+`CuspFormPrimeCondition`, which pins the level to N′ (`modularDegree_le_conductor_unconditional`).
+New file `src/AbsoluteShtuka/LFunctions/ShaBoundUnconditional.lean` (branch merged with PR 97's) [L]:
+
+- `derivative_le_convex_unconditional`: **no hypotheses at all.** For every globally minimal W with Δ ≠ 0
+  and every entire continuation G of L(E,s): ‖G^{(r)}(1)‖/r!·|tors|² ≤ C(r,k,δ)·N′^{3/4+δ}·Ω·Reg(P).
+  So the analytic Ш·∏c_p ≪ N^{3/4+ε} at the order of vanishing, with only "r = rank" to make it the BSD term.
+- `derivative_le_of_rh_unconditional`: same with exponent 1/2+δ, hypotheses = OpenAI completion, elliptic RH, bridge.
+- `analyticShaTam_le_unconditional`: + `MainStatement` ⇒ at r = rank, L^{(r)}(E,1)·|tors|²/(r!·Ω·Reg) ≤ C·N′^{1/2+δ}.
+  M no longer appears: the level is pinned to N′, which divides the conductor.
+
+Left as hypotheses: OpenAI's completion/RH/rank/bridge (compiled by OpenAI, closures not added to this build;
+adding them = extending modularity/ with closure.py), and the BSD formula over ℚ (no Lean).
+Build: `lake build AbsoluteShtuka.LFunctions.ShaBoundUnconditional` 13,139 jobs; all ten theorems standard axioms
+(`axioms-out.txt`). Needs `sysctl -w vm.max_map_count=1048576`.
