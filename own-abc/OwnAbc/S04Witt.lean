@@ -38,16 +38,58 @@ theorem truncate_pow_eq_zero {x : WittVector p R} (hx : x.coeff 0 = 0) (n : ℕ)
   rw [coeff_truncate]
   simpa using pow_coeff_eq_zero hx n i i.2
 
-/-- The finite inverse of `(1 + T)^d`. -/
+/-- The finite inverse of `(1 + x)^d` modulo `x^n`, as an integer polynomial of degree `< n`: the `d`-th power of
+the geometric series, reduced mod `x^n`. -/
+noncomputable def invPoly (n d : ℕ) : Polynomial ℤ :=
+  ((∑ i ∈ range n, (-Polynomial.X) ^ i) ^ d) %ₘ (Polynomial.X ^ n)
+
+omit [CharP R p] in
+theorem invPoly_spec (n d : ℕ) :
+    (Polynomial.X : Polynomial ℤ) ^ n ∣ (1 + Polynomial.X) ^ d * invPoly n d - 1 := by
+  set G : Polynomial ℤ := (∑ i ∈ range n, (-Polynomial.X) ^ i) ^ d
+  have hG := Polynomial.modByMonic_add_div G (Polynomial.X ^ n)
+  have h1 : (1 + Polynomial.X) * ∑ i ∈ range n, (-Polynomial.X : Polynomial ℤ) ^ i =
+      1 - (-Polynomial.X) ^ n := by
+    simpa [sub_neg_eq_add] using mul_neg_geom_sum (-Polynomial.X : Polynomial ℤ) n
+  have h2 : (Polynomial.X : Polynomial ℤ) ^ n ∣ (1 + Polynomial.X) ^ d * G - 1 := by
+    rw [← mul_pow, h1]
+    have := sub_dvd_pow_sub_pow (1 - (-Polynomial.X : Polynomial ℤ) ^ n) 1 d
+    rw [one_pow] at this
+    refine dvd_trans ?_ this
+    rw [sub_sub_cancel_left, neg_pow, dvd_neg]
+    exact dvd_mul_left _ _
+  have e : (1 + Polynomial.X) ^ d * invPoly n d - 1 =
+      ((1 + Polynomial.X) ^ d * G - 1) - Polynomial.X ^ n * ((1 + Polynomial.X) ^ d * (G /ₘ Polynomial.X ^ n)) := by
+    have : invPoly n d = G - Polynomial.X ^ n * (G /ₘ Polynomial.X ^ n) := by
+      rw [invPoly]; exact eq_sub_of_add_eq hG
+    rw [this]; ring
+  rw [e]
+  exact dvd_sub h2 (dvd_mul_right _ _)
+
+omit [CharP R p] in
+theorem coeff_invPoly_eq_zero {n d m : ℕ} (hm : n ≤ m) : (invPoly n d).coeff m = 0 := by
+  rcases Nat.eq_zero_or_pos n with rfl | hn
+  · simp [invPoly]
+  · refine Polynomial.coeff_eq_zero_of_natDegree_lt (lt_of_lt_of_le ?_ hm)
+    have := Polynomial.natDegree_modByMonic_lt ((∑ i ∈ range n, (-Polynomial.X : Polynomial ℤ) ^ i) ^ d)
+      (Polynomial.monic_X_pow (R := ℤ) n) ?_
+    · rwa [Polynomial.natDegree_X_pow] at this
+    intro h
+    have := congrArg Polynomial.natDegree h
+    simp at this
+    omega
+
+/-- The finite inverse of `(1 + T)^d` in Witt length `n`. -/
 noncomputable def invPow (T : WittVector p R) (n d : ℕ) : WittVector p R :=
-  (∑ i ∈ range n, (-T) ^ i) ^ d
+  Polynomial.aeval T (invPoly n d)
 
 theorem truncate_invPow {T : WittVector p R} (hT : T.coeff 0 = 0) (n d : ℕ) :
     truncate n ((1 + T) ^ d * invPow T n d) = 1 := by
-  have h : (1 + T) * ∑ i ∈ range n, (-T) ^ i = 1 - (-T) ^ n := by
-    simpa [sub_neg_eq_add] using mul_neg_geom_sum (-T) n
-  rw [invPow, ← mul_pow, h, map_pow, map_sub, map_one, neg_pow, map_mul, map_pow (truncate n) T n,
-    ← map_pow, truncate_pow_eq_zero hT, mul_zero, sub_zero, one_pow]
+  obtain ⟨Q, hQ⟩ := invPoly_spec n d
+  have h := congrArg (Polynomial.aeval T) hQ
+  simp only [map_sub, map_mul, map_pow, map_add, map_one, Polynomial.aeval_X] at h
+  rw [invPow, ← sub_eq_zero, ← map_one (truncate n), ← map_sub, h, map_mul, map_pow,
+    ← map_pow, truncate_pow_eq_zero hT, zero_mul]
 
 /-- Digits below `n` of `(1+T)^d · invPow` are those of `1`. -/
 theorem coeff_invPow {T : WittVector p R} (hT : T.coeff 0 = 0) (n d : ℕ) {i : ℕ} (hi : i < n) :
@@ -57,6 +99,20 @@ theorem coeff_invPow {T : WittVector p R} (hT : T.coeff 0 = 0) (n d : ℕ) {i : 
   rw [h1, coeff_truncate, coeff_truncate] at h
   exact h
 
+
+/-- Integers congruent mod `p^n` have the same first `n` Witt digits. -/
+theorem truncate_intCast_eq {a b : ℤ} {n : ℕ} (h : a ≡ b [ZMOD (p : ℤ) ^ n]) :
+    truncate n (a : WittVector p R) = truncate n (b : WittVector p R) := by
+  obtain ⟨m, hm⟩ := (Int.ModEq.dvd h.symm)
+  have hab : (a : WittVector p R) = b + (m : WittVector p R) * (p : WittVector p R) ^ n := by
+    have : a = b + m * (p : ℤ) ^ n := by linarith [hm]
+    rw [this]; push_cast; ring
+  rw [hab, map_add]
+  have h0 : truncate n ((m : WittVector p R) * (p : WittVector p R) ^ n) = 0 := by
+    ext i
+    rw [coeff_truncate]
+    simpa using mul_pow_charP_coeff_zero (m : WittVector p R) i.2
+  rw [h0, add_zero]
 
 section Teich
 

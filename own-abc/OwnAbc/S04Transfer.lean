@@ -69,7 +69,8 @@ theorem truncate_map_aevalIdentity (y : ι' → WittVector p K) (l : ι') :
 theorem map_invPow {S S' : Type} [CommRing S] [CommRing S'] [CharP S p] [CharP S' p] (f : S →+* S')
     (T : WittVector p S) (m e : ℕ) :
     WittVector.map f (invPow T m e) = invPow (WittVector.map f T) m e := by
-  simp [invPow, map_pow, map_sum, map_neg]
+  rw [invPow, invPow]
+  exact (Polynomial.aeval_algHom_apply (WittVector.map f).toIntAlgHom T (invPoly m e)).symm
 
 /-- **The evaluation transfer** (§4.2). -/
 theorem transfer (w : ι' → ℕ) (hwe : ∀ l, w (emb l) = d l) (hwt : w tv = 1) (hn : 0 < n)
