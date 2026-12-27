@@ -114,4 +114,39 @@ theorem wittMul_hom (j : ℕ) {m : Fin 2 × ℕ →₀ ℕ} (hm : m ∈ (wittMul
     Finsupp.weight (wB (p := p)) m = p ^ j :=
   weight_eq_of_scale _ _ _ (wittMul_scale (p := p) j) hm
 
+/-- The weight of the first factor's digits. -/
+def wA (v : Fin 2 × ℕ) : ℕ := if v.1 = 0 then p ^ v.2 else 0
+
+theorem wittMul_scaleA (j : ℕ) :
+    aeval (fun v : Fin 2 × ℕ => (X (some v) : MvPolynomial (Option (Fin 2 × ℕ)) ℤ) * X none ^ wA (p := p) v)
+      (wittMul p j) = X none ^ p ^ j * rename some (wittMul p j) := by
+  set c : MvPolynomial (Option (Fin 2 × ℕ)) ℤ := X none
+  set A : WittVector p (MvPolynomial (Option (Fin 2 × ℕ)) ℤ) := WittVector.mk p fun i => X (some (0, i))
+  set B : WittVector p (MvPolynomial (Option (Fin 2 × ℕ)) ℤ) := WittVector.mk p fun i => X (some (1, i))
+  have h := congrArg (fun x : WittVector p _ => x.coeff j)
+    (show (teichmuller p c * A) * B = teichmuller p c * (A * B) by ring)
+  rw [coeff_teichmuller_mul, mul_coeff, mul_coeff] at h
+  convert h using 1
+  · unfold peval
+    apply congrArg (fun f => aeval f (wittMul p j))
+    funext v
+    rcases v with ⟨b, i⟩
+    fin_cases b
+    · show X (some (0, i)) * c ^ (if (0 : Fin 2) = 0 then p ^ i else 0) = (teichmuller p c * A).coeff i
+      rw [if_pos rfl, coeff_teichmuller_mul]
+      simp [A, mul_comm]
+    · simp [B, wA]
+  · congr 1
+    unfold peval
+    rw [← aeval_X_left_apply (rename some (wittMul p j)), aeval_rename]
+    apply congrArg (fun f => aeval f (wittMul p j))
+    funext v
+    rcases v with ⟨b, i⟩
+    fin_cases b <;> simp [A, B]
+
+/-- **Witt multiplication is homogeneous of weight `p^j` in the first factor.** -/
+theorem wittMul_homA (j : ℕ) {m : Fin 2 × ℕ →₀ ℕ} (hm : m ∈ (wittMul p j).support) :
+    Finsupp.weight (wA (p := p)) m = p ^ j :=
+  weight_eq_of_scale _ _ _ (wittMul_scaleA (p := p) j) hm
+
 end OwnAbc.Step4
