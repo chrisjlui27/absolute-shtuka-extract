@@ -172,6 +172,55 @@ theorem ord_D (y : Pt p ι K) {θ : ℝ} {Q : idealMvPowerSeries K dep} (hQ : Q 
     exact hQ L' (by rw [asIdealEqP_of_wv ω hL']; linarith)
   exact hker (D_D_mem K Q I L)
 
+theorem mem_sD4_iff_support (y : Pt p ι K) (θ : ℝ) (Q : idealMvPowerSeries K dep) :
+    Q ∈ submoduleDep_4 dep K y ω θ ↔ ∀ a ∈ (algebraicIndependentEqZero dep K y Q).support, θ < asIdealEqP p ω a := by
+  rw [submoduleDep_4_def, Submodule.mem_comap, mem_restrictSupport_iff]; rfl
+
+/-- **Orders add** (T3). -/
+theorem ord_mul (hω : ∀ l, 0 ≤ ω l) (y : Pt p ι K) {a b : ℝ} {F G : idealMvPowerSeries K dep}
+    (hF : F ∈ submoduleDep_4 dep K y ω a) (hG : G ∈ submoduleDep_4 dep K y ω b) :
+    F * G ∈ submoduleDep_4 dep K y ω (a + b) := by
+  classical
+  rw [mem_sD4_iff_support] at hF hG ⊢
+  intro s hs
+  rw [map_mul] at hs
+  obtain ⟨s1, hs1, s2, hs2, rfl⟩ := Finset.mem_add.1 (support_mul _ _ hs)
+  rw [asIdealEqP_add]
+  exact add_lt_add (hF s1 hs1) (hG s2 hs2)
+
+/-- Multiplying by anything keeps the order. -/
+theorem ord_mul_left (hω : ∀ l, 0 ≤ ω l) (y : Pt p ι K) {a : ℝ} (F : idealMvPowerSeries K dep)
+    {G : idealMvPowerSeries K dep} (hG : G ∈ submoduleDep_4 dep K y ω a) :
+    F * G ∈ submoduleDep_4 dep K y ω a := by
+  classical
+  rw [mem_sD4_iff_support] at hG ⊢
+  intro s hs
+  rw [map_mul] at hs
+  obtain ⟨s1, _, s2, hs2, rfl⟩ := Finset.mem_add.1 (support_mul _ _ hs)
+  rw [asIdealEqP_add]
+  linarith [hG s2 hs2, asIdealEqP_nonneg (p := p) ω hω s1]
+
+/-- Elements of the `(k+1)`-th power of a derivative ideal whose generators vanish to order `> a` vanish to order
+`> (k+1) a`. -/
+theorem ord_pow (hω : ∀ l, 0 ≤ ω l) (ω' : ι → ℝ) (y : Pt p ι K) {a c : ℝ} {Q : idealMvPowerSeries K dep}
+    (hgen : ∀ I : ProjectiveVarietiesCondition dep, asIdealEqP p ω' I ≤ c → D p K I Q ∈ submoduleDep_4 dep K y ω a)
+    (k : ℕ) {R : idealMvPowerSeries K dep} (hR : R ∈ Iω (p := p) K ω' c Q ^ (k + 1)) :
+    R ∈ submoduleDep_4 dep K y ω ((k + 1) * a) := by
+  have hI : ∀ x ∈ Iω (p := p) K ω' c Q, x ∈ submoduleDep_4 dep K y ω a := by
+    intro x hx
+    induction hx using Submodule.span_induction with
+    | mem x hx => obtain ⟨I, hI, rfl⟩ := hx; exact hgen I hI
+    | zero => exact zero_mem _
+    | add x y _ _ hx hy => exact add_mem hx hy
+    | smul r x _ hx => rw [smul_eq_mul]; exact ord_mul_left K ω hω y r hx
+  induction k generalizing R with
+  | zero => rw [zero_add, pow_one] at hR; rw [Nat.cast_zero, zero_add, one_mul]; exact hI R hR
+  | succ k ih =>
+    rw [pow_succ] at hR
+    refine Submodule.mul_induction_on hR (fun x hx y' hy' => ?_) (fun x y hx hy => add_mem hx hy)
+    have := ord_mul K ω hω y (ih hx) (hI y' hy')
+    convert this using 2; push_cast; ring
+
 end Order
 
 end OwnAbc.Step3
