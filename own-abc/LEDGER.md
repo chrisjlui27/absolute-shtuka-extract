@@ -30,7 +30,7 @@ so they are visible in the statements, not hidden in the closure.
 | 5g | the Siegel count closes at those parameters: the harmonic Witt gain `T·H_m` pays the `20th` the depth costs | `S05Count.countClosesAtLevel` | none |
 | 5h | the geometry's composite cutoffs sit below `tower 2 (12j + 65)` (Mathlib copies of the budget composite, bounded by hand) | `S05Cutoff.cutoff_le_tower`, `Bridge.cutoff_le_tower` | none (Mathlib only; equal to the release's by `rfl`) |
 | 5b | the certificate `(X₁(X₀+X₁))^(2κ+1)` lies in the stage-2 null space for every `p > k` | `S05Certificate.certificate` (proves the release's `PrimePlaceCarrierCondition_3`) | vocabulary only (58 defs: Witt coordinates, `D`, `grpOver`, the null spaces) |
-| 3a (part) | the root count at level 0 (a level-0 polynomial with `B+1 ≤ p` roots of multiplicity `> θp^m` and degree `≤ Bθp^m` is 0); the one-variable interpolation lemma G(1) from the elimination output, with the rounding done (`e = (2m+3)M+1`, `(1+x)^k ≤ 2` for `2kx ≤ 1`; plain powers replace the Frobenius trick); the iteration of the one-digit removal (E3 from E1 and E2); and the slicing G(1) ⇒ G(d) (induction over sets of variables: the low-weight coefficients in the old variables of a shifted polynomial are one-variable polynomials in the new one, killed by G(1); then the coefficients in the new variable are killed by induction) | `S03Root.root_count` (= the release's `PrimeCharPCondition_64`), `S03G1.g1_of_elim`, `S03Iter.e3_of`, `S03Slice.slicing`, on `S03Taylor`, `S03Ideal` | vocabulary only (≤ 26 defs: Witt coordinates, `D`, the weight and order submodules, `idealDep`, the elimination statements taken as hypotheses) |
+| 3a (part) | the root count at level 0 (a level-0 polynomial with `B+1 ≤ p` roots of multiplicity `> θp^m` and degree `≤ Bθp^m` is 0); the one-variable interpolation lemma G(1) from the elimination output, with the rounding done (`e = (2m+3)M+1`, `(1+x)^k ≤ 2` for `2kx ≤ 1`; plain powers replace the Frobenius trick); the iteration of the one-digit removal (E3 from E1 and E2); the slicing G(1) ⇒ G(d) (induction over sets of variables: the low-weight coefficients in the old variables of a shifted polynomial are one-variable polynomials in the new one, killed by G(1); then the coefficients in the new variable are killed by induction); and the composition with `Ξ` (a derivative of `Q` composed with `Ξ` in Witt arithmetic has weight `≤ e₀N` and order `> θ` at each box point, by the digit-weight count for the weights and for the negated weights) | `S03Root.root_count` (= the release's `PrimeCharPCondition_64`), `S03G1.g1_of_elim`, `S03Iter.e3_of`, `S03Slice.slicing`, `S03Xi.xi_comp`, on `S03Taylor`, `S03Ideal` | vocabulary only (≤ 26 defs: Witt coordinates, `D`, the weight and order submodules, `idealDep`, the elimination statements taken as hypotheses) |
 | 4 | a coprime-divisor budget gives an integer criterion budget: extend the system by `t` and four gadget variables per stage factor, apply the coprime budget at `J' = 4kJ`, `k' = 1000k⁸`, rescale at the first prime `q` (`L = ⌈J/(c log q)⌉`), then map the original null space into the extended one (`H_E ∘ Φ`) and transfer the vanishing back from `z' ≡ y/q^e (mod p^n)` | `S04Assembly.criterionBudget_of_coprime` (21 files `S04*`) | vocabulary only (32 defs: the criterion, the coprime condition, the null spaces, Witt coordinates, `grpOver`, `ev`) |
 
 Every row above compiles against Mathlib alone except 4, 5b, 5d and 5e, which need the release's definitions to state
@@ -73,7 +73,7 @@ their propositions.
   relations vanish at `y/q^e`, their relation pieces lie in `S'`, and the assembly.
 
 **How 3a's pieces are proved (ours).** Plain math in `research/own-abc-level2/step3-math.md` (§2.3, §3, §5). The
-release's 3a is `Ξ-composition (slicing (G(1) from (E3 from (E1, E2))))`; we replaced G(1), E3, the root count and the slicing.
+release's 3a is `Ξ-composition (slicing (G(1) from (E3 from (E1, E2))))`; we replaced G(1), E3, the root count, the slicing and the composition with `Ξ`: only E1 and E2 are imported.
 `S03Taylor`/`S03Ideal`: Taylor of Taylor, Leibniz, the derivative ideals and their powers, order of vanishing via
 Taylor coefficients, orders add, derivatives cost their weight. `S03Root`: the root count. `S03G1`: G(1); it needs no
 ideal-power step, only orders of products. `S03Iter`: `D_0 = id`, our own count of the `rm` higher digits and our own
@@ -101,7 +101,7 @@ proof closure (`#audit_ours`, `check-output.txt`).
 
 | step | what it says | Lean (imported) | understood | size |
 |---|---|---|---|---|
-| 3a | Witt interpolation: vanishing on a small integer box gives vanishing at every integer Witt point. Now `Step3.wittInterpolation_own`: our root count, G(1) and iteration, our slicing, with three pieces still imported: E1 quantitative elimination (124), E2 one-digit removal (65 more), composition with `Ξ` (`hGGHspan`, 102; most of the release slicing's 62 are shared with it) | `Step3.wittInterpolation_own` (was `AbsoluteShtuka.Proof.wittInterpolation`, 288) | E2, `Ξ`: paper (`step3-math.md` §2–3); E1: paper except one step (§4') | 234 (shares E1, E2 with 3b) |
+| 3a | Witt interpolation: vanishing on a small integer box gives vanishing at every integer Witt point. Now `Step3.wittInterpolation_own`: our root count, G(1) and iteration, our slicing and composition with `Ξ`, with two pieces still imported: E1 quantitative elimination (124) and E2 one-digit removal (65 more) | `Step3.wittInterpolation_own` (was `AbsoluteShtuka.Proof.wittInterpolation`, 288) | E2: paper (`step3-math.md` §2–3); E1: paper except one step (§4') | 189 (shares E1, E2 with 3b) |
 | 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` | paper (`step3-math.md` §4'': E3, ideal-power descent by Frobenius slicing, graded part, Lucas extraction), except the generic-projection lemma it shares with E1 | 288 |
 | 5a | Siegel count: a nonzero auxiliary form with the prescribed vanishing exists | `auxiliaryForm` | paper (§5; the closing inequality is now ours, 5g) | 225 |
 | 5a+3b | count + elimination give a nonzero `h` in the stage spaces | `stageSpaceNonzero` | paper | 420 |
@@ -111,9 +111,9 @@ proof closure (`#audit_ours`, `check-output.txt`).
 | 11 | a flat certificate gives the datum | `step11_existence_of_flat` | ℓ-adic price paper; rank as far-field slope, Gaussian chain law, assembly of the 34 fields (≈5,900 decls) **no** | 7,218 |
 
 Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,204 (16,206 before 3a's
-pieces, 16,272 before step 4 became ours), of which steps 7 and 3a together are 16,041 (`criterionBudget_of_datum`,
-16,043 before the slicing, 16,077 before 3a's pieces); `Chain.existence` 10,496; `abc` 24,696 (24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
-pieces). 3a's own count fell from 288 to 234 (240 before the slicing), but `abc_of_datum` only by 2, because 3b (still imported) shares the
+pieces, 16,272 before step 4 became ours), of which steps 7 and 3a together are 16,040 (`criterionBudget_of_datum`,
+16,043 before the slicing and `Ξ`, 16,077 before 3a's pieces); `Chain.existence` 10,496; `abc` 24,696 (24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
+pieces). 3a's own count fell from 288 to 189 (240 before the slicing and `Ξ`), but `abc_of_datum` only by 2, because 3b (still imported) shares the
 elimination engine and step 7's closure overlaps the rest. Our own steps add none.
 (Release counts dropped by a few on Dec 27: auto-generated equation lemmas such as `aevalIdentity.eq_1`, `grpOver.eq_1`,
 `ev.eq_1` and `submoduleDep_3.eq_1` used to be created by our own `rw`/`simp` calls and then counted, sometimes only
@@ -144,7 +144,7 @@ on paper removed.
    monic relation in the box ideal (`monicMemI`, `leadingCoeffDistinct`, statements only). Both are Noether
    normalisation in shape; everything else in 3a and 3b is now understood (`step3-math.md` §4', §4'').
 
-Understood on paper but not yet written by us in Lean (next to make ours): the rest of 3a (`Ξ`, E2), 3b's
+Understood on paper but not yet written by us in Lean (next to make ours): the rest of 3a (E2), 3b's
 descent and extraction, and the 5a count. (5h, 5b and 4 were made ours on Dec 27; 3a's root count, G(1) and
 iteration too.)
 

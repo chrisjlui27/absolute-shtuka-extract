@@ -1,4 +1,4 @@
-# Output of `lake build OwnAbc.Check` (Dec 27 2026, late, after the slicing became ours; theorem name lists elided). Needed vm.max_map_count above 65530 to load.
+# Output of `lake build OwnAbc.Check` (Dec 27 2026, late, after the slicing became ours; theorem name lists elided). The xi_comp, wittInterpolation_own and criterionBudget_of_datum lines are from a re-audit in the same import context after `Ξ` was wired in. Needed vm.max_map_count above 65530 to load.
 'OwnAbc.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OwnAbc.abc_of_datum' depends on axioms: [propext, Classical.choice, Quot.sound]
 OwnAbc.abc_of_radicalBound: closure 16836 constants; repository non-theorem constants 0; repository theorems 0
@@ -26,6 +26,7 @@ OwnAbc.Step3.primeCharPCondition_64: closure 24971 constants; repository non-the
 OwnAbc.Step3.g1_of_elim: closure 27354 constants; repository non-theorem constants 26; repository theorems 0
 OwnAbc.Step3.e3_of: closure 17446 constants; repository non-theorem constants 24; repository theorems 0
 OwnAbc.Step3.slicing: closure 24991 constants; repository non-theorem constants 22; repository theorems 0
+OwnAbc.Step3.xi_comp: closure 18008 constants; repository non-theorem constants 24; repository theorems 0
 AbsoluteShtuka.Proof.countingFits: closure 26947 constants; repository non-theorem constants 11; repository theorems 2
 AbsoluteShtuka.Proof.cutoff_le_tower: closure 5417 constants; repository non-theorem constants 79; repository theorems 10
 AbsoluteShtuka.Proof.auxiliaryForm: closure 41230 constants; repository non-theorem constants 320; repository theorems 225
@@ -33,7 +34,7 @@ AbsoluteShtuka.Proof.wittElimination: closure 41032 constants; repository non-th
 AbsoluteShtuka.Proof.stageSpaceNonzero: closure 50498 constants; repository non-theorem constants 772; repository theorems 420
 AbsoluteShtuka.Proof.certificate_mem_nullSpace: closure 24738 constants; repository non-theorem constants 187; repository theorems 129
 AbsoluteShtuka.Proof.wittInterpolation: closure 41032 constants; repository non-theorem constants 520; repository theorems 288
-OwnAbc.Step3.wittInterpolation_own: closure 37338 constants; repository non-theorem constants 396; repository theorems 234
+OwnAbc.Step3.wittInterpolation_own: closure 37198 constants; repository non-theorem constants 374; repository theorems 189
 OwnAbc.Step3.e1_imported: closure 35004 constants; repository non-theorem constants 310; repository theorems 124
 OwnAbc.Step3.e2_imported: closure 36760 constants; repository non-theorem constants 366; repository theorems 189
 Arithmetic.WittCoordinateVanishing.hGGHspan: closure 21048 constants; repository non-theorem constants 83; repository theorems 102
@@ -49,7 +50,7 @@ AbsoluteShtuka.Proof.rootPrimeData_of_lifts: closure 96494 constants; repository
 AbsoluteShtuka.Proof.scaleChoice: closure 16090 constants; repository non-theorem constants 9; repository theorems 3
 AbsoluteShtuka.Proof.goodPrimeSelection_of_geometry: closure 101534 constants; repository non-theorem constants 9720; repository theorems 13943
 AbsoluteShtuka.Proof.criterionBudget_of_geometry: closure 110951 constants; repository non-theorem constants 12985; repository theorems 16143
-OwnAbc.criterionBudget_of_datum: closure 110787 constants; repository non-theorem constants 12560; repository theorems 16041
+OwnAbc.criterionBudget_of_datum: closure 110818 constants; repository non-theorem constants 12559; repository theorems 16040
 AbsoluteShtuka.Chain.step8_dualNumber: closure 48387 constants; repository non-theorem constants 4805; repository theorems 2530
 AbsoluteShtuka.Chain.step10_flat_of_lowerBound: closure 51425 constants; repository non-theorem constants 706; repository theorems 989
 AbsoluteShtuka.Chain.step11_existence_of_flat: closure 86132 constants; repository non-theorem constants 5084; repository theorems 7218
