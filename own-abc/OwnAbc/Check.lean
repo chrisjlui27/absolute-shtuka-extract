@@ -42,6 +42,14 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Step3.teichSum_coeff_one
 #audit_ours OwnAbc.Step3.pow_identity
 #audit_ours OwnAbc.Step3.input17
+#audit_ours OwnAbc.Step5A.count_lt
+#audit_ours OwnAbc.Step5A.siegel'
+#audit_ours OwnAbc.Step5A.frame_own
+#audit_ours OwnAbc.Step5A.chartImpl_own
+#audit_ours OwnAbc.Step5A.existence_own
+#audit_ours OwnAbc.Step5A.chartDiv_own
+#audit_ours OwnAbc.Step5A.deriv_own
+#audit_ours OwnAbc.Step5A.auxiliaryForm_own
 
 -- imported: the size of what each brings in (repository theorems in its closure)
 #audit_ours AbsoluteShtuka.Proof.countingFits
@@ -49,6 +57,7 @@ import OwnAbc.Audit
 #audit_ours AbsoluteShtuka.Proof.auxiliaryForm
 #audit_ours AbsoluteShtuka.Proof.wittElimination
 #audit_ours AbsoluteShtuka.Proof.stageSpaceNonzero
+#audit_ours ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue
 #audit_ours AbsoluteShtuka.Proof.certificate_mem_nullSpace
 #audit_ours AbsoluteShtuka.Proof.wittInterpolation
 #audit_ours OwnAbc.Step3.wittInterpolation_own

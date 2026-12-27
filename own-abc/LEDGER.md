@@ -1,6 +1,6 @@
 # Our own abc proof, level 2: the ledger
 
-*Dec 26 2026, updated Dec 27 (steps 5h, 5b and 4 made ours; steps 3a and 3b ours except E1 and the reduction lemma; the elimination engine and 3b studied). Thread "Make understood abc steps our own". Lean 4.34.1,
+*Dec 26 2026, updated Dec 27 (steps 5h, 5b, 4 and 5a made ours; steps 3a and 3b ours except E1 and the reduction lemma; the elimination engine and 3b studied). Thread "Make understood abc steps our own". Lean 4.34.1,
 Mathlib d13f23b, the archive tree of this repo.*
 
 **What this is.** abc, compiled along the project's 11-step readable chain, with every step marked **ours** or
@@ -32,9 +32,10 @@ so they are visible in the statements, not hidden in the closure.
 | 5b | the certificate `(X₁(X₀+X₁))^(2κ+1)` lies in the stage-2 null space for every `p > k` | `S05Certificate.certificate` (proves the release's `PrimePlaceCarrierCondition_3`) | vocabulary only (58 defs: Witt coordinates, `D`, `grpOver`, the null spaces) |
 | 3a (part) | the root count at level 0 (a level-0 polynomial with `B+1 ≤ p` roots of multiplicity `> θp^m` and degree `≤ Bθp^m` is 0); the one-variable interpolation lemma G(1) from the elimination output, with the rounding done (`e = (2m+3)M+1`, `(1+x)^k ≤ 2` for `2kx ≤ 1`; plain powers replace the Frobenius trick); the iteration of the one-digit removal (E3 from E1 and E2); the slicing G(1) ⇒ G(d) (induction over sets of variables: the low-weight coefficients in the old variables of a shifted polynomial are one-variable polynomials in the new one, killed by G(1); then the coefficients in the new variable are killed by induction); and the composition with `Ξ` (a derivative of `Q` composed with `Ξ` in Witt arithmetic has weight `≤ e₀N` and order `> θ` at each box point, by the digit-weight count for the weights and for the negated weights) | `S03Root.root_count` (= the release's `PrimeCharPCondition_64`), `S03G1.g1_of_elim`, `S03Iter.e3_of`, `S03Slice.slicing`, `S03Xi.xi_comp`, on `S03Taylor`, `S03Ideal` | vocabulary only (≤ 26 defs: Witt coordinates, `D`, the weight and order submodules, `idealDep`, the elimination statements taken as hypotheses) |
 | 3a, 3b (input 17) | an irreducible polynomial in the Witt coordinates over an algebraically closed `K` of characteristic `p` has a nonzero level-0 derivative: `D_(l,j)^p = D_(l,j+1)` (perturb the generic point by `p` Teichmüller vectors at digit `j` and read off the coefficient of `ε_0⋯ε_(p−1)` twice: one `ε` at a time gives `D_(l,j)^p`, in one go the digits of `[ε_0]+…+[ε_(p−1)]` are homogeneous of degree `p^i` and the multilinear coefficient of the second is `−(p−1)! = 1` by the ghost equation and Wilson); so all digit derivatives vanish; they are derivations, unitriangular against the partial derivatives; so every exponent is divisible by `p` and `F` is a `p`-th power | `S03I17.input17` (on `S03I17a`, `S03I17b`; replaces the release's `pushNotInProof_2`) | vocabulary only (≤ 14 defs: Witt coordinates, `D`, `ev`) |
+| 5a | the auxiliary form: a nonzero `P` of degree `N p^m`, `x`- and `y`-degree `≥ (D+i)p^m`, whose derivatives `D_I P` vanish to order `(e−1)D − (e+m+1)·wt I` at the three charts `σ_v` for every `p ∤ e`. Existence by a weighted Siegel lemma (unknowns and conditions indexed by Witt tails, count closed by `count_lt`); the chart bound becomes `t_0`-divisibility through 1-units (`w^(p^m) ≡ 1`), roots for `p ∤ e` and an injective monomial substitution; derivatives by a Teichmüller perturbation `Y = [t_0^(e+m)]·W` and Taylor | `S05A.auxiliaryForm_own` (= the release's `PrimeCharPCondition_6`; files `S05ACount`, `S05AWitt`, `S05ASiegel`, `S05ATri`, `S05AMono`, `S05AExist`, `S05AUnit`, `S05AChart`, `S05ADeriv`, `S05A`) | vocabulary only (≤ 46 defs: Witt coordinates, `ev`, `D`, the action and chart maps, the weight and chart submodules) |
 | 4 | a coprime-divisor budget gives an integer criterion budget: extend the system by `t` and four gadget variables per stage factor, apply the coprime budget at `J' = 4kJ`, `k' = 1000k⁸`, rescale at the first prime `q` (`L = ⌈J/(c log q)⌉`), then map the original null space into the extended one (`H_E ∘ Φ`) and transfer the vanishing back from `z' ≡ y/q^e (mod p^n)` | `S04Assembly.criterionBudget_of_coprime` (21 files `S04*`) | vocabulary only (32 defs: the criterion, the coprime condition, the null spaces, Witt coordinates, `grpOver`, `ev`) |
 
-Every row above compiles against Mathlib alone except 3a, input 17, 4, 5b, 5d and 5e, which need the release's definitions to state
+Every row above compiles against Mathlib alone except 3a, input 17, 4, 5a, 5b, 5d and 5e, which need the release's definitions to state
 their propositions.
 
 **How 5b is proved (ours).** Six files, each audited at 0 release theorems:
@@ -54,6 +55,32 @@ their propositions.
   of coordinates. So `(b(a+b))^(2κ+1) = h·A + ℓ^(3κ+2)·B`.
 * `S05Certificate`: Frobenius-lifting commutes with renaming and turns degree into weight; assembly into the
   stage-2 null space.
+
+**How 5a is proved (ours).** Plain math in `research/own-abc-level2/step5a-math.md`. Each file audited at 0:
+* `S05ACount` (Mathlib only): the count. Unknowns are monomials `x_0^c₀ y_0^c₁` times Witt tails `α, β` (`ht`, `wt`);
+  conditions are the low-`x`-degree monomials and the chart monomials; `count_lt` is the weighted inequality
+  `q·(Σ_conditions x^wt) < Σ_unknowns x^wt` (geometric tails, `Σ_g x^g` against `exp(log)`).
+* `S05ASiegel`: a weighted Siegel lemma: conditions triangular against unknowns in a weight, with fewer conditions
+  than unknowns counted by `x^weight`, have a nonzero common solution.
+* `S05AWitt`, `S05ATri`: digits at arbitrary levels `L n`; in characteristic `p` the index weight `j p^j` survives
+  Witt products (`V^i[a]·V^k[b] = V^(i+k)[a^(p^k) b^(p^i)]`; false over `ℤ`). So the matrix action and the chart
+  are triangular (`frame_own` = `_98`, `chartImpl_own` = `_97`).
+* `S05AMono`, `S05AExist`: monomials from tails, and existence (`existence_own` = `_141`).
+* `S05AUnit`: 1-units in characteristic `p`: `(1 + x)^p − 1 ∈ V^(k+1)` for `x ∈ V^k`, so `w^(p^m) ≡ 1` on digits `≤ m`
+  and `w ≡ (w^f)^e` when `e f ≡ 1 (mod p^m)`; `[c]·w` has digits `c^(p^n) w_n`.
+* `S05AChart`: chart bound ⇒ `t_0^g ∣ Q(t^e u, s)` (`chartDiv_own` = `_126`): the substitution
+  `t_j ↦ t_0^(p^j) t_j`, `u_j ↦ u_0^(p^j) u_j` is injective on exponents and turns `Q(t^e u, s)` into the chart
+  evaluated at `x_0 = t_0^e u_0`, `x_j = ρ_j`, `ρ = τ υ^f`; a weight `W(t_0) = −1`, `W(t_j) = p^j` finishes.
+* `S05ADeriv`: derivatives (`deriv_own` = `_78`). `t^e` divides `[t_0]^(e+m)` up to digit `m` by the ring identity
+  `a^(e+m) ∈ ((a+x)^e, x^(m+1))` (`x = t − [t_0] ∈ VW`); the perturbation `Y = [t_0^(e+m)]·W` is a substitution
+  fixing `t`, and Taylor reads off `λ^(mdeg I)·(D_I P)(Z)` as the coefficient of `W^I`. (This replaces the memo's
+  substitution argument for this step.)
+* `S05A`: assembly with `B'_v = 1, swap, [[1,−1],[0,1]]` (`auxiliaryForm_own` = `_6`).
+
+**Release proofs read for step 5a.** None while writing it: only statements (`Chart.lean`, the definitions in
+`DisjointUnion.lean` and `Submodule.lean`, `TightAtom.sig`) and the file and lemma names of `DiteTrueWittVector.lean`
+(which show the release also uses `e f ≡ 1 (mod p^m)` and a monomial map). After 5a was done we read
+`SizeValue.lean` (the 5a+3b glue, `sizeValue`, still imported).
 
 **How 4 is proved (ours).** Plain math in `research/own-abc-level2/step4-math.md`. Files, each in the audit of
 `criterionBudget_of_coprime` (0 release theorems):
@@ -105,18 +132,17 @@ proof closure (`#audit_ours`, `check-output.txt`).
 |---|---|---|---|---|
 | 3a | Witt interpolation: vanishing on a small integer box gives vanishing at every integer Witt point. Now `Step3.wittInterpolation_own`: our root count, G(1) and iteration, our slicing and composition with `Ξ`, and our E2 one-digit removal (`Step3.e2_of`: T5, derivatives keep downward-closed supports, factors of supported polynomials, extreme weights add, an irreducible factor whose low derivatives lie in a prime, the resultant step; each at 0) with our input 17 (`Step3.input17`, 0). Still imported: E1 quantitative elimination (124) | `Step3.wittInterpolation_own` (was `AbsoluteShtuka.Proof.wittInterpolation`, 288) | E2: paper (`step3-math.md` §3); E1: paper except one step (§4'). Release proofs read for E2: `OutPrime.lean` (same induction as ours), `LeftNeZeroOfMulRightNeZeroOfMul.lean` (same degree argument). For input 17: `PushNot.lean` (outline) and the statements of `PderivEqZero.lean`; the release gets `D^p = D_next` from Artin–Hasse identities, ours from `p` Teichmüller perturbations and Wilson | 124 = E1 only (181 before input 17) |
 | 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` → now `Step3.wittElimination_own`: E3, the ideal-power descent `Step3.descent` (pigeonhole on exponents, `q`-slices, Frobenius roots), the graded part `Step3.graded`, the homogeneous extraction `Step3.extract` and the descent from `K̄` `Step3.closure_descent` ours, 0 release theorems each. E2 and its input 17 ours too. Still imported: E1 and the reduction lemma `varArithmeticHouse` (from the generic-projection lemma, item 5) | paper (`step3-math.md` §4''), except the generic-projection lemma it shares with E1. Release proofs read: `EvalGtLow.lean`, `Slice.lean`, `AlgebraicClosureCharP.lean` (the last after the step was understood; same linear functional) | 125 (was 288; 182 before input 17): E1 (124) and `primeOut`'s input `varArithmeticHouse` |
-| 5a | Siegel count: a nonzero auxiliary form with the prescribed vanishing exists | `auxiliaryForm` | paper (§5; the closing inequality is now ours, 5g) | 225 |
-| 5a+3b | count + elimination give a nonzero `h` in the stage spaces | `stageSpaceNonzero` | paper | 420 |
+| 5a+3b | count + elimination give a nonzero `h` in the stage spaces: the glue `sizeValue` (5a's `P` and 3b's `h` are now ours; was `stageSpaceNonzero`, 420) | `ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue` | paper (read: `SizeValue.lean`) | 85 |
 | 7 | the datum gives the coprime budget (with 3a): Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,143 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
 | 8 | crossings are not cheap (`dualNumber_3`) | `AbsoluteShtuka.Chain.step8_dualNumber` | parity endgame ours (earlier threads, 9 decls); universality (≈3,185 decls) **no** | 2,530 |
 | 9–10 | LB ⇔ a flat exists; LB gives a Liouville flat certificate | `step10_flat_of_lowerBound` | TFAE and compactness paper; duality paper given a toolkit; four-point ⇒ flat sketch (gap: CN for valuation metrics); gadget bound sketch (rigidity lemma) | 989 |
 | 11 | a flat certificate gives the datum | `step11_existence_of_flat` | ℓ-adic price paper; rank as far-field slope, Gaussian chain law, assembly of the 34 fields (≈5,900 decls) **no** | 7,218 |
 
-Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,160 (16,166 before input 17, 16,174 before E2, 16,177 before 3b's descents, 16,179 before 3b's graded part, 16,204 before 3b's extraction, 16,206 before 3a's
+Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,039 (16,160 before 5a, 16,166 before input 17, 16,174 before E2, 16,177 before 3b's descents, 16,179 before 3b's graded part, 16,204 before 3b's extraction, 16,206 before 3a's
 pieces, 16,272 before step 4 became ours), of which steps 7 and 3a together are 16,026 (`criterionBudget_of_datum`, 16,032 before input 17, 16,040 before E2,
-16,043 before the slicing and `Ξ`, 16,077 before 3a's pieces); `Chain.existence` 10,496; `abc` 24,652 (24,658 before input 17, 24,666 before E2, 24,669 before 3b's descents, 24,671 before 3b's graded part, 24,696 before 3b's extraction, 24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
+16,043 before the slicing and `Ξ`, 16,077 before 3a's pieces); `Chain.existence` 10,496; `abc` 24,531 (24,652 before 5a, 24,658 before input 17, 24,666 before E2, 24,669 before 3b's descents, 24,671 before 3b's graded part, 24,696 before 3b's extraction, 24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
 pieces). 3a's own count fell from 288 to 124 (E1 alone) and 3b's from 288 to 125, but `abc_of_datum` only by about 45, because
-step 7's closure (still imported) overlaps most of what they used. Our own steps add none.
+step 7's closure (still imported) overlaps most of what they used; 5a (225 on its own) took `abc_of_datum` down by 121. Our own steps add none.
 (Release counts dropped by a few on Dec 27: auto-generated equation lemmas such as `aevalIdentity.eq_1`, `grpOver.eq_1`,
 `ev.eq_1` and `submoduleDep_3.eq_1` used to be created by our own `rw`/`simp` calls and then counted, sometimes only
 when every module is loaded; our proofs now state those unfoldings as our own `rfl` lemmas instead.) Steps 3–5's imported pieces together are
@@ -146,8 +172,8 @@ on paper removed.
    monic relation in the box ideal (`monicMemI`, `leadingCoeffDistinct`, statements only). Both are Noether
    normalisation in shape; everything else in 3a and 3b is now understood (`step3-math.md` §4', §4'').
 
-Understood on paper but not yet written by us in Lean (next to make ours): the 5a count.
-(5h, 5b and 4 were made ours on Dec 27; so were all of 3a and 3b except E1 and the reduction lemma, input 17 included.)
+Understood on paper but not yet written by us in Lean (next to make ours): the 5a+3b glue `sizeValue` (85).
+(5h, 5b, 4 and 5a were made ours on Dec 27; so were all of 3a and 3b except E1 and the reduction lemma, input 17 included.)
 
 ## What this does not claim
 

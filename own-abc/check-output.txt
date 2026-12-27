@@ -71,3 +71,18 @@ OwnAbc.Step3.teichSum_coeff_one: closure 18581 constants; repository non-theorem
 OwnAbc.Step3.pow_identity: closure 27907 constants; repository non-theorem constants 12; repository theorems 0: []
 OwnAbc.Step3.input17: closure 28171 constants; repository non-theorem constants 14; repository theorems 0: []
 (Dec 27 re-audit after input 17: e2_own and wittInterpolation_own 124 = E1, wittElimination_own 125, criterionBudget_of_datum 16026, abc_of_datum 16160, abc 24652.)
+(Dec 27 night, after step 5a became ours; same import context as Check:)
+'OwnAbc.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.abc_of_datum' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.Step5A.count_lt: closure 27016 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.Step5A.siegel': closure 28290 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.Step5A.frame_own: closure 20112 constants; repository non-theorem constants 14; repository theorems 0
+OwnAbc.Step5A.chartImpl_own: closure 20130 constants; repository non-theorem constants 14; repository theorems 0
+OwnAbc.Step5A.existence_own: closure 40420 constants; repository non-theorem constants 25; repository theorems 0
+OwnAbc.Step5A.chartDiv_own: closure 20318 constants; repository non-theorem constants 18; repository theorems 0
+OwnAbc.Step5A.deriv_own: closure 17981 constants; repository non-theorem constants 22; repository theorems 0
+OwnAbc.Step5A.auxiliaryForm_own: closure 40661 constants; repository non-theorem constants 46; repository theorems 0
+ExplicitBounds.EffectiveInequalities.RationalAbc.sizeValue: closure 26024 constants; repository non-theorem constants 104; repository theorems 85
+OwnAbc.criterionBudget_of_datum: closure 110945 constants; repository non-theorem constants 12536; repository theorems 16026
+OwnAbc.abc_of_datum: closure 112262 constants; repository non-theorem constants 12642; repository theorems 16039
+OwnAbc.abc: closure 134780 constants; repository non-theorem constants 22046; repository theorems 24531
