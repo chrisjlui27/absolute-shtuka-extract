@@ -1,4 +1,4 @@
-# Output of `lake build OwnAbc.Check` (Dec 26 2026; theorem name lists elided). Needed vm.max_map_count above 65530 to load.
+# Output of `lake build OwnAbc.Check` (Dec 27 2026; theorem name lists elided). Needed vm.max_map_count above 65530 to load.
 'OwnAbc.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OwnAbc.abc_of_datum' depends on axioms: [propext, Classical.choice, Quot.sound]
 OwnAbc.abc_of_radicalBound: closure 16836 constants; repository non-theorem constants 0; repository theorems 0
@@ -17,14 +17,17 @@ OwnAbc.Bridge.radicalBounds_give_abc: closure 16845 constants; repository non-th
 OwnAbc.Bridge.smallRadicalEncoding: closure 17821 constants; repository non-theorem constants 19; repository theorems 0
 OwnAbc.Bridge.encodingPolynomialsAdmissible: closure 16899 constants; repository non-theorem constants 13; repository theorems 0
 OwnAbc.Bridge.parametersAdmissible: closure 3998 constants; repository non-theorem constants 11; repository theorems 0
+OwnAbc.Cutoff.cutoff_le_tower: closure 5372 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.Bridge.cutoff_le_tower: closure 5399 constants; repository non-theorem constants 25; repository theorems 0
+OwnAbc.Certificate.certificate: closure 23236 constants; repository non-theorem constants 59; repository theorems 0
 AbsoluteShtuka.Proof.countingFits: closure 26947 constants; repository non-theorem constants 11; repository theorems 2
 AbsoluteShtuka.Proof.cutoff_le_tower: closure 5417 constants; repository non-theorem constants 79; repository theorems 10
 AbsoluteShtuka.Proof.auxiliaryForm: closure 41230 constants; repository non-theorem constants 320; repository theorems 225
 AbsoluteShtuka.Proof.wittElimination: closure 41032 constants; repository non-theorem constants 520; repository theorems 288
 AbsoluteShtuka.Proof.stageSpaceNonzero: closure 50498 constants; repository non-theorem constants 772; repository theorems 420
-AbsoluteShtuka.Proof.certificate_mem_nullSpace: closure 24738 constants; repository non-theorem constants 187; repository theorems 130
+AbsoluteShtuka.Proof.certificate_mem_nullSpace: closure 24738 constants; repository non-theorem constants 187; repository theorems 129
 AbsoluteShtuka.Proof.wittInterpolation: closure 41032 constants; repository non-theorem constants 520; repository theorems 288
-AbsoluteShtuka.Proof.criterionBudget_of_coprime: closure 40138 constants; repository non-theorem constants 373; repository theorems 138
+AbsoluteShtuka.Proof.criterionBudget_of_coprime: closure 40138 constants; repository non-theorem constants 373; repository theorems 137
 AbsoluteShtuka.Proof.coprimeBudget_of_ruleBudget: closure 37952 constants; repository non-theorem constants 759; repository theorems 478
 AbsoluteShtuka.Proof.ruleBudget_of_goodPrimes: closure 34599 constants; repository non-theorem constants 206; repository theorems 113
 AbsoluteShtuka.Proof.digitModelPinch: closure 80199 constants; repository non-theorem constants 3566; repository theorems 4287
@@ -34,10 +37,10 @@ AbsoluteShtuka.Proof.liftFamily: closure 95878 constants; repository non-theorem
 AbsoluteShtuka.Proof.rootPrimeData_of_lifts: closure 96494 constants; repository non-theorem constants 7662; repository theorems 11982
 AbsoluteShtuka.Proof.scaleChoice: closure 16090 constants; repository non-theorem constants 9; repository theorems 3
 AbsoluteShtuka.Proof.goodPrimeSelection_of_geometry: closure 101534 constants; repository non-theorem constants 9720; repository theorems 13943
-AbsoluteShtuka.Proof.criterionBudget_of_geometry: closure 110951 constants; repository non-theorem constants 12985; repository theorems 16144
+AbsoluteShtuka.Proof.criterionBudget_of_geometry: closure 110951 constants; repository non-theorem constants 12985; repository theorems 16143
 AbsoluteShtuka.Chain.step8_dualNumber: closure 48387 constants; repository non-theorem constants 4805; repository theorems 2530
 AbsoluteShtuka.Chain.step10_flat_of_lowerBound: closure 51425 constants; repository non-theorem constants 706; repository theorems 989
 AbsoluteShtuka.Chain.step11_existence_of_flat: closure 86132 constants; repository non-theorem constants 5084; repository theorems 7218
 AbsoluteShtuka.Chain.existence: closure 97064 constants; repository non-theorem constants 10495; repository theorems 10496
-OwnAbc.abc_of_datum: closure 111836 constants; repository non-theorem constants 13397; repository theorems 16303
-OwnAbc.abc: closure 134338 constants; repository non-theorem constants 22801; repository theorems 24795
+OwnAbc.abc_of_datum: closure 111929 constants; repository non-theorem constants 13276; repository theorems 16272
+OwnAbc.abc: closure 134452 constants; repository non-theorem constants 22680; repository theorems 24764

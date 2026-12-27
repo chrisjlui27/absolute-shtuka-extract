@@ -65,14 +65,16 @@ proof closure (`#audit_ours`, `check-output.txt`).
 | 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` | paper (§3, track 48, lift-elimination memo) | 288 |
 | 5a | Siegel count: a nonzero auxiliary form with the prescribed vanishing exists | `auxiliaryForm` | paper (§5; the closing inequality is now ours, 5g) | 225 |
 | 5a+3b | count + elimination give a nonzero `h` in the stage spaces | `stageSpaceNonzero` | paper | 420 |
-| 4 | coprime-divisor budget ⇒ integer criterion budget (two primes `q` then `p`, `q`-adic rescaling) | `criterionBudget_of_coprime` | paper (§4) | 138 |
-| 7 | the datum gives the criterion budget: Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,144 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
+| 4 | coprime-divisor budget ⇒ integer criterion budget (two primes `q` then `p`, `q`-adic rescaling) | `criterionBudget_of_coprime` | paper (§4) | 137 |
+| 7 | the datum gives the criterion budget: Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,143 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
 | 8 | crossings are not cheap (`dualNumber_3`) | `AbsoluteShtuka.Chain.step8_dualNumber` | parity endgame ours (earlier threads, 9 decls); universality (≈3,185 decls) **no** | 2,530 |
 | 9–10 | LB ⇔ a flat exists; LB gives a Liouville flat certificate | `step10_flat_of_lowerBound` | TFAE and compactness paper; duality paper given a toolkit; four-point ⇒ flat sketch (gap: CN for valuation metrics); gadget bound sketch (rigidity lemma) | 989 |
 | 11 | a flat certificate gives the datum | `step11_existence_of_flat` | ℓ-adic price paper; rank as far-field slope, Gaussian chain law, assembly of the 34 fields (≈5,900 decls) **no** | 7,218 |
 
-Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,303, of which step 7 alone
-is 16,144; `Chain.existence` 10,496; `abc` 24,795. Our own steps add none. Steps 3–5's imported pieces together are
+Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,272, of which step 7 alone
+is 16,143; `Chain.existence` 10,496; `abc` 24,764 (was 24,795 before 5h and 5b became ours). Our own steps add none.
+(Several release counts dropped by one on Dec 27: the auto-generated equation lemma `aevalIdentity.eq_1` used to be
+created by our own `simp` calls and then counted; our proofs now state those digits by `rfl` instead.) Steps 3–5's imported pieces together are
 under 1,000. So the readable half (steps 1–5) is now almost entirely ours or understood on paper, and the weight sits
 in step 7 and in existence. For comparison, the release's own proof of 5g (`countingFits`) has 2 repository
 theorems; ours replaces it with 0.
