@@ -69,7 +69,7 @@ variable {ι : Type} (K : Type) [Field K] (m : ℕ)
 
 theorem grpOver_X (l : ι) :
     grpOver p (fun _ : ι => m + 1) K (X l) = X ⟨(l, 0), Nat.succ_pos m⟩ ^ p ^ m := by
-  simp [grpOver, aevalIdentity]
+  simp [grpOver, aevalIdentity_coeff]
 
 end GrpOver
 

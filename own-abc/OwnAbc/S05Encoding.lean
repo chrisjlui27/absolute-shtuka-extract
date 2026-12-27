@@ -234,7 +234,7 @@ theorem ψ_mem {γ : ℝ} {Q : idealMvPowerSeries K (depInProof 3 (m + 1))}
 theorem ψ_X : ψ p K r m v e (X (succPos m)) = X ⟨(.inr (.inr (v, e)), 0), Nat.succ_pos m⟩ := by
   simp only [ψ, ev, aeval_X]
   show (zψ p K r m v e 1).coeff 0 = _
-  simp [zψ, aevalIdentity]
+  simp [zψ, aevalIdentity_coeff]
 
 theorem ψ_mem_span (G : ℕ) {s γ : ℝ} (hG : (G : ℝ) ≤ s) {Q : idealMvPowerSeries K (depInProof 3 (m + 1))}
     (hQ : Q ∈ submoduleInProof_101 p K m s) (hQ' : Q ∈ polyF (wW p (depInProof 3 (m + 1)) 1) γ) :
@@ -301,7 +301,7 @@ theorem truncate_zψ (v : Fin 3) (e : Fin r) (j : Fin 3) (n : ℕ) (hn : n ≤ m
       WittVector.truncate n (zψ p K r m v e j) := by
   refine truncate_eq p n fun t ht => ?_
   rw [WittVector.map_coeff]
-  simp only [aevalIdentity, WittVector.coeff_mk, dif_pos (lt_of_lt_of_le ht hn)]
+  simp only [aevalIdentity_coeff, dif_pos (lt_of_lt_of_le ht hn)]
   exact aeval_X (R := K) _ _
 
 /-- **The split.** `(a, b) = ψ(sig v (e+1)) + ρ` with `ρ` the place carrier in one slot. -/

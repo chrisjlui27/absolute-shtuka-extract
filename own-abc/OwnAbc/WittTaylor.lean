@@ -46,13 +46,18 @@ theorem natDegreeBound_eq (v : elimInr dep) :
 theorem natDegreeBound_nonneg (v : elimInr dep) : 0 ≤ natDegreeBound p v := by
   unfold natDegreeBound; positivity
 
+/-- The digits of the identity Witt point (stated by `rfl`, so that no release equation lemma is used). -/
+theorem aevalIdentity_coeff (K : Type) [CommRing K] (l : ι) (j : ℕ) :
+    (aevalIdentity p dep K l).coeff j =
+      (if h : j < dep l then X (⟨(l, j), h⟩ : elimInr dep) else 0 : idealMvPowerSeries K dep) := by
+  rfl
+
 /-- The digits of the identity Witt point. -/
 theorem aevalIdentity_digitsIn (K : Type) [CommRing K] (ω : ι → ℝ) (l : ι) :
     DigitsIn p (polyFil (elimInr dep) K (wW p dep ω)) (ω l * ((p : ℝ) / (p : ℝ) ^ dep l))
       (aevalIdentity p dep K l) := by
   intro i
-  unfold aevalIdentity
-  rw [WittVector.coeff_mk]
+  rw [aevalIdentity_coeff]
   split_ifs with h
   · refine (polyFil _ K _).mono (le_of_eq ?_) (X_mem_polyF (R := K) (wW p dep ω) ⟨(l, i), h⟩)
     simp only [wW, natDegreeBound]; rw [pow_succ]; ring
@@ -149,7 +154,7 @@ theorem D_mem (ω : ι → ℝ) (hω : ∀ l, 0 ≤ ω l) (γ : ℝ) (P : idealM
     refine add_mem' T hc (fun i => ?_) (fun i => ?_)
     · simp only [Pt.map, WittVector.map_coeff]
       exact C_mem_taylorF _ _ (aevalIdentity_digitsIn p dep K ω l i)
-    · unfold aevalIdentity; rw [WittVector.coeff_mk]
+    · rw [aevalIdentity_coeff]
       split_ifs with h
       · refine T.mono (le_of_eq ?_) (X_mem_taylorF (A := K) (wW p dep ω) (wW p dep ω) ⟨(l, i), h⟩)
         simp only [wW, natDegreeBound]; rw [pow_succ]; ring
@@ -191,14 +196,14 @@ theorem ev_add_eq_sum (x y : Pt p ι S) (P : idealMvPowerSeries K dep) :
       have h1 : WittVector.map Ψ (Pt.map (C : idealMvPowerSeries K dep →+* _) (aevalIdentity p dep K) v.1.1) =
           trunc p (dep v.1.1) (x v.1.1) := by
         ext i
-        simp only [Pt.map, WittVector.map_coeff, trunc, WittVector.coeff_mk, aevalIdentity]
+        simp only [Pt.map, WittVector.map_coeff, trunc, WittVector.coeff_mk, aevalIdentity_coeff]
         split_ifs with h
         · rw [hΨ, eval₂Hom_C]; simp only [ev]; exact aeval_X _ _
         · simp
       have h2 : WittVector.map Ψ (aevalIdentity p dep (idealMvPowerSeries K dep) v.1.1) =
           trunc p (dep v.1.1) (y v.1.1) := by
         ext i
-        simp only [WittVector.map_coeff, trunc, WittVector.coeff_mk, aevalIdentity]
+        simp only [WittVector.map_coeff, trunc, WittVector.coeff_mk, aevalIdentity_coeff]
         split_ifs with h
         · rw [hΨ, coe_eval₂Hom]; exact eval₂_X _ _ _
         · simp
