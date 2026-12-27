@@ -28,6 +28,10 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Bridge.cutoff_le_tower
 #audit_ours OwnAbc.Certificate.certificate
 #audit_ours OwnAbc.Step4.criterionBudget_of_coprime
+#audit_ours OwnAbc.Step3.root_count
+#audit_ours OwnAbc.Step3.primeCharPCondition_64
+#audit_ours OwnAbc.Step3.g1_of_elim
+#audit_ours OwnAbc.Step3.e3_of
 
 -- imported: the size of what each brings in (repository theorems in its closure)
 #audit_ours AbsoluteShtuka.Proof.countingFits
@@ -37,6 +41,11 @@ import OwnAbc.Audit
 #audit_ours AbsoluteShtuka.Proof.stageSpaceNonzero
 #audit_ours AbsoluteShtuka.Proof.certificate_mem_nullSpace
 #audit_ours AbsoluteShtuka.Proof.wittInterpolation
+#audit_ours OwnAbc.Step3.wittInterpolation_own
+#audit_ours OwnAbc.Step3.e1_imported
+#audit_ours OwnAbc.Step3.e2_imported
+#audit_ours Arithmetic.WittCoordinateVanishing.hGGHspan
+#audit_ours Arithmetic.WittCoordinateVanishing.wittVectorSupport
 #audit_ours AbsoluteShtuka.Proof.criterionBudget_of_coprime
 #audit_ours AbsoluteShtuka.Proof.coprimeBudget_of_ruleBudget
 #audit_ours AbsoluteShtuka.Proof.ruleBudget_of_goodPrimes

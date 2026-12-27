@@ -86,11 +86,13 @@ theorem sD4_anti (y : Pt p ι K) {θ θ' : ℝ} (h : θ' ≤ θ) {Q : idealMvPow
 theorem ord_pow_self (hω : ∀ l, 0 ≤ ω l) (y : Pt p ι K) {θ : ℝ} {Q : idealMvPowerSeries K dep}
     (hQ : Q ∈ submoduleDep_4 dep K y ω θ) (N : ℕ) : Q ^ (N + 1) ∈ submoduleDep_4 dep K y ω ((N + 1) * θ) := by
   induction N with
-  | zero => simpa using hQ
+  | zero => rw [zero_add, pow_one, Nat.cast_zero, zero_add, one_mul]; exact hQ
   | succ N ih =>
     rw [pow_succ]
     have := ord_mul K ω hω y ih hQ
-    convert this using 2; push_cast; ring
+    rw [show ((N + 1 : ℕ) : ℝ) + 1 = (N + 1) * 1 + 1 by push_cast; ring,
+      show ((N : ℝ) + 1) * 1 + 1 = (N + 1 : ℝ) + 1 by ring, add_mul, one_mul]
+    exact this
 
 /-- A nonzero constant does not vanish at any point. -/
 theorem C_eq_zero_of_ord (y : Pt p ι K) {θ : ℝ} (hθ : 0 ≤ θ) {a : K}
@@ -229,7 +231,8 @@ theorem g1_of_elim (hE3 : PrimeIsAlgClosedCondition_2) : PrimeIsAlgClosedConditi
   have hQ'0 : Q' ≠ 0 := pow_ne_zero _ hQ
   have hQ'w : Q' ∈ submoduleDep p _ K 1 (M * Θ) := by
     have := pow_W hQw (N + 1)
-    convert this using 2; rw [hΘ]; push_cast; ring
+    rw [show (M : ℝ) * Θ = ((N + 1 : ℕ) : ℝ) * (M * θ) by rw [hΘ]; push_cast; ring]
+    exact this
   have hQ'v : ∀ ω : Fin 1 → ℤ, (∀ i, 0 ≤ ω i ∧ ω i ≤ B) →
       Q' ∈ submoduleDep_4 _ K (wittVector_2 p K ω) 1 Θ := fun ω hω =>
     ord_pow_self K 1 hω1 _ (hvan ω hω) N
@@ -282,7 +285,8 @@ theorem g1_of_elim (hE3 : PrimeIsAlgClosedCondition_2) : PrimeIsAlgClosedConditi
     intro ω hω
     have := ord_pow K 1 hω1 1 (wittVector_2 p K ω) (a := Θ - c) (fun I hI =>
       sD4_anti K 1 _ (by linarith) (ord_D K 1 _ (hQ'v ω hω) I)) k hRI'
-    simpa using this
+    rw [show ((k + 1 : ℕ) : ℝ) = (k : ℝ) + 1 by push_cast; ring]
+    exact this
   -- the numbers
   have hnum : (γ : ℝ) * m.factorial * e ^ m ≤ B * (Θ - c) := by
     have hepos : (0 : ℝ) < e := by exact_mod_cast (by omega : 0 < e)

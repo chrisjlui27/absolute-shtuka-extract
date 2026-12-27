@@ -219,7 +219,8 @@ theorem ord_pow (hω : ∀ l, 0 ≤ ω l) (ω' : ι → ℝ) (y : Pt p ι K) {a 
     rw [pow_succ] at hR
     refine Submodule.mul_induction_on hR (fun x hx y' hy' => ?_) (fun x y hx hy => add_mem hx hy)
     have := ord_mul K ω hω y (ih hx) (hI y' hy')
-    convert this using 2; push_cast; ring
+    rw [show (((k + 1 : ℕ) : ℝ) + 1) * a = ((k : ℝ) + 1) * a + a by push_cast; ring]
+    exact this
 
 end Order
 

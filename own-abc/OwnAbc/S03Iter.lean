@@ -47,7 +47,9 @@ theorem D_zero (Q : idealMvPowerSeries K dep) : D p K 0 Q = Q := by
       · exact MvPolynomial.coeff_zero_X _
       · simp
     rw [h1, h2, add_zero]
-  rw [D_apply, ← hf, isRelPrimeBind, ← Encoding.ev_map, hz, ev_aevalIdentity, Algebra.algebraMap_self,
+  have hdef : ∀ P, isRelPrimeBind p dep K P = ev K dep (Pt.map (C : A →+* MvPolynomial (elimInr dep) A)
+      (aevalIdentity p dep K) + aevalIdentity p dep A) P := fun _ => rfl
+  rw [D_apply, ← hf, hdef, ← Encoding.ev_map, hz, ev_aevalIdentity, Algebra.algebraMap_self,
     MvPolynomial.map_id]
 
 theorem self_mem_idealDep [Fintype ι] [DecidableEq ι] (Q : idealMvPowerSeries K dep) {c : ℝ} (hc : 0 ≤ c) :

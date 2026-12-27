@@ -1,6 +1,6 @@
 # Our own abc proof, level 2: the ledger
 
-*Dec 26 2026, updated Dec 27 (steps 5h, 5b and 4 made ours). Thread "Make understood abc steps our own". Lean 4.34.1,
+*Dec 26 2026, updated Dec 27 (steps 5h, 5b and 4 made ours; step 3a partly ours; the elimination engine and 3b studied). Thread "Make understood abc steps our own". Lean 4.34.1,
 Mathlib d13f23b, the archive tree of this repo.*
 
 **What this is.** abc, compiled along the project's 11-step readable chain, with every step marked **ours** or
@@ -30,6 +30,7 @@ so they are visible in the statements, not hidden in the closure.
 | 5g | the Siegel count closes at those parameters: the harmonic Witt gain `T·H_m` pays the `20th` the depth costs | `S05Count.countClosesAtLevel` | none |
 | 5h | the geometry's composite cutoffs sit below `tower 2 (12j + 65)` (Mathlib copies of the budget composite, bounded by hand) | `S05Cutoff.cutoff_le_tower`, `Bridge.cutoff_le_tower` | none (Mathlib only; equal to the release's by `rfl`) |
 | 5b | the certificate `(X₁(X₀+X₁))^(2κ+1)` lies in the stage-2 null space for every `p > k` | `S05Certificate.certificate` (proves the release's `PrimePlaceCarrierCondition_3`) | vocabulary only (58 defs: Witt coordinates, `D`, `grpOver`, the null spaces) |
+| 3a (part) | the root count at level 0 (a level-0 polynomial with `B+1 ≤ p` roots of multiplicity `> θp^m` and degree `≤ Bθp^m` is 0); the one-variable interpolation lemma G(1) from the elimination output, with the rounding done (`e = (2m+3)M+1`, `(1+x)^k ≤ 2` for `2kx ≤ 1`; plain powers replace the Frobenius trick); and the iteration of the one-digit removal (E3 from E1 and E2) | `S03Root.root_count` (= the release's `PrimeCharPCondition_64`), `S03G1.g1_of_elim`, `S03Iter.e3_of`, on `S03Taylor`, `S03Ideal` | vocabulary only (≤ 26 defs: Witt coordinates, `D`, the weight and order submodules, `idealDep`, the elimination statements taken as hypotheses) |
 | 4 | a coprime-divisor budget gives an integer criterion budget: extend the system by `t` and four gadget variables per stage factor, apply the coprime budget at `J' = 4kJ`, `k' = 1000k⁸`, rescale at the first prime `q` (`L = ⌈J/(c log q)⌉`), then map the original null space into the extended one (`H_E ∘ Φ`) and transfer the vanishing back from `z' ≡ y/q^e (mod p^n)` | `S04Assembly.criterionBudget_of_coprime` (21 files `S04*`) | vocabulary only (32 defs: the criterion, the coprime condition, the null spaces, Witt coordinates, `grpOver`, `ev`) |
 
 Every row above compiles against Mathlib alone except 4, 5b, 5d and 5e, which need the release's definitions to state
@@ -71,6 +72,20 @@ their propositions.
 * `S04System`, `S04Members`, `S04Assembly`: the extended system (`Ext = ι ⊕ {t} ⊕ (Fin s × φ × Fin 4)`), its
   relations vanish at `y/q^e`, their relation pieces lie in `S'`, and the assembly.
 
+**How 3a's pieces are proved (ours).** Plain math in `research/own-abc-level2/step3-math.md` (§2.3, §3, §5). The
+release's 3a is `Ξ-composition (slicing (G(1) from (E3 from (E1, E2))))`; we replaced G(1), E3 and the root count.
+`S03Taylor`/`S03Ideal`: Taylor of Taylor, Leibniz, the derivative ideals and their powers, order of vanishing via
+Taylor coefficients, orders add, derivatives cost their weight. `S03Root`: the root count. `S03G1`: G(1); it needs no
+ideal-power step, only orders of products. `S03Iter`: `D_0 = id`, our own count of the `rm` higher digits and our own
+finiteness instance (the release's goes through a release theorem), and the induction removing a highest digit at a
+time. `S03Assembly`: the wiring.
+
+**Release proofs read for step 3.** `HGGHspan` (the `Ξ` composition); `MvPolynomialPolynomial` (E1b, the norm on the
+box quotient), all of it; `HnormHcomapEq` lines 1–350 skimmed, 351–401 read (E1a's assembly); `PushNot` (input 17);
+`EvalGtLow` and `Slice` (3b's assembly and descent); `Elim` (`detRem`, the wiring of the elimination chain). Our
+Lean for 3a's pieces was written from our memo; the wiring in `S03Assembly` follows `detRem`'s, which is the point
+of it.
+
 **Release proofs read for step 4.** The two-prime plan and the `q`-adic rescaling were ours on paper (human proof
 §4, track 38). The Bezout gadget `X₂t + X₃X₀ − 1` (needed to divide out the `t₀` padding) was **learned from the
 release**: before writing §4.4 of the memo we read the release's proofs of `mvPolynomialInProof_512`,
@@ -86,8 +101,8 @@ proof closure (`#audit_ours`, `check-output.txt`).
 
 | step | what it says | Lean (imported) | understood | size |
 |---|---|---|---|---|
-| 3a | Witt interpolation: vanishing on a small integer box gives vanishing at every integer Witt point | `AbsoluteShtuka.Proof.wittInterpolation` | paper (human proof §3) | 288 (shares its closure with 3b) |
-| 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` | paper (§3, track 48, lift-elimination memo) | 288 |
+| 3a | Witt interpolation: vanishing on a small integer box gives vanishing at every integer Witt point. Now `Step3.wittInterpolation_own`: our root count, G(1) and iteration, with four pieces still imported: E1 quantitative elimination (124), E2 one-digit removal (65 more), slicing G(1) ⇒ G(d) (`wittVectorSupport`, 62), composition with `Ξ` (`hGGHspan`, 102) | `Step3.wittInterpolation_own` (was `AbsoluteShtuka.Proof.wittInterpolation`, 288) | E2, slicing, `Ξ`: paper (`step3-math.md` §2–3); E1: paper except one step (§4') | 240 (shares E1, E2 with 3b) |
+| 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` | paper (`step3-math.md` §4'': E3, ideal-power descent by Frobenius slicing, graded part, Lucas extraction), except the generic-projection lemma it shares with E1 | 288 |
 | 5a | Siegel count: a nonzero auxiliary form with the prescribed vanishing exists | `auxiliaryForm` | paper (§5; the closing inequality is now ours, 5g) | 225 |
 | 5a+3b | count + elimination give a nonzero `h` in the stage spaces | `stageSpaceNonzero` | paper | 420 |
 | 7 | the datum gives the coprime budget (with 3a): Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,143 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
@@ -95,9 +110,11 @@ proof closure (`#audit_ours`, `check-output.txt`).
 | 9–10 | LB ⇔ a flat exists; LB gives a Liouville flat certificate | `step10_flat_of_lowerBound` | TFAE and compactness paper; duality paper given a toolkit; four-point ⇒ flat sketch (gap: CN for valuation metrics); gadget bound sketch (rigidity lemma) | 989 |
 | 11 | a flat certificate gives the datum | `step11_existence_of_flat` | ℓ-adic price paper; rank as far-field slope, Gaussian chain law, assembly of the 34 fields (≈5,900 decls) **no** | 7,218 |
 
-Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,206 (was 16,272 before
-step 4 became ours), of which steps 7 and 3a together are 16,077 (`criterionBudget_of_datum`); `Chain.existence` 10,496;
-`abc` 24,698 (24,795 before 5h and 5b, 24,764 before 4). Our own steps add none.
+Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,204 (16,206 before 3a's
+pieces, 16,272 before step 4 became ours), of which steps 7 and 3a together are 16,043 (`criterionBudget_of_datum`,
+was 16,077); `Chain.existence` 10,496; `abc` 24,696 (24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
+pieces). 3a's own count fell from 288 to 240, but `abc_of_datum` only by 2, because 3b (still imported) shares the
+elimination engine and step 7's closure overlaps the rest. Our own steps add none.
 (Release counts dropped by a few on Dec 27: auto-generated equation lemmas such as `aevalIdentity.eq_1`, `grpOver.eq_1`,
 `ev.eq_1` and `submoduleDep_3.eq_1` used to be created by our own `rw`/`simp` calls and then counted, sometimes only
 when every module is loaded; our proofs now state those unfoldings as our own `rfl` lemmas instead.) Steps 3–5's imported pieces together are
@@ -120,9 +137,16 @@ on paper removed.
    declarations).
 4. **Step 10's two named gaps**: CN (the EG curvature inequality for valuation metrics, used by four-point ⇒ flat,
    the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound.
+5. **The elimination engine's generic-projection lemma** (steps 3a and 3b, small): for a finitely generated subspace
+   `V` of an algebra of transcendence degree `≤ t` over an infinite field, generic elements span `V' ≤ V` with
+   `dim V' ≤ t` and `V^(s+1) ≤ V'·V^s + Σ_{j≤s} V^j` (`FamAlgebraicIndependentCondition`, proof
+   `finiteDimensionalIffFg`, not read); and in E1a the weight count that turns the integral equation of `X` into a
+   monic relation in the box ideal (`monicMemI`, `leadingCoeffDistinct`, statements only). Both are Noether
+   normalisation in shape; everything else in 3a and 3b is now understood (`step3-math.md` §4', §4'').
 
-Understood on paper but not yet written by us in Lean (next to make ours, cheapest first): 3a interpolation,
-5a count, 3b elimination. (5h, 5b and 4 were made ours on Dec 27.)
+Understood on paper but not yet written by us in Lean (next to make ours): the rest of 3a (slicing, `Ξ`, E2), 3b's
+descent and extraction, and the 5a count. (5h, 5b and 4 were made ours on Dec 27; 3a's root count, G(1) and
+iteration too.)
 
 ## What this does not claim
 

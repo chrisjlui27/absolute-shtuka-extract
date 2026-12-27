@@ -1,6 +1,7 @@
 import OwnAbc.S05Assembly
 import OwnAbc.S05Certificate
 import OwnAbc.S04Assembly
+import OwnAbc.S03Assembly
 import AbsoluteShtuka.Chain
 
 /-!
@@ -50,11 +51,12 @@ theorem abc_of_radicalBounds (B : ℕ → ℕ) (hR : ∀ j, 2 ≤ j → RadicalB
     (hR (n + 2) (by omega))
   rwa [show 12 * n + 89 + 1 = 12 * n + 90 by ring] at h
 
-/-- **From the datum to a criterion budget**: step 7 and step 3a imported (good primes ⇒ rule budget ⇒ coprime
-budget), step 4 ours. -/
+/-- **From the datum to a criterion budget**: step 7 imported (good primes ⇒ rule budget), step 3a partly ours
+(`Step3.wittInterpolation_own`: root count, G(1) and the elimination iteration ours; E1, E2, slicing and the
+composition with `Ξ` imported), step 4 ours. -/
 theorem criterionBudget_of_datum (A : Datum) : CriterionBudget geometryBudget :=
   Step4.criterionBudget_of_coprime _
-    (coprimeBudget_of_ruleBudget wittInterpolation _
+    (coprimeBudget_of_ruleBudget Step3.wittInterpolation_own _
       (ruleBudget_of_goodPrimes digitModelPinch _ (goodPrimeSelection_of_geometry A)))
 
 /-- **abc from the datum.** Ours: steps 1, 2, 4, 5b–5h and this assembly. Imported: the rest (see the table). -/
