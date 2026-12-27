@@ -60,3 +60,5 @@ OwnAbc.abc: closure 134525 constants; repository non-theorem constants 22373; re
 OwnAbc.Step3.extract: closure 16339 constants; repository non-theorem constants 18; repository theorems 0: []
 OwnAbc.Step3.wittElimination_own: closure 40586 constants; repository non-theorem constants 427; repository theorems 206: […]
 (Dec 27 re-audit after 3b's extraction: OwnAbc.abc_of_datum 16179, OwnAbc.abc 24671 repository theorems.)
+OwnAbc.Step3.graded: closure 19260 constants; repository non-theorem constants 31; repository theorems 0: []
+(Dec 27 re-audit after 3b's graded part: OwnAbc.Step3.wittElimination_own 194, OwnAbc.abc_of_datum 16177, OwnAbc.abc 24669.)

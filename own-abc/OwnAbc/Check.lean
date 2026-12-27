@@ -35,6 +35,7 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Step3.slicing
 #audit_ours OwnAbc.Step3.xi_comp
 #audit_ours OwnAbc.Step3.extract
+#audit_ours OwnAbc.Step3.graded
 
 -- imported: the size of what each brings in (repository theorems in its closure)
 #audit_ours AbsoluteShtuka.Proof.countingFits
