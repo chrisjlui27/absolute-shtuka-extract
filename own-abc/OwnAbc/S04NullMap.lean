@@ -152,6 +152,63 @@ theorem comb_stage (k k' Dmax : ℕ) (ρ : κ → MvPolynomial ι ℤ) (D : κ �
     · -- the inner null terms
       exact mem_mul_mono le_sup_right (W_mono hBN) (IH ν hν c hc0)
 
+/-- **Dividing out the `t₀` padding with the Bezout gadget.** -/
+theorem bezout_div (S' L : Submodule K (idealMvPowerSeries K (fun _ : ι' => n))) (x0 x2 x3 : ι') (g aE : ℕ)
+    {Bc WT k' : ℝ} (hRb : grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K)
+      (X x2 * X tv + X x3 * X x0 - 1)) ∈ S')
+    {T : idealMvPowerSeries K (fun _ : ι' => n)}
+    (hTE : X (t0 n hn tv) ^ (aE * p ^ (n - 1)) * T ∈
+      (Submodule.span K {grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) (X x0)) ^ g} ⊔ S' ⊔ L) *
+        submoduleDep p (fun _ : ι' => n) K 1 Bc)
+    (hT : T ∈ polyF (wW p (fun _ : ι' => n) (fun _ => 1)) WT)
+    (hk1 : Bc + ((aE + g : ℕ) : ℝ) * 2 + aE ≤ k') (hk2 : (g : ℝ) + ((aE + g : ℕ) : ℝ) * 2 + WT ≤ k') :
+    T ∈ (Submodule.span K {grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) (X x0)) ^ g} ⊔ S' ⊔ L) *
+        submoduleDep p (fun _ : ι' => n) K 1 k' := by
+  set gr := fun P : MvPolynomial ι' ℤ => grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) P)
+    with hgr
+  have hX : ∀ l, gr (X l) ∈ polyF (wW p (fun _ : ι' => n) (fun _ => 1)) 1 := fun l => by
+    have := gr_X_mem K n hn l; rw [← map_X (Int.castRingHom K)] at this; exact this
+  set A := gr (X x2) * gr (X tv)
+  set B := gr (X x3) * gr (X x0)
+  set R := gr (X x2 * X tv + X x3 * X x0 - 1)
+  have hA : A ∈ polyF (wW p (fun _ : ι' => n) (fun _ => 1)) 2 := by
+    have := (polyFil _ K _).mul_mem (hX x2) (hX tv); norm_num at this; exact this
+  have hB : B ∈ polyF (wW p (fun _ : ι' => n) (fun _ => 1)) 2 := by
+    have := (polyFil _ K _).mul_mem (hX x3) (hX x0); norm_num at this; exact this
+  have hAB : A + B = 1 + R := by
+    simp only [A, B, R, hgr, map_sub, map_add, map_mul, map_one]; ring
+  have hR : R ∈ polyF (wW p (fun _ : ι' => n) (fun _ => 1)) 2 := by
+    rw [show R = A + B - 1 by rw [hAB]; ring]
+    exact AddSubgroup.sub_mem _ (AddSubgroup.add_mem _ hA hB) ((polyFil _ K _).mono (by norm_num) (polyFil _ K _).one_mem)
+  obtain ⟨α, β, Q, hα, hβ, hQ, h1⟩ := bezout_split_mem (polyFil _ K (wW p (fun _ : ι' => n) (fun _ => 1)))
+    (by norm_num) hA hB hR hAB aE g
+  have hT' : T = (α * gr (X x2) ^ aE) * (X (t0 n hn tv) ^ (aE * p ^ (n - 1)) * T) +
+      gr (X x0) ^ g * (gr (X x3) ^ g * β * T) - R * (Q * T) := by
+    have htv : gr (X tv) = X (t0 n hn tv) ^ p ^ (n - 1) := by
+      simp only [hgr, map_X]; exact gr_X K n hn tv
+    conv_lhs => rw [← one_mul T, h1]
+    simp only [A, B, mul_pow, htv, ← pow_mul]
+    ring
+  rw [hT']
+  have hW : ∀ {a b : ℝ} {x : idealMvPowerSeries K (fun _ : ι' => n)}, x ∈ polyF (wW p (fun _ : ι' => n) (fun _ => 1)) a →
+      a ≤ b → x ∈ submoduleDep p (fun _ : ι' => n) K 1 b := fun hx hab => by
+    rw [mem_submoduleDep_iff]; exact (polyFil _ K _).mono hab hx
+  have hpow : ∀ l (e : ℕ), gr (X l) ^ e ∈ polyF (wW p (fun _ : ι' => n) (fun _ => 1)) e := fun l e => by
+    have := (polyFil _ K _).pow_mem (hX l) e; rwa [mul_one] at this
+  refine sub_mem (add_mem ?_ ?_) ?_
+  · have hz : α * gr (X x2) ^ aE ∈ submoduleDep p (fun _ : ι' => n) K 1 (((aE + g : ℕ) : ℝ) * 2 + aE) :=
+      hW ((polyFil _ K _).mul_mem hα (hpow x2 aE)) le_rfl
+    refine mem_mul_mono le_rfl (W_mono (show Bc + (((aE + g : ℕ) : ℝ) * 2 + aE) ≤ k' by linarith)) ?_
+    rw [mul_comm (α * gr (X x2) ^ aE)]
+    exact mul_mem_mul_W _ hTE hz
+  · refine Submodule.mul_mem_mul (Submodule.mem_sup_left (Submodule.mem_sup_left
+      (Submodule.mem_span_singleton_self _))) (hW ((polyFil _ K _).mul_mem ((polyFil _ K _).mul_mem (hpow x3 g) hβ) hT) ?_)
+    linarith
+  · refine Submodule.mul_mem_mul (Submodule.mem_sup_left (Submodule.mem_sup_right hRb))
+      (hW ((polyFil _ K _).mul_mem hQ hT) ?_)
+    have : (0 : ℝ) ≤ g := Nat.cast_nonneg _
+    linarith
+
 end
 
 end OwnAbc.Step4
