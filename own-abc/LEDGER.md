@@ -113,8 +113,8 @@ proof closure (`#audit_ours`, `check-output.txt`).
 Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,166 (16,174 before E2, 16,177 before 3b's descents, 16,179 before 3b's graded part, 16,204 before 3b's extraction, 16,206 before 3a's
 pieces, 16,272 before step 4 became ours), of which steps 7 and 3a together are 16,032 (`criterionBudget_of_datum`, 16,040 before E2,
 16,043 before the slicing and `Ξ`, 16,077 before 3a's pieces); `Chain.existence` 10,496; `abc` 24,658 (24,666 before E2, 24,669 before 3b's descents, 24,671 before 3b's graded part, 24,696 before 3b's extraction, 24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
-pieces). 3a's own count fell from 288 to 189 (240 before the slicing and `Ξ`), but `abc_of_datum` only by 2, because 3b (still imported) shares the
-elimination engine and step 7's closure overlaps the rest. Our own steps add none.
+pieces). 3a's own count fell from 288 to 181 and 3b's from 288 to 182, but `abc_of_datum` only by about 40, because
+step 7's closure (still imported) overlaps most of what they used. Our own steps add none.
 (Release counts dropped by a few on Dec 27: auto-generated equation lemmas such as `aevalIdentity.eq_1`, `grpOver.eq_1`,
 `ev.eq_1` and `submoduleDep_3.eq_1` used to be created by our own `rw`/`simp` calls and then counted, sometimes only
 when every module is loaded; our proofs now state those unfoldings as our own `rfl` lemmas instead.) Steps 3–5's imported pieces together are
