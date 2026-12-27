@@ -172,14 +172,15 @@ on paper removed.
    declarations).
 4. **Step 10's two named gaps**: CN (the EG curvature inequality for valuation metrics, used by four-point ⇒ flat,
    the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound.
-5. **E1a's weight count** (steps 3a and 3b, small): the step that turns the integral equation of `X` into a monic
-   relation in the box ideal (`monicMemI`, `leadingCoeffDistinct`, statements only). The generic-projection lemma
-   it rests on (`FamAlgebraicIndependentCondition`) is now ours (Dec 28, `S03Proj.proj_own`: shrink the space one
-   dimension at a time with a relation and a `K`-point from the combinatorial Nullstellensatz; release proof
-   `finiteDimensionalIffFg` not read), and so is the reduction lemma built on it (`S03Red.reduction_own`).
+5. ~~**E1a's weight count**~~ understood Dec 28 (`step3-math.md` §7): `B/I` is a finite `O`-module because a
+   weight filtration `F(y)` collapses to `F(N)` modulo `I` (divide exponents by the box; the transported reduction
+   drops the weight), so `X` is integral and a monic relation lies in `I`. Release proofs read to close it:
+   `SubmoduleMvPolynomial.lean` (`monicMemI` and its helpers) and the main theorem of `HnormHcomapEq.lean`. The
+   generic-projection lemma it rests on is ours (`S03Proj.proj_own`, release proof not read), and so is the reduction
+   lemma (`S03Red.reduction_own`). So steps 3–5 have no piece left that we do not understand.
 
-Understood on paper but not yet written by us in Lean, outside step 7 (which has its own thread): nothing. What is
-left imported in steps 3–5 is E1 (122), whose only not-understood step is item 5. (5h, 5b, 4 and 5a were made ours on Dec 27, and the 5a+3b glue, the generic-projection lemma and the reduction lemma on Dec 28; so were all of 3a and 3b except E1, input 17 included.)
+Understood on paper but not yet written by us in Lean, outside step 7 (which has its own thread): E1 (122), the only
+import left in steps 3–5, now understood in full and being written in Lean. (5h, 5b, 4 and 5a were made ours on Dec 27, and the 5a+3b glue, the generic-projection lemma and the reduction lemma on Dec 28; so were all of 3a and 3b except E1, input 17 included.)
 
 ## What this does not claim
 
