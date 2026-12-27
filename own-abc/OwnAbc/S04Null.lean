@@ -49,6 +49,27 @@ theorem gr_X_mem (l : ι') :
   have : (p : ℝ) ^ n ≠ 0 := pow_ne_zero _ (by exact_mod_cast hp.out.ne_zero)
   field_simp
 
+include hn in
+/-- `grpOver` of an integer polynomial has weight at most its total degree. -/
+theorem gr_mem_deg (P : MvPolynomial ι' ℤ) :
+    grpOver p (fun _ : ι' => n) K (MvPolynomial.map (Int.castRingHom K) P) ∈
+      polyF (wW p (fun _ : ι' => n) (fun _ => 1)) P.totalDegree := by
+  rw [grpOver, ← algebraMap_int_eq, aeval_map_algebraMap]
+  have h := aeval_mem (polyFil _ K (wW p (fun _ : ι' => n) (fun _ => 1)))
+    (fun r => by rw [eq_intCast, ← map_intCast (C : K →+* idealMvPowerSeries K (fun _ : ι' => n))]
+                 exact C_mem_polyF _ _)
+    (fun _ : ι' => (1 : ℝ)) P.totalDegree 1 zero_le_one P
+    ((mem_polyF _ _ _).2 fun s hs => by
+      have := le_totalDegree hs
+      rw [wt, Finsupp.sum]; simp only [mul_one]
+      rw [Finsupp.sum] at this
+      exact_mod_cast this)
+    (fun l => (aevalIdentity p (fun _ : ι' => n) K l).coeff 0 ^ p ^ (n - 1)) (fun l => by
+      rw [mul_one]
+      have := gr_X_mem K n hn l
+      rwa [grpOver, aeval_X] at this)
+  rwa [one_mul] at h
+
 end
 
 theorem wt_mono {σ : Type*} {w₁ w₂ : σ → ℝ} (h : ∀ v, w₁ v ≤ w₂ v) (s : σ →₀ ℕ) : wt w₁ s ≤ wt w₂ s :=
