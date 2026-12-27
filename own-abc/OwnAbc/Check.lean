@@ -62,6 +62,9 @@ import OwnAbc.Audit
 #audit_ours OwnAbc.Glue.D_D_span
 #audit_ours OwnAbc.Glue.D_mem_122
 #audit_ours OwnAbc.Glue.sizeValue_own
+#audit_ours OwnAbc.Proj.proj_own
+#audit_ours OwnAbc.Proj.trdeg_own
+#audit_ours OwnAbc.Proj.reduction_own
 #audit_ours AbsoluteShtuka.Proof.certificate_mem_nullSpace
 #audit_ours AbsoluteShtuka.Proof.wittInterpolation
 #audit_ours OwnAbc.Step3.wittInterpolation_own

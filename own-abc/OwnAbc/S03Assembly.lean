@@ -2,6 +2,7 @@ import OwnAbc.S03Iter
 import OwnAbc.S03Xi
 import OwnAbc.S03E2
 import OwnAbc.S03I17
+import OwnAbc.S03Red
 import P.AbcPolynomialMethod.DerivativeIdealElimination.Elim
 
 /-!
@@ -15,8 +16,9 @@ The release proves 3a (`PrimeIsAlgClosedCondition arithmeticExplicitInequalities
   slicing G(1) ⇒ G(d) (`slicing`, `S03Slice`), and the composition with `Ξ` (`xi_comp`, `S03Xi`);
 * **ours given E1:** E2, the one-digit removal (`e2_of`, `S03E2*`), with input 17 (an irreducible polynomial has a
   nonzero level-0 derivative: `input17`, `S03I17*`, in place of the release's `pushNotInProof_2`) ours too;
-* **imported:** E1, the quantitative elimination (`hshiftHcoeff …`, not yet understood: the generic projection in
-  its Noether-normalisation half).
+* **imported:** E1, the quantitative elimination (`hshiftHcoeff …`), except its generic-projection lemma and the
+  transcendence-degree count, which are ours (`Proj.proj_own`, `Proj.trdeg_own`). Still not understood in E1: the
+  weight count that makes the integral equation monic (`monicMemI`).
 -/
 
 noncomputable section
@@ -27,7 +29,7 @@ open Arithmetic.WittCoordinateVanishing
 /-- E1, imported (the release's chain, as wired in `Elim.lean`). -/
 theorem e1_imported : PrimeInfiniteCondition_4 :=
   hshiftHcoeff (mvPolynomialPolynomial_6 mvPolynomialMvPolynomial asSumSumMembership leftNeZeroOfMulRightNeZeroOfMul_2
-    (hnormHcomapEq cardinalMkLeTrdegMvPolynomial finiteDimensionalIffFg)) coeffCMapDomainZero
+    (hnormHcomapEq Proj.trdeg_own Proj.proj_own)) coeffCMapDomainZero
 
 /-- E2: ours, from E1 (imported) and input 17 (ours). -/
 theorem e2_own : PrimeIsAlgClosedCondition_5 := e2_of e1_imported input17
@@ -36,11 +38,11 @@ theorem e2_own : PrimeIsAlgClosedCondition_5 := e2_of e1_imported input17
 theorem wittInterpolation_own : PrimeIsAlgClosedCondition arithmeticExplicitInequalities :=
   xi_comp (slicing (g1_of_elim (e3_of e1_imported e2_own)))
 
-/-- **Step 3b**, with E3, the ideal-power descent, the graded part, the homogeneous extraction and the descent from the
-algebraic closure ours, and E2 ours given E1; E1 and the reduction lemma (`varArithmeticHouse`, from the generic-projection lemma)
-imported. Wiring as in `Elim.lean`'s `detRem`. -/
+/-- **Step 3b**, with E3, the ideal-power descent and its reduction lemma (`Proj.reduction_own`), the graded part, the
+homogeneous extraction and the descent from the algebraic closure ours, and E2 ours given E1; only E1 imported. Wiring
+as in `Elim.lean`'s `detRem`. -/
 theorem wittElimination_own : MvPolynomialCertIsHomogeneousData :=
   closure_descent (graded (e3_of e1_imported e2_own)
-    (descent (varArithmeticHouse cardinalMkLeTrdegMvPolynomial finiteDimensionalIffFg)) extract)
+    (descent Proj.reduction_own) extract)
 
 end OwnAbc.Step3

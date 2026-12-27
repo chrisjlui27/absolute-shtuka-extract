@@ -21,7 +21,7 @@ to-do list for an independent proof.
 | 2a | grouping prime powers | ours | `primePowerGrouping` |
 | 2b | small radical ⇒ encoded point with high multiplicities | ours | `smallRadicalEncoding` |
 | 3a | Witt interpolation on a box | ours except E1 | `Step3.wittInterpolation_own`, inside `criterionBudget_of_datum` |
-| 3b | Witt derivative elimination (needs Witt, not jets) | ours except E1 and the reduction lemma `varArithmeticHouse` | `Step3.wittElimination_own`, inside `abc_of_datum` |
+| 3b | Witt derivative elimination (needs Witt, not jets) | ours except E1 | `Step3.wittElimination_own`, inside `abc_of_datum` |
 | 4 | coprime-divisor budget ⇒ integer criterion budget | ours | `Step4.criterionBudget_of_coprime` |
 | 5a | Siegel count: an auxiliary form exists (weighted Siegel, Witt tails, charts) | ours | `Step5A.auxiliaryForm_own` |
 | 5a+3b | glue: the auxiliary form and the elimination give the vanishing statement | ours | `Glue.sizeValue_own` |
@@ -61,7 +61,7 @@ theorem criterionBudget_of_datum (A : Datum) : CriterionBudget geometryBudget :=
     (coprimeBudget_of_ruleBudget Step3.wittInterpolation_own _
       (ruleBudget_of_goodPrimes digitModelPinch _ (goodPrimeSelection_of_geometry A)))
 
-/-- **abc from the datum.** Ours: steps 1, 2, 4, 5a–5h, the 5a+3b glue, 3a and 3b except E1 and the reduction lemma, and this assembly. Imported: the rest (see the table). -/
+/-- **abc from the datum.** Ours: steps 1, 2, 4, 5a–5h, the 5a+3b glue, 3a and 3b except E1, and this assembly. Imported: the rest (see the table). -/
 theorem abc_of_datum (A : Datum) : AbcStatement.AbcInequality :=
   (Bridge.abcInequality_iff).mp <| abc_of_radicalBounds _
     (radicalBound_of_budget Bridge.countingFits Bridge.parametersAdmissible

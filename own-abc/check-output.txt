@@ -100,3 +100,14 @@ OwnAbc.Step3.wittInterpolation_own: closure 37858 constants; repository non-theo
 OwnAbc.criterionBudget_of_datum: closure 110946 constants; repository non-theorem constants 12536; repository theorems 16026
 OwnAbc.abc_of_datum: closure 112276 constants; repository non-theorem constants 12632; repository theorems 16027
 OwnAbc.abc: closure 134794 constants; repository non-theorem constants 22036; repository theorems 24519
+(Dec 28, after the generic-projection lemma and the reduction lemma became ours; same import context as Check:)
+'OwnAbc.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.Proj.proj_own: closure 26997 constants; repository non-theorem constants 4; repository theorems 0
+OwnAbc.Proj.trdeg_own: closure 22739 constants; repository non-theorem constants 2; repository theorems 0
+OwnAbc.Proj.reduction_own: closure 28379 constants; repository non-theorem constants 7; repository theorems 0
+OwnAbc.Step3.e1_imported: repository theorems 122
+OwnAbc.Step3.wittElimination_own: repository theorems 122
+OwnAbc.Step3.wittInterpolation_own: repository theorems 122
+OwnAbc.criterionBudget_of_datum: repository theorems 16024
+OwnAbc.abc_of_datum: repository theorems 16024
+OwnAbc.abc: repository theorems 24516
