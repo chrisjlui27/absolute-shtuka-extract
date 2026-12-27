@@ -65,3 +65,5 @@ OwnAbc.Step3.graded: closure 19260 constants; repository non-theorem constants 3
 OwnAbc.Step3.closure_descent: closure 26073 constants; repository non-theorem constants 23; repository theorems 0: []
 OwnAbc.Step3.descent: closure 25975 constants; repository non-theorem constants 5; repository theorems 0: []
 (Dec 27 re-audit after 3b's descents: OwnAbc.Step3.wittElimination_own 190 = E1 + E2 + varArithmeticHouse, OwnAbc.abc_of_datum 16174, OwnAbc.abc 24666.)
+OwnAbc.Step3.e2_of: closure 30302 constants; repository non-theorem constants 31; repository theorems 0: []
+(Dec 27 re-audit after E2: t5, dsupp, dvd_supported, extreme, lowFactor, resultant_step 0 each; wittInterpolation_own 181, wittElimination_own 182, criterionBudget_of_datum 16032, abc_of_datum 16166, abc 24658.)
