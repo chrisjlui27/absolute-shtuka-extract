@@ -1,0 +1,8 @@
+'AbsoluteShtuka.LFunctions.cuspFormPrimeCondition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LFunctions.modularDegree_le_conductor'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LFunctions.hecke_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LFunctions.goodPrimes_mul_le_petersson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LFunctions.HeckeCount.goodPrimes_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LFunctions.HeckeCount.rpow_le_goodPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LFunctions.peterssonLowerBoundExp_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbsoluteShtuka.LFunctions.szpiro_of_abc_via_degree_hecke' depends on axioms: [propext, Classical.choice, Quot.sound]
