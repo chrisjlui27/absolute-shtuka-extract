@@ -172,7 +172,17 @@ on paper removed.
 3. **Step 11 assembly**: rank as a regularised far-field slope, the Gaussian chain law, the 34 fields (≈5,900
    declarations).
 4. **Step 10's two named gaps**: CN (the EG curvature inequality for valuation metrics, used by four-point ⇒ flat,
-   the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound.
+   the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound. *Dec 29, on paper:*
+   the **rigidity lemma is understood** (`step10-rigidity-math.md`, all [W] given CN, the quadrilateral inequality,
+   Busemann convexity and closure under ultralimits: a square with Euclidean diagonals spans a flat bilinear square,
+   then compactness). For **CN**, the metric chain from three tensor inequalities to CN is understood
+   (`step10-cn-math.md` §2). What is still not understood is the one new idea inside the quadratic inequality (I3):
+   the polynomial-matrix identity that splits the unit matrix on odd partitions into pieces of complementary
+   square-root rank. Release proofs read for step 10: in `src/Q/WittVectorsAndTensors/TensorValuationMetrics/`,
+   `CommConv`, `CommIcc`, `Spec`, `ValuationSubringCondition` (all), `CommProdSum` (`uniformPoints_8`,
+   `powBoundInProof_300`), `Isomorphic` 85–276, `SymMul` 130–238, `Base` 30–99, structures of `SubIsClosedIInter`;
+   in `src/P/Framework/TensorValuations/LiouvilleFlats/`, `DistBound2`, `Bound`, `CondSuccCondition`, `SideData`
+   (all), and the statements of `distBound_4`, `distBound_5`, `mulIdentity_52`, `addBound_94`. No Lean yet.
 5. ~~**E1a's weight count**~~ understood Dec 28 (`step3-math.md` §7): `B/I` is a finite `O`-module because a
    weight filtration `F(y)` collapses to `F(N)` modulo `I` (divide exponents by the box; the transported reduction
    drops the weight), so `X` is integral and a monic relation lies in `I`. Release proofs read to close it:
