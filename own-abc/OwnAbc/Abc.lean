@@ -20,8 +20,8 @@ to-do list for an independent proof.
 | 1 | radical bounds above tower cutoffs ⇒ abc | ours | `abc_of_radicalBound`, `abc_of_radicalBounds` |
 | 2a | grouping prime powers | ours | `primePowerGrouping` |
 | 2b | small radical ⇒ encoded point with high multiplicities | ours | `smallRadicalEncoding` |
-| 3a | Witt interpolation on a box | ours except E1 | `Step3.wittInterpolation_own`, inside `criterionBudget_of_datum` |
-| 3b | Witt derivative elimination (needs Witt, not jets) | ours except E1 | `Step3.wittElimination_own`, inside `abc_of_datum` |
+| 3a | Witt interpolation on a box | ours | `Step3.wittInterpolation_own`, inside `criterionBudget_of_datum` |
+| 3b | Witt derivative elimination (needs Witt, not jets) | ours | `Step3.wittElimination_own`, inside `abc_of_datum` |
 | 4 | coprime-divisor budget ⇒ integer criterion budget | ours | `Step4.criterionBudget_of_coprime` |
 | 5a | Siegel count: an auxiliary form exists (weighted Siegel, Witt tails, charts) | ours | `Step5A.auxiliaryForm_own` |
 | 5a+3b | glue: the auxiliary form and the elimination give the vanishing statement | ours | `Glue.sizeValue_own` |
@@ -54,14 +54,14 @@ theorem abc_of_radicalBounds (B : ℕ → ℕ) (hR : ∀ j, 2 ≤ j → RadicalB
     (hR (n + 2) (by omega))
   rwa [show 12 * n + 89 + 1 = 12 * n + 90 by ring] at h
 
-/-- **From the datum to a criterion budget**: step 7 imported (good primes ⇒ rule budget), step 3a partly ours
-(`Step3.wittInterpolation_own`: everything but E1 ours), step 4 ours. -/
+/-- **From the datum to a criterion budget**: step 7 imported (good primes ⇒ rule budget), step 3a ours
+(`Step3.wittInterpolation_own`), step 4 ours. -/
 theorem criterionBudget_of_datum (A : Datum) : CriterionBudget geometryBudget :=
   Step4.criterionBudget_of_coprime _
     (coprimeBudget_of_ruleBudget Step3.wittInterpolation_own _
       (ruleBudget_of_goodPrimes digitModelPinch _ (goodPrimeSelection_of_geometry A)))
 
-/-- **abc from the datum.** Ours: steps 1, 2, 4, 5a–5h, the 5a+3b glue, 3a and 3b except E1, and this assembly. Imported: the rest (see the table). -/
+/-- **abc from the datum.** Ours: steps 1, 2, 4, 5a–5h, the 5a+3b glue, 3a, 3b, and this assembly. Imported: the rest (see the table). -/
 theorem abc_of_datum (A : Datum) : AbcStatement.AbcInequality :=
   (Bridge.abcInequality_iff).mp <| abc_of_radicalBounds _
     (radicalBound_of_budget Bridge.countingFits Bridge.parametersAdmissible

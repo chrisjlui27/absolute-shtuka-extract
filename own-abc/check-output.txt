@@ -111,3 +111,13 @@ OwnAbc.Step3.wittInterpolation_own: repository theorems 122
 OwnAbc.criterionBudget_of_datum: repository theorems 16024
 OwnAbc.abc_of_datum: repository theorems 16024
 OwnAbc.abc: repository theorems 24516
+
+== Dec 29 targeted re-audit (E1 ours; temp file importing OwnAbc.Abc + OwnAbc.Audit) ==
+OwnAbc.E1a.e1a_own: repository theorems 0
+OwnAbc.Step3.e1_own: repository theorems 0
+OwnAbc.Step3.wittInterpolation_own: repository theorems 0
+OwnAbc.Step3.wittElimination_own: repository theorems 0
+OwnAbc.criterionBudget_of_datum: repository theorems 15974
+OwnAbc.abc_of_datum: repository theorems 15974
+OwnAbc.abc: repository theorems 24466
+'OwnAbc.abc' depends on axioms: [propext, Classical.choice, Quot.sound]
