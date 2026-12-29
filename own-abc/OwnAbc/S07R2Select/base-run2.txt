@@ -1,0 +1,227 @@
+own-abc/OwnAbc/S07R2Select/Base.lean:391:11: warning: Variable name `P` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _P
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:391:13: warning: Variable name `E'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _E'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:391:26: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:391:28: warning: Variable name `p'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:392:10: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:398:21: warning: Variable name `U` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _U
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:398:23: warning: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:398:25: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:399:9: warning: Variable name `U` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _U
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+own-abc/OwnAbc/S07R2Select/Base.lean:399:11: warning: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+OwnAbc.S07R2Select.Base.lamBinEntropy_mono: closure 15860 constants; repository non-theorem constants 2; repository theorems 0: []
+OwnAbc.S07R2Select.Base.row_numerics_160: closure 15886 constants; repository non-theorem constants 2; repository theorems 1: [ArithmeticProofFramework.lamBinEntropy.eq_1]
+OwnAbc.S07R2Select.Base.star_numerics_200: closure 15886 constants; repository non-theorem constants 2; repository theorems 1: [ArithmeticProofFramework.lamBinEntropy.eq_1]
+OwnAbc.S07R2Select.Base.logDeg_numerics_90: closure 15951 constants; repository non-theorem constants 4; repository theorems 2: [ArithmeticProofFramework.RedDisjointEmptyLeftTheory.powLeAdd.eq_1,
+ ArithmeticProofFramework.lamBinEntropy.eq_1]
+OwnAbc.S07R2Select.Base.logC_mono: closure 15856 constants; repository non-theorem constants 0; repository theorems 0: []
+OwnAbc.S07R2Select.Base.star_of: 485 repository theorems in closure, 718 reached by the statement's vocabulary, 1 beyond the vocabulary: [ArithmeticProofFramework.lamBinEntropy.eq_1]
+OwnAbc.S07R2Select.Base.star_imported: 1625 repository theorems in closure, 718 reached by the statement's vocabulary, 911 beyond the vocabulary: [ArithmeticProofFramework.ArakelovDegree.addBound_22,
+ ArithmeticProofFramework.ArakelovDegree.addIdentity_31,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero_2,
+ ArithmeticProofFramework.ArakelovDegree.evalDistinctLeIntegralIdentity,
+ ArithmeticProofFramework.ArakelovDegree.integrableGtDeg,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityEqDeg,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityEqEvalDistinct,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_26,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_4,
+ ArithmeticProofFramework.ArakelovDegree.integralMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.iocIdentity_2,
+ ArithmeticProofFramework.ArakelovDegree.logCardLe,
+ ArithmeticProofFramework.ArakelovDegree.matrixEqZero_11,
+ ArithmeticProofFramework.ArakelovDegree.rationalMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.stepIdentity_41,
+ ArithmeticProofFramework.ArakelovDegree.subEqZero_11,
+ ArithmeticProofFramework.ArakelovDegree.subEqZero_9,
+ ArithmeticProofFramework.ArakelovDegree.submoduleSystemEqSub_2,
+ ArithmeticProofFramework.ArakelovDegree.valueEqZero_62,
+ ArithmeticProofFramework.ArakelovDegree.valueNonneg_180,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.aevalIff,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.smul,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.subBound_6,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.totalDegreeEqC]
+ArithmeticProofFramework.IsCoprimePadicValIntTheory.rangeEqPow: 518 repository theorems in closure, 718 reached by the statement's vocabulary, 97 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.powEqFinrank,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.addBound_21,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eqZeroOrPosSubsingletonLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mkEqZeroBotLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeBound_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.oneIdentity_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powLeAdd_10,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.sumLeB_2,
+ ArithmeticProofFramework.BinaryForms.Data.aIdentityFamEq,
+ ArithmeticProofFramework.BinaryForms.Data.addEqMatrixZMod,
+ ArithmeticProofFramework.BinaryForms.Data.addEqSum_2,
+ ArithmeticProofFramework.BinaryForms.Data.addIdentity_271,
+ ArithmeticProofFramework.BinaryForms.Data.antitoneGtIsSaturated,
+ ArithmeticProofFramework.BinaryForms.Data.botIdentity_3,
+ ArithmeticProofFramework.BinaryForms.Data.famLe,
+ ArithmeticProofFramework.BinaryForms.Data.iocEqIsSaturated,
+ ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqConst_3,
+ ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqConst_4]
+OwnAbc.S07R2Select.Base.logDeg_of: 90 repository theorems in closure, 544 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Select.Base.goodReduction_of: 510 repository theorems in closure, 804 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Select.Base.towerLeLog_of: 67 repository theorems in closure, 539 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Select.Base.rowBound_of: 106 repository theorems in closure, 539 reached by the statement's vocabulary, 1 beyond the vocabulary: [ArithmeticProofFramework.lamBinEntropy.eq_1]
+OwnAbc.S07R2Select.Base.box_of: 398 repository theorems in closure, 539 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Select.Base.logDeg_imported: 1463 repository theorems in closure, 544 reached by the statement's vocabulary, 923 beyond the vocabulary: [ArithmeticProofFramework.ArakelovDegree.addIdentity_140,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero_2,
+ ArithmeticProofFramework.ArakelovDegree.degIdentity_3,
+ ArithmeticProofFramework.ArakelovDegree.evalDistinctLeIntegralIdentity,
+ ArithmeticProofFramework.ArakelovDegree.integrableGtDeg,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_26,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_4,
+ ArithmeticProofFramework.ArakelovDegree.integralMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.iocIdentity_2,
+ ArithmeticProofFramework.ArakelovDegree.logCardLe,
+ ArithmeticProofFramework.ArakelovDegree.matrixLeCard,
+ ArithmeticProofFramework.ArakelovDegree.rationalMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.stepIdentity_41,
+ ArithmeticProofFramework.ArakelovDegree.subEqZero_11,
+ ArithmeticProofFramework.ArakelovDegree.subEqZero_9,
+ ArithmeticProofFramework.ArakelovDegree.supportMonomialEqSum_2,
+ ArithmeticProofFramework.ArakelovDegree.trivEqDeg,
+ ArithmeticProofFramework.ArakelovDegree.trivIdentity,
+ ArithmeticProofFramework.ArakelovDegree.valueEqZero_62,
+ ArithmeticProofFramework.ArakelovDegree.valueNonneg_180,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.arithmeticActionIdentity_15,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.elimIdentity_5,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.iffEquivIdentity,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.iffKeyInf]
+OwnAbc.S07R2Select.Base.goodReduction_imported: 1682 repository theorems in closure, 804 reached by the statement's vocabulary, 882 beyond the vocabulary: [ArithmeticProofFramework.ArakelovDegree.addIdentity_140,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero_2,
+ ArithmeticProofFramework.ArakelovDegree.degIdentity_3,
+ ArithmeticProofFramework.ArakelovDegree.evalDistinctLeIntegralIdentity,
+ ArithmeticProofFramework.ArakelovDegree.integrableGtDeg,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_26,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_4,
+ ArithmeticProofFramework.ArakelovDegree.integralMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.iocIdentity_2,
+ ArithmeticProofFramework.ArakelovDegree.logCardLe,
+ ArithmeticProofFramework.ArakelovDegree.matrixLeCard,
+ ArithmeticProofFramework.ArakelovDegree.rationalMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.stepIdentity_41,
+ ArithmeticProofFramework.ArakelovDegree.subEqZero_11,
+ ArithmeticProofFramework.ArakelovDegree.subEqZero_9,
+ ArithmeticProofFramework.ArakelovDegree.supportMonomialEqSum_2,
+ ArithmeticProofFramework.ArakelovDegree.trivEqDeg,
+ ArithmeticProofFramework.ArakelovDegree.trivIdentity,
+ ArithmeticProofFramework.ArakelovDegree.valueEqZero_62,
+ ArithmeticProofFramework.ArakelovDegree.valueNonneg_180,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.arithmeticActionIdentity_15,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.elimIdentity_5,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.iffEquivIdentity,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.AnalyticOnNhdBallMapsToKroneckerData.iffKeyInf]
+OwnAbc.S07R2Select.Base.rowBound_imported: 907 repository theorems in closure, 539 reached by the statement's vocabulary, 488 beyond the vocabulary: [ArithmeticProofFramework.ArakelovDegree.addIdentity_31,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero,
+ ArithmeticProofFramework.ArakelovDegree.huSubmoduleSystemEq,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_26,
+ ArithmeticProofFramework.ArakelovDegree.integralIdentityIdentity_4,
+ ArithmeticProofFramework.ArakelovDegree.integralMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.matrixEqSubmoduleSystem,
+ ArithmeticProofFramework.ArakelovDegree.matrixEqZero_11,
+ ArithmeticProofFramework.ArakelovDegree.rationalMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.submatrixIdentity_6,
+ ArithmeticProofFramework.ArakelovDegree.submoduleSystemEqSub_2,
+ ArithmeticProofFramework.ArakelovDegree.valueEqZero_62,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.comapSubmoduleSub,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.globalImageDefect.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.globalImageDefectENNReal.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.grpOverIdentity_3,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.localImageDefectENNReal.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.localImageDefectENNReal_zsmul,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.primesENNRealIdentity,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.primesENNRealIdentity_2,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.rationalImage.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.reindexSubspace.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.relEqENNReal_14,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.relEqEvalDistinct,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.restrictedKernel.eq_1]
+OwnAbc.S07R2Select.Base.box_imported: 883 repository theorems in closure, 539 reached by the statement's vocabulary, 464 beyond the vocabulary: [ArithmeticProofFramework.ArakelovDegree.degBoundInProof,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero_2,
+ ArithmeticProofFramework.ArakelovDegree.integralMapDegreeDefect.eq_1,
+ ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10,
+ ArithmeticProofFramework.ArakelovDegree.toRingHomEqFinrank,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.degreeOfLeN,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.submoduleEqTop,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.addEqRel_2,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.relGt_7,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.toRealIdentity_2,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.valuationCondition_12,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.valueEqZero_598,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.comapMatrixEq,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.comapSubmoduleSub,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.convEqIcc,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.convIdentity,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.convValuationCondition,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.firstProjection.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.globalImageDefect.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.globalImageDefectENNReal.eq_1,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.grpOverIdentity_3,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.instIsModularLatticeInrInlCondition_3,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.iocBound_2,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.localImageDefect.eq_1]
+'OwnAbc.S07R2Select.Base.logDeg_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.goodReduction_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.rowBound_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.box_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.star_of' depends on axioms: [propext, Classical.choice, Quot.sound]

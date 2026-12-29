@@ -1,0 +1,231 @@
+# Audit output, S07R2Select (Dec 29 2026). Lines: name: closure | reached by statement vocabulary | beyond. #audit_ours lines: repository theorems in full closure.
+
+## choice-run1.txt
+OwnAbc.S07R2Select.Choice.rd_sup: closure 6626 constants; repository non-theorem constants 3; repository theorems 2
+OwnAbc.S07R2Select.Choice.rd_inf: closure 6626 constants; repository non-theorem constants 3; repository theorems 2
+OwnAbc.S07R2Select.Choice.rd_triangle: closure 7090 constants; repository non-theorem constants 3; repository theorems 2
+OwnAbc.S07R2Select.Choice.rd_sup2: closure 7097 constants; repository non-theorem constants 3; repository theorems 2
+OwnAbc.S07R2Select.Choice.abs_val_sub_le: closure 6620 constants; repository non-theorem constants 3; repository theorems 1
+OwnAbc.S07R2Select.Choice.markov: closure 26839 constants; repository non-theorem constants 7; repository theorems 0
+OwnAbc.S07R2Select.Choice.divisors: closure 27675 constants; repository non-theorem constants 7; repository theorems 0
+OwnAbc.S07R2Select.Choice.size_pos: closure 280 constants; repository non-theorem constants 12; repository theorems 0
+OwnAbc.S07R2Select.Choice.joinCount: 0 repository theorems in closure, 980 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Choice.QJ_le_mu: 0 repository theorems in closure, 980 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Choice.listUnion: 0 repository theorems in closure, 980 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Choice.monoH: 70 repository theorems in closure, 981 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Choice.joinStep: 70 repository theorems in closure, 981 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Choice.eval_of: 70 repository theorems in closure, 981 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Choice.choiceP_of: 88 repository theorems in closure, 981 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Choice.joinInputs_imported: 897 repository theorems in closure, 539 reached by the statement's vocabulary, 478 beyond
+OwnAbc.S07R2Select.Choice.choiceP_imported: 2951 repository theorems in closure, 981 reached by the statement's vocabulary, 1989 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.HasFDerivAtFderivCondition.eval: 2451 repository theorems in closure, 981 reached by the statement's vocabulary, 1610 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.IterateClass.zModMembership_8: 2955 repository theorems in closure, 981 reached by the statement's vocabulary, 1993 beyond
+ExplicitBounds.AtomToRealNonnegTheory.atomExpExpNonpos: 897 repository theorems in closure, 544 reached by the statement's vocabulary, 473 beyond
+ArithmeticProofFramework.AddNeTopToRealLeAddTheory.summableGtLog_3: 83 repository theorems in closure, 539 reached by the statement's vocabulary, 15 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.IterateClass.levelInProof_8: 2948 repository theorems in closure, 981 reached by the statement's vocabulary, 1986 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.levelInProof_3: 2445 repository theorems in closure, 980 reached by the statement's vocabulary, 1618 beyond
+ExplicitBounds.PrimeLevels.cardBound_13: 9 repository theorems in closure, 981 reached by the statement's vocabulary, 8 beyond
+ExplicitBounds.maxConditionCardCondition: 2303 repository theorems in closure, 980 reached by the statement's vocabulary, 1476 beyond
+'OwnAbc.S07R2Select.Choice.eval_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Choice.choiceP_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Choice.choiceP_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## atom-run1.txt
+OwnAbc.S07R2Select.Atom.atom_numerics: closure 8090 constants; repository non-theorem constants 10; repository theorems 2
+OwnAbc.S07R2Select.Atom.monoH: 70 repository theorems in closure, 981 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Atom.atomClose_of: 211 repository theorems in closure, 981 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Atom.frame_of: 2 repository theorems in closure, 980 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Atom.levelCond_imported: 2516 repository theorems in closure, 981 reached by the statement's vocabulary, 1630 beyond
+OwnAbc.S07R2Select.Atom.atomClose_imported: 2941 repository theorems in closure, 981 reached by the statement's vocabulary, 1979 beyond
+OwnAbc.S07R2Select.Atom.frame_imported: 209 repository theorems in closure, 981 reached by the statement's vocabulary, 188 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.stepLevelLam: 1524 repository theorems in closure, 981 reached by the statement's vocabulary, 895 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.oneLePowPos: 200 repository theorems in closure, 980 reached by the statement's vocabulary, 180 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.IterateClass.levelInProof_8: 2948 repository theorems in closure, 981 reached by the statement's vocabulary, 1986 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.levelInProof_3: 2445 repository theorems in closure, 980 reached by the statement's vocabulary, 1618 beyond
+'OwnAbc.S07R2Select.Atom.atomClose_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Atom.frame_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Atom.atomClose_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Atom.frame_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## liou-run1.txt
+OwnAbc.S07R2Select.rel_eq_sub: closure 6611 constants; repository non-theorem constants 3; repository theorems 1
+OwnAbc.S07R2Select.act_inv: 20 repository theorems in closure, 539 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.logLeLevel_of: 521 repository theorems in closure, 581 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.logLeLevel_imported: 2073 repository theorems in closure, 581 reached by the statement's vocabulary, 1492 beyond
+ExplicitBounds.PrimeLevels.logLeLevel: 2074 repository theorems in closure, 581 reached by the statement's vocabulary, 1493 beyond
+ExplicitBounds.PrimesStepTheory.finSummableHSClosed: 938 repository theorems in closure, 539 reached by the statement's vocabulary, 511 beyond
+ExplicitBounds.PrimesStepTheory.hnPolynomialLog: 966 repository theorems in closure, 541 reached by the statement's vocabulary, 444 beyond
+ExplicitBounds.PrimesStepTheory.degLogAct: 632 repository theorems in closure, 579 reached by the statement's vocabulary, 113 beyond
+ArithmeticProofFramework.L2Filtration.matrixLeMul_2: 252 repository theorems in closure, 178 reached by the statement's vocabulary, 74 beyond
+ArithmeticProofFramework.L2Filtration.mulLeMatrix_2: 252 repository theorems in closure, 178 reached by the statement's vocabulary, 74 beyond
+ArithmeticProofFramework.RadialMetricAction.matrixLeDist: 22 repository theorems in closure, 0 reached by the statement's vocabulary, 22 beyond
+ArithmeticProofFramework.L2Filtration.matrixIdentity_23: 197 repository theorems in closure, 178 reached by the statement's vocabulary, 19 beyond
+ArithmeticProofFramework.ResidueGeometry.ExpectSumCommExpectConstTheory.oneBound_3: 196 repository theorems in closure, 178 reached by the statement's vocabulary, 18 beyond
+'OwnAbc.S07R2Select.logLeLevel_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.logLeLevel_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## base-run1.txt (release sizes valid; this run had an elaboration error in BoxLemmaForDeg, so its own box_of/box_imported rows and the sorryAx line below are superseded by base-run2.txt)
+OwnAbc.S07R2Select.Base.lamBinEntropy_mono: closure 15860 constants; repository non-theorem constants 2; repository theorems 0
+OwnAbc.S07R2Select.Base.row_numerics_160: closure 15886 constants; repository non-theorem constants 2; repository theorems 1
+OwnAbc.S07R2Select.Base.star_numerics_200: closure 15886 constants; repository non-theorem constants 2; repository theorems 1
+OwnAbc.S07R2Select.Base.logDeg_numerics_90: closure 15951 constants; repository non-theorem constants 4; repository theorems 2
+OwnAbc.S07R2Select.Base.logC_mono: closure 15856 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.S07R2Select.Base.logDeg_of: 90 repository theorems in closure, 544 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.goodReduction_of: 510 repository theorems in closure, 804 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.towerLeLog_of: 67 repository theorems in closure, 539 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.rowBound_of: 106 repository theorems in closure, 539 reached by the statement's vocabulary, 1 beyond
+OwnAbc.S07R2Select.Base.box_of: 398 repository theorems in closure, 539 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.logDeg_imported: 1463 repository theorems in closure, 544 reached by the statement's vocabulary, 923 beyond
+OwnAbc.S07R2Select.Base.goodReduction_imported: 1682 repository theorems in closure, 804 reached by the statement's vocabulary, 882 beyond
+OwnAbc.S07R2Select.Base.rowBound_imported: 907 repository theorems in closure, 539 reached by the statement's vocabulary, 488 beyond
+OwnAbc.S07R2Select.Base.box_imported: 802 repository theorems in closure, 539 reached by the statement's vocabulary, 383 beyond
+ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg: 1440 repository theorems in closure, 539 reached by the statement's vocabulary, 905 beyond
+ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalDistinctLeComapSubmodule: 1046 repository theorems in closure, 539 reached by the statement's vocabulary, 619 beyond
+ArithmeticProofFramework.RedDisjointEmptyLeftTheory.subBound_10: 179 repository theorems in closure, 544 reached by the statement's vocabulary, 89 beyond
+ArithmeticProofFramework.RedDisjointEmptyLeftTheory.evalLeRange: 181 repository theorems in closure, 544 reached by the statement's vocabulary, 91 beyond
+ArithmeticProofFramework.RedDisjointEmptyLeftTheory.powEqEval: 531 repository theorems in closure, 802 reached by the statement's vocabulary, 24 beyond
+ArithmeticProofFramework.RedDisjointEmptyLeftTheory.distIdentity_31: 576 repository theorems in closure, 723 reached by the statement's vocabulary, 148 beyond
+ArithmeticProofFramework.FromColsCardSumTheory.towerBoundInProof_12: 898 repository theorems in closure, 539 reached by the statement's vocabulary, 479 beyond
+ArithmeticProofFramework.FromColsCardSumTheory.fromColsLeLog_2: 890 repository theorems in closure, 539 reached by the statement's vocabulary, 471 beyond
+ArithmeticProofFramework.FromColsCardSumTheory.towerEqLog: 826 repository theorems in closure, 539 reached by the statement's vocabulary, 407 beyond
+ArithmeticProofFramework.FromColsCardSumTheory.rangeEqAdd: 277 repository theorems in closure, 539 reached by the statement's vocabulary, 35 beyond
+ArithmeticProofFramework.FromColsCardSumTheory.oneLeLog_4: 910 repository theorems in closure, 539 reached by the statement's vocabulary, 491 beyond
+ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10: 518 repository theorems in closure, 539 reached by the statement's vocabulary, 116 beyond
+ArithmeticProofFramework.ArakelovDegree.toRingHomEqFinrank: 512 repository theorems in closure, 539 reached by the statement's vocabulary, 110 beyond
+ArithmeticProofFramework.ArakelovDegree.degBoundInProof: 802 repository theorems in closure, 539 reached by the statement's vocabulary, 383 beyond
+ArithmeticProofFramework.IsCoprimePadicValIntTheory.infinitePlaceLeLogHeight: 1628 repository theorems in closure, 718 reached by the statement's vocabulary, 914 beyond
+ArithmeticProofFramework.IsCoprimePadicValIntTheory.coeffLeCard: 1327 repository theorems in closure, 718 reached by the statement's vocabulary, 671 beyond
+ArithmeticProofFramework.IsCoprimePadicValIntTheory.integralIdentityLeStep: 992 repository theorems in closure, 718 reached by the statement's vocabulary, 394 beyond
+ExplicitBounds.EffectiveInequalities.FiltrationHeightBounds.eNNRealToRealNonneg: 1464 repository theorems in closure, 544 reached by the statement's vocabulary, 924 beyond
+ExplicitBounds.EffectiveInequalities.FiltrationHeightBounds.hpSumLeSum: 1683 repository theorems in closure, 804 reached by the statement's vocabulary, 883 beyond
+ExplicitBounds.EffectiveInequalities.FiltrationHeightBounds.degLog_3: 884 repository theorems in closure, 539 reached by the statement's vocabulary, 465 beyond
+ExplicitBounds.EffectiveInequalities.FiltrationHeightBounds.lowGam: 931 repository theorems in closure, 718 reached by the statement's vocabulary, 233 beyond
+ExplicitBounds.EffectiveInequalities.FiltrationHeightBounds.dataShare: 1068 repository theorems in closure, 718 reached by the statement's vocabulary, 370 beyond
+ExplicitBounds.EffectiveInequalities.FiltrationHeightBounds.finInProof_7: 1626 repository theorems in closure, 796 reached by the statement's vocabulary, 834 beyond
+ExplicitBounds.EffectiveInequalities.FiltrationHeightBounds.mulLeMulOfNonnegRightMulNonneg: 1697 repository theorems in closure, 718 reached by the statement's vocabulary, 983 beyond
+'OwnAbc.S07R2Select.Base.logDeg_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.goodReduction_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.rowBound_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.box_of' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+## base-run2.txt
+OwnAbc.S07R2Select.Base.lamBinEntropy_mono: closure 15860 constants; repository non-theorem constants 2; repository theorems 0
+OwnAbc.S07R2Select.Base.row_numerics_160: closure 15886 constants; repository non-theorem constants 2; repository theorems 1
+OwnAbc.S07R2Select.Base.star_numerics_200: closure 15886 constants; repository non-theorem constants 2; repository theorems 1
+OwnAbc.S07R2Select.Base.logDeg_numerics_90: closure 15951 constants; repository non-theorem constants 4; repository theorems 2
+OwnAbc.S07R2Select.Base.logC_mono: closure 15856 constants; repository non-theorem constants 0; repository theorems 0
+OwnAbc.S07R2Select.Base.star_of: 485 repository theorems in closure, 718 reached by the statement's vocabulary, 1 beyond
+OwnAbc.S07R2Select.Base.star_imported: 1625 repository theorems in closure, 718 reached by the statement's vocabulary, 911 beyond
+ArithmeticProofFramework.IsCoprimePadicValIntTheory.rangeEqPow: 518 repository theorems in closure, 718 reached by the statement's vocabulary, 97 beyond
+OwnAbc.S07R2Select.Base.logDeg_of: 90 repository theorems in closure, 544 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.goodReduction_of: 510 repository theorems in closure, 804 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.towerLeLog_of: 67 repository theorems in closure, 539 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.rowBound_of: 106 repository theorems in closure, 539 reached by the statement's vocabulary, 1 beyond
+OwnAbc.S07R2Select.Base.box_of: 398 repository theorems in closure, 539 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Base.logDeg_imported: 1463 repository theorems in closure, 544 reached by the statement's vocabulary, 923 beyond
+OwnAbc.S07R2Select.Base.goodReduction_imported: 1682 repository theorems in closure, 804 reached by the statement's vocabulary, 882 beyond
+OwnAbc.S07R2Select.Base.rowBound_imported: 907 repository theorems in closure, 539 reached by the statement's vocabulary, 488 beyond
+OwnAbc.S07R2Select.Base.box_imported: 883 repository theorems in closure, 539 reached by the statement's vocabulary, 464 beyond
+'OwnAbc.S07R2Select.Base.logDeg_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.goodReduction_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.rowBound_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.box_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.Base.star_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## cleanq-run1.txt
+OwnAbc.S07R2Select.CleanQ.andFin: closure 8203 constants; repository non-theorem constants 6; repository theorems 0
+OwnAbc.S07R2Select.CleanQ.divisors: closure 27675 constants; repository non-theorem constants 7; repository theorems 0
+OwnAbc.S07R2Select.CleanQ.cleanPrime_of: 516 repository theorems in closure, 981 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.CleanQ.cleanPrime_imported: 2768 repository theorems in closure, 981 reached by the statement's vocabulary, 1792 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.valuationConditionDvdFinrankBound: 2785 repository theorems in closure, 981 reached by the statement's vocabulary, 1809 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.levelLog: 2762 repository theorems in closure, 980 reached by the statement's vocabulary, 1787 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes: 2438 repository theorems in closure, 980 reached by the statement's vocabulary, 1611 beyond
+ExplicitBounds.PrimeLevels.depEqAdd: 1 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.PrimeLevels.oneLePow_4: 1 repository theorems in closure, 981 reached by the statement's vocabulary, 1 beyond
+'OwnAbc.S07R2Select.CleanQ.cleanPrime_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Select.CleanQ.cleanPrime_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## derive-run1.txt
+OwnAbc.S07R2Select.Derive.gam_at: 300 repository theorems in closure, 541 reached by the statement's vocabulary, 0 beyond
+OwnAbc.S07R2Select.Derive.lowGam_of: 929 repository theorems in closure, 718 reached by the statement's vocabulary, 231 beyond
+'OwnAbc.S07R2Select.Derive.lowGam_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## measure-run1.txt
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.existsDepFinrankBound: 3423 repository theorems in closure, 981 reached by the statement's vocabulary, 2445 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.depInProof_89: 2460 repository theorems in closure, 981 reached by the statement's vocabulary, 1632 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.valuationConditionDvdFinrankBound: 2785 repository theorems in closure, 981 reached by the statement's vocabulary, 1809 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.relativeInequalityAtGtInl: 221 repository theorems in closure, 981 reached by the statement's vocabulary, 201 beyond
+ExplicitBounds.PrimeLevels.oneLePow_4: 1 repository theorems in closure, 981 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.PrimeLevels.depEqAdd: 1 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.levelLevelCondition: 2643 repository theorems in closure, 981 reached by the statement's vocabulary, 1744 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: 3376 repository theorems in closure, 981 reached by the statement's vocabulary, 2398 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentityDep: 2754 repository theorems in closure, 981 reached by the statement's vocabulary, 1797 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentityGt: 2786 repository theorems in closure, 981 reached by the statement's vocabulary, 1810 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15: 3248 repository theorems in closure, 981 reached by the statement's vocabulary, 2270 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.logLeLogFinrank: 2956 repository theorems in closure, 981 reached by the statement's vocabulary, 1980 beyond
+ExplicitBounds.PrimeLevels.depBound_10: 9 repository theorems in closure, 980 reached by the statement's vocabulary, 9 beyond
+ExplicitBounds.PrimeLevels.cardBound_13: 9 repository theorems in closure, 981 reached by the statement's vocabulary, 8 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.levelConditionIff_2: 2441 repository theorems in closure, 980 reached by the statement's vocabulary, 1614 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.distLevel: 2455 repository theorems in closure, 980 reached by the statement's vocabulary, 1628 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.succBoxMem: 2898 repository theorems in closure, 980 reached by the statement's vocabulary, 1937 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.smul: 2440 repository theorems in closure, 980 reached by the statement's vocabulary, 1613 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.valEMembership: 2439 repository theorems in closure, 980 reached by the statement's vocabulary, 1612 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.mono: 2447 repository theorems in closure, 980 reached by the statement's vocabulary, 1620 beyond
+ExplicitBounds.PrimeLevels.levelFieldIdentity: 3018 repository theorems in closure, 981 reached by the statement's vocabulary, 2056 beyond
+Arithmetic.AbcPolynomialMethod.filterVarArithmetic: 3596 repository theorems in closure, 981 reached by the statement's vocabulary, 2617 beyond
+Arithmetic.AbcPolynomialMethod.filterVarArithmetic_2: 3542 repository theorems in closure, 981 reached by the statement's vocabulary, 2564 beyond
+ExplicitBounds.PrimeLevels.depEqMul: 10 repository theorems in closure, 981 reached by the statement's vocabulary, 9 beyond
+ExplicitBounds.PrimeLevels.aevalDistinctEqSmall: 9 repository theorems in closure, 981 reached by the statement's vocabulary, 9 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.idealBoundLevel: 3358 repository theorems in closure, 981 reached by the statement's vocabulary, 2380 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.IterateClass.submoduleEqAevalDistinct: 3484 repository theorems in closure, 981 reached by the statement's vocabulary, 2506 beyond
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.IterateClass.logLeLevel: 3446 repository theorems in closure, 981 reached by the statement's vocabulary, 2468 beyond
+ExplicitBounds.PrimeLevels.logLeLevel: 2074 repository theorems in closure, 581 reached by the statement's vocabulary, 1493 beyond
+ExplicitBounds.maxConditionCardCondition: 2303 repository theorems in closure, 980 reached by the statement's vocabulary, 1476 beyond
+ExplicitBounds.absLeZpowLeZpowRight: 1 repository theorems in closure, 0 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.zeroLtOneTransLe_2: 1 repository theorems in closure, 0 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.maxCondition_10: 1 repository theorems in closure, 0 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.absPowMulComm_2: 1 repository theorems in closure, 0 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.outZeroLtOne: 1 repository theorems in closure, 0 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.zpowNatCastAbsCast: 1 repository theorems in closure, 0 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.cardCondition_34: 1 repository theorems in closure, 0 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.hzErrPartsDep: 2282 repository theorems in closure, 980 reached by the statement's vocabulary, 1455 beyond
+ExplicitBounds.castNonneg_3: 5 repository theorems in closure, 980 reached by the statement's vocabulary, 5 beyond
+ExplicitBounds.submoduleConditionLocMeasure: 198 repository theorems in closure, 19 reached by the statement's vocabulary, 179 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes: 2438 repository theorems in closure, 980 reached by the statement's vocabulary, 1611 beyond
+ExplicitBounds.DependsOnRenamingTheory.lawLocSubMass: 1371 repository theorems in closure, 980 reached by the statement's vocabulary, 750 beyond
+ExplicitBounds.DependsOnRenamingTheory.submoduleCondition_9: 211 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+
+## measure2-run1.txt
+ExplicitBounds.SubalgebraDifferentiableOnCondition.oneLePowPos: 200 repository theorems in closure, 980 reached by the statement's vocabulary, 180 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.leRfl_26: 2372 repository theorems in closure, 980 reached by the statement's vocabulary, 1545 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflCast: 2372 repository theorems in closure, 980 reached by the statement's vocabulary, 1545 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.hyPrimes: 623 repository theorems in closure, 980 reached by the statement's vocabulary, 171 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.hEAddNonneg: 450 repository theorems in closure, 980 reached by the statement's vocabulary, 49 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.matrixLam: 242 repository theorems in closure, 980 reached by the statement's vocabulary, 3 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.sqSqrtMaxLe: 2 repository theorems in closure, 980 reached by the statement's vocabulary, 2 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.hZNonnegLiftSpec: 928 repository theorems in closure, 980 reached by the statement's vocabulary, 460 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.hcardErr: 1084 repository theorems in closure, 980 reached by the statement's vocabulary, 598 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.lamZMod: 113 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.explicitBounds_54: 191 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.liftDistBound: 277 repository theorems in closure, 980 reached by the statement's vocabulary, 19 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.eIdentityHE: 243 repository theorems in closure, 980 reached by the statement's vocabulary, 33 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.explicitBounds_76: 244 repository theorems in closure, 980 reached by the statement's vocabulary, 34 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleCondition_33: 196 repository theorems in closure, 980 reached by the statement's vocabulary, 6 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.distCondition_2: 292 repository theorems in closure, 980 reached by the statement's vocabulary, 16 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.distCondition_4: 191 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.leRfl_16: 213 repository theorems in closure, 980 reached by the statement's vocabulary, 23 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.hyHyPrimes: 636 repository theorems in closure, 980 reached by the statement's vocabulary, 182 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.mCondition: 631 repository theorems in closure, 980 reached by the statement's vocabulary, 177 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleCondition_39: 280 repository theorems in closure, 980 reached by the statement's vocabulary, 21 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.dsimpLam: 213 repository theorems in closure, 980 reached by the statement's vocabulary, 22 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.hunitFilterPrimes_2: 220 repository theorems in closure, 980 reached by the statement's vocabulary, 29 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.hunitFilterPrimes: 216 repository theorems in closure, 980 reached by the statement's vocabulary, 26 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleCondition_40: 638 repository theorems in closure, 980 reached by the statement's vocabulary, 183 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleCondition_41: 251 repository theorems in closure, 980 reached by the statement's vocabulary, 6 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleMCondition: 643 repository theorems in closure, 980 reached by the statement's vocabulary, 188 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleMCondition_3: 476 repository theorems in closure, 980 reached by the statement's vocabulary, 45 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleCondition_42: 191 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.distLeMul_56: 191 repository theorems in closure, 980 reached by the statement's vocabulary, 1 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.submoduleMCondition_2: 652 repository theorems in closure, 980 reached by the statement's vocabulary, 197 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.explicitBounds_78: 133 repository theorems in closure, 545 reached by the statement's vocabulary, 23 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.smulLeOfEq_2: 731 repository theorems in closure, 539 reached by the statement's vocabulary, 315 beyond
