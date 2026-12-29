@@ -1,0 +1,949 @@
+# S07R2Lifts audit outputs (lake env lean <file>, Lean 4.34.1). All files exit 0; no sorry; axioms propext, Classical.choice, Quot.sound.
+
+## Tower.lean (Dec 27 run, re-checked to compile Dec 29)
+OwnAbc.S07R2Lifts.box_selfLe: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.towerStep: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.cons_of: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.liftBoxPolar_of: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.towerStepExists: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.towerExists_of: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.cons_of: 430 repository theorems in closure, 754 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Lifts.liftBoxPolar_of: 423 repository theorems in closure, 748 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Lifts.towerExists_of: 430 repository theorems in closure, 754 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Lifts.cons_imported₂: 8695 repository theorems (8112 without projections)
+Arithmetic.E.WidthExponentTheory.submoduleHj: 8698 repository theorems (8115 without projections)
+OwnAbc.S07R2Lifts.towerExists_imported: 9472 repository theorems (8841 without projections)
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: 9474 repository theorems (8843 without projections)
+OwnAbc.S07R2Lifts.liftMono_imported: 4845 repository theorems (4520 without projections)
+OwnAbc.S07R2Lifts.asymBox_imported: 8659 repository theorems (8079 without projections)
+OwnAbc.S07R2Lifts.polarOfAsym_imported: 4461 repository theorems (4164 without projections)
+OwnAbc.S07R2Lifts.liftUp_imported: 4325 repository theorems (4034 without projections)
+OwnAbc.S07R2Lifts.exchange_imported: 1933 repository theorems (1792 without projections)
+OwnAbc.S07R2Lifts.fixedOfEqv_imported: 147 repository theorems (111 without projections)
+OwnAbc.S07R2Lifts.eqvBox_imported: 491 repository theorems (447 without projections)
+OwnAbc.S07R2Lifts.uniformPair_imported: 31 repository theorems (30 without projections)
+OwnAbc.S07R2Lifts.upTransport_imported: 514 repository theorems (468 without projections)
+OwnAbc.S07R2Lifts.asymBox_imported minus ∪[OwnAbc.S07R2Lifts.liftMono_imported]: 3584 repository theorems
+OwnAbc.S07R2Lifts.liftMono_imported minus ∪[OwnAbc.S07R2Lifts.asymBox_imported]: 25 repository theorems
+OwnAbc.S07R2Lifts.liftMono_imported minus ∪[OwnAbc.S07R2Lifts.liftUp_imported]: 486 repository theorems
+OwnAbc.S07R2Lifts.cons_imported₂ minus ∪[OwnAbc.S07R2Lifts.liftMono_imported,
+ OwnAbc.S07R2Lifts.liftUp_imported]: 3592 repository theorems
+OwnAbc.S07R2Lifts.zeroGood_imported: 491 repository theorems (446 without projections)
+OwnAbc.S07R2Lifts.modelExists_imported: 7098 repository theorems (6619 without projections)
+OwnAbc.S07R2Lifts.lowLift_imported: 4653 repository theorems (4331 without projections)
+OwnAbc.S07R2Lifts.tentLift_imported: 9180 repository theorems (8563 without projections)
+OwnAbc.S07R2Lifts.rounding_imported: 8876 repository theorems (8293 without projections)
+OwnAbc.S07R2Lifts.goodOfLift_imported: 8724 repository theorems (8144 without projections)
+OwnAbc.S07R2Lifts.tentLift_imported minus ∪[OwnAbc.S07R2Lifts.modelExists_imported,
+ OwnAbc.S07R2Lifts.rounding_imported,
+ OwnAbc.S07R2Lifts.goodOfLift_imported]: 367 repository theorems
+OwnAbc.S07R2Lifts.rounding_imported minus ∪[OwnAbc.S07R2Lifts.modelExists_imported,
+ OwnAbc.S07R2Lifts.tentLift_imported,
+ OwnAbc.S07R2Lifts.goodOfLift_imported]: 118 repository theorems
+OwnAbc.S07R2Lifts.goodOfLift_imported minus ∪[OwnAbc.S07R2Lifts.modelExists_imported,
+ OwnAbc.S07R2Lifts.tentLift_imported,
+ OwnAbc.S07R2Lifts.rounding_imported]: 8 repository theorems
+OwnAbc.S07R2Lifts.modelExists_imported minus ∪[OwnAbc.S07R2Lifts.tentLift_imported,
+ OwnAbc.S07R2Lifts.rounding_imported,
+ OwnAbc.S07R2Lifts.goodOfLift_imported]: 146 repository theorems
+Arithmetic.E.WidthExponentTheory.sizesResPrimes: 10522 repository theorems (9755 without projections)
+Arithmetic.E.DenseGeometryEstimates.combEqAdd_2: 10487 repository theorems (9728 without projections)
+Arithmetic.E.WidthExponentTheory.numSucc: 9595 repository theorems (8947 without projections)
+OwnAbc.S07R2Lifts.liftMono_imported: 4845 repository theorems (4520 without projections)
+Arithmetic.E.DenseGeometryEstimates.combEqAdd_2 minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 885 repository theorems
+Arithmetic.E.WidthExponentTheory.numSucc minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 104 repository theorems
+Arithmetic.E.WidthExponentTheory.sizesResPrimes minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ Arithmetic.E.WidthExponentTheory.submoduleHj]: 901 repository theorems
+Arithmetic.E.WidthExponentTheory.submoduleHj minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 13 repository theorems
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv minus ∪[Arithmetic.E.WidthExponentTheory.submoduleHj]: 741 repository theorems
+union of [ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ Arithmetic.E.WidthExponentTheory.submoduleHj]: 8856 repository theorems
+union of [ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ Arithmetic.E.WidthExponentTheory.submoduleHj,
+ Arithmetic.E.DenseGeometryEstimates.combEqAdd_2,
+ Arithmetic.E.WidthExponentTheory.numSucc,
+ Arithmetic.E.WidthExponentTheory.sizesResPrimes]: 9830 repository theorems
+'OwnAbc.S07R2Lifts.cons_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Lifts.towerExists_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Lifts.cons_imported₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Lifts.towerExists_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	40m12.356s
+user	40m4.752s
+sys	0m2.416s
+
+== Cone.lean (exit 0, Dec 29 re-check) ==
+OwnAbc.S07R2Lifts.halfDist_ours: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.halfDist_ours: 390 repository theorems in closure, 417 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+Arithmetic.E.WidthExponentTheory.distInProof_4: 426 repository theorems
+'OwnAbc.S07R2Lifts.halfDist_ours' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## Interp.lean (Dec 29)
+OwnAbc.S07R2Lifts.pairing_of: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.fl_radius_le: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.test_of: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.pairing_of: 945 repository theorems in closure, 945 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Lifts.test_of: 945 repository theorems in closure, 964 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R2Lifts.test_imported: 1682 repository theorems (1602 without projections)
+Arithmetic.E.WidthExponentTheory.logBoundUnfold: 1721 repository theorems (1640 without projections)
+ArithmeticProofFramework.Ultralimits.distLeMatrix_3: 1689 repository theorems (1614 without projections)
+OwnAbc.S07R2Lifts.flVar_imported: 1573 repository theorems (1498 without projections)
+OwnAbc.S07R2Lifts.flFib_imported: 1612 repository theorems (1537 without projections)
+OwnAbc.S07R2Lifts.flEval_imported: 559 repository theorems (521 without projections)
+OwnAbc.S07R2Lifts.flLip_imported: 1220 repository theorems (1158 without projections)
+OwnAbc.S07R2Lifts.flOff_imported: 1663 repository theorems (1588 without projections)
+OwnAbc.S07R2Lifts.coneHom_imported: 23 repository theorems (20 without projections)
+OwnAbc.S07R2Lifts.flOff_imported minus ∪[OwnAbc.S07R2Lifts.flVar_imported,
+ OwnAbc.S07R2Lifts.flFib_imported]: 47 repository theorems
+OwnAbc.S07R2Lifts.flVar_imported minus ∪[OwnAbc.S07R2Lifts.flOff_imported,
+ OwnAbc.S07R2Lifts.flFib_imported]: 10 repository theorems
+OwnAbc.S07R2Lifts.flFib_imported minus ∪[OwnAbc.S07R2Lifts.flOff_imported,
+ OwnAbc.S07R2Lifts.flVar_imported]: 1 repository theorems
+Arithmetic.E.WidthExponentTheory.logBoundUnfold minus ∪[OwnAbc.S07R2Lifts.test_imported]: 38 repository theorems
+OwnAbc.S07R2Lifts.flVar_imported: 1498 repository theorems in closure, 938 reached by the statement's vocabulary, 560 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constEqMatrix,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.evalNeZero_10,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableEqStep,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableGtStep_4,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedHs,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixEqRange_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.rangeIsSaturated,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.valueNeZero_82,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.aevalIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.coeffEqSupport,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.monotoneGtAdd,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.natAbsInProof,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.tendstoGtAtTop_5,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_63,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.adjoinEqPow,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.cBound_2,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_23,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_25,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_31,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.evalEqGerm,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genBound_7,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genEqAeval,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIdentity_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genLeENNReal,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixIdentity_801,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.natAbsEqAdd_4,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.subBound_38,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoBound_24,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoGtAtTop_79,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoGtAtTop_8,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.aevalIff,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.natAbsInProof]
+OwnAbc.S07R2Lifts.flOff_imported: 1588 repository theorems in closure, 940 reached by the statement's vocabulary, 648 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constEqMatrix,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.evalNeZero_10,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableEqStep,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableGtStep_4,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedHs,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixEqRange_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixIdentityEq_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.rangeIsSaturated,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.sqrtBound_8,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.valueNeZero_82,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.aevalIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.coeffEqSupport,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.monotoneGtAdd,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.natAbsInProof,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.tendstoGtAtTop_5,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_63,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.adjoinEqPow,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.cBound_2,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_23,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_25,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_31,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.evalEqGerm,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genBound_7,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genEqAeval,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIdentity_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genLeENNReal,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixIdentity_801,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.natAbsEqAdd_4,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.subBound_38,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoBound_24,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoGtAtTop_79,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoGtAtTop_8,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560]
+OwnAbc.S07R2Lifts.flFib_imported: 1537 repository theorems in closure, 658 reached by the statement's vocabulary, 879 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constEqMatrix,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.evalNeZero_10,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableEqStep,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableGtStep_4,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedHs,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixEqRange_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixIdentityEq_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.rangeIsSaturated,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.sqrtBound_8,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.valueNeZero_82,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.aevalIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.coeffEqSupport,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.monotoneGtAdd,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.natAbsInProof,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.tendstoGtAtTop_5,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_372,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_63,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addEqMul_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.adjoinEqPow,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.cBound_2,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_23,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_25,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_31,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.evalEqGerm,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.existsSubmonoidEndGenCondition,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.exists_liftImpl,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genBound_7,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genEqAeval,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIdentity_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genLeENNReal,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixIdentity_801,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixNeZero_4,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.natAbsEqAdd_4]
+'OwnAbc.S07R2Lifts.test_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Lifts.test_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	4m26.046s
+user	4m25.551s
+sys	0m1.694s
+
+## Cheap.lean (Dec 29)
+  [apply] _A
+OwnAbc.S07R2Lifts.fibre_of: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.numerics: release theorems cited directly 0: []
+OwnAbc.S07R2Lifts.fibre_of: 672 repository theorems in closure, 918 reached by the statement's vocabulary, 3 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.arithmeticInProof_22.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.lo.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.toNNRealSubmodule_2.eq_1]
+OwnAbc.S07R2Lifts.fibre_imported: 1065 repository theorems (975 without projections)
+Arithmetic.E.WidthExponentTheory.logBoundPlaceForm: 1072 repository theorems (982 without projections)
+OwnAbc.S07R2Lifts.isRatSmul_imported: 803 repository theorems (728 without projections)
+OwnAbc.S07R2Lifts.isRatMono_imported: 136 repository theorems (108 without projections)
+OwnAbc.S07R2Lifts.evalIso_imported: 284 repository theorems (249 without projections)
+OwnAbc.S07R2Lifts.resSmul_imported: 282 repository theorems (246 without projections)
+Arithmetic.E.WidthExponentTheory.logBoundPlaceForm minus ∪[OwnAbc.S07R2Lifts.fibre_imported]: 7 repository theorems
+'OwnAbc.S07R2Lifts.fibre_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Lifts.fibre_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+real	1m5.377s
+user	1m5.396s
+sys	0m1.709s
+
+## Measure.lean (Dec 29)
+Arithmetic.E.WidthExponentTheory.logBoundUnfold: 1721 repository theorems (1640 without projections)
+ArithmeticProofFramework.Ultralimits.distLeMatrix_3: 1689 repository theorems (1614 without projections)
+ArithmeticProofFramework.ResidueGeometry.sqEqSqValueNonnegEq: 1149 repository theorems (1090 without projections)
+ArithmeticProofFramework.ResidueGeometry.sumBound_9: 1156 repository theorems (1097 without projections)
+Arithmetic.E.WidthExponentTheory.logBoundUnfold minus ∪[ArithmeticProofFramework.Ultralimits.distLeMatrix_3]: 26 repository theorems
+ArithmeticProofFramework.Ultralimits.distLeMatrix_3 minus ∪[Arithmetic.E.WidthExponentTheory.logBoundUnfold]: 0 repository theorems
+Arithmetic.E.WidthExponentTheory.logBoundUnfold: 1640 repository theorems in closure, 678 reached by the statement's vocabulary, 981 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.logBoundUnfold,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constEqMatrix,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.evalNeZero_10,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableEqStep,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableGtStep_4,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedHs,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixEqRange_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixIdentityEq_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.rangeIsSaturated,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.sqrtBound_8,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.valueNeZero_82,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.aevalIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.coeffEqSupport,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.monotoneGtAdd,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.natAbsInProof,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.tendstoGtAtTop_5,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_372,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_63,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addEqMul_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.adjoinEqPow,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.cBound_2,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_23,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_25,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_31,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.evalEqGerm,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.existsSubmonoidEndGenCondition,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.exists_liftImpl,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genBound_7,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genEqAeval,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIdentity_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genLeENNReal,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixIdentity_801,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixNeZero_4]
+Arithmetic.E.WidthExponentTheory.evalIdentity_9: 1818 repository theorems in closure, 691 reached by the statement's vocabulary, 1127 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.aevalNeIdeal.eq_1,
+ Arithmetic.E.WidthExponentTheory.evalIdentity_9,
+ Arithmetic.E.WidthExponentTheory.sumIdentity_16.eq_1,
+ Arithmetic.E.WidthExponentTheory.sumIdentity_22.eq_1,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constEqMatrix,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.evalNeZero_10,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableEqStep,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableGtStep_4,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedHs,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixEqRange_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixIdentityEq_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.rangeIsSaturated,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.sqrtBound_8,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.valueNeZero_82,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.aevalIff,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.natAbsInProof,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.smul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.inlMemInr,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.natDegreeNeEval,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.appISupCongr,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.appIdentity_7,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.chartIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_19,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_45,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleMatrix_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.constIdentity,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.elimIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAndSelf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAppLe]
+Arithmetic.E.WidthExponentTheory.haveILeRfl: 1215 repository theorems (1149 without projections)
+Arithmetic.ScaleRegime.sumLeData: 591 repository theorems (538 without projections)
+Arithmetic.ScaleRegime.logLeSubmodule_2: 29 repository theorems (26 without projections)
+ArithmeticProofFramework.ResidueGeometry.rangeBoundOnePointEq: 1148 repository theorems (1089 without projections)
+ArithmeticProofFramework.ResidueGeometry.distBound_19: 1143 repository theorems (1084 without projections)
+Arithmetic.E.WidthExponentTheory.haveILeRfl minus ∪[Arithmetic.ScaleRegime.sumLeData]: 611 repository theorems
+Arithmetic.ScaleRegime.sumLeData minus ∪[Arithmetic.E.WidthExponentTheory.haveILeRfl]: 0 repository theorems
+Arithmetic.E.WidthExponentTheory.haveILeRfl: 1149 repository theorems in closure, 846 reached by the statement's vocabulary, 480 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.haveILeRfl,
+ Arithmetic.ScaleRegime.addBound_30,
+ Arithmetic.ScaleRegime.addLeSubring_6,
+ Arithmetic.ScaleRegime.aevalIdentity_9,
+ Arithmetic.ScaleRegime.antitoneStrictBound,
+ Arithmetic.ScaleRegime.cBound,
+ Arithmetic.ScaleRegime.cLeLam,
+ Arithmetic.ScaleRegime.evalEqDep,
+ Arithmetic.ScaleRegime.iffSubIffSubring,
+ Arithmetic.ScaleRegime.lamBound,
+ Arithmetic.ScaleRegime.lamBound_2,
+ Arithmetic.ScaleRegime.logLeSubmodule_2,
+ Arithmetic.ScaleRegime.mvPolynomialInProof_3,
+ Arithmetic.ScaleRegime.powBoundInProof_30,
+ Arithmetic.ScaleRegime.subIffSubring,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.lamBound_13,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.powLeLam,
+ Arithmetic.ScaleRegime.sumLeData,
+ Arithmetic.ScaleRegime.xLeSubring,
+ Arithmetic.ScaleRegime.xLeSubring_2,
+ Arithmetic.ScaleRegime.xLeSubring_3,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.supportMonomialRes,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constEqMatrix,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.evalNeZero_10,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableEqStep,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableGtStep_4,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedHs,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixEqRange_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixIdentityEq_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.rangeIsSaturated,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.sqrtBound_8,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.valueNeZero_82,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.aevalIff,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.natAbsInProof]
+Arithmetic.E.WidthExponentTheory.logBoundPlaceForm: 982 repository theorems in closure, 918 reached by the statement's vocabulary, 272 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.ArithmeticCondition_97.integralConstMulLe,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_97.logBound_15,
+ Arithmetic.E.WidthExponentTheory.arithmeticInProof_22.eq_1,
+ Arithmetic.E.WidthExponentTheory.logBoundPlaceForm,
+ Arithmetic.ScaleRegime.addBound_30,
+ Arithmetic.ScaleRegime.xLeSubring,
+ Arithmetic.ScaleRegime.xLeSubring_3,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero_2,
+ ArithmeticProofFramework.ArakelovDegree.depEqOne,
+ ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.aevalIff,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.smul,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.subBound_6,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.totalDegreeEqC,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.resIdentity,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.subInProof_21,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.subInProof_24,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.subMembership_2,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.subMembership_3,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemDirectSumSubmodules,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.submoduleSystemSub_3,
+ ArithmeticProofFramework.CongrDistLimUnderTheory.powIdentity_56,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.H.eq_1,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.degreeOfEqMinpoly.eq_1,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.leAntisymmLe,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.leAntisymmUnfoldEq,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.logIdentity_25,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.oneBound_8,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.unfoldCardCongrEq,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.valueNonneg_20,
+ ArithmeticProofFramework.ContinuousDifferentiableCondition.valueNonneg_6,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.aevalEqRange,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.comp,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.computableGt_2,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.const,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.iocIdentity_17,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.map,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.map₂,
+ ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.ElimActCondition.aevalIdentity_24]
+Arithmetic.E.WidthExponentTheory.logBoundRed: 1769 repository theorems in closure, 856 reached by the statement's vocabulary, 946 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.addBound_380,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.cardLeOne,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.disjointUnionEqSumIdentity,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.finrankLeNcard,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.mulBoundInProof_15,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.ncardCardEqAdd,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.powBoundInProof_677,
+ Arithmetic.E.WidthExponentTheory.ArithmeticCondition_98.topBound_4,
+ Arithmetic.E.WidthExponentTheory.SubringArithmeticCondition_7.minEqQ,
+ Arithmetic.E.WidthExponentTheory.logBoundRed,
+ Arithmetic.ScaleRegime.addBound_30,
+ Arithmetic.ScaleRegime.aevalIdentity_9,
+ Arithmetic.ScaleRegime.arithmeticSubIff_2,
+ Arithmetic.ScaleRegime.cBound,
+ Arithmetic.ScaleRegime.cLeLam,
+ Arithmetic.ScaleRegime.evalEqDep,
+ Arithmetic.ScaleRegime.iffSubIffSubring,
+ Arithmetic.ScaleRegime.lamBound,
+ Arithmetic.ScaleRegime.logBound_40,
+ Arithmetic.ScaleRegime.mulLeSubring,
+ Arithmetic.ScaleRegime.mvPolynomialInProof_3,
+ Arithmetic.ScaleRegime.powBoundInProof_30,
+ Arithmetic.ScaleRegime.subIffSubring,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.lamBound_13,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.powLeLam,
+ Arithmetic.ScaleRegime.valuationIdentity_5.eq_1,
+ Arithmetic.ScaleRegime.valuePos_13,
+ Arithmetic.ScaleRegime.xLeSubring,
+ Arithmetic.ScaleRegime.xLeSubring_3,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero,
+ ArithmeticProofFramework.ArakelovDegree.degEqZero_2,
+ ArithmeticProofFramework.ArakelovDegree.depEqOne,
+ ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2,
+ ArithmeticProofFramework.ArakelovDegree.trivIdentity,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.aevalIff,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.natAbsInProof,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.subBound_6,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.totalDegreeEqC,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.distBound_3,
+ ArithmeticProofFramework.ArithmeticGaussianGeometry.imageSubset]
+Arithmetic.E.WidthExponentTheory.fibreWide: 2341 repository theorems in closure, 916 reached by the statement's vocabulary, 1796 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.arithmeticInProof_22.eq_1,
+ Arithmetic.E.WidthExponentTheory.fibreWide,
+ Arithmetic.ScaleRegime.PowBoundAddBoundLamSqLeData.logBound_27,
+ Arithmetic.ScaleRegime.PowBoundAddBoundLamSqLeData.ncardCard,
+ Arithmetic.ScaleRegime.PowBoundAddBoundLamSqLeData.powBoundLamLe,
+ Arithmetic.ScaleRegime.RedAlgebraMapMapAlgebraMapOnFunData.g,
+ Arithmetic.ScaleRegime.RedAlgebraMapMapAlgebraMapOnFunData.mono,
+ Arithmetic.ScaleRegime.addBound_30,
+ Arithmetic.ScaleRegime.addLeSubring,
+ Arithmetic.ScaleRegime.addLeSubring_2,
+ Arithmetic.ScaleRegime.addLeSubring_4,
+ Arithmetic.ScaleRegime.addLeSubring_7,
+ Arithmetic.ScaleRegime.addNeLog,
+ Arithmetic.ScaleRegime.aevalIdentity_9,
+ Arithmetic.ScaleRegime.antitoneStrictBound,
+ Arithmetic.ScaleRegime.arithmeticInProof_23,
+ Arithmetic.ScaleRegime.arithmeticSubIff_2,
+ Arithmetic.ScaleRegime.arithmeticSubIff_3,
+ Arithmetic.ScaleRegime.arithmeticSubIff_6,
+ Arithmetic.ScaleRegime.arithmeticSubIff_7,
+ Arithmetic.ScaleRegime.arithmeticSubIff_8,
+ Arithmetic.ScaleRegime.bLeIsRat,
+ Arithmetic.ScaleRegime.bLeIsRat_2,
+ Arithmetic.ScaleRegime.bLeIsRat_3,
+ Arithmetic.ScaleRegime.cBound,
+ Arithmetic.ScaleRegime.cLeLam,
+ Arithmetic.ScaleRegime.distBound_23,
+ Arithmetic.ScaleRegime.erImpl.eq_1,
+ Arithmetic.ScaleRegime.evalEqDep,
+ Arithmetic.ScaleRegime.iffSubIffSubring,
+ Arithmetic.ScaleRegime.injectiveIdentity_2,
+ Arithmetic.ScaleRegime.isRatBound,
+ Arithmetic.ScaleRegime.lamBound,
+ Arithmetic.ScaleRegime.lamBound_11,
+ Arithmetic.ScaleRegime.lamBound_2,
+ Arithmetic.ScaleRegime.lamBound_28,
+ Arithmetic.ScaleRegime.lamBound_4,
+ Arithmetic.ScaleRegime.lamNonneg,
+ Arithmetic.ScaleRegime.logLeArithmetic,
+ Arithmetic.ScaleRegime.mulBoundInProof_7]
+Arithmetic.E.WidthExponentTheory.logBoundPlaceForm: 1072 repository theorems (982 without projections)
+Arithmetic.E.WidthExponentTheory.logBoundRed: 1913 repository theorems (1769 without projections)
+Arithmetic.E.WidthExponentTheory.fibreWide: 2538 repository theorems (2341 without projections)
+union of [Arithmetic.E.WidthExponentTheory.logBoundUnfold,
+ Arithmetic.E.WidthExponentTheory.evalIdentity_9,
+ Arithmetic.E.WidthExponentTheory.haveILeRfl]: 2363 repository theorems
+Arithmetic.E.WidthExponentTheory.logBoundUnfold minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ Arithmetic.E.WidthExponentTheory.submoduleHj]: 5 repository theorems
+Arithmetic.E.WidthExponentTheory.evalIdentity_9 minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ Arithmetic.E.WidthExponentTheory.submoduleHj]: 19 repository theorems
+Arithmetic.E.WidthExponentTheory.haveILeRfl minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ Arithmetic.E.WidthExponentTheory.submoduleHj]: 52 repository theorems
+
+real	8m20.360s
+user	8m17.823s
+sys	0m1.876s
+
+## Measure2.lean (Dec 29)
+Arithmetic.E.DenseGeometryEstimates.powZeroOneMul: 4343 repository theorems (4035 without projections)
+Arithmetic.E.DenseGeometryEstimates.lamBound_25: 2365 repository theorems (2189 without projections)
+Arithmetic.E.DenseGeometryEstimates.admRound: 1010 repository theorems (913 without projections)
+Arithmetic.E.DenseGeometryEstimates.hbaseOrder: 30 repository theorems (23 without projections)
+Arithmetic.E.DenseGeometryEstimates.powZeroOneMul minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 49 repository theorems
+Arithmetic.E.DenseGeometryEstimates.lamBound_25 minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 95 repository theorems
+Arithmetic.E.DenseGeometryEstimates.admRound minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 122 repository theorems
+Arithmetic.E.DenseGeometryEstimates.hbaseOrder minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 23 repository theorems
+Arithmetic.E.WidthExponentTheory.numSucc: 8947 repository theorems in closure, 917 reached by the statement's vocabulary, 8181 beyond the vocabulary: [Arithmetic.E.WidthExponentTheory.ArithmeticCondition_91.isRatGt,
+ Arithmetic.E.WidthExponentTheory.numSucc,
+ Arithmetic.ScaleRegime.RedAlgebraMapMapAlgebraMapOnFunData.g,
+ Arithmetic.ScaleRegime.RedAlgebraMapMapAlgebraMapOnFunData.mono,
+ Arithmetic.ScaleRegime.addBound_30,
+ Arithmetic.ScaleRegime.addLeSubring_2,
+ Arithmetic.ScaleRegime.aevalIdentity_9,
+ Arithmetic.ScaleRegime.antitoneStrictBound,
+ Arithmetic.ScaleRegime.arithmeticSubIff_7,
+ Arithmetic.ScaleRegime.arithmeticSubIff_8,
+ Arithmetic.ScaleRegime.cBound,
+ Arithmetic.ScaleRegime.cLeLam,
+ Arithmetic.ScaleRegime.erImpl.eq_1,
+ Arithmetic.ScaleRegime.evalEqDep,
+ Arithmetic.ScaleRegime.iffSubIffSubring,
+ Arithmetic.ScaleRegime.injectiveIdentity_2,
+ Arithmetic.ScaleRegime.lamBound,
+ Arithmetic.ScaleRegime.lamBound_2,
+ Arithmetic.ScaleRegime.logLeArithmetic,
+ Arithmetic.ScaleRegime.mulBoundInProof_7,
+ Arithmetic.ScaleRegime.mulLePow_2,
+ Arithmetic.ScaleRegime.mulLeSubring_3,
+ Arithmetic.ScaleRegime.mvPolynomialInProof_3,
+ Arithmetic.ScaleRegime.nLeLam,
+ Arithmetic.ScaleRegime.powBoundInProof_322,
+ Arithmetic.ScaleRegime.subIffSubring,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.lamBound_13,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.powLeLam,
+ Arithmetic.ScaleRegime.xLeSubring,
+ Arithmetic.ScaleRegime.xLeSubring_3,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.intermediateFieldGt,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.memLpOfBound,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.smul,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.congr_simp,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.eq_1,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralBound_13]
+Arithmetic.E.DenseGeometryEstimates.powZeroOneMul: 4035 repository theorems in closure, 917 reached by the statement's vocabulary, 3270 beyond the vocabulary: [Arithmetic.E.DenseGeometryEstimates.powZeroOneMul,
+ Arithmetic.ScaleRegime.RedAlgebraMapMapAlgebraMapOnFunData.mono,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.zXCondition_6,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneAnti,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneClsStep,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneInProof_20,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.clsStepBound,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.constIff_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.distEqEval,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.existsIntMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioClsStep.eq_1,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioEqAdd,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioIdentity_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.intMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableGtNorm_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableGtNorm_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableOnGtReal,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integralLeDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.isFiniteMeasureGtIntegrable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.normLeCard_4]
+Arithmetic.E.DenseGeometryEstimates.lamBound_25: 2189 repository theorems in closure, 917 reached by the statement's vocabulary, 1448 beyond the vocabulary: [Arithmetic.E.DenseGeometryEstimates.lamBound_25,
+ Arithmetic.E.DenseGeometryEstimates.mvPolynomialInProof_4.eq_1,
+ Arithmetic.ScaleRegime.RedAlgebraMapMapAlgebraMapOnFunData.mono,
+ Arithmetic.ScaleRegime.addBound_30,
+ Arithmetic.ScaleRegime.xLeSubring,
+ Arithmetic.ScaleRegime.xLeSubring_2,
+ Arithmetic.ScaleRegime.xLeSubring_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.zXCondition_6,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneAnti,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneClsStep,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneInProof_20,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.clsStepBound,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.constIff_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.distEqEval,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.existsIntMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioClsStep.eq_1,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioEqAdd,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioIdentity_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.intMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableGtNorm_2]
+Arithmetic.E.DenseGeometryEstimates.admRound: 913 repository theorems in closure, 917 reached by the statement's vocabulary, 415 beyond the vocabulary: [Arithmetic.E.DenseGeometryEstimates.admRound,
+ Arithmetic.E.DenseGeometryEstimates.mvPolynomialInProof_4.eq_1,
+ Arithmetic.ScaleRegime.RedAlgebraMapMapAlgebraMapOnFunData.mono,
+ Arithmetic.ScaleRegime.addBound_30,
+ Arithmetic.ScaleRegime.addLeSubring,
+ Arithmetic.ScaleRegime.aevalIdentity_9,
+ Arithmetic.ScaleRegime.antitoneStrictBound,
+ Arithmetic.ScaleRegime.arithmeticSubIff_3,
+ Arithmetic.ScaleRegime.arithmeticSubIff_6,
+ Arithmetic.ScaleRegime.cBound,
+ Arithmetic.ScaleRegime.cLeLam,
+ Arithmetic.ScaleRegime.distBound_23,
+ Arithmetic.ScaleRegime.erImpl.eq_1,
+ Arithmetic.ScaleRegime.evalEqDep,
+ Arithmetic.ScaleRegime.iffSubIffSubring,
+ Arithmetic.ScaleRegime.lamBound,
+ Arithmetic.ScaleRegime.lamBound_2,
+ Arithmetic.ScaleRegime.lamBound_4,
+ Arithmetic.ScaleRegime.logLeArithmetic,
+ Arithmetic.ScaleRegime.mvPolynomialInProof_3,
+ Arithmetic.ScaleRegime.oneBound_15,
+ Arithmetic.ScaleRegime.powBoundInProof_19,
+ Arithmetic.ScaleRegime.powBoundInProof_30,
+ Arithmetic.ScaleRegime.subIffSubring,
+ Arithmetic.ScaleRegime.subIff_6,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.lamBound_13,
+ Arithmetic.ScaleRegime.subringInProof.SubringLamCondition.powLeLam,
+ Arithmetic.ScaleRegime.toAffinePoint_2.addBound_26,
+ Arithmetic.ScaleRegime.toAffinePoint_2.arithmeticPos,
+ Arithmetic.ScaleRegime.toAffinePoint_2.expBound_2,
+ Arithmetic.ScaleRegime.toAffinePoint_2.factorialBound,
+ Arithmetic.ScaleRegime.toAffinePoint_2.lamEqOne,
+ Arithmetic.ScaleRegime.toAffinePoint_2.lamIdentity,
+ Arithmetic.ScaleRegime.toAffinePoint_2.lamStrictBound,
+ Arithmetic.ScaleRegime.toAffinePoint_2.mulBoundInProof_8,
+ Arithmetic.ScaleRegime.toAffinePoint_2.mulLeOne_2,
+ Arithmetic.ScaleRegime.toAffinePoint_2.mulLePow_10,
+ Arithmetic.ScaleRegime.toAffinePoint_2.powIdentity_20,
+ Arithmetic.ScaleRegime.toAffinePoint_2.powLePowOfLeOneInvPosLe,
+ Arithmetic.ScaleRegime.toAffinePoint_2.valuePos_21]
+ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod: 6619 repository theorems in closure, 748 reached by the statement's vocabulary, 5871 beyond the vocabulary: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.intermediateFieldGt,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.memLpOfBound,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.smul,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.congr_simp,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.eq_1,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralBound_13,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralIdentity_34,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.properConeCarrier,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonneg_236,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonpos_8,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.evalBoundInProof_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.inlConditionLeDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.smul,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim]
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 8563 repository theorems in closure, 754 reached by the statement's vocabulary, 7809 beyond the vocabulary: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.intermediateFieldGt,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.memLpOfBound,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.smul,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.congr_simp,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.eq_1,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralBound_13,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralIdentity_34,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.properConeCarrier,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonneg_236,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonpos_8,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.evalBoundInProof_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.inlConditionLeDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.smul,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim]
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: 8293 repository theorems in closure, 754 reached by the statement's vocabulary, 7539 beyond the vocabulary: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.intermediateFieldGt,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.memLpOfBound,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.smul,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.congr_simp,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.eq_1,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralBound_13,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralIdentity_34,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.properConeCarrier,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonneg_236,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonpos_8,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.evalBoundInProof_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.inlConditionLeDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.smul,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim]
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 8144 repository theorems in closure, 748 reached by the statement's vocabulary, 7396 beyond the vocabulary: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.intermediateFieldGt,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.memLpOfBound,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.smul,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.congr_simp,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.adjoinEqTop.eq_1,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralBound_13,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.integralIdentity_34,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.properConeCarrier,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonneg_236,
+ ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.valueNonpos_8,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.comp,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.evalBoundInProof_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.inlConditionLeDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.smul,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim]
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.mono: 4520 repository theorems in closure, 748 reached by the statement's vocabulary, 3772 beyond the vocabulary: [ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.zXCondition_6,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneAnti,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneClsStep,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneInProof_20,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.clsStepBound,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.constIff_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.distEqEval,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.existsIntMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioClsStep.eq_1,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioEqAdd,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioIdentity_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.intMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableGtNorm_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableGtNorm_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableOnGtReal,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integralLeDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.isFiniteMeasureGtIntegrable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.normLeCard_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.powEqMatrix_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.powLeNorm]
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab minus ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 2090 repository theorems
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6 minus ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 1821 repository theorems
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity minus ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 1671 repository theorems
+ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod minus ∪[ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab,
+ ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6,
+ ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity]: 146 repository theorems
+union of [ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod,
+ ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab,
+ ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6,
+ ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity]: 8840 repository theorems
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv minus ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 2224 repository theorems
+ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod minus ∪[ArithmeticProofFramework.ResidueGeometry.frobeniusLimit]: 6104 repository theorems
+ArithmeticProofFramework.ResidueGeometry.frobeniusLimit: 561 repository theorems (515 without projections)
+ArithmeticProofFramework.ResidueGeometry.hZImpl: 561 repository theorems (515 without projections)
+ArithmeticProofFramework.ResidueGeometry.submoduleInProof_52: 1573 repository theorems (1498 without projections)
+ArithmeticProofFramework.ResidueGeometry.matrixBound_19: 1663 repository theorems (1588 without projections)
+ArithmeticProofFramework.ResidueGeometry.matrixBound_19 minus ∪[ArithmeticProofFramework.ResidueGeometry.submoduleInProof_52]: 100 repository theorems
+ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound: 1558 repository theorems (1483 without projections)
+ArithmeticProofFramework.ResidueGeometry.tendstoAtTop_5: 1140 repository theorems (1081 without projections)
+ArithmeticProofFramework.ResidueGeometry.submoduleInProof_52 minus ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound]: 15 repository theorems
+ArithmeticProofFramework.ResidueGeometry.matrixBound_19 minus ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound,
+ ArithmeticProofFramework.ResidueGeometry.tendstoAtTop_5]: 52 repository theorems
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv minus ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound,
+ ArithmeticProofFramework.ResidueGeometry.tendstoAtTop_5]: 7307 repository theorems
+
+real	17m14.006s
+user	17m11.563s
+sys	0m1.621s
+
+## Measure3.lean (Dec 29)
+OwnAbc.S07R2Lifts.dense_zero: 9493 repository theorems (8827 without projections)
+OwnAbc.S07R2Lifts.dense_succ: 10054 repository theorems (9344 without projections)
+OwnAbc.S07R2Lifts.dense_small: 4469 repository theorems (4158 without projections)
+OwnAbc.S07R2Lifts.dense_zero minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 613 repository theorems
+OwnAbc.S07R2Lifts.dense_succ minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 665 repository theorems
+OwnAbc.S07R2Lifts.dense_small minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 142 repository theorems
+OwnAbc.S07R2Lifts.dense_succ minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ OwnAbc.S07R2Lifts.dense_zero]: 166 repository theorems
+union of [ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv,
+ OwnAbc.S07R2Lifts.dense_zero,
+ OwnAbc.S07R2Lifts.dense_succ,
+ OwnAbc.S07R2Lifts.dense_small,
+ Arithmetic.E.WidthExponentTheory.numSucc,
+ Arithmetic.E.WidthExponentTheory.submoduleHj,
+ Arithmetic.E.DenseGeometryEstimates.combEqAdd_2,
+ Arithmetic.E.WidthExponentTheory.sizesResPrimes,
+ Arithmetic.E.WidthExponentTheory.logBoundUnfold,
+ Arithmetic.E.WidthExponentTheory.evalIdentity_9,
+ Arithmetic.E.WidthExponentTheory.haveILeRfl]: 10494 repository theorems
+Arithmetic.E.WidthExponentTheory.arithmeticInProof_60: 11771 repository theorems (10860 without projections)
+Arithmetic.E.WidthExponentTheory.arithmeticInProof_60 minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 2017 repository theorems
+Arithmetic.E.DenseGeometryEstimates.hyZMod minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 17 repository theorems
+Arithmetic.E.DenseGeometryEstimates.hyZMod_2 minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 54 repository theorems
+Arithmetic.E.DenseGeometryEstimates.hGStep_2 minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 66 repository theorems
+Arithmetic.E.DenseGeometryEstimates.zModAbel minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 2 repository theorems
+Arithmetic.E.DenseGeometryEstimates.tEqSupport minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 9 repository theorems
+Arithmetic.E.DenseGeometryEstimates.submoduleZMod_54 minus ∪[ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv]: 1 repository theorems
+
+real	17m7.776s
+user	17m0.538s
+sys	0m1.947s

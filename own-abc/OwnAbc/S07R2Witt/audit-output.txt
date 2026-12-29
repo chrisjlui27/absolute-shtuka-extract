@@ -1,0 +1,206 @@
+S07R2Witt audit output (step 7 round 2, piece 2: the Witt action under the pinch), 2026-12-29.
+Each file run with: lake env lean own-abc/OwnAbc/S07R2Witt/<File>.lean. No errors, no sorry; axioms propext, Classical.choice, Quot.sound.
+raw = release theorems in the closure; proof-added = release theorems beyond the closure of the statement's constants (not counting Prop-structure field projections and .eq_N lemmas).
+NOTE: proof-added of a release theorem depends on the import set of the file (module system: bodies of definitions from modules not imported directly are not all visible). Compare numbers only within one file's run. raw is stable across runs.
+
+== WittAction.lean (layers 1-5 = nodes 20,19,18,16,15; part (a) = node 9a; comparison calculus) [3m34s]
+AUDIT OwnAbc.S07R2Witt.existsAtTop_of: raw 1399; proof-added 0 (field projections 7): []
+AUDIT OwnAbc.S07R2Witt.existsAtTop_2_of: raw 1143; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.wittVectorSubfield_3_of: raw 1165; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.neZeroPowNeZero_of: raw 1165; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.submoduleSubfield_15_of: raw 1159; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.matrixSubmoduleSubfield_of: raw 1165; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.existsAtTop_deep: raw 1426; proof-added 0 (field projections 7): []
+AUDIT OwnAbc.S07R2Witt.existsAtTop_deeper: raw 1426; proof-added 0 (field projections 7): []
+AUDIT OwnAbc.S07R2Witt.frobeniusLimit_torus_of: raw 679; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.Check.existsAtTop_imported: raw 3193; proof-added 1787 (field projections 88): (list omitted)
+AUDIT OwnAbc.S07R2Witt.Check.existsAtTop_imported5: raw 3189; proof-added 1783 (field projections 88): (list omitted)
+AUDIT OwnAbc.S07R2Witt.Check.layer5_imported: raw 2928; proof-added 1700 (field projections 69): (list omitted)
+AUDIT OwnAbc.S07R2Witt.Check.frob_imported: raw 1320; proof-added 638 (field projections 16): (list omitted)
+AUDIT ArithmeticProofFramework.PrimePowerModules.WittCellGeometry.CardSubMembershipCondition.existsAtTop: raw 3211; proof-added 1805 (field projections 88): (list omitted)
+AUDIT ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.matrixSubmoduleSubfield: raw 2932; proof-added 1704 (field projections 69): (list omitted)
+'OwnAbc.S07R2Witt.existsAtTop_deeper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Witt.frobeniusLimit_torus_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== FunCalc.lean (parts (b), (c); nodes 4, 6, 7, 8, 9, 10) [3m06s]
+AUDIT OwnAbc.S07R2Witt.flShift_of: raw 534; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.funCalc_of: raw 617; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.node7_of: raw 952; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.node9_of: raw 1006; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.node9_deep: raw 1017; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.node4_of: raw 1027; proof-added 0 (field projections 1): []
+AUDIT OwnAbc.S07R2Witt.node6_of: raw 1055; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.node8_of: raw 1134; proof-added 0 (field projections 0): []
+AUDIT OwnAbc.S07R2Witt.node10_of: raw 1159; proof-added 0 (field projections 0): []
+AUDIT ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.stepBoundInProof_16: raw 1145; proof-added 598 (field projections 13): (list omitted)
+AUDIT ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.stepBoundInProof_2: raw 792; proof-added 188 (field projections 6): (list omitted)
+AUDIT ArithmeticProofFramework.PrimePowerModules.stepBoundInProof_2: raw 1489; proof-added 532 (field projections 17): (list omitted)
+AUDIT ArithmeticProofFramework.PrimePowerModules.subfieldTor: raw 1621; proof-added 644 (field projections 17): (list omitted)
+AUDIT OwnAbc.S07R2Witt.Check.flShift_imported: raw 1144; proof-added 597 (field projections 13): (list omitted)
+AUDIT OwnAbc.S07R2Witt.Check.funCalc_imported: raw 790; proof-added 186 (field projections 6): (list omitted)
+AUDIT OwnAbc.S07R2Witt.Check.node9_imported: raw 1614; proof-added 637 (field projections 17): (list omitted)
+AUDIT OwnAbc.S07R2Witt.Check.node10_imported: raw 2456; proof-added 1244 (field projections 53): (list omitted)
+AUDIT ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.submoduleTor: raw 2469; proof-added 1257 (field projections 53): (list omitted)
+AUDIT ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.polynomialIdentity_27: raw 1634; proof-added 591 (field projections 17): (list omitted)
+AUDIT ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.subIdentity_77: raw 2044; proof-added 974 (field projections 35): (list omitted)
+'OwnAbc.S07R2Witt.Check.node10_imported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R2Witt.node9_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== Sizes.lean, run 1 (leaf sizes; raw unions) [9m57s]
+SIZE ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory_2.memOfTendstoProdMkNhdsLe raw 1113 added 563
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.subfieldIff_5 raw 1 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.powBoundGt raw 1193 added 42
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.gamGt_2 raw 2669 added 1450
+SIZE ArithmeticProofFramework.L2Filtration.stepBoundInProof raw 190 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.torInProof raw 805 added 40
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.labLeMul raw 596 added 36
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.valLeNotInPrime raw 236 added 57
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.subringBGtSubmodule raw 2660 added 1441
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.powIdentity_320 raw 5 added 5
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.gamGt_4 raw 2421 added 1210
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.subfieldEqA raw 82 added 1
+SIZE ArithmeticProofFramework.SubmoduleSystem.Sub.monotoneLLe raw 34 added 1
+SIZE ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap raw 204 added 98
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.subringConditionFinsupp_3 raw 2024 added 851
+SIZE ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.torEqPow raw 189 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.inductionOnEmpty raw 961 added 141
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.mvPolynomialIdentity_53 raw 255 added 3
+SIZE ArithmeticProofFramework.ResidueGeometry.distBound_8 raw 1087 added 540
+SIZE ArithmeticProofFramework.ResidueGeometry.stepBoundInProof_9 raw 1125 added 578
+SIZE ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_64 raw 82 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.sumEqIdealInclusion raw 1 added 1
+SIZE ArithmeticProofFramework.FiniteMassSubmoduleSystem.isComplStep raw 483 added 61
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.notInPrimeBound_2 raw 163 added 19
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.torEqSubmodule raw 1256 added 93
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.subIdentity_77 raw 2044 added 974
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.gamGt_3 raw 2419 added 1208
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.ofForallSubmoduleTor raw 2470 added 1258
+SIZE ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound raw 17 added 10
+SIZE ArithmeticProofFramework.L2Filtration.IsOpposite.isComplLinearMap raw 379 added 27
+SIZE ArithmeticProofFramework.RealValuedLattice.relBound raw 3 added 2
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.submoduleTor raw 2469 added 1257
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.natAbsEqSub raw 256 added 3
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.overInProof_11 raw 1278 added 115
+SIZE ArithmeticProofFramework.PrimePowerModules.DisjointEraseApplyTheory.subringBGtSubmodule raw 2659 added 1440
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.powEqSubfield raw 1107 added 560
+SIZE ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.existsStepStab raw 737 added 11
+SIZE ArithmeticProofFramework.ResidueGeometry.natAbsIdentity_7 raw 1100 added 553
+SIZE ArithmeticProofFramework.PrimePowerModules.subgroupInProof_17.stepBoundInProof raw 47 added 1
+SIZE ArithmeticProofFramework.L2Filtration.Flat.subringInProof_10.isComplLinearMap raw 384 added 24
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.aevalIdentityIdentity_11 raw 829 added 11
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.polynomialIdentity_67 raw 1053 added 25
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.subringConditionFinsupp_2 raw 2121 added 942
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.sumMemNotInPrime raw 223 added 45
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.gamIdentity_10 raw 1223 added 62
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.polynomialInProof_29 raw 1942 added 774
+SIZE ArithmeticProofFramework.RealValuedLattice.aLeB raw 3 added 2
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound raw 599 added 74
+SIZE ArithmeticProofFramework.FiniteMassSubmoduleSystem.aEqB_4 raw 82 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.outPrime_12 raw 757 added 38
+SIZE ArithmeticProofFramework.ComplSubsetComplComplUnionTheory.monotoneLLe raw 37 added 4
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.valBound raw 90 added 9
+SIZE ArithmeticProofFramework.ResidueGeometry.stepIdentity_6 raw 164 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.torEqPow raw 725 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.SubmoduleSubfieldZModIdemMapEqCons.isComplLinearMap raw 3 added 2
+SIZE ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.relLeLab raw 748 added 127
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.subIdentity_162 raw 1617 added 770
+SIZE ArithmeticProofFramework.ResidueGeometry.existsStepStab raw 656 added 209
+SIZE ArithmeticProofFramework.ResidueGeometry.singleLeSumZeroLeEq raw 1092 added 545
+SIZE ArithmeticProofFramework.ResidueGeometry.OpensIsAffineOpenCondition.isComplStep raw 476 added 52
+SIZE ArithmeticProofFramework.RelAddEdistTheory.relBound raw 7 added 1
+SIZE ArithmeticProofFramework.TopBotSupIInfSubtypeData.stepBoundInProof raw 197 added 5
+SIZE ArithmeticProofFramework.PrimePowerModules.DisjointEraseApplyTheory.subringConditionFinsupp_2 raw 2120 added 941
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.subfieldEqA raw 82 added 1
+SIZE ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.isComplStep raw 462 added 40
+UNION node 9: all leaves after FunCalc (29 constants): 1612 release theorems
+UNION node 9 leaves without node 9a (27 constants): 1557 release theorems
+UNION node 9 small leaves (18 constants): 804 release theorems
+UNION Frobenius-limit facts (mono, shift, Lipschitz, split fibre, dilation, degree) (6 constants): 1179 release theorems
+UNION FL facts without split fibre (5 constants): 1166 release theorems
+UNION Lucas/Hasse core (relLeLab, labLeMul, notInPrimeBound_2) (3 constants): 790 release theorems
+UNION Lucas core + FL facts (8 constants): 1331 release theorems
+UNION node 9a itself (1 constants): 1323 release theorems
+UNION part (a) leaves (Frob.Leaves5) (18 constants): 1317 release theorems
+UNION part (a) leaves without the split-fibre identification (17 constants): 1307 release theorems
+UNION node 9 (release) (1 constants): 1621 release theorems
+
+== Sizes.lean, run 2 [7m13s]
+SIZE ArithmeticProofFramework.RadialMetricAction.IdealIndRenameBindData.equivEqZero raw 64 added 51
+SIZE ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.comapBound raw 2381 added 1561
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.matrixPolynomial_2 raw 1077 added 49
+SIZE ArithmeticProofFramework.RadialMetricAction.CommuteMvPolynomialCondition.comapBound raw 13 added 0
+SIZE ArithmeticProofFramework.L2Filtration.TopComapBoundConstData.comapBound raw 353 added 0
+SIZE ArithmeticProofFramework.ResidueGeometry.SupportMonomialComapBoundStepStep.comapBound raw 423 added 0
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.powMemLab raw 713 added 50
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.mvPolynomialIdentity_81 raw 1323 added 641
+SIZE ArithmeticProofFramework.PrimePowerModules.subgroupInProof_17.comapBound raw 208 added 11
+SIZE ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound raw 856 added 301
+SIZE ArithmeticProofFramework.PrimePowerModules.CeilSubOneCeilIntCastTheory.subfieldOnePointEq raw 1103 added 550
+SIZE ArithmeticProofFramework.PrimePowerModules.GenerateFromOneDivMulCancelTheory.submoduleSpanInduction_5 raw 222 added 6
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.matrixIdentity_215 raw 1586 added 544
+SIZE ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.CommuteIsHomogeneousCondition.comapBound raw 753 added 19
+SIZE ArithmeticProofFramework.ResidueGeometry.SpecialLinearGroupSubalgebraEndOne.rangeConditionGt raw 2070 added 1094
+SIZE ArithmeticProofFramework.L2Filtration.Flat.comapBound raw 432 added 74
+SIZE ArithmeticProofFramework.ResidueGeometry.OpensIsAffineOpenCondition.EtaleCoordinates.comapBound raw 443 added 0
+SIZE ArithmeticProofFramework.BinaryForms.OnePointHzTheory.OnePointSubmonoidEndSubGenData.comapBound raw 1026 added 345
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.subfieldEqPowBound raw 1077 added 27
+SIZE ArithmeticProofFramework.ResidueGeometry.SupportMonomialTopRangeKyData.comapBound raw 426 added 1
+SIZE ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.ComputableSizedCondition.comapBound raw 436 added 0
+SIZE ArithmeticProofFramework.ResidueGeometry.DiracSFiniteTheory.MetricSpaceCountablePolynomialDep.comapBound raw 685 added 0
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.subgroupZMod_39 raw 18 added 17
+SIZE ArithmeticProofFramework.ResidueGeometry.DistLeCoePosTheory.StepCondition_7.comapBound raw 433 added 80
+SIZE ArithmeticProofFramework.ResidueGeometry.PerfectRingOnePointTheory.OnePointZModCondition.comapBound raw 875 added 127
+SIZE ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory_2.rangeCondition raw 1 added 1
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldSubringMassModulesData.comapBound raw 505 added 76
+SIZE ArithmeticProofFramework.ResidueGeometry.ComapBoundStepData.comapBound raw 423 added 0
+SIZE ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.comapBound raw 434 added 1
+SIZE ArithmeticProofFramework.ResidueGeometry.tendstoAtTop_5 raw 1085 added 538
+SIZE ArithmeticProofFramework.PrimePowerModules.LocSubmoduleCondition_2.equivEqZero raw 545 added 102
+SIZE ArithmeticProofFramework.PrimePowerModules.WittCellGeometry.CardSubMembershipCondition.ZIdentityComapBoundClipData.comapBound raw 964 added 0
+SIZE ArithmeticProofFramework.PrimePowerModules.GenerateFromOneDivMulCancelTheory.rangeIdentity_71 raw 2 added 2
+SIZE ArithmeticProofFramework.L2Filtration.IsOpposite.equivEqZero raw 446 added 93
+SIZE ArithmeticProofFramework.PrimePowerModules.GenerateFromOneDivMulCancelTheory.submoduleSpanInProof_10 raw 242 added 26
+SIZE ArithmeticProofFramework.PrimePowerModules.AtTopCondition.equivEqZero raw 451 added 98
+SIZE ArithmeticProofFramework.PrimePowerModules.CondSuccCondition.equivEqZero raw 450 added 97
+SIZE ArithmeticProofFramework.FiniteMassSubmoduleSystem.TopComapBoundLowIdentityCastSuccLe.comapBound raw 430 added 0
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.valueEqZero_306 raw 1108 added 74
+SIZE ArithmeticProofFramework.ResidueGeometry.RenamingDisjointCondition.comapBound raw 981 added 495
+SIZE ArithmeticProofFramework.ResidueGeometry.InsertUnionCondition.comapBound raw 423 added 0
+SIZE ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory_2.RangeCondition_3.rangeConditionGt raw 585 added 49
+SIZE ArithmeticProofFramework.PrimePowerModules.ValNegFgSpanSingletonTheory.matrixInProof_415 raw 1512 added 478
+SIZE ArithmeticProofFramework.ResidueGeometry.DistLeCoePosTheory.ZIdentityComapBoundClipData.comapBound raw 423 added 0
+SIZE ArithmeticProofFramework.PrimePowerModules.MatrixZModCondition.TorCondition.equivEqZero raw 762 added 43
+SIZE ArithmeticProofFramework.PrimePowerModules.DisjointEraseApplyTheory.SubringSubfieldCondition_2.comapBound raw 1161 added 43
+SIZE ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.comapBound raw 436 added 0
+UNION node 10: all leaves after FunCalc (40 constants): 2456 release theorems
+UNION node 10 leaves without the geometry axioms (nodes 3, 5) (38 constants): 2109 release theorems
+UNION node 10 leaves without geometry axioms and without FL facts and node 9a (31 constants): 2024 release theorems
+UNION geometry axioms nodes 3, 5 (2 constants): 1786 release theorems
+UNION node 10 small leaves (28 constants): 1934 release theorems
+UNION FL core (6 constants): 1179 release theorems
+UNION Lucas core (3 constants): 790 release theorems
+UNION FL core + Lucas core + node 9a (10 constants): 1440 release theorems
+UNION node 10 (release) (1 constants): 2469 release theorems
+
+== Sizes.lean, run 3 (joint +proof of groups of leaves; this is the file as it stands) [5m00s]
+UNIONADDED Frobenius-limit facts used (mono, shift, Lipschitz, split fibre, dilation, degree) (6 constants): raw 1179, joint +proof 626
+UNIONADDED Langer convergence tendstoAtTop_5 alone (1 constants): raw 1085, joint +proof 538
+UNIONADDED FL facts + tendstoAtTop_5 (7 constants): raw 1180, joint +proof 627
+UNIONADDED Lucas/Hasse core (3 constants): raw 790, joint +proof 168
+UNIONADDED part (a) explicit section powMemLab (1 constants): raw 713, joint +proof 50
+UNIONADDED FL facts + Lucas core + powMemLab (10 constants): raw 1391, joint +proof 707
+UNIONADDED node 9a (release) (1 constants): raw 1323, joint +proof 641
+UNIONADDED node 9 (release) (1 constants): raw 1621, joint +proof 644
+UNIONADDED node 14 gamGt_2 (1 constants): raw 2669, joint +proof 1450
+UNIONADDED atom calculus (addGt_32, gamGt_3/4, subfieldGtMvPolynomial, mvPolynomialGt_5) (5 constants): raw 2422, joint +proof 1205
+UNIONADDED node 14 + atom calculus (6 constants): raw 2920, joint +proof 1686
+UNIONADDED node 11 subringBGtSubmodule (1 constants): raw 2660, joint +proof 1441
+UNIONADDED node 10 submoduleTor (1 constants): raw 2469, joint +proof 1257
+UNIONADDED node 12 subringConditionFinsupp_3 (1 constants): raw 2024, joint +proof 851
+UNIONADDED torus multiplicativity torInProof + powBoundGt (2 constants): raw 1193, joint +proof 41
+UNIONADDED node 15 (release) (1 constants): raw 2932, joint +proof 1704
+UNIONADDED existsAtTop (release) (1 constants): raw 3211, joint +proof 1805
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.subringConditionFinsupp_3 raw 2024 added 851
+SIZE ArithmeticProofFramework.PrimePowerModules.DisjointEraseApplyTheory.aevalIffGt_2 raw 2139 added 944
+SIZE ArithmeticProofFramework.PrimePowerModules.DisjointEraseApplyTheory.isCMConditionSubmodule_2 raw 2614 added 1395
+SIZE ArithmeticProofFramework.PrimePowerModules.SubfieldActSubgroupZModModulesData.valuationBound_147 raw 2367 added 1156
