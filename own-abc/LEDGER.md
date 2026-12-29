@@ -1,6 +1,6 @@
 # Our own abc proof, level 2: the ledger
 
-*Dec 26 2026, updated Dec 27–28 (steps 5h, 5b, 4, 5a and the 5a+3b glue made ours; steps 3a and 3b ours except E1 and the reduction lemma; the elimination engine and 3b studied). Thread "Make understood abc steps our own". Lean 4.34.1,
+*Dec 26 2026, updated Dec 27–29 (steps 5h, 5b, 4, 5a and the 5a+3b glue made ours; steps 3a and 3b ours, E1 included since Dec 29: all of steps 1–5 are now ours). Thread "Make understood abc steps our own". Lean 4.34.1,
 Mathlib d13f23b, the archive tree of this repo.*
 
 **What this is.** abc, compiled along the project's 11-step readable chain, with every step marked **ours** or
@@ -35,6 +35,7 @@ so they are visible in the statements, not hidden in the closure.
 | 5a | the auxiliary form: a nonzero `P` of degree `N p^m`, `x`- and `y`-degree `≥ (D+i)p^m`, whose derivatives `D_I P` vanish to order `(e−1)D − (e+m+1)·wt I` at the three charts `σ_v` for every `p ∤ e`. Existence by a weighted Siegel lemma (unknowns and conditions indexed by Witt tails, count closed by `count_lt`); the chart bound becomes `t_0`-divisibility through 1-units (`w^(p^m) ≡ 1`), roots for `p ∤ e` and an injective monomial substitution; derivatives by a Teichmüller perturbation `Y = [t_0^(e+m)]·W` and Taylor | `S05A.auxiliaryForm_own` (= the release's `PrimeCharPCondition_6`; files `S05ACount`, `S05AWitt`, `S05ASiegel`, `S05ATri`, `S05AMono`, `S05AExist`, `S05AUnit`, `S05AChart`, `S05ADeriv`, `S05A`) | vocabulary only (≤ 46 defs: Witt coordinates, `ev`, `D`, the action and chart maps, the weight and chart submodules) |
 | 5a+3b | the glue: 5a's `P` and 3b's `h` give `grpOver h ∈ _171 · (weight ≤ δ)`. `grpOver` sends a degree-`δ` form to weight `δ`; the elimination's `R = Σ f_I D_I P` is split into its weight-`δ` part, each `x^b D_I P` being isobaric; each `D_I P` with `wt I ≤ 4m+3` keeps 5a's conditions, because `D_J D_I = Σ_L c_L D_L` with constants `c_L ∈ K` (the coefficients of the Witt sum `y + y'`, defined over `K`) | `Glue.sizeValue_own` (= the release's `CardConditionCondition`, `S05Glue`; uses `Step3.D_D_eq`) | vocabulary only (≤ 46 defs) |
 | 4 | a coprime-divisor budget gives an integer criterion budget: extend the system by `t` and four gadget variables per stage factor, apply the coprime budget at `J' = 4kJ`, `k' = 1000k⁸`, rescale at the first prime `q` (`L = ⌈J/(c log q)⌉`), then map the original null space into the extended one (`H_E ∘ Φ`) and transfer the vanishing back from `z' ≡ y/q^e (mod p^n)` | `S04Assembly.criterionBudget_of_coprime` (21 files `S04*`) | vocabulary only (32 defs: the criterion, the coprime condition, the null spaces, Witt coordinates, `grpOver`, `ev`) |
+| 3a, 3b (E1) | the quantitative elimination: from a box of weights `a_v w(f v) = g` and polynomials `U` of weight `< g` whose ideal holds a nonzero kept-digit `R`, a nonzero kept-digit `R'` in `J^ρ` of bounded weight. The Taylor map `τ` (`x_{f v} ↦ T_v + lower`); box division by triangularity (the products `G^e x^β` have top monomial `ae + β`, injective by division with remainder) and its weighted form; the norm E1b on the free box quotient (determinant terms lie in `J^ρ`, weights cancel over permutations); the monic equation E1a (base change to `Frac K[S]`, the generic projection, transport of the reduction into a weight filtration that collapses modulo `I`, so `X` is integral; clear denominators); the wiring, with our own simplex lattice count | `Step3.e1_own` = `e1_of (Box.e1b …) tau_own`, files `S03Tau`, `S03Box`, `S03BoxW`, `S03E1b`, `S03E1aWt`, `S03E1aDen`, `S03E1aProj`, `S03E1a`, `S03E1Wire`; 0 release theorems | vocabulary only (the statements `ArithmeticCondition_*`, `MvPolynomialSubmoduleShiftData`, `ExpCardCondition`, `mvPolynomialPolynomial_4`) |
 
 Every row above compiles against Mathlib alone except 3a, input 17, 4, 5a, 5b, 5d and 5e, which need the release's definitions to state
 their propositions.
@@ -109,7 +110,7 @@ proofs read: `SizeValue.lean` (the wiring, same as ours) and the statements of i
   relations vanish at `y/q^e`, their relation pieces lie in `S'`, and the assembly.
 
 **How 3a's pieces are proved (ours).** Plain math in `research/own-abc-level2/step3-math.md` (§2.3, §3, §5). The
-release's 3a is `Ξ-composition (slicing (G(1) from (E3 from (E1, E2))))`; we replaced G(1), E3, the root count, the slicing and the composition with `Ξ`: only E1 and E2 are imported.
+release's 3a is `Ξ-composition (slicing (G(1) from (E3 from (E1, E2))))`; we replaced G(1), E3, the root count, the slicing and the composition with `Ξ`, and then E2 and E1: nothing in 3a is imported.
 `S03Taylor`/`S03Ideal`: Taylor of Taylor, Leibniz, the derivative ideals and their powers, order of vanishing via
 Taylor coefficients, orders add, derivatives cost their weight. `S03Root`: the root count. `S03G1`: G(1); it needs no
 ideal-power step, only orders of products. `S03Iter`: `D_0 = id`, our own count of the `rm` higher digits and our own
@@ -117,7 +118,7 @@ finiteness instance (the release's goes through a release theorem), and the indu
 time. `S03Assembly`: the wiring.
 
 **Release proofs read for step 3.** `HGGHspan` (the `Ξ` composition); `MvPolynomialPolynomial` (E1b, the norm on the
-box quotient), all of it; `HnormHcomapEq` lines 1–350 skimmed, 351–401 read (E1a's assembly); `PushNot` (input 17's outline; our proof of
+box quotient), all of it; `HnormHcomapEq`, all of it (E1a's assembly; read Dec 28–29 before our `S03E1a`, which keeps its shape: transport, weight count, clearing denominators); `SubmoduleMvPolynomial`, `SubmodulePolynomial` (the weight count, `monicMemI`); `MvPolynomialPolynomial2`, `HshiftHcoeff` (E1's wiring), `CoeffCMapDomainZero` (the Taylor map); `MvPolynomialMvPolynomial` (structure only) and `AsSumSumMembership` (lemma list) for box division, whose proofs here are our own (triangularity); `EvalEqZero` (statements only); `PushNot` (input 17's outline; our proof of
 `D^p = D_next` is different, see the input 17 row);
 `EvalGtLow` and `Slice` (3b's assembly and descent); `Elim` (`detRem`, the wiring of the elimination chain). Our
 Lean for 3a's pieces was written from our memo; the wiring in `S03Assembly` follows `detRem`'s, which is the point
@@ -138,17 +139,17 @@ proof closure (`#audit_ours`, `check-output.txt`).
 
 | step | what it says | Lean (imported) | understood | size |
 |---|---|---|---|---|
-| 3a | Witt interpolation: vanishing on a small integer box gives vanishing at every integer Witt point. Now `Step3.wittInterpolation_own`: our root count, G(1) and iteration, our slicing and composition with `Ξ`, and our E2 one-digit removal (`Step3.e2_of`: T5, derivatives keep downward-closed supports, factors of supported polynomials, extreme weights add, an irreducible factor whose low derivatives lie in a prime, the resultant step; each at 0) with our input 17 (`Step3.input17`, 0). Still imported: E1 quantitative elimination (124) | `Step3.wittInterpolation_own` (was `AbsoluteShtuka.Proof.wittInterpolation`, 288) | E2: paper (`step3-math.md` §3); E1: paper except one step (§4'). Release proofs read for E2: `OutPrime.lean` (same induction as ours), `LeftNeZeroOfMulRightNeZeroOfMul.lean` (same degree argument). For input 17: `PushNot.lean` (outline) and the statements of `PderivEqZero.lean`; the release gets `D^p = D_next` from Artin–Hasse identities, ours from `p` Teichmüller perturbations and Wilson | 124 = E1 only (181 before input 17) |
-| 3b | Witt derivative elimination: a nonzero form of bounded weight has a nonzero homogeneous `h`, degree `≤ κ`, in its derivative ideal; needs Witt carries, not jets | `wittElimination` → now `Step3.wittElimination_own`: E3, the ideal-power descent `Step3.descent` (pigeonhole on exponents, `q`-slices, Frobenius roots), the graded part `Step3.graded`, the homogeneous extraction `Step3.extract` and the descent from `K̄` `Step3.closure_descent` ours, 0 release theorems each. E2 and its input 17 ours too. Still imported: E1 and the reduction lemma `varArithmeticHouse` (from the generic-projection lemma, item 5) | paper (`step3-math.md` §4''), except the generic-projection lemma it shares with E1. Release proofs read: `EvalGtLow.lean`, `Slice.lean`, `AlgebraicClosureCharP.lean` (the last after the step was understood; same linear functional) | 125 (was 288; 182 before input 17): E1 (124) and `primeOut`'s input `varArithmeticHouse` |
+| 3a | Witt interpolation | **now ours** (Dec 29; E1 was the last import): `Step3.wittInterpolation_own`, 0 release theorems (was 288) | paper and Lean | 0 |
+| 3b | Witt derivative elimination | **now ours** (Dec 29): `Step3.wittElimination_own`, 0 release theorems (was 288) | paper and Lean | 0 |
 | 7 | the datum gives the coprime budget (with 3a): Arakelov degree and the bound at 2000, lifts, digit-model pinch, window prime by Markov | `criterionBudget_of_geometry` | partly: window prime, Markov, choice of `p`, recursion **paper**; lift family `MaxLogCondition` (≈1,800 decls), step-function calculus under the pinches, atom closeness (exact Gaussian law), the nine estimates at 2000 **no** | 16,143 (of which lift family 11,772, pinch 4,287, degree bound 2,678; overlapping) |
 | 8 | crossings are not cheap (`dualNumber_3`) | `AbsoluteShtuka.Chain.step8_dualNumber` | parity endgame ours (earlier threads, 9 decls); universality (≈3,185 decls) **no** | 2,530 |
 | 9–10 | LB ⇔ a flat exists; LB gives a Liouville flat certificate | `step10_flat_of_lowerBound` | TFAE and compactness paper; duality paper given a toolkit; four-point ⇒ flat sketch (gap: CN for valuation metrics); gadget bound sketch (rigidity lemma) | 989 |
 | 11 | a flat certificate gives the datum | `step11_existence_of_flat` | ℓ-adic price paper; rank as far-field slope, Gaussian chain law, assembly of the 34 fields (≈5,900 decls) **no** | 7,218 |
 
-Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 16,027 (16,039 before the 5a+3b glue, 16,160 before 5a, 16,166 before input 17, 16,174 before E2, 16,177 before 3b's descents, 16,179 before 3b's graded part, 16,204 before 3b's extraction, 16,206 before 3a's
-pieces, 16,272 before step 4 became ours), of which steps 7 and 3a together are 16,026 (`criterionBudget_of_datum`, 16,032 before input 17, 16,040 before E2,
-16,043 before the slicing and `Ξ`, 16,077 before 3a's pieces); `Chain.existence` 10,496; `abc` 24,519 (24,531 before the 5a+3b glue, 24,652 before 5a, 24,658 before input 17, 24,666 before E2, 24,669 before 3b's descents, 24,671 before 3b's graded part, 24,696 before 3b's extraction, 24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
-pieces). 3a's own count fell from 288 to 124 (E1 alone) and 3b's from 288 to 125, but `abc_of_datum` only by about 45, because
+Totals (repository theorems in the closure, equation lemmas included): `abc_of_datum` 15,974 (16,024 before E1, 16,027 before the reduction lemma, 16,039 before the 5a+3b glue, 16,160 before 5a, 16,166 before input 17, 16,174 before E2, 16,177 before 3b's descents, 16,179 before 3b's graded part, 16,204 before 3b's extraction, 16,206 before 3a's
+pieces, 16,272 before step 4 became ours), of which step 7 is 15,974 (`criterionBudget_of_datum`, 16,024 before E1, 16,032 before input 17, 16,040 before E2,
+16,043 before the slicing and `Ξ`, 16,077 before 3a's pieces); `Chain.existence` 10,496; `abc` 24,466 (24,516 before E1, 24,519 before the reduction lemma, 24,531 before the 5a+3b glue, 24,652 before 5a, 24,658 before input 17, 24,666 before E2, 24,669 before 3b's descents, 24,671 before 3b's graded part, 24,696 before 3b's extraction, 24,795 before 5h and 5b, 24,764 before 4, 24,698 before 3a's
+pieces). 3a's and 3b's own counts fell from 288 to 0, but `abc_of_datum` only by about 45, because
 step 7's closure (still imported) overlaps most of what they used; 5a (225 on its own) took `abc_of_datum` down by 121. Our own steps add none.
 (Release counts dropped by a few on Dec 27: auto-generated equation lemmas such as `aevalIdentity.eq_1`, `grpOver.eq_1`,
 `ev.eq_1` and `submoduleDep_3.eq_1` used to be created by our own `rw`/`simp` calls and then counted, sometimes only
@@ -172,15 +173,15 @@ on paper removed.
    declarations).
 4. **Step 10's two named gaps**: CN (the EG curvature inequality for valuation metrics, used by four-point ⇒ flat,
    the gadget bound and the Liouville clause) and the rigidity lemma of the gadget bound.
-5. **The elimination engine's generic-projection lemma** (steps 3a and 3b, small): for a finitely generated subspace
-   `V` of an algebra of transcendence degree `≤ t` over an infinite field, generic elements span `V' ≤ V` with
-   `dim V' ≤ t` and `V^(s+1) ≤ V'·V^s + Σ_{j≤s} V^j` (`FamAlgebraicIndependentCondition`, proof
-   `finiteDimensionalIffFg`, not read); and in E1a the weight count that turns the integral equation of `X` into a
-   monic relation in the box ideal (`monicMemI`, `leadingCoeffDistinct`, statements only). Both are Noether
-   normalisation in shape; everything else in 3a and 3b is now understood (`step3-math.md` §4', §4'').
+5. ~~**E1a's weight count**~~ understood Dec 28 (`step3-math.md` §7): `B/I` is a finite `O`-module because a
+   weight filtration `F(y)` collapses to `F(N)` modulo `I` (divide exponents by the box; the transported reduction
+   drops the weight), so `X` is integral and a monic relation lies in `I`. Release proofs read to close it:
+   `SubmoduleMvPolynomial.lean` (`monicMemI` and its helpers) and the main theorem of `HnormHcomapEq.lean`. The
+   generic-projection lemma it rests on is ours (`S03Proj.proj_own`, release proof not read), and so is the reduction
+   lemma (`S03Red.reduction_own`). So steps 3–5 have no piece left that we do not understand.
 
-Understood on paper but not yet written by us in Lean, outside step 7 (which has its own thread): nothing. What is
-left imported in steps 3–5 is on the list above of what we do not understand (E1 and the reduction lemma). (5h, 5b, 4 and 5a were made ours on Dec 27, and the 5a+3b glue `sizeValue` on Dec 28; so were all of 3a and 3b except E1 and the reduction lemma, input 17 included.)
+Outside step 7 (which has its own thread), nothing in steps 1–5 is imported any more: E1, the last piece, became
+ours on Dec 29 (`Step3.e1_own`, 0). (5h, 5b, 4 and 5a were made ours on Dec 27, and the 5a+3b glue, the generic-projection lemma and the reduction lemma on Dec 28; so were all of 3a and 3b except E1, input 17 included.)
 
 ## What this does not claim
 
