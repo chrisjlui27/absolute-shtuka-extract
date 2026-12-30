@@ -30,5 +30,27 @@ transcribed onto the step-generated subspaces of `A`:
 - No map of *models*: the Gaussian side (release: law and `prod`; gln: rotations, `IsVarianceNormalized`) is not
   touched. This joins the editions' height packages only.
 
+**Dec 30 evening: the image-defect rules and the Schmidt law, ours.** `Step6Map/E1E2Own.lean`, `Step6Map/SchmidtOwn.lean`:
+
+| statement | Lean | release theorems beyond the statement's vocabulary (`#audit_beyond`) | release version |
+|---|---|---|---|
+| a pure local subspace of local rank 0 is 0 | `Own.pure_rank_zero` | 0 | `xEqY_6` |
+| the zero subspace realizes to zero | `Own.realize_bot` | 0 | `subEqBot` |
+| E1 local: realize(tS) = t·realize(S) if st = 1 | `Own.realize_map_of_leftInverse` | 0 | `grpOverIdentity_3` |
+| E1: Δ^im(t, S) = 0 if st = 1 | `Own.globalDefect_eq_zero_of_leftInverse` | 0 | 42 |
+| E2, subadditive: Δ(st,S) ≤ Δ(s,tS) + Δ(t,S) | `Own.globalDefect_mul_le` | 0 | exact identity: 57 |
+| Schmidt law | `Own.schmidt_law_own` | 0 | old `schmidt_law`: 74 |
+
+Proof of the core lemma: rank 0 gives rel(Y, πo) = 0 (finite, ≤ rel(o, πo) = |ι|), so Y ≤ πo by strictness; purity
+gives Y = πY, so Y ≤ πⁿo for all n (π is monotone on C because, after adding a ball, it is a shift, an order
+isomorphism); the field `rel_eq_iSup_rel_sup_scale` then gives rel(Y, 0) = 0. The `rel` calculus (sup, monotone,
+antitone, triangle, maps contract) is re-derived from `rel_inf`, `rel_add`, `rel_map`. "Vocabulary" = theorems that
+the statement's own constants already reach (67, the same for every statement here: the definition of
+`ArithmeticGaussianGeometry` is built with proofs); structure-field projections count as axioms. The strict
+`#audit_ours` counts (vocabulary and projections included) are in `own-audit-output.txt`. Standard axioms.
+
+Not redone: the exact E2 identity with its kernel term; 6.A, 6.B, the nine estimates; `top_le` (deg ⊤ = 0).
+
 Files: `Step6Map/SchmidtLaw.lean`, `Step6Map/Existence.lean`, `Step6Map/Check.lean` (+ `check-output.txt`),
-`Step6Map/AuditRun.lean` (+ `audit-output.txt`, the `#audit_ours` lists).
+`Step6Map/AuditRun.lean` (+ `audit-output.txt`, the `#audit_ours` lists), `Step6Map/E1E2Own.lean`,
+`Step6Map/SchmidtOwn.lean`, `Step6Map/VocabAudit.lean` + `Step6Map/ProjAudit.lean` (+ `own-audit-output.txt`).
