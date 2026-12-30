@@ -1,0 +1,10 @@
+gln constantterm/gln @9924a353b, Lean 4.34.1, Mathlib cache; built
+Motives.AbelianVarieties.Shtukas.Statement.RepresentationHasShtuka and
+Motives.AbelianVarieties.Shtukas.Shtuka.RepresentationVirtualLattice (9,017 jobs, success),
+then `lake env lean Vacuity/ShtukaVacuity.lean` from the gln root:
+
+'ShtukaVacuity.shtukaOf_const_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShtukaVacuity.shtuka_eq_of_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShtukaVacuity.le_pair_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShtukaVacuity.le_pair_of_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+(only two unused-variable warnings)
