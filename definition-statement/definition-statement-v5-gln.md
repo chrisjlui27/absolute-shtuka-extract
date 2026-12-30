@@ -35,8 +35,9 @@ tree at 6b1a33c. Facts from v4 that are about Sernau's tree, or about our compil
    (2 + 1/(t+1))(log rad x + log root-discriminant F) + C(t,e)·(1 + log[F:ℚ])^(2^60), with C(t,e) = 2^((4096(t+1))^e),
    e ≥ 11), and RH for the Dedekind zeta
    function of every number field (`NumberField.riemannHypothesis`). Both import the existence module (import
-   closures of 617 and 551 modules). That they read the model only through `nonempty` is a reading of the source,
-   not a proof-term check.
+   closures of 617 and 551 modules). The S1 build (§4.2) confirms at declaration level that each reaches the model
+   through one existence site (abc: `DigitHeight.exists_heightScales`; RH: `ExplicitFormula.exists_castelnuovoSeveri`)
+   and through neither `proposition_one` nor `IsGood`. gln's abc is in turn used by Serre uniformity.
 4. **Not claimed.** We do not claim that this object is Alpöge's unreleased Definition or a shtuka, that its layer
    is a derivation or a Strassen spectral point, or that it is unique. The v4 shared finding stands: "model ⇒ abc /
    RH" is a dependency fact about these proofs, not evidence that the model is the right object. gln's edition does
@@ -152,8 +153,21 @@ and has not been redone for gln's.
 1. **Existence** (gln). Non-constructive, through the datum, as in Sernau. Unchanged reading from v4 §4.1.
 2. **What the proofs read** (Sernau). v4 §4.2 (abc reads all 15 of Sernau's fields, RH reads 14; thin tails needed
    by that abc proof's one read site; any c > 0 suffices after a patch) is about Sernau's tree and stays true there.
-   For gln there is no declaration-level reading yet (S1 needs a build). The text-level counts in
-   `research/adelicmodel-field-table/memo.md` §5 are all we have.
+   For gln, the S1 build (`research/adelicmodel-field-table/memo.md` §6, `FieldUse.lean`, Dec 30) walked the full
+   constant closures of abc (`Abc.absLogHeight₁_le_slope_two`, 107,334 constants), RH
+   (`NumberField.riemannHypothesis`, 108,947) and Fontaine–Mazur (`FontaineMazurTheory.weightZeroImpliesFiniteImage`,
+   145,811) for every field projection:
+   - **every one of the 19 fields occurs in all three closures**, including the two new bounds (`nonneg` via
+     `Presentation.neg_le_deg`, `top_le` via `deg_top`). So the new fields are not scaffolding for one result;
+   - **gln's RH closure contains the thin tails** (`tail_le`, 3 users). Sernau's RH proof did not read his thin-tail
+     field (v4 §4.2, PR 72). Whether this is a real difference of proofs or an existence-side occurrence is not
+     settled (see the caveat below);
+   - abc and RH reach the model through one `nonempty` site each; Fontaine–Mazur's closure contains those same two
+     sites (not a third), plus `proposition_one`/`exists_system` via `exists_models` and `IsGood`/`Extends`. abc and RH
+     contain neither;
+   - caveat from the memo: "occurs in the closure" means read, not needed. Several occurrences sit on the existence
+     side (`dilate`, `exists_isGenerated`, `AdelicModel.fibre`). Splitting existence side from consumption side is the
+     memo's next step; necessity (plan item L3) is untested.
 3. **Good models and the Gaussian law** (gln, `AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean` and
    `…/ExactProducts/`).
    - For *every* model, ‖F(g·ofCoeffs ξ)‖² = Σₙ ξₙ² log qₙ (`norm_sq`). The proof reads the special fibre at a prime
@@ -225,7 +239,7 @@ and has not been redone for gln's.
 | Unique, canonical | Not unique when c is free. | Still not unique. gln makes one canonical-looking choice (a Rigid family maximising ν) and does not claim uniqueness. |
 | Functorial in K | Neither proved nor used. | **Compatible systems proved and used in gln** for good models (§4.4): existence, restriction, composition of a compatibility predicate. No functor is defined. Not in Sernau's tree. |
 | Law computed | "The law of F(x) is never computed." | **Exactly Gaussian for good models** (§4.3); variances forced for all models. |
-| Sole input of the tree | Sernau: two call sites. | gln: three `nonempty` call sites (abc, RH, Fontaine–Mazur) plus the strengthened existence `exists_model` behind λ = 1/4 and Fontaine–Mazur. |
+| Sole input of the tree | Sernau: two call sites. | gln: three `nonempty` call sites in source (abc, RH, and one in Fontaine–Mazur's `Primes/CastelnuovoSeveri.lean`). The build finds Fontaine–Mazur's headline reaching the abc and RH sites, plus the strengthened existence (`exists_model` → good models) that only Fontaine–Mazur (and λ = 1/4) uses. |
 | Sole input of Alpöge's release | Not this object. | Unchanged: the release has `ArithmeticGaussianGeometry`, not an adelic model. |
 
 ## 6. Where gln's `World` sits
@@ -251,10 +265,10 @@ is a concrete question for L3/L4.
 
 ## Appendix A. Dictionary, Sernau → gln
 
-"Same" = same statement up to names. Consumers in gln are from the text-level scan (S1 memo §5) and the theorems
+"Same" = same statement up to names. Example consumers in gln are from the text-level scan (S1 memo §5) and the theorems
 quoted above, not from proof terms.
 
-| # | Sernau (6b1a33c) | gln (9924a353b) | Change | Where gln uses it (examples) |
+| # | Sernau (6b1a33c) | gln (9924a353b) | Change | Where gln uses it (examples; per the S1 build, all 19 occur in the abc, RH and FM closures) |
 |---|---|---|---|---|
 | 1 | `M` | `M` | same | everywhere |
 | 2 | `action : Symmetry →* M.Hom M` | `action : M.Action Symmetry` (same type) | same | `meet`, `DimensionsMultiply` |
@@ -283,10 +297,11 @@ quoted above, not from proof terms.
   Frobenius, on the World side. Not decided.
 - v4's N5 ("the J-part of the top face over ℚ is not a point"): gln does not claim uniqueness of its extreme point.
   Still open.
-- Checked at import level, 30 Dec 2026: gln's abc (`Vojta/Abc/SlopeTwo`, 617 modules) and RH
-  (`Zeta/RiemannHypothesis/Main`, 551 modules) import neither `ProfileLaw` (good models, `proposition_one`) nor
-  `ExactProducts/Basic/Main` (`exists_model`). So the strengthened existence and functoriality are not inputs of abc
-  or RH in gln; they serve λ = 1/4 and Fontaine–Mazur. A proof-term check would confirm this at declaration level.
+- Checked, 30 Dec 2026: gln's abc (`Vojta/Abc/SlopeTwo`, 617 modules) and RH (`Zeta/RiemannHypothesis/Main`, 551
+  modules) import neither `ProfileLaw` (good models, `proposition_one`) nor `ExactProducts/Basic/Main`
+  (`exists_model`), and the S1 build confirms at declaration level that neither closure contains `proposition_one`,
+  `IsGood` or `Extends`. The strengthened existence and compatible systems serve Fontaine–Mazur (and λ = 1/4), not
+  abc or RH.
 
 ## Appendix C. Provenance and what changed from v4
 
@@ -296,6 +311,8 @@ quoted above, not from proof terms.
 - Import closures (text-level `import` and `public import` lines, Mathlib excluded; recounted by the referee):
   `Vojta/Abc/SlopeTwo` 617 modules, `Zeta/RiemannHypothesis/Main` 551, `ProfileLaw` 371; each contains
   `Model/Adelic/Main`.
+- Declaration-level field reads (§4.2): S1 build of gln, `research/adelicmodel-field-table/memo.md` §6, folded in
+  after the referee pass (30 Dec, coordinator relay). It changed §0.3, §4.2, the §5 call-site row and Appendix B.
 - Cold referee (independent Claude session, source reading only, 30 Dec): 16 corrections, all applied in this
   version: the field count (12, not 13), `top_mem` automatic, the uniformizer's group and its stronger `uniformizer_le`,
   where good models are first built, file attributions, Sernau's `η_smul` read site, `Family` ≠ v4's layer set,
