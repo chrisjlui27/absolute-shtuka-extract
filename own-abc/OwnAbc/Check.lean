@@ -1,5 +1,6 @@
 import OwnAbc.Abc
 import OwnAbc.Audit
+import OwnAbc.S10Split
 
 /-! # Checks: axioms, and the closure audit of every "ours" step and every imported piece -/
 
@@ -101,3 +102,5 @@ import OwnAbc.Audit
 #audit_ours AbsoluteShtuka.Chain.existence
 #audit_ours OwnAbc.abc_of_datum
 #audit_ours OwnAbc.abc
+#audit_ours OwnAbc.Step10.diag_split
+#audit_ours OwnAbc.Step10.diag_split_weak
