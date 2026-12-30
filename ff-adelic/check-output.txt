@@ -1,0 +1,10 @@
+'FFSeed.crossingCollapse_of_not_hasNonTreeFunctionalOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FFSeed.hasNonTreeFunctionalOver_polynomial_of_not_crossingCollapse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FFSeed.exists_orthogonal_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FFSeed.instValuedSeminormedRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FFSeed.hasNonTreeFunctionalOver_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FFAdelic.FFAdelicModel : (Fq : Type) → [Field Fq] → [Fintype Fq] → Type 2
+FFAdelic.Existence : (Fq : Type) → [Field Fq] → [Fintype Fq] → Prop
+FFSeed.CrossingCollapse : ℕ → Prop
