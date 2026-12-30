@@ -69,3 +69,9 @@ name = "OwnAbc"
 srcDir = "own-abc"
 globs = ["OwnAbc.+"]
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Step6Map"
+srcDir = "step6-map"
+globs = ["Step6Map.+"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false, maxSynthPendingDepth = 3 }
