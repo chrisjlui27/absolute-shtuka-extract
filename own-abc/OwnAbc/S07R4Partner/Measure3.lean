@@ -214,7 +214,7 @@ open PerfectRingInftyTheory PerfectRingPosTheory
 -- averaging, one layer down
 #r4_table supportMonomialDistinct L2Filtration.TopComapBoundConstData.repGt_2 existsCellIffInvNeZero existsIntMono L2Filtration.distBound_77 ComapBoundStepData.supportMonomial_6
 -- cell approximation at a fixed Frobenius level
-#r4_table OpensIsAffineOpenCondition.distBound_151 OpensIsAffineOpenCondition.submonoidEndBound_2 OpensIsAffineOpenCondition.distBound_138
+#r4_table OpensIsAffineOpenCondition.distBound_151 OpensIsAffineOpenCondition.submonoidEndBound_2 distBound_138
 -- the cut's own lemma
 #r4_table ZModTailDistSigData.pderivEqAeval ComputableSizedCondition.finsuppEqAdd ComputableSizedCondition.powLeMul_7 ComputableSizedCondition.comapBoundZeroLeOneLe appHz_3
 -- overlap with the Frobenius-limit convergence and with the other big leaves of matrixBound_54
