@@ -454,6 +454,15 @@ uniqueness), `rNonpos_own`, `nonpos_of` (= `valueNonpos_21`), `avg_of` (= `value
 Pythagoras 738 → 735; residue by leaf: two-embedding existence `Embed` 286, box-sum opposite construction 141,
 weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts 29, lift paths 27, rest small.
 
+## Gaussian groundwork G5 (shared constructions; S07G1/SubOwn.lean, memo step7-memos/gaussian-g5/)
+
+* Two-embedding existence (`Embed`, 286): closure step `existsSub7_of` and power-law step `powerPairs_of` ours (0/0).
+  The power law is the geometry's `power` axiom; the 79 is only the box-sum normalisation (78). Remaining pieces:
+  abstract embedding theorem (2), realisability (85 + 57), weight extension (~110).
+* Box-sum opposite pair (`OppositeFrom`, 277 alone): mapped, not rebuilt. It is digit splitting of a uniform residue
+  mod p^j into independent groups, written as renaming representations (76 + 36 + 68 + 25 + small 72). No Gaussian input.
+* Pythagoras count unchanged (735). Open targets: T1 none; T2 and T4 sharper (power axiom pinned).
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
