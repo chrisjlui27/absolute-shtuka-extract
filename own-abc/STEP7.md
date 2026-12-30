@@ -625,3 +625,31 @@ release 824 / 345). `subLeGen_r11_of` with all leaves as hypotheses: 492 = its v
 `matrixEqOne_3`), `DegForm` 18/3 and `StepForm` 17/1 (layer-cake pair), `OneStepPair` 15/6, `Scale` 13/9, then a tail
 of ≤ 7 each. Beyond `subLeGen`: the 479 object vocabulary; level-0 facts and density (round 7); Gaussian groundwork
 (other thread); earlier residue.
+
+---
+
+# Round 12 (Dec 30): `subLeGen` down to its definitions
+
+Lean in `own-abc/OwnAbc/S07R12Leaves/Leaves.lean`. Memo in `own-abc/step7-memos/round12/`.
+
+**`subLeGen` with release leaves plugged in: 493 / 14** (closure / beyond the 479 vocabulary; round 11 596 / 117,
+release 824 / 345). Composite `subLeGen_r12_deep` (`compat_r12`); after (a)–(c) only: `subLeGen_r12abc_deep` 525 / 46.
+
+- **(a) GL₂ block without inverse matrices**: `PullJetLe` 35 → 0, `ChartRkPieces` 18 → 0, `ToZeroDet` 2 → 0; Sym
+  multiplicativity from Mathlib's `homogenize` plus Frobenius residue blocks.
+- **(b) layer-cake pair** `DegForm` 18 → 1, `StepForm` 17 → 1 (signed layer cake + Fubini).
+- **(c)** `OneStepPair` 15 → 1, `Scale` 13 → 1. The 1 left in (b), (c) is always `measureIdentity_10` (`JointComp`).
+- **(d) tail, all 0**: `SatDiv`, `SymInter`, `KerSplit`, `StdMulInto`, `StdTrunc`, `StdMono`, `TruncPi`, `MulRank`,
+  `ShiftPi`, `PullSplit`, `GenLattice`, `MeetLe`, `JetMono`, `LenSum` (Hermite's identity).
+
+**Audit caveat.** All (a)–(c) theorems and `satDiv_of`, `symInter_of`, `comap_comap_of`, `lenSum_of` are hypothesis-only
+(0 beyond vocabulary, 0 release theorems cited). The other (d) proofs (`truncPi_of`, `shiftPi_of`, `mulRank_of`,
+`jetMono_of`, the trunc cluster to `kerSplit_of`, `genLattice_of`, `pullSplit_of`) are 0 outside the 479 but cite release
+lemmas inside the vocabulary (`aEqB`, `rank_bot`, `eIdentity_2`, `cofiniteEq`): they are leaf replacements, not
+hypothesis-only layers. Converting them is mechanical.
+
+**What is left (14):** `measureIdentity_10` (`JointComp`), a real leaf (route: quadrant comparison via `QuadUnique` +
+continuity along directed sups); and 13 well-definedness proofs inside the release definitions of truncate,
+discretize and ⊞ (`stepGt_*`, `iioGt`, `LimTendstoAtTopAntiData.add`, `directedGtStep`, `stepEqIio_3`,
+`supLeSupLeftSupLeSupRightEq`, `relLeENNReal`). These sit in the *statements* of `DistMaxL`, `DiscDist`, `ConvComm`, so no
+proof can remove them; that needs our own definitions of those three operations.
