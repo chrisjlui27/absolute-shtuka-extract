@@ -1,0 +1,5 @@
+✔ [10332/10334] Built Reciprocity.FontaineMazur.Cover.Main (5.3s)
+✔ [10333/10334] Built Reciprocity.FontaineMazur.CurvesAndFibres (6.2s)
+✔ [10334/10334] Built Reciprocity.FontaineMazur.WeightZeroFiniteImage (6.3s)
+Build completed successfully (10334 jobs).
+EXIT 0
