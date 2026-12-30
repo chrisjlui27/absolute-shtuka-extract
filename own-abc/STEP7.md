@@ -359,3 +359,65 @@ self-similarity `existsSubalgebraAlgebraicIndependent` (89 own).
 3. Self-similarity `existsSubalgebraAlgebraicIndependent`; small bookkeeping leaves `addBound_331`, `matrixSpanRange`.
 4. From round 4: other half of `powBoundInProof_565`, `submonoidEndBound_2`, `stepLeReal_2`; bundle
    `sumCongrMatrixBound`; Witt nodes 11–14; box-sum degree estimate; tent lift, rounding, good-of-lift.
+
+---
+
+# Round 6 (Dec 30): the shared Frobenius-limit core
+
+Lean in `own-abc/OwnAbc/S07R6Frob`, `S07R6Cell`. Memos are in `own-abc/step7-memos/round6/`. The Gaussian groundwork
+under the Pythagoras identity (~690) moved to its own thread ("Own step 7's Gaussian groundwork").
+
+## Frobenius-limit existence `tendstoGtValuationBound`: a contraction argument, layers ours
+
+Plain math: the degree condition says h is the Harder–Narasimhan vector of the parabolic trivial bundle on the
+perfection of P¹: T_z(ξ) ≤ ⟨ξ,h⟩ for every finite-degree ξ, and T_z(h) = |h|². Existence in four steps:
+A1 finite level, p^{-f}·Sat(F^{f*} data) works for rounded data (`labGt_2` = Frobenius descent `starPosSpec` +
+finite-level HN `Data.eRealSubmonoidEnd`); A2 stability d(h,h') ≤ Σ d(z_v,z'_v), a monotone-operator argument on the
+mixed Lipschitz bound `subLeDist_7`; A3 the rounded data converge; A4 completeness. So it is a contraction argument on
+the CAT(0) cone, not Langer's boundedness argument and not Fekete.
+
+Ours (`S07R6Frob/Frob.lean`, 20 theorems, each 0 beyond vocabulary): layer 1 `stab_of`, `cauchy_of`,
+`tendsto_point_of`, `closed_of`; layer 2 `tendstoGtValuationBound_of`, `submoduleIdentity_2_of`, `submoduleInProof_52_of`,
+`lipschitz_of`, `continuous_of`, `fibre_lipschitz_of`; layer 3 `mixedLip_of`, `starPosSpec_of`, `labGt_2_of`, `qpos_of`,
+`updown_of`; layer 4 `eRealSubmonoidEnd_of`; plus Mathlib-only cone algebra.
+
+| statement | release | all layers ours, release leaves plugged in |
+|---|---|---|
+| `tendstoGtValuationBound` | 1,483 | 1,470 |
+| `submoduleIdentity_2` | 1,537 | 1,471 (no longer needs `tendstoAtTop_5`) |
+| `submoduleInProof_52` | 1,498 | 1,478 |
+| shared core | 1,759 | 1,686 |
+
+651 of the 1,483 are statement vocabulary (the parabolic weight is a `choose` of its Lipschitz-extension theorem, 828).
+No leaf owns more than 28 outside the others.
+
+## Cell evaluation `existsSubmonoidEndSub`: extension by continuity, layers ours
+
+Plain math: a 1-Lipschitz, rank-preserving map extended from the dense set of Frobenius-level generators. Evaluation
+is the retraction onto the apartment of the leading-term space of the z-weighted jets (`IntSubTheory.swapIdentity`);
+rank is preserved because initial forms keep dimension. Ours (`S07R6Cell/Cell.lean`, each 0 beyond vocabulary):
+`existsSubmonoidEndSub_of` (B1); `lift_of`, `short_of`, `dense_of`, `cellFacts_of` (B2); `swapIdentityEq_of`, `hzEq_of`,
+`proj_indep`, `pullEval_of`, `eq_of_le_rank` (C). With release leaves: 996 (release 1,004), 16 leaves, 199 outside the
+core: 86 apartment splitting of an opposite pair (`TopIntSmulSubData.iccIff`, `existsIdemEvalDistinct`), 121 jet /
+leading-term calculus (`IntSubTheory`, private `leadIdentity_7/_8`).
+
+The saturated-family trio `Data.onePointInfty`/`rangeIdentity_12`/`sumIdentity_3` is one vocabulary block: each is 499
+of definition `Data.saturatedFiltration` (490, around `Data.isSaturated_3` 214) plus 6/4/9, all inside
+`tendstoGtValuationBound`. Plain math: Grothendieck splitting of the Hecke modification of the trivial bundle (steps in
+[−ΣR, ΣR], section count, degree = Σ local degrees by Riemann–Roch / Hermite interpolation). Ours: `onePointInfty_of`,
+`rangeIdentity_12_of`, `sumIdentity_3_of`, `sumIdentity_236_of` (502/502/502/521 vs release 505/503/508/528).
+
+## Corrections to rounds 4–5
+
+- The trio is not three ~500 pieces; it is one vocabulary block inside the Frobenius-limit half.
+- The "Cauchy" step is stability applied to rounded data, not a Frobenius estimate.
+- Our fibre Lipschitz bound (1,489) is larger than the release's `distBound_8` (1,083) alone: ours is not cheaper for every consumer.
+
+## Ranked residue after round 6
+
+The core's proofs are ours; what remains is its foundation, all classical in kind:
+1. **Finite-level HN** (Grothendieck splitting): `tendstoBound_9` 381, `powBoundInProof_308` 332, `matrixBound_183` 316.
+2. **Parabolic weight's Lipschitz calculus**: `subLeDist_5` 358, `subLeDist_14` 198, `isAdmissibleEqRange` 148.
+3. Frobenius scaling `matrixIdentity_709` 132 (deg F* = p·deg); `onePointEqValuationBound_2` (by uniqueness via `stab_of`, memo §6).
+4. Degree lower semicontinuity `matrixLeLiminf` 118; jet calculus 121; apartment splitting 86.
+5. Gaussian groundwork (~690, other thread); earlier residue (rounds 4–5).
