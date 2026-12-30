@@ -1,0 +1,68 @@
+OwnAbc.S07R4Partner.matrixBound_54_of: 1290 repository theorems in closure, 1296 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R4Partner.icoEqTop_of: 1149 repository theorems in closure, 1149 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R4Partner.icoGe_2_of: 1152 repository theorems in closure, 1152 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R4Partner.extremal_of: 1126 repository theorems in closure, 1132 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R4Partner.matrixBound_54_of: release theorems cited directly 6: [ArithmeticProofFramework.L2Filtration.IsOpposite.symm,
+ ArithmeticProofFramework.RadialMetricAction.matrixIdentity,
+ ArithmeticProofFramework.RadialMetricAction.valueNonneg,
+ ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.topConstSmul,
+ ArithmeticProofFramework.ResidueGeometry.coneIdentity_4,
+ ArithmeticProofFramework.ResidueGeometry.matrixIdentity_20]
+OwnAbc.S07R4Partner.icoEqTop_of: release theorems cited directly 0: []
+OwnAbc.S07R4Partner.icoGe_2_of: release theorems cited directly 0: []
+OwnAbc.S07R4Partner.extremal_of: release theorems cited directly 0: []
+OwnAbc.S07R4Partner.matrixBound_54_imported_ABCD: 3340 repository theorems (3148 without projections)
+OwnAbc.S07R4Partner.matrixBound_54_imported_ABC: 3340 repository theorems (3148 without projections)
+OwnAbc.S07R4Partner.icoEqTop_imported: 2692 repository theorems (2573 without projections)
+OwnAbc.S07R4Partner.icoGe_2_imported: 2410 repository theorems (2277 without projections)
+OwnAbc.S07R4Partner.extremal_imported: 2437 repository theorems (2327 without projections)
+ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.finsuppEqAdd: 2440 repository theorems (2330 without projections)
+OwnAbc.S07R4Partner.extremal_imported: 2327; minus ∪ leaves: 0
+  ArithmeticProofFramework.ResidueGeometry.finsuppEqAdd: 2078 (own outside other leaves: 249)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.subLeMatrix_8: 1909 (own outside other leaves: 13)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.matrixIdentity_188: 1541 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.logHeightLeBound: 1929 (own outside other leaves: 67)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.matrixBound_34: 1904 (own outside other leaves: 28)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.matrixIdentity_677: 1600 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.powIdentityInftyEq: 305 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.onePointEqAdd: 2 (own outside other leaves: 0)
+  main-only sample: []
+OwnAbc.S07R4Partner.matrixBound_54_imported_ABCD: 3148; minus ∪ leaves: 16
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingPosTheory.existsSubalgebraEndSubmoduleSystem: 2063 (own outside other leaves: 40)
+  ArithmeticProofFramework.ResidueGeometry.topEqSetoid: 2033 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.subgroupZModEqSetoid: 2200 (own outside other leaves: 3)
+  OwnAbc.S07R4Partner.smallFacts_release: 1200 (own outside other leaves: 104)
+  ArithmeticProofFramework.ResidueGeometry.finsuppEqAdd: 2078 (own outside other leaves: 222)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.subLeMatrix_8: 1909 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.logHeightLeBound: 1929 (own outside other leaves: 4)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.matrixBound_34: 1904 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.matrixIdentity_677: 1600 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.supportMonomialTop: 653 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.existsArithmeticAbelianHeights: 2041 (own outside other leaves: 59)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.appCone_5: 1940 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.comapBoundZeroLeOneLe: 1999 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.powLeMul_7: 1966 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.appHzAIdentityEq: 1827 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.zIdentityLeMul: 1352 (own outside other leaves: 175)
+  ArithmeticProofFramework.ResidueGeometry.distGe_4: 1935 (own outside other leaves: 146)
+  ArithmeticProofFramework.ResidueGeometry.onePointLab: 1234 (own outside other leaves: 33)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.submonoidEnd.arithmeticActionDistinct_2,
+ ArithmeticProofFramework.L2Filtration.continuousInProof_7,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory_2.sumIdentity_157,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory_2.zIdentityIdentity_2,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.AtTopMeasureCondition.finsuppEqAdd,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.distIdentity_79,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.inftyRootEq,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.matrixIdentitySumIdentityEq_2,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.mulZeroEq,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.onePointIdentity_16,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.powIdentityInftyEq,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.sumIdentity_174,
+ ArithmeticProofFramework.ResidueGeometry.PerfectRingInftyTheory.valueEqZero_307,
+ ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.onePointInfty_3.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.lipschitzWithInProof_3,
+ ArithmeticProofFramework.ResidueGeometry.sumIdentity_12]
+'OwnAbc.S07R4Partner.matrixBound_54_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R4Partner.icoEqTop_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R4Partner.icoGe_2_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R4Partner.extremal_of' depends on axioms: [propext, Classical.choice, Quot.sound]
