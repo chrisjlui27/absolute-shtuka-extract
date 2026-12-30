@@ -421,3 +421,72 @@ The core's proofs are ours; what remains is its foundation, all classical in kin
 3. Frobenius scaling `matrixIdentity_709` 132 (deg F* = p·deg); `onePointEqValuationBound_2` (by uniqueness via `stab_of`, memo §6).
 4. Degree lower semicontinuity `matrixLeLiminf` 118; jet calculus 121; apartment splitting 86.
 5. Gaussian groundwork (~690, other thread); earlier residue (rounds 4–5).
+
+---
+
+# Round 7 (Dec 30): the core's foundations (finite-level HN, parabolic Lipschitz calculus)
+
+Lean in `own-abc/OwnAbc/S07R7HN`, `S07R7Lip`. Memos are in `own-abc/step7-memos/round7/`.
+
+## Finite-level HN `Data.eRealSubmonoidEnd`: every layer ours; most of it was not HN
+
+- `tendstoBound_9` is not HN: 358 of its 381 outside the cell half are `subLeDist_5` (the Lipschitz calculus), entering
+  only through continuity of ξ ↦ Σ_v Φ_v(z_v, ξ) (`continuousGtSum`); the rest is density with degree (`distLeAdd_24`).
+- The real finite-level HN, outside both the cell half and the Lipschitz calculus, is **143** (release 159), not 381+332+316.
+- Plain math: every finite-degree saturated sub-bundle 𝔟 satisfies pdeg 𝔟 ≤ ⟨[𝔟_p], Sat_p⟩, from Riemann–Roch for
+  𝔟 ∩ E (`tendstoGt_34`), an evaluation count at one point (`isSaturatedHs`) and an integer-step pairing count
+  (`matrixEqRange_2`); layer cake integrates it over steps (`finrankPos`); hulls give equality (`onePointInftyEq`).
+  Classical reading: Faltings–Totaro / Shatz polygon, Mehta–Seshadri parabolic degree. **No Grothendieck splitting is
+  ever built**; splitting is only the classical reading.
+- Frobenius compatibility Sat(F*D) = F*Sat(D) with weights ×p (`dataImageIdentity`) is the real input under
+  `matrixBound_183`: stepwise ≤ plus equal degree (`sumIdentity_3` twice) gives equality (`xEqY_5`).
+- Ours (`S07R7HN/HN.lean`, each 0 beyond vocabulary): `eRealSubmonoidEnd_of`, `tendstoBound_9_of`, `continuousGtSum_of`,
+  `matrixBound_183_of`, `powBoundInProof_308_of`, `finrankPos_of`, `intEqLe_of`, `onePointInftyEq_of`,
+  `leOfTendstoTendstoGtLe_of`, `matrixEqRange_5_of`, `dataImageIdentity_of`, `dataImageIdentity_3_of`,
+  `powIdentity_303_of`; Mathlib-only (0 repo theorems): `pairing_self_of`, `tendsto_pairing_of`, `qpos_of`, `q0_of`,
+  `down0_of`, `qsucc_of`, `count_of`. `eRealSubmonoidEnd` 1,423 → 1,407 with release leaves (936 is vocabulary).
+- Leaves outside both halves (none owns more than 23): Frobenius stepwise inclusion 54 (`famIdentity_21`: H⁰(F*E(e)) is
+  the Frobenius pull of H⁰(E)), relabelling `natAbsIdentity_4` 27, density with degree `distLeAdd_24` 21, level-f point
+  term 12, Riemann–Roch for 𝔟 ∩ E 10, layer cake 9.
+
+## Parabolic Lipschitz calculus: every target has its own layer; a vocabulary floor of ~828
+
+Ours (`S07R7Lip/Lip.lean`, 54 theorems, each 0 beyond vocabulary): McShane step + generator compatibility for
+`existsSubmonoidEndGenCondition` (`existsGen_of`, `genCompat_of`, `sameLevel_of`, `mcshane_of`; Birkhoff triangle
+`rank_tri_of`, `sqrt_tri_of` from Mathlib alone); `subLeDist_14` (`satMixed_of`: q-limit of the CAT(0) quadrilateral
+inequality, `jetDist_of`, `matrixStep_of`); `isAdmissibleEqRange` (`evDense_of`, `densePairs_of`); `subLeDist_5`
+(truncation, dominated convergence, sandwich: `truncCont_of`, `truncLim_of`, `integrable_of`, `lower/upperSandwich_of`,
+`measurable_of`); `subLeDist_7_of`; `matrixIdentity_709_of`; `finSuper_of`/`finUpper_of` (level-f bounds are level-0
+`addBound_8`/`matrixBound_3` rescaled by p^f); and `onePointEqValuationBound_2` by uniqueness (`stab_of`, `unique_of`,
+`onePointEqValuationBound_2_of`, `cand_of`).
+
+| statement | release | ours, release leaves plugged in |
+|---|---|---|
+| `subLeDist_7` | 1,154 | 1,132 (outside cell half 359 → 338) |
+| `subLeDist_5` | 1,152 | 1,134 |
+| `existsGen` | 827 | 819 |
+| `subLeDist_14` / `isAdmissibleEqRange` | 958 / 886 | 956 / 884 |
+| `matrixIdentity_709` | 869 | 865 |
+
+**Why the sizes barely drop:** Φ is defined as `(genLeMul s z).choose`, so every statement about Φ carries the 828
+theorems behind it (348 beyond vocabulary: `subLeMatrix`, `exists_liftImpl`). The fix is to define Φ by the explicit
+McShane formula. The McShane step itself is tiny; the content is the compatibility `subLeGen` (665 own).
+
+Overlap: the Lipschitz pieces have essentially 0 outside the HN trio; this layer is the HN trio's common foundation.
+
+## Corrections to round 6
+
+- Finite-level HN is 143, not ~1,030; `tendstoBound_9` is the Lipschitz calculus. `powBoundInProof_308` is the f = 0
+  identification plus a degree bound, not "the section count" (that is the hull equality case `antisymmGeOfTendstoEq`).
+- The 828 is not "the Lipschitz-extension theorem": McShane is tiny; the content is the compatibility `subLeGen`.
+- `subLeDist_5`'s bulk is finite-level integrability (the sandwich), not truncation plus density.
+
+## Ranked residue after round 7
+
+1. **Redefine Φ by the explicit McShane formula** and prove `subLeGen` (665) ourselves: this removes the ~828 floor
+   from every Φ statement.
+2. **Level-0 facts**: `addBound_8` 139, `constSubmonoidEndEq` 131, `SaturatedFiltration.subLeDist` 108, `matrixBound_3` 97,
+   `tendstoGtAtTop_33`.
+3. Density `existsIsAlgebraicEval` 121, `distLeAdd_34` 120, `distLeAdd_24` 21; Frobenius one step `matrixIdentity_252`
+   (`valuationBoundEqMul` 369 own); Frobenius stepwise inclusion `famIdentity_21` 40.
+4. Gaussian groundwork (other thread); earlier residue (rounds 4–6).
