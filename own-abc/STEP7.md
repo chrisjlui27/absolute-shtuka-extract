@@ -413,6 +413,21 @@ of definition `Data.saturatedFiltration` (490, around `Data.isSaturated_3` 214) 
 - The "Cauchy" step is stability applied to rounded data, not a Frobenius estimate.
 - Our fibre Lipschitz bound (1,489) is larger than the release's `distBound_8` (1,083) alone: ours is not cheaper for every consumer.
 
+## Gaussian groundwork round G1 (`S07G1/`): orthogonality chain ours, the residue is mostly not Gaussian
+
+Memo `step7-memos/gaussian-g1/gaussian-g1-memo.md`, audit `step7-memos/gaussian-g1/audit-output.txt`. Ours (each
+0 cited, 0 beyond vocabulary): `entropyConst_of` (F 0 = 0 from `scale`), `entropyIndep_of` (rename + `add`),
+Gaussian kernel `centred_radius`, `pairing_disjoint`, `ranks_mul_disjoint`; orthogonality chain `polar_F`,
+`pairing_F_off`, `natAbs_pairing_add`, `polar_natAbs`, `ranks_mul_off` (= `stepWord`), `orth_off`, `orth_block`,
+`indep_orth` (= `matrixEqZero_3`); `digitOrth_of`; `opposite_coord` (= `valuationBound_30` from `lift`), `polar_entropy`,
+`pairing_invariant`, `succ_invariant`, `weightPolar_of'` (= `eqvRefl`, polar part).
+
+Count: digit orthogonality 635 → 608; Pythagoras 913 → 912. The chain law now enters the digit branch only through
+the leaf (CancelSteps) = `RenamingDisjointCondition.comapBound` (146). What the "~690 Gaussian foundations" really
+are: averaging lemma (Avg/Ort 155), renaming bookkeeping (~130), CancelSteps (146), digit-model facts (~117); the
+other round-5 leaves (digit flats 79, opposite 89, digit measure 118) still reach the release chain separately.
+Next: CancelSteps from the chain law at lifts; reroute `entropyFlat`/`digitOpposite` through `Orth`; averaging lemma.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
@@ -420,4 +435,4 @@ The core's proofs are ours; what remains is its foundation, all classical in kin
 2. **Parabolic weight's Lipschitz calculus**: `subLeDist_5` 358, `subLeDist_14` 198, `isAdmissibleEqRange` 148.
 3. Frobenius scaling `matrixIdentity_709` 132 (deg F* = p·deg); `onePointEqValuationBound_2` (by uniqueness via `stab_of`, memo §6).
 4. Degree lower semicontinuity `matrixLeLiminf` 118; jet calculus 121; apartment splitting 86.
-5. Gaussian groundwork (~690, other thread); earlier residue (rounds 4–5).
+5. Gaussian groundwork (~690, other thread; round G1 above: mostly averaging and renaming bookkeeping); earlier residue (rounds 4–5).
