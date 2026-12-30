@@ -1,0 +1,99 @@
+OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of_leaves: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of_deep: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.pyth_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.powEqFinrank_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.windowRadius_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.windowMass_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.digitEqv_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.digitChain_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.digitSpan_of: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.ent_block: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.ent_det: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.boxSum_box: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.pairing_boxSum: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.zero_box_zero: release theorems cited directly 0: []
+OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of_deep: 423 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of_leaves: 423 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of: 423 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.powEqFinrank_of: 399 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.digitEqv_of: 423 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.digitChain_of: 399 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.digitSpan_of: 399 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.windowMass_of: 0 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Pyth.Pyth.pyth_imported: 4244 repository theorems (3959 without projections)
+OwnAbc.S07R5Pyth.Pyth.pyth_imported2: 4233 repository theorems (3948 without projections)
+ArithmeticProofFramework.ResidueGeometry.IsGoodRule.injectiveNotMemRange: 4252 repository theorems (3967 without projections)
+OwnAbc.S07R5Pyth.Pyth.pyth_imported: 3959; outside base 924; residue outside base ∪ leaves 0: []
+OwnAbc.S07R5Pyth.Pyth.digitSpan_imp: 3651 | outside base 697 | own (outside base ∪ others) 8
+OwnAbc.S07R5Pyth.Pyth.digitChain_imp: 1286 | outside base 565 | own (outside base ∪ others) 7
+OwnAbc.S07R5Pyth.Pyth.smulBox_imp: 446 | outside base 27 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.smulZero_imp: 429 | outside base 27 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.digitUniform_imp: 23 | outside base 23 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.digitOpposite_imp: 1464 | outside base 643 | own (outside base ∪ others) 38
+OwnAbc.S07R5Pyth.Pyth.pairingLipschitz_imp: 1174 | outside base 4 | own (outside base ∪ others) 2
+OwnAbc.S07R5Pyth.Pyth.entropyAdditive_imp: 1051 | outside base 374 | own (outside base ∪ others) 2
+OwnAbc.S07R5Pyth.Pyth.boxNorm_imp: 427 | outside base 0 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.asymptoticRadius_imp: 1167 | outside base 3 | own (outside base ∪ others) 2
+OwnAbc.S07R5Pyth.Pyth.windowMass_imp: 3839 | outside base 805 | own (outside base ∪ others) 124
+OwnAbc.S07R5Pyth.Pyth.pyth_imported2: 3948; outside base 913; residue outside base ∪ leaves 0: []
+OwnAbc.S07R5Pyth.Pyth.digitFlat_imp: 3622 | outside base 669 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.flatInsert_imp: 57 | outside base 5 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.flatShift_imp: 54 | outside base 3 | own (outside base ∪ others) 1
+OwnAbc.S07R5Pyth.Pyth.modelAdd_imp: 754 | outside base 112 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.modelPairing_imp: 706 | outside base 111 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.digitOrth_imp: 3088 | outside base 635 | own (outside base ∪ others) 2
+OwnAbc.S07R5Pyth.Pyth.entropyIndep_imp: 792 | outside base 291 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.entropyConst_imp: 681 | outside base 211 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.digitBlockIndep_imp: 40 | outside base 40 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.digitsDetermine_imp: 4 | outside base 4 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.entropyFlat_imp: 1222 | outside base 504 | own (outside base ∪ others) 3
+OwnAbc.S07R5Pyth.Pyth.smulBox_imp: 446 | outside base 27 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.smulZero_imp: 429 | outside base 27 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.digitUniform_imp: 23 | outside base 23 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.digitOpposite_imp: 1464 | outside base 643 | own (outside base ∪ others) 44
+OwnAbc.S07R5Pyth.Pyth.pairingLipschitz_imp: 1174 | outside base 4 | own (outside base ∪ others) 2
+OwnAbc.S07R5Pyth.Pyth.entropyAdditive_imp: 1051 | outside base 374 | own (outside base ∪ others) 2
+OwnAbc.S07R5Pyth.Pyth.boxNorm_imp: 427 | outside base 0 | own (outside base ∪ others) 0
+OwnAbc.S07R5Pyth.Pyth.asymptoticRadius_imp: 1167 | outside base 3 | own (outside base ∪ others) 2
+OwnAbc.S07R5Pyth.Pyth.digitMeasureLog_imp: 3834 | outside base 800 | own (outside base ∪ others) 118
+OwnAbc.S07R5Pyth.Pyth.windowIntegral_imp: 6 | outside base 6 | own (outside base ∪ others) 5
+OwnAbc.S07R5Pyth.Pyth.pyth_imported2: outside base 913
+  + OwnAbc.S07R5Pyth.Pyth.entropyConst_imp: 211 (cumulative 211)
+  + OwnAbc.S07R5Pyth.Pyth.entropyIndep_imp: 82 (cumulative 293)
+  + ArithmeticProofFramework.ResidueGeometry.matrixEqZero_3: 211 (cumulative 504)
+  + ArithmeticProofFramework.ResidueGeometry.matrixConditionMembership: 25 (cumulative 529)
+  + OwnAbc.S07R5Pyth.Pyth.entropyFlat_imp: 25 (cumulative 554)
+  + ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.eqvRefl: 117 (cumulative 671)
+  + OwnAbc.S07R5Pyth.Pyth.digitOrth_imp: 15 (cumulative 686)
+  + OwnAbc.S07R5Pyth.Pyth.modelAdd_imp: 3 (cumulative 689)
+  + OwnAbc.S07R5Pyth.Pyth.modelPairing_imp: 2 (cumulative 691)
+  + OwnAbc.S07R5Pyth.Pyth.digitFlat_imp: 29 (cumulative 720)
+  + ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.existsIndRangeIdentity: 4 (cumulative 724)
+  + OwnAbc.S07R5Pyth.Pyth.digitOpposite_imp: 57 (cumulative 781)
+  + OwnAbc.S07R5Pyth.Pyth.entropyAdditive_imp: 2 (cumulative 783)
+  + ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.isFiniteMeasureEqReal: 6 (cumulative 789)
+  + ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.existsSubalgebraAlgebraicIndependent: 89 (cumulative 878)
+  + ArithmeticProofFramework.ResidueGeometry.mEqMeasure: 17 (cumulative 895)
+  + OwnAbc.S07R5Pyth.Pyth.digitMeasureLog_imp: 7 (cumulative 902)
+  + OwnAbc.S07R5Pyth.Pyth.windowIntegral_imp: 5 (cumulative 907)
+  + OwnAbc.S07R5Pyth.Pyth.digitBlockIndep_imp: 0 (cumulative 907)
+  + OwnAbc.S07R5Pyth.Pyth.digitsDetermine_imp: 0 (cumulative 907)
+  + OwnAbc.S07R5Pyth.Pyth.digitUniform_imp: 0 (cumulative 907)
+  + OwnAbc.S07R5Pyth.Pyth.smulBox_imp: 0 (cumulative 907)
+  + OwnAbc.S07R5Pyth.Pyth.smulZero_imp: 0 (cumulative 907)
+  + OwnAbc.S07R5Pyth.Pyth.flatInsert_imp: 0 (cumulative 907)
+  + OwnAbc.S07R5Pyth.Pyth.flatShift_imp: 1 (cumulative 908)
+  + OwnAbc.S07R5Pyth.Pyth.pairingLipschitz_imp: 3 (cumulative 911)
+  + OwnAbc.S07R5Pyth.Pyth.asymptoticRadius_imp: 2 (cumulative 913)
+  + OwnAbc.S07R5Pyth.Pyth.boxNorm_imp: 0 (cumulative 913)
+  rest: 0
+base size 5059
+ArithmeticProofFramework.ResidueGeometry.matrixConditionEqDist: 1216 | outside base 498
+ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.matrixConditionSubmoduleMatrix_4: 1128 | outside base 446
+ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.spanMatrixCondition: 1138 | outside base 413
+ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.matrixIdentity_74: 984 | outside base 307
+
+real	9m37.981s
+user	9m38.056s
+sys	0m1.695s

@@ -1,0 +1,126 @@
+ArithmeticProofFramework.ResidueGeometry.finsuppEqAdd: 2078; minus ∪ leaves: 1
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.countImpl: 1214 (own outside other leaves: 200)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.lhsLeRhs: 1877 (own outside other leaves: 863)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.finsuppEqAdd]
+ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.lhsLeRhs: 1877; minus ∪ leaves: 1
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousLhs: 1505 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousRhs: 1781 (own outside other leaves: 12)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.rhsIdentity_2: 1484 (own outside other leaves: 41)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.tendstoGtDist_7: 276 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.lhsEqValuationBound: 1561 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.rhsEqValuationBound: 1795 (own outside other leaves: 25)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.lhsLeRhs]
+ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.countImpl: 1214; minus ∪ leaves: 1
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.finitePlaceLeInfinitePlace: 614 (own outside other leaves: 67)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.logHeightLeFinrank_3: 1113 (own outside other leaves: 146)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_158: 977 (own outside other leaves: 19)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_128: 538 (own outside other leaves: 4)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.countImpl]
+ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.logHeightLeFinrank_3: 1113; minus ∪ leaves: 1
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.addLeRange_5: 1099 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.boxSmul_2: 987 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeLeAdd_4: 285 (own outside other leaves: 7)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.rangeBound_12: 1089 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.botIdentity_21: 74 (own outside other leaves: 1)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.logHeightLeFinrank_3]
+ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.addLeRange_5: 1099; minus ∪ leaves: 1
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.rangeBound_12: 1089 (own outside other leaves: 993)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.addBound_161: 105 (own outside other leaves: 9)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.addLeRange_5]
+ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.rangeBound_12: 1089; minus ∪ leaves: 1
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.addBound_331: 1027 (own outside other leaves: 73)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeBound_17: 518 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.stepBoundInProof_60: 985 (own outside other leaves: 45)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeBound_22: 574 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.stepIffLe: 80 (own outside other leaves: 1)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.rangeBound_12]
+ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.finitePlaceLeInfinitePlace: 612; minus ∪ leaves: 1
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.sumBound_66: 91 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_353: 14 (own outside other leaves: 6)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqOnePoint: 551 (own outside other leaves: 218)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.subEqAdd_2: 322 (own outside other leaves: 7)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.sumIdentity_388: 1 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixLeSubmoduleIdentity: 120 (own outside other leaves: 19)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.detIdentity_21: 1 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_581: 2 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.injectiveInProof_150: 1 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqMul_56: 2 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixNeZero_51: 1 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.cardEqAdd_3: 4 (own outside other leaves: 1)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.finitePlaceLeInfinitePlace]
+ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqOnePoint: 551; minus ∪ leaves: 23
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.sumIdentity_236: 528 (own outside other leaves: 528)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.Data.sumR.eq_1,
+ ArithmeticProofFramework.BinaryForms.IsIntegerStepWithin.zIdentity,
+ ArithmeticProofFramework.BinaryForms.matrixEqOne_2,
+ ArithmeticProofFramework.BinaryForms.rangeStepIdentity,
+ ArithmeticProofFramework.CompleteRankLattice.supLeSupLeftSupLeSupRightEq,
+ ArithmeticProofFramework.L2Filtration.LowStepFtopData.lamIdentity_2,
+ ArithmeticProofFramework.L2Filtration.lowIteEqLeft,
+ ArithmeticProofFramework.L2Filtration.stepGt_17,
+ ArithmeticProofFramework.L2Filtration.stepGt_6,
+ ArithmeticProofFramework.L2Filtration.stepIdentity,
+ ArithmeticProofFramework.LeIInfLeISupTheory.LimTendstoAtTopAntiData.add,
+ ArithmeticProofFramework.LeIInfLeISupTheory.directedGtStep,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepEqIio_3,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_10,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_17,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_6,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_8,
+ ArithmeticProofFramework.RealValuedLattice.relLeENNReal,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.cardEqAdd_11,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqOnePoint,
+ ArithmeticProofFramework.ResidueGeometry.dataOfPoints.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.injectiveOnePoint_2,
+ ArithmeticProofFramework.ResidueGeometry.pairwiseNeEquivFin]
+ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_158: 977; minus ∪ leaves: 17
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.onePointInfty_5: 938 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.onePointEqSum_2: 531 (own outside other leaves: 14)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.stepIdentityEq_3: 827 (own outside other leaves: 5)
+  main-only sample: [ArithmeticProofFramework.L2Filtration.IsOpposite.addEqZero_3,
+ ArithmeticProofFramework.L2Filtration.addIdentity,
+ ArithmeticProofFramework.L2Filtration.integrableGt_2,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_7,
+ ArithmeticProofFramework.L2Filtration.mulIdentity_2,
+ ArithmeticProofFramework.L2Filtration.valueEqZero_6,
+ ArithmeticProofFramework.RadialMetricAction.ZeroSmulMetricSpaceTheory.matrixIdentity_9,
+ ArithmeticProofFramework.RadialMetricAction.matrixIdentity_2,
+ ArithmeticProofFramework.RadialMetricAction.matrixIdentity_9,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.onePointEqAdd_5,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.sumEqOnePoint,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.sumIdentity_158,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.sumIdentity_435,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.valueEqZero_89,
+ ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.AddSubmonoidIsFormCondition.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.onePointInfty_5,
+ ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_158]
+ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.rhsEqValuationBound: 1795; minus ∪ leaves: 2
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.powEqImage: 1101 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.valuationBoundIdentity_35: 1793 (own outside other leaves: 12)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.onePointEqValuationBound_2: 1557 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.addIdentity_366: 1027 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.rhs.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.rhsEqValuationBound]
+ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousRhs: 1781; minus ∪ leaves: 11
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousOnePoint_2: 1556 (own outside other leaves: 57)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousGt_19: 1023 (own outside other leaves: 214)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousOnePoint_3: 1499 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.distBound_170,
+ ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.distBound_39,
+ ArithmeticProofFramework.IsCompleteCAT0.dist_geodesicPoint_le,
+ ArithmeticProofFramework.RadialMetricAction.ZeroSmulMetricSpaceTheory.continuousGt,
+ ArithmeticProofFramework.RadialMetricAction.ZeroSmulMetricSpaceTheory.distBound,
+ ArithmeticProofFramework.RadialMetricAction.continuousGt,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousGtOnePoint,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousGtPow,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousRhs,
+ ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.onePointGt,
+ ArithmeticProofFramework.ResidueGeometry.injectiveOnePoint_2]
+ArithmeticProofFramework.ResidueGeometry.finsuppEqAdd minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound,
+ ArithmeticProofFramework.ResidueGeometry.submoduleIdentity_2,
+ ArithmeticProofFramework.ResidueGeometry.submoduleInProof_52]: 319 repository theorems
+ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.countImpl minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound,
+ ArithmeticProofFramework.ResidueGeometry.submoduleIdentity_2,
+ ArithmeticProofFramework.ResidueGeometry.submoduleInProof_52]: 214 repository theorems

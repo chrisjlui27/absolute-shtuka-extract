@@ -297,3 +297,65 @@ Shared core (Frobenius limit plus cell evaluation) 1,759; `matrixBound_54` minus
    then read `spanRangeIdentity_2`.
 3. Other half of `powBoundInProof_565`; `submonoidEndBound_2`; `stepLeReal_2`.
 4. Bundle `sumCongrMatrixBound` (1,196); Witt nodes 11–14; box-sum degree estimate; tent lift, rounding, good-of-lift.
+
+---
+
+# Round 5 (Dec 30): the plane count and the Pythagoras identity
+
+Lean in `own-abc/OwnAbc/S07R5Plane`, `S07R5Pyth`. Memos are in `own-abc/step7-memos/round5/`.
+
+## Plane count `ResidueGeometry.finsuppEqAdd`: classical, every layer ours
+
+**Source.** The count is the incidence identity of PG(2,p), NᵀN = pI + J (Bose; a 2-design with λ = 1): for vectors
+v_P on the points and line sums L_ℓ, Σ_ℓ|L_ℓ|² − p·Σ_P|v_P|² = |Σ v_P|². The release's count is this identity with
+"sum" replaced by the Frobenius limit and "=" weakened to "≤"; read on the pencil through c the total is
+Σ_{ℓ∋c} L_ℓ − p·v_c (`AddSubmonoidIsFormCondition`). In one apartment it is an equality (checked on paper only).
+Proof method: the rank of E_n is squeezed between a lower bound (q-jets at the p²+p+1 rational points, each a P¹ count:
+Grothendieck splitting) and an upper bound (Castelnuovo's residual sequence along a line, iterated).
+
+Ours (`S07R5Plane/Plane.lean`, nine theorems, each 0 beyond vocabulary): `countImpl_of`, `lhsLeRhs_of`,
+`finsuppEqAdd_of`, `upper_of`, `projection_of`, `lower_of`, `lowerP_of`, and `incidence_of`, `lineInj_of` (Mathlib only).
+
+| piece | release | with release leaves plugged in |
+|---|---|---|
+| `finsuppEqAdd` | 2,078 | 2,075 top layer; 2,067 every layer ours |
+| `countImpl` | 1,214 | 1,205 with both bounds ours |
+| upper bound | 1,113 | 1,111 |
+| lower bound | 612 | 609 |
+
+About 25 leaves remain, none owning more than 38 outside the others (`addBound_331` 38, `rhsIdentity_2` 35,
+`rhsEqValuationBound` 18, `continuousRhs` 12, `matrixEqOnePoint` 10). Against round 4's Frobenius-limit core (1,759),
+`countImpl` has 214 outside it and `lhsLeRhs` 118: round 4's "569 own" and "863 outside countImpl" are almost all that
+shared core (cell evaluation `existsSubmonoidEndSub` 1,004; saturated families on P¹ `Data.onePointInfty` 505,
+`Data.rangeIdentity_12` 503, `Data.sumIdentity_3` 508).
+
+## Pythagoras identity `IsGoodRule.injectiveNotMemRange`: assembled, weight is Gaussian-model foundations
+
+Ours (`S07R5Pyth/Pyth.lean`, each 0 beyond vocabulary): `injectiveNotMemRange_of` (with `pyth_of`, `powEqFinrank_of`),
+9 leaves, 3,959 / 924 outside spectral with release leaves (release 3,967 / 932). Second layer: `digitEqv_of`
+(equivariance half of `spanRange_5`), `digitChain_of` (chain rule `spanRangeIdentity_2`: Ent(E) = ⊞ Ent(digit_i), the
+shadow of H(E) = Σ H(digit_i) for a uniform Z/p^j variable), `digitSpan_of` (`spanRangeIdentity`: box sums add
+termwise in a flat), `windowMass_of`; assembled as `injectiveNotMemRange_of_deep` from 21 leaves, 3,948 / 913.
+
+Budget of the 913: Gaussian realization of partitions 211; independence ⇒ orthogonality (`matrixEqZero_3`) 211;
+centredness `PrimeDigitModel.eqvRefl` 117; digit measure = dμ/μ 124; independence ⇒ Ent additive 82; opposite pair 61;
+flats through independent elements 50; digit-specific 49; rest 8. The digit measure: D.m is invariant under rotation by
+log √2 on ℝ/log p, irrational, so by Weyl it is the logarithmic measure; the non-classical step is the model's
+self-similarity `existsSubalgebraAlgebraicIndependent` (89 own).
+
+## Corrections to round 4
+
+- The plane count has a classical source (Bose incidence identity); the filtrations sit on the rational lines of
+  P²(K) and limits are taken at points (PG(2,p) is self-dual, so the count is unchanged).
+- Round 4's four digit lemmas overlap almost entirely (own parts 8, 0, 38, 7); `powEqFinrank`'s "129 own" is the
+  D.m = dμ/μ identification.
+
+## Ranked residue after round 5
+
+1. **The shared Frobenius-limit core** (1,759: cell evaluation + saturated families on P¹). Classical in kind
+   (Hecke modification on P¹, Grothendieck splitting, Langer's strong HN), shared by the partner construction.
+2. **Gaussian-model foundations** (~690): independence ⇒ orthogonality and additivity (`matrixEqZero_3` → `_8`,
+   `Indep.rangeIdentity`), Gaussian realization of partitions, centredness `eqvRefl`.
+3. Self-similarity `existsSubalgebraAlgebraicIndependent`; small bookkeeping leaves `addBound_331`, `matrixSpanRange`.
+4. From round 4: other half of `powBoundInProof_565`, `submonoidEndBound_2`, `stepLeReal_2`; bundle
+   `sumCongrMatrixBound`; Witt nodes 11–14; box-sum degree estimate; tent lift, rounding, good-of-lift.

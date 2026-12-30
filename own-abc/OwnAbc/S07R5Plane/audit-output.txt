@@ -1,0 +1,89 @@
+OwnAbc.S07R5Plane.countImpl_of: 935 repository theorems in closure, 935 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.lhsLeRhs_of: 1135 repository theorems in closure, 1135 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.finsuppEqAdd_of: 1135 repository theorems in closure, 1135 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.upper_of: 935 repository theorems in closure, 935 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.projection_of: 935 repository theorems in closure, 935 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.lower_of: 516 repository theorems in closure, 516 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.lowerP_of: 516 repository theorems in closure, 660 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.incidence_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.lineInj_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R5Plane.countImpl_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.lhsLeRhs_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.finsuppEqAdd_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.upper_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.projection_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.lower_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.lowerP_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.incidence_of: release theorems cited directly 0: []
+OwnAbc.S07R5Plane.lineInj_of: release theorems cited directly 0: []
+'OwnAbc.S07R5Plane.finsuppEqAdd_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R5Plane.upper_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R5Plane.projection_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R5Plane.lower_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R5Plane.lowerP_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R5Plane.countImpl_imported: 1279 repository theorems (1213 without projections)
+OwnAbc.S07R5Plane.countImpl_imported_deep: 1276 repository theorems (1210 without projections)
+OwnAbc.S07R5Plane.countImpl_imported_both: 1271 repository theorems (1205 without projections)
+OwnAbc.S07R5Plane.upper_imported: 1177 repository theorems (1111 without projections)
+OwnAbc.S07R5Plane.projection_imported: 1154 repository theorems (1088 without projections)
+OwnAbc.S07R5Plane.lower_imported: 655 repository theorems (609 without projections)
+OwnAbc.S07R5Plane.finsuppEqAdd_imported: 2165 repository theorems (2075 without projections)
+OwnAbc.S07R5Plane.finsuppEqAdd_imported_deep: 2157 repository theorems (2067 without projections)
+OwnAbc.S07R5Plane.finsuppEqAdd_imported_deep: 2067; minus ∪ leaves: 6
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousLhs: 1505 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.continuousRhs: 1781 (own outside other leaves: 12)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.rhsIdentity_2: 1484 (own outside other leaves: 35)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.tendstoGtDist_7: 276 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.lhsEqValuationBound: 1561 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.CoeffConditionEvalEvalCondition.rhsEqValuationBound: 1795 (own outside other leaves: 18)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.sumBound_66: 91 (own outside other leaves: 7)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_353: 14 (own outside other leaves: 6)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixLeSubmoduleIdentity: 120 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqOnePoint: 551 (own outside other leaves: 10)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.subEqAdd_2: 322 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.addBound_331: 1027 (own outside other leaves: 38)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeBound_17: 518 (own outside other leaves: 6)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.stepBoundInProof_60: 985 (own outside other leaves: 3)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeBound_22: 574 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.stepIffLe: 80 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.addBound_161: 105 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.botIdentity_21: 74 (own outside other leaves: 1)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeLeAdd_4: 285 (own outside other leaves: 3)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.boxSmul_2: 987 (own outside other leaves: 4)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_158: 977 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_128: 538 (own outside other leaves: 4)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.onePointInfty_5: 939 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.cardEqAdd_3,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.detIdentity_21,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqMul_56,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_581,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_800,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixNeZero_51]
+OwnAbc.S07R5Plane.countImpl_imported_both: 1205; minus ∪ leaves: 6
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.sumBound_66: 91 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_353: 14 (own outside other leaves: 6)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixLeSubmoduleIdentity: 120 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqOnePoint: 551 (own outside other leaves: 11)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.subEqAdd_2: 322 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.addBound_331: 1027 (own outside other leaves: 49)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeBound_17: 518 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.stepBoundInProof_60: 985 (own outside other leaves: 3)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeBound_22: 574 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.stepIffLe: 80 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.addBound_161: 105 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.FinRotateCeilSubNatCastTheory.botIdentity_21: 74 (own outside other leaves: 1)
+  ArithmeticProofFramework.BinaryForms.FinRotateCeilSubNatCastTheory.rangeLeAdd_4: 285 (own outside other leaves: 3)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.boxSmul_2: 987 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_158: 977 (own outside other leaves: 19)
+  ArithmeticProofFramework.ResidueGeometry.ComputableIrreducibleCondition.sumIdentity_128: 538 (own outside other leaves: 4)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.cardEqAdd_3,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.detIdentity_21,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixEqMul_56,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_581,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixIdentity_800,
+ ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.matrixNeZero_51]
+OwnAbc.S07R5Plane.countImpl_imported_both minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound,
+ ArithmeticProofFramework.ResidueGeometry.submoduleIdentity_2,
+ ArithmeticProofFramework.ResidueGeometry.submoduleInProof_52]: 205 repository theorems
+exit 0
