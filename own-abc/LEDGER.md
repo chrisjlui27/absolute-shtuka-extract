@@ -36,6 +36,7 @@ so they are visible in the statements, not hidden in the closure.
 | 5a+3b | the glue: 5a's `P` and 3b's `h` give `grpOver h ∈ _171 · (weight ≤ δ)`. `grpOver` sends a degree-`δ` form to weight `δ`; the elimination's `R = Σ f_I D_I P` is split into its weight-`δ` part, each `x^b D_I P` being isobaric; each `D_I P` with `wt I ≤ 4m+3` keeps 5a's conditions, because `D_J D_I = Σ_L c_L D_L` with constants `c_L ∈ K` (the coefficients of the Witt sum `y + y'`, defined over `K`) | `Glue.sizeValue_own` (= the release's `CardConditionCondition`, `S05Glue`; uses `Step3.D_D_eq`) | vocabulary only (≤ 46 defs) |
 | 4 | a coprime-divisor budget gives an integer criterion budget: extend the system by `t` and four gadget variables per stage factor, apply the coprime budget at `J' = 4kJ`, `k' = 1000k⁸`, rescale at the first prime `q` (`L = ⌈J/(c log q)⌉`), then map the original null space into the extended one (`H_E ∘ Φ`) and transfer the vanishing back from `z' ≡ y/q^e (mod p^n)` | `S04Assembly.criterionBudget_of_coprime` (21 files `S04*`) | vocabulary only (32 defs: the criterion, the coprime condition, the null spaces, Witt coordinates, `grpOver`, `ev`) |
 | 3a, 3b (E1) | the quantitative elimination: from a box of weights `a_v w(f v) = g` and polynomials `U` of weight `< g` whose ideal holds a nonzero kept-digit `R`, a nonzero kept-digit `R'` in `J^ρ` of bounded weight. The Taylor map `τ` (`x_{f v} ↦ T_v + lower`); box division by triangularity (the products `G^e x^β` have top monomial `ae + β`, injective by division with remainder) and its weighted form; the norm E1b on the free box quotient (determinant terms lie in `J^ρ`, weights cancel over permutations); the monic equation E1a (base change to `Frac K[S]`, the generic projection, transport of the reduction into a weight filtration that collapses modulo `I`, so `X` is integral; clear denominators); the wiring, with our own simplex lattice count | `Step3.e1_own` = `e1_of (Box.e1b …) tau_own`, files `S03Tau`, `S03Box`, `S03BoxW`, `S03E1b`, `S03E1aWt`, `S03E1aDen`, `S03E1aProj`, `S03E1a`, `S03E1Wire`; 0 release theorems | vocabulary only (the statements `ArithmeticCondition_*`, `MvPolynomialSubmoduleShiftData`, `ExpCardCondition`, `mvPolynomialPolynomial_4`) |
+| 10 (CN, part) | the diagonal splits into odd-graded rank-one pieces: `δ_ab X^(2a+1) ≡ Σ_{r<N} (1−X²) X^(2r+1) H_r(a+1) H_r(b+1)  (mod X^(2N+1))`, the one new idea inside CN's quadratic inequality (generating function `t(1+t)^r/(1+X²t)^(r+1)`; stronger than the release's mod `X^N`). Release proof read: `Isomorphic.lean` | `S10Split.diag_split`, `diag_split_weak` | none (Mathlib only; our own `H`) |
 
 Every row above compiles against Mathlib alone except 3a, input 17, 4, 5a, 5b, 5d and 5e, which need the release's definitions to state
 their propositions.
@@ -176,13 +177,15 @@ on paper removed.
    the **rigidity lemma is understood** (`step10-rigidity-math.md`, all [W] given CN, the quadrilateral inequality,
    Busemann convexity and closure under ultralimits: a square with Euclidean diagonals spans a flat bilinear square,
    then compactness). For **CN**, the metric chain from three tensor inequalities to CN is understood
-   (`step10-cn-math.md` §2). What is still not understood is the one new idea inside the quadratic inequality (I3):
-   the polynomial-matrix identity that splits the unit matrix on odd partitions into pieces of complementary
-   square-root rank. Release proofs read for step 10: in `src/Q/WittVectorsAndTensors/TensorValuationMetrics/`,
+   (`step10-cn-math.md` §2). *Dec 30:* the one new idea inside the quadratic inequality (I3), the polynomial-matrix identity that splits
+   the unit matrix on odd partitions into pieces of complementary square-root rank, is now **understood**
+   (`step10-cn-math.md` §3.1, derived in closed form and machine-checked). Its core congruence is ours in Lean
+   (`S10Split.diag_split`, 0). What is left of CN is bookkeeping marked [S]. Release proofs read for step 10: in `src/Q/WittVectorsAndTensors/TensorValuationMetrics/`,
    `CommConv`, `CommIcc`, `Spec`, `ValuationSubringCondition` (all), `CommProdSum` (`uniformPoints_8`,
-   `powBoundInProof_300`), `Isomorphic` 85–276, `SymMul` 130–238, `Base` 30–99, structures of `SubIsClosedIInter`;
+   `powBoundInProof_300`), `Isomorphic` (all), `SymMul` 130–238, `Base` 30–99, structures of `SubIsClosedIInter`;
    in `src/P/Framework/TensorValuations/LiouvilleFlats/`, `DistBound2`, `Bound`, `CondSuccCondition`, `SideData`
-   (all), and the statements of `distBound_4`, `distBound_5`, `mulIdentity_52`, `addBound_94`. No Lean yet.
+   (all), and the statements of `distBound_4`, `distBound_5`, `mulIdentity_52`, `addBound_94`. In the release, CN
+   (`TensorValuation.distBound_5`) has 231 release theorems in its closure, and the rigidity lemma (`distBound_156`) has 319.
 5. ~~**E1a's weight count**~~ understood Dec 28 (`step3-math.md` §7): `B/I` is a finite `O`-module because a
    weight filtration `F(y)` collapses to `F(N)` modulo `I` (divide exponents by the box; the transported reduction
    drops the weight), so `X` is integral and a monic relation lies in `I`. Release proofs read to close it:
