@@ -1,0 +1,7 @@
+import OwnAbc.Audit
+import Step6Map.Existence
+import P.Framework.ArakelovDegreeBounds.MapDegreeDefects.DegBound2
+#audit_ours Step6Map.schmidt_law
+#audit_ours Step6Map.ofArakelovDegree
+#audit_ours ArithmeticProofFramework.nonempty_arakelovDegree
+#audit_ours ArithmeticProofFramework.MatrixDegreeCalculus.degBoundInProof

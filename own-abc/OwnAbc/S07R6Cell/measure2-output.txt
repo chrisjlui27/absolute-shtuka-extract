@@ -1,0 +1,347 @@
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub: 1004; minus ∪ leaves: 130; outside core: 207; outside tendstoGt: 207
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.hzEq: 799 (own outside other leaves: 14; outside core: 184; outside tendstoGt: 184)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullIdentity_4: 850 (own outside other leaves: 64; outside core: 178; outside tendstoGt: 178)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.swapIdentityEq: 784 (own outside other leaves: 1; outside core: 173; outside tendstoGt: 173)
+  ArithmeticProofFramework.RealValuedLattice.existsShortDense: 28 (own outside other leaves: 5; outside core: 5; outside tendstoGt: 5)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoInfLeInfRightLe: 74 (own outside other leaves: 4; outside core: 2; outside tendstoGt: 2)
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub: 1004; minus ∪ leaves: 142; outside core: 207; outside tendstoGt: 207
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity: 618 (own outside other leaves: 0; outside core: 131; outside tendstoGt: 131)
+  ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topIntMatrixEq: 529 (own outside other leaves: 0; outside core: 85; outside tendstoGt: 85)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentityBotIdentityEq: 740 (own outside other leaves: 0; outside core: 131; outside tendstoGt: 131)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.subIdentityWittVectorEq: 730 (own outside other leaves: 3; outside core: 129; outside tendstoGt: 129)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity_4: 458 (own outside other leaves: 1; outside core: 23; outside tendstoGt: 23)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.pullIdentity_4: 849 (own outside other leaves: 66; outside core: 177; outside tendstoGt: 177)
+  ArithmeticProofFramework.RealValuedLattice.existsShortDense: 28 (own outside other leaves: 5; outside core: 5; outside tendstoGt: 5)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoInfLeInfRightLe: 74 (own outside other leaves: 4; outside core: 2; outside tendstoGt: 2)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity: 618; minus ∪ children: 1; minus core: 131
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_133: 70 (own outside other children: 0; outside core: 3)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.StepIdentity.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.subLeSwap_2: 615 (own outside other children: 2; outside core: 128)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.StepIdentity.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.swapBound_2: 615 (own outside other children: 1; outside core: 128)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentityEq: 783; minus ∪ children: 1; minus core: 172
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity: 618 (own outside other children: 16; outside core: 131)
+  ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topIntMatrixEq: 529 (own outside other children: 26; outside core: 85)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentityBotIdentityEq: 740 (own outside other children: 135; outside core: 131)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentityBotIdentityEq: 740; minus ∪ children: 1; minus core: 131
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.detLogIff.eq_1: 68 (own outside other children: 1; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.leadEqSub: 602 (own outside other children: 519; outside core: 115)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.infLeRightLe: 68 (own outside other children: 1; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_153: 212 (own outside other children: 129; outside core: 12)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.botIdentity_6: 68 (own outside other children: 1; outside core: 1)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LeadInit.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentityBotIdentityEq._proof_1_2: 0 (own outside other children: 0; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.topIdentity_8: 68 (own outside other children: 1; outside core: 1)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LeadInit.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentityBotIdentityEq._proof_1_3: 0 (own outside other children: 0; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.freeAlgebraLePow.eq_1: 68 (own outside other children: 0; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addBound_64: 72 (own outside other children: 3; outside core: 2)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.antitoneInProof_2: 68 (own outside other children: 0; outside core: 1)
+ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topIntMatrixEq: 529; minus ∪ children: 1; minus core: 85
+  ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.intLeRflEq: 523 (own outside other children: 60; outside core: 79)
+  ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.existsIdemEvalDistinct: 468 (own outside other children: 0; outside core: 35)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.SubStep.0.ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topInt_2: 468 (own outside other children: 0; outside core: 35)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.hzSwapIdentityEq: 745; minus ∪ children: 1; minus core: 144
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity: 618 (own outside other children: 12; outside core: 131)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.subIdentityWittVectorEq: 730 (own outside other children: 125; outside core: 129)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity_4: 458 (own outside other children: 1; outside core: 23)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.pullIdentity_4: 849; minus ∪ children: 16; minus core: 177
+  ArithmeticProofFramework.BinaryForms.matrixEqOne_2: 1 (own outside other children: 0; outside core: 0)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.aEqB_4: 68 (own outside other children: 1; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_133: 70 (own outside other children: 0; outside core: 3)
+  ArithmeticProofFramework.SubmoduleSystem.Sub.uLeV: 1 (own outside other children: 0; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.stepIffAdd: 79 (own outside other children: 0; outside core: 8)
+  ArithmeticProofFramework.SubmoduleSystem.Sub.hALe: 1 (own outside other children: 0; outside core: 1)
+  ArithmeticProofFramework.SubmoduleSystem.Sub.iffIffAddIff: 1 (own outside other children: 0; outside core: 1)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.PullIdentity.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.addMembership_25: 118 (own outside other children: 1; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullEqFam: 227 (own outside other children: 8; outside core: 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.PullIdentity.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.hqCastPosLe: 238 (own outside other children: 1; outside core: 2)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.PullIdentity.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.pullIdentity_4._simp_1_1: 0 (own outside other children: 0; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.isIntegralIff: 449 (own outside other children: 0; outside core: 19)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.valueEqZero_134: 588 (own outside other children: 0; outside core: 105)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.expLeRange: 83 (own outside other children: 0; outside core: 12)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentityEq: 783 (own outside other children: 64; outside core: 172)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullIdentity_2: 178 (own outside other children: 7; outside core: 0)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_153: 212; minus ∪ children: 1; minus core: 12
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_572: 197 (own outside other children: 10; outside core: 6)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_617: 201 (own outside other children: 14; outside core: 6)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.leadEqSub: 602; minus ∪ children: 2; minus core: 115
+  ArithmeticProofFramework.SubmoduleSystem.Sub.subIff_3: 2 (own outside other children: 0; outside core: 0)
+  ArithmeticProofFramework.SubmoduleSystem.Sub.submoduleSystemIffArithmeticAction: 1 (own outside other children: 0; outside core: 0)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LeadInit.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.subIdentity_145: 594 (own outside other children: 1; outside core: 109)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.arithmeticActionEqSum_3: 1 (own outside other children: 1; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.subIdentity_63: 573 (own outside other children: 2; outside core: 90)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.valueEqZero_134: 588 (own outside other children: 0; outside core: 105)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LeadInit.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.addIff_40: 70 (own outside other children: 0; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.primeLePow: 70 (own outside other children: 0; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.subMemAdd: 584 (own outside other children: 0; outside core: 101)
+  ArithmeticProofFramework.SubmoduleSystem.Sub.addIff_3: 1 (own outside other children: 1; outside core: 0)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LeadInit.0.ArithmeticProofFramework.BinaryForms.IntSubTheory.subMemWittVector: 579 (own outside other children: 1; outside core: 94)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_sup_add_rank_inf: 44 (own outside other children: 0; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.lead.eq_1: 68 (own outside other children: 1; outside core: 1)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot: 3 (own outside other children: 0; outside core: 0)
+ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity: 618 repository theorems in closure, 449 reached by the statement's vocabulary, 169 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_133,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentity_96,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.antitoneInProof_2,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.arithmeticActionEqSum_3,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.arithmeticActionIdentity_23,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.botIdentity_6,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.expLeRange,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.iccEqW,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.iffSubIccIff,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.iffSubStepIdentity,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.infLeRightLe,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.leadIff,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.linearMapCongrFunEq_2,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.mulEqDiagonal.eq_1,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.pairIff,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.primeLePow,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.stepIdentityCastNegMem,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.stepIdentity_25,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.stepIffAdd,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.stepMembershipMem,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.subIdentity_63,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.subMemAdd,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.subMembership_12,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.supportMonomial_16.eq_1,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.valueEqZero_134,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.valueEqZero_144,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.valueEqZero_175,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.valueEqZero_281,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.wIdentity_36,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.wIdentity_6,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.aEqZero,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.cEqOne,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iccEqOne,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iffTopSubIff,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulEqSub_2,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulEqZero_12,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulEqZero_30,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulEqZero_41,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulIdentity_187]
+ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentityBotIdentityEq: 740 repository theorems in closure, 398 reached by the statement's vocabulary, 342 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.natDegreeNeEval,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.aEqB_9,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.addBound_21,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.chartIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_45,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleInfCommEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.elimIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eqZeroOrPosSubsingletonLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAndSelf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.leISupOfLeNatDegreeLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixIdentity_708,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mkEqZeroBotLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.monotoneGtTrunc,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_126,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_670,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeBound_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLeOne,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.oneIdentity_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powBoundInProof_388,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powLeAdd_10,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powerSeriesIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.subInfBotEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.submoduleSystemEqSub,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.sumLeB_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.tendstoGtAtTop_23,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncEqPow]
+ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topIntMatrixEq: 529 repository theorems in closure, 398 reached by the statement's vocabulary, 131 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.aEqZero,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.aevalMemSubmodule_3,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.cEqOne,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iccEqOne,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iccEqX_2,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iffInjIsLocalHom,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.intLeRflEq,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iteratedPreimageEqAdd,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iteratedPreimageEqStep,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iteratedPreimageIdentity_2,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.iteratedPreimageIff_2,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulEqSub_2,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulEqZero_12,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulEqZero_30,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulIdentity_187,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulIdentity_260,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulIdentity_273,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.mulIdentity_627,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.stepIffAdd_2,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.stepIffAdd_3,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.stepInt,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData.topEqStep,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.addIdentity_567,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.ceilIntCastAnti,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.existsIdemEvalDistinct,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.ioiEqStep,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.isComplStep,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.isComplStep_3,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.iteratedPreimageBound,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.linearMapCongrFunEq_5,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.oneLeValuation.eq_1,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.stepEqBot_7,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.stepEqTop_5,
+ ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topIntMatrixEq,
+ ArithmeticProofFramework.BinaryForms.iffEquivIdentity,
+ ArithmeticProofFramework.BinaryForms.subEqBot_6,
+ ArithmeticProofFramework.BinaryForms.subEqTop,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.InrInlCondition_4.add,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.InrInlCondition_4.iffSub_6,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.InrInlCondition_4.inrIff_7]
+ArithmeticProofFramework.BinaryForms.IntSubTheory.hzSwapIdentityEq: 745 repository theorems in closure, 400 reached by the statement's vocabulary, 345 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.natDegreeNeEval,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.aEqB_9,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.addBound_21,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_45,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleInfCommEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eqZeroOrPosSubsingletonLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.leISupOfLeNatDegreeLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixIdentity_708,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mkEqZeroBotLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.monotoneGtTrunc,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_126,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_670,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeBound_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLeOne,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.oneIdentity_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powBoundInProof_388,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powLeAdd_10,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powerSeriesIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.subInfBotEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.submoduleSystemEqSub,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.sumLeB_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.tendstoGtAtTop_23,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncEqPow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncIdentity_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncIdentity_6,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.algebraMapInProof_7,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.mul,
+ ArithmeticProofFramework.BinaryForms.IntSubTheory.addEqPow_7]
+ArithmeticProofFramework.BinaryForms.IntSubTheory.pullIdentity_4: 849 repository theorems in closure, 477 reached by the statement's vocabulary, 372 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.aEqB_9,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.addIdentity_257,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.chartIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_45,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleInfCommEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.elimIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.finCasesEq_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.icoEqExp,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAndSelf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.leISupOfLeNatDegreeLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixIdentity_708,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.monotoneGtTrunc,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulEqM,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_670,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powBoundInProof_388,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powEqExpand_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powerSeriesIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullEqAdd,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullEqFam,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullEqMul_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullEqSum_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullEqSum_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIff_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.subInfBotEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.submoduleSystemEqSub]
+ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.existsIdemEvalDistinct: 468 repository theorems in closure, 419 reached by the statement's vocabulary, 49 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.existsIdemEvalDistinct,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.ioiEqStep,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.isComplStep,
+ ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.isComplStep_3,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.existsLinearMapProj,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.recDistinct,
+ ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.distCondition_3,
+ ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.distIdentity_13,
+ ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.distIdentity_16,
+ ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.midIdentity_2,
+ ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.pIdentity,
+ ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.subIdentity_58,
+ ArithmeticProofFramework.IsCompleteCAT0.dist_sq_geodesicPoint_le,
+ ArithmeticProofFramework.IsCompleteCAT0.geodesicPoint.congr_simp,
+ ArithmeticProofFramework.IsCompleteCAT0.mid.eq_1,
+ ArithmeticProofFramework.IsCompleteCAT0.midIdentity_2,
+ ArithmeticProofFramework.IsCompleteCAT0.pIdentity,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.isComplMemIoi_2,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.measureIdentity_47,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.measureIff,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.negIdentity,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.stepBoundInProof_61,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.stepEqBot_15,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.stepEqReal,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.tendstoGtStep,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.uLeV_2,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addIdentity_498,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distIdentity_70,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.isComplMemIoi,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.symm,
+ ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.convolution_comm,
+ ArithmeticProofFramework.L2Filtration.aMemIcc,
+ ArithmeticProofFramework.L2Filtration.arithmeticActionLeftMulMatrix,
+ ArithmeticProofFramework.L2Filtration.constEqBot_3,
+ ArithmeticProofFramework.L2Filtration.constEqTop_2,
+ ArithmeticProofFramework.L2Filtration.constIdentity_2,
+ ArithmeticProofFramework.L2Filtration.convolution_comm,
+ ArithmeticProofFramework.L2Filtration.distEvalIffEq,
+ ArithmeticProofFramework.L2Filtration.evalIffEqMeasure,
+ ArithmeticProofFramework.L2Filtration.lowIdentity]
+ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topIntMatrixEq: vocabulary 398; by constant: [(398,
+  ArithmeticProofFramework.BinaryForms.TopIntSmulSubData),
+ (398, ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.subInProof_27),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank)]
+ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.existsIdemEvalDistinct: vocabulary 419; by constant: [(419,
+  ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.SubalgebraEndTopIntIdemData),
+ (339, ArithmeticProofFramework.L2Filtration.IsOpposite),
+ (67, ArithmeticProofFramework.FiniteMassSubmoduleSystem.instCompleteRankLatticeSub),
+ (67, ArithmeticProofFramework.FiniteMassSubmoduleSystem.F),
+ (67, ArithmeticProofFramework.BinaryForms.IsIntegerStepWithin),
+ (25, ArithmeticProofFramework.SubmoduleSystem.subalgebraEnd),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.toCompleteMeasuredSubmoduleSystem),
+ (0, ArithmeticProofFramework.SubmoduleSystem.W),
+ (0, ArithmeticProofFramework.MeasuredSubmoduleSystem.toSubmoduleSystem),
+ (0, ArithmeticProofFramework.SubmoduleSystem.addCommGroup),
+ (0, ArithmeticProofFramework.SubmoduleSystem.mod),
+ (0, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.toMeasuredSubmoduleSystem)]
+ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.isIntegralIff: 449; minus ∪ children: 1; minus core: 19
+  ArithmeticProofFramework.BinaryForms.LeISupIdemTheory.ceilIntCastAnti: 448 (own outside other children: 448; outside core: 18)
+ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.sumIdentity_236: 528; minus ∪ leaves: 39; outside core: 19; outside tendstoGt: 19
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub: 1004 (own outside other leaves: 612; outside core: 207; outside tendstoGt: 207)
+  ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqMatrixZMod: 471 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.Data.addEqSum_2: 368 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.Data.isSaturated_2: 473 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2: 460 (own outside other leaves: 2; outside core: 0; outside tendstoGt: 0)

@@ -177,7 +177,7 @@ under pull-back and scaling). The tools are four properties of `φ`:
   `|ι|^{d(p,q)}` times the factors;
 * (T4) **few summands**: `φ(Σ_{j ≤ J} T_j) ≤ (J + 1)·max_j φ(T_j)`.
 
-### 3.1 (I3), the quadratic inequality [S: construction and count read; the polynomial identity not yet re-derived]
+### 3.1 (I3), the quadratic inequality [W for the splitting (derived and machine-checked Dec 30); count S]
 
 *Sets.* Let `P(m, l)` be the partitions of `m` into odd parts (at most `n` part sizes) with `l` parts. Their number
 grows like `2^{Θ(√m)}`. Precisely: there is `κ > 0` with `|P(m, l)| ≤ 2^{κ√m}` for all `m, l`; for every `κ′ < κ` some
@@ -196,25 +196,92 @@ most `(j+1)⁵·2^{κ√(2j)}`. Grouped as `(a, b) | (c, e)` (the partial transp
 short sum of pieces whose ranks across the two cuts are complementary square roots.
 
 
-*How the splitting works (our reading, Dec 29).* The release builds a polynomial matrix `M(X)` on two blocks, indexed by
-`Bool × (odd part sizes)`. Call a block "false" or "true". It takes the multiset permanent of `M(X)`: the coefficient
-that pairs a row multiplicity vector (a pair of partitions) with a column multiplicity vector. Three properties make it
-work:
-1. *At `X = 1`, `M` is the block swap.* So the permanent at `X = 1`, which is the sum of all the `X^j`-coefficients
-   `Ψ_j`, is the unit matrix on pairs of partitions.
-2. *The cross-block entries are graded by odd degrees.* Each has the form `Σ_r A_r·X^{2r+1}·B_r`, and the congruence
-   `diag(X^{2a+1}) ≡ E·diag((1 − X²)X^{2r+1})·Eᵀ (mod Xⁿ)` with `E_{ar} = H_r(a+1)` (`powDvdRange_2`) puts the
-   diagonal blocks in the same form. So the `X^j`-coefficient passes through multisets of odd parts of total weight
-   `≤ j`, that is, through pairs of partitions of weight `≤ j`. There are `2^{O(√j)}` of these, so one cut has rank
-   `2^{O(√j)}`.
-3. *Reflection symmetry.* Entry `(c, c′)` has degree `≤ u(c) + w(c′)`. Reversing `X` (`X^deg·M(1/X)`) and relabelling
-   by the involution `e` that flips the block on the even-indexed side give back `M`. So `Ψ_j` and `Ψ_{D−j}` are partial
-   transposes of each other, and the other cut has rank `2^{O(√(D−j))}`.
+*How the splitting works (derived by us, Dec 30). [W]*
 
-What we have not done is derive these properties ourselves. We have not computed the permanent expansion
-(`matrixEqSum_23`) or the degree and reflection bookkeeping, and we have not checked a small case by machine. The
-principle is understood: **a unit matrix whose size grows like `2^{c√m}` splits into pieces with ranks
-`2^{c√(2j)}` and `2^{c√(2(D−j))}` across two cuts, and ranks that add in quadrature give `ℓ²` geometry.**
+**Symmetric-power entries.** For a square matrix `M` over `K[X]` indexed by a finite set `C`, and multiplicity vectors
+`I, J : C → ℕ`, let `Sym(M)_{I,J}` be the coefficient of `x^J` in `∏_c (Σ_{c′} M_{cc′} x_{c′})^{I_c}`. This is the matrix of
+`M` acting on symmetric tensors, written in the monomial basis. Two facts are used:
+* *Transfer.* Let `ρ_d` be a family of relations on `K[X]`, graded by an additive monoid. Suppose `ρ_d(0, 0)` and
+  `ρ_0(1, 1)` hold, `ρ_d` is closed under `+`, and `ρ_d(p, p′)` with `ρ_e(q, q′)` gives `ρ_{d+e}(pq, p′q′)`. If
+  `ρ_{u(c)+w(c′)}(M_{cc′}, M′_{cc′})` holds for all entries, then
+  `ρ_{Σ I·u + Σ J·w}(Sym(M)_{IJ}, Sym(M′)_{IJ})` (`matrixInProof_9.rel`). This follows by expanding the product. We
+  apply it three times, to congruence mod `X^N`, to "degree ≤ d and equal to the reversal", and to "value at `X = 1`".
+* *Relabelling.* For a bijection `e` of `C`, `Sym(M∘(e×e))_{I∘e, J∘e} = Sym(M)_{IJ}`. A permutation matrix `[c′ = e(c)]`
+  has `Sym = [I = J∘e]`.
+
+**(a) The diagonal is low rank modulo `X^N` (`H`, `powDvdRange_2`).** Define `H_r(b) ∈ ℤ[X]` by `H_r(0) = 0`,
+`H_0(b+1) = [b = 0] − X²H_0(b)` and `H_{r+1}(b+1) = H_r(b+1) + H_r(b) − X²H_{r+1}(b)`. In generating-function form,
+`(1 + X²t)·h_{r+1}(t) = (1 + t)·h_r(t)`, so
+
+    h_r(t) = Σ_b H_r(b) t^b = t(1+t)^r / (1+X²t)^{r+1}.
+
+Then `Σ_{r≥0} (1−X²)X^{2r+1} h_r(s)h_r(t)/(st)` is a geometric series with ratio
+`q = X²(1+s)(1+t)/((1+X²s)(1+X²t))`. The key computation is `(1+X²s)(1+X²t) − X²(1+s)(1+t) = (1−X²)(1−X²st)`, so the sum
+is
+
+    X(1−X²) / ((1+X²s)(1+X²t) − X²(1+s)(1+t)) = X / (1 − X²st) = Σ_a X^{2a+1}(st)^a.
+
+Reading off the coefficient of `s^a t^b` gives `Σ_{r≥0} (1−X²)·H_r(a+1)·X^{2r+1}·H_r(b+1) = δ_{ab}X^{2a+1}`. The `r`-th
+term is divisible by `X^{2r+1}`, so truncating at `r < N` gives the congruence mod `X^{2N+1}`. The release needs only
+mod `X^N`. So the infinite diagonal matrix `diag(X^{2a+1})` is `E·diag((1−X²)X^{2r+1})·Eᵀ` with `E_{ar} = H_r(a+1)`. This
+is a change of basis that turns the "unit matrix" into a sum of rank-one terms graded by odd powers of `X`.
+
+**(b) Rank of one coefficient (`matrixEqSum_23`).** Take `C` doubled into a "false" and a "true" copy. Suppose `M` has
+same-copy blocks `N` and cross-copy blocks `Σ_{r<k} A_{cr}X^{2r+1}B_{c′r}`. In row `(false, c)`, set
+`y_r = X^{2r+1}·Σ_{c′} B_{c′r}x_{(true,c′)}`. The false rows then give `F_{I_f}(y)`, a polynomial in `y` whose coefficients
+are polynomials in the false variables. Expanding in monomials `y^S`, each `S` carries `X^{wt S}` with
+`wt S = Σ S_r(2r+1)`, together with a factor `u_S = ∏_r(Σ B_{c′r}x_{(true,c′)})^{S_r}` in the true variables. The true
+rows are handled the same way with some `S′`. Hence
+
+    Sym(M)_{IJ} = Σ_{S,S′} X^{wt S + wt S′} · a_{S,S′}(I_f, J_f) · b_{S,S′}(I_t, J_t),
+
+with polynomial `a, b`. In the coefficient of `X^j`, only `wt S + wt S′ ≤ j` survives. Splitting `X^j` between the two
+factors (`j + 1` ways) shows that the `X^j`-coefficient, as a matrix with rows `(I_f, J_f)` and columns `(I_t, J_t)`, has
+rank `≤ (j+1)·#{(S, S′) : wt S + wt S′ ≤ j}`. The number of `S` with `wt S ≤ j` is the number of partitions of
+integers `≤ j` into odd parts, which is `2^{O(√j)}`. That is where the square root comes from.
+
+**(c) The matrix (`signIdentity`, `M` in `mvPolynomialGtBit`).** Index odd part sizes by `a` ("left") and by `b`
+("right"), the two partition families. The cross-copy blocks are
+`[[δ_{aa′}X^{2a+1}, X^{2a+1}H_a(b+1)], [(1−X²)H_a(b+1)X^{2a+1}, δ_{bb′}X^{2b+1}]]`. Every entry is of the form of (b) with
+`A, B ∈ {δ, H}`, except the right–right diagonal, which by (a) is of that form modulo `X^{n+j+1}`. Using channels
+`r < n + j + 1` and transfer for congruences, the `X^j`-coefficient is unchanged. The same-copy blocks are zero between
+like sides and are the *reversals* `X^{u(p)+w(q)}·sig_{pq}(1/X)` between unlike sides, with weights `u = 2a+1, 2b+2`
+and `w = 2a+1, 2b`. `Ψ_j(x, y)` is the `X^j`-coefficient of `Sym(M)` at the row and column vectors that spread
+`x = (x₁, x₂, x₃, x₄) ∈ P(m,l)² × P(m′,l′)²` and `y` over the two copies, as in the release's `I`. With these vectors
+the false copy reads only `x` and the true copy reads only `y`. So (b) gives **rank `Ψ_j` across `x | y` at most
+`(j+1)·#{wt ≤ j}`**.
+
+**(d) Sum = identity.** Compare `M` at `X = 1` with the copy swap `f`, using transfer for the relation "grade
+`d < 0` ⇒ both vanish at 1; `d = 0` ⇒ equal at 1". The grade is `−1` on right rows, `+1` on right columns, and `0`
+otherwise. The only entries of negative grade are right-row, left-column. They carry the factor `(1 − X²)` (or its
+reversal) and vanish at 1. The grade-0 entries agree with `f` at 1. The total grade of `(I, J)` is (right parts in the
+columns) − (right parts in the rows) `= 2l′ − 2l′ = 0`, because every partition in `P(m′, l′)` has exactly `l′` parts.
+**This is why the number of parts is fixed.** Hence `Σ_j Ψ_j(x,y) = Sym(M)(1) = Sym(f) = [I = J∘f] = [x = y]`. The sum
+runs over `j ≤ D = 4(m + m′)` because of the degree bound in (e).
+
+**(e) Reflection (`ratFuncEqTop`).** `deg M_{cc′} ≤ u(c) + w(c′)` (`deg H_r(b+1) ≤ 2b`). Let `e` be the involution that
+switches copies on the right indices only. Then `M(e c, e c′)` is the reversal of `M_{cc′}` at degree `u(c) + w(c′)`. The
+like-side cross entries `δX^{2a+1}` are self-reversed at degree `4a+2`, and unlike-side entries trade places with
+their reversals. By transfer, `Sym(M∘e)_{I∘e, J∘e}` is the reversal of `Sym(M)_{IJ}` at degree
+`Σ I·u + Σ J·w = 2m + 2m + 2(m′ + l′) + 2(m′ − l′) = 4(m + m′) = D`. Relabelling by `e` exchanges the roles of `x₃, x₄` and
+`y₃, y₄`. So **`Ψ_{D−j}` is the partial transpose `(x, y) ↦ Ψ_j((x₁, x₂, y₃, y₄), (y₁, y₂, x₃, x₄))`**, and that cut has
+rank `≤ (D−j+1)·#{wt ≤ D−j}`. The asymmetric weights `2b+2, 2b` on the right side are what make the total degree the
+same `D` for every `(x, y)`.
+
+**Machine check (Dec 30).** `research/own-abc-level2/cn-split-check.py` builds `M` exactly as above with sympy. It
+checks the closed form of `H` against the recurrence, the identity of (a) with error starting at `X^{2N+1}`, the
+equation `Σ_j Ψ_j = 1` on `A`, and the ranks of every `Ψ_j` across both cuts. For `P(6, 2)² × P(1, 1)²` (`|A| = 4`,
+`D = 28`), the sum is exactly the identity and the ranks are `1, 3, 4, …, 4, 3, 1` at `j = 2, 4, …, 26`: small at both
+ends, and the two cuts agree because the right family is trivial. For `P(6, 2)² × P(6, 2)²` (`|A| = 16`,
+`D = 48`), the sum is again exactly the identity, and the ranks are complementary. Across `x | y` they are
+`1, 3, 8, 13, 16, …` at `j = 0, 2, 4, 6, 8, …`. Across the partial transpose they are `…, 16, 13, 8, 3, 1` at
+`j = …, 42, 44, 46, 48`. This is exactly the picture (c) and (e) predict. Run it with
+`python3 -I cn-split-check.py 3 6 2 3 6 2` (the arguments are `n m l n′ m′ l′`; it takes about 40 s).
+
+So the splitting is now ours on paper. The one new idea is (a). It is a Möbius change of variables,
+`s ↦ (1+s)/(1+X²s)`, under which the kernel `X/(1 − X²st)` (the unit matrix, graded) factors with weights `X^{2r+1}`.
+After that, (b) to (e) are bookkeeping.
+
 
 *The count.* By (T4) some single `Ψ_j` carries the value, up to the factor `D + 1`. Route it in two ways. First, move
 `a, e` to `q` and `c, b` to `q′` by (T2), and cross `q`–`q′` by (T3). Second, move `a, b` to `p` and `c, e` to `p′`, and
@@ -257,10 +324,10 @@ compactness, to get exact `r`-points.
 * §3.3 (midpoints): **[S]**, standard given the selection lemma.
 * §3.2 (six-point): **[S]**. The identity is a two-term Pieri rule for multisets. What remains is the exponent
   arithmetic.
-* §3.1 (quadratic): **[S]**. The count and the Cauchy–Schwarz step are written. **Not yet re-derived by us: the
-  polynomial-matrix identity that splits the unit matrix on pairs of odd partitions into pieces of complementary
-  square-root ranks** (`mvPolynomialGtBit`, `matrixEqSum_23`, `powDvdRange_2`, and the polynomials `H`). This is the one
-  genuinely new idea in CN, and the next thing to understand.
+* §3.1 (quadratic): the splitting is **understood** (Dec 30). We derived it, in closed form via the generating function
+  `h_r(t) = t(1+t)^r/(1+X²t)^{r+1}` and the identity `(1+X²s)(1+X²t) − X²(1+s)(1+t) = (1−X²)(1−X²st)`, and checked it by
+  machine. The count and the Cauchy–Schwarz step are written, so the rest is [S] bookkeeping of exponents. Release
+  proofs read: `Isomorphic.lean` (all).
 
 **Release proofs read for this memo** (to be added to the ledger): in `src/Q/WittVectorsAndTensors/TensorValuationMetrics/`,
 `CommConv.lean` (all), `CommIcc.lean` (all), `CommProdSum.lean` (`uniformPoints_8`, `powBoundInProof_300`), `Spec.lean`
