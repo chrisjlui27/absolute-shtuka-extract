@@ -564,3 +564,40 @@ The biggest remaining block under `subLeGen` is L² cone geometry, not jets; the
 2. GL₂ coordinate change (`ChartSat` 26, `PullJetLe` 35; `comapSubmoduleEqMatrix`, `matrixNeZero_2`).
 3. L² step integral (`PairStep`/`JetStepInt` 30 each, 2 own); `DistMax` 24.
 4. Earlier residue (rounds 5–8); Gaussian groundwork (other thread).
+
+---
+
+# Round 10 (Dec 30): CAT(0) convexity on the L² filtration cones
+
+Lean in `own-abc/OwnAbc/S07R10CN/CN.lean` (18 new theorems, each 0 beyond vocabulary). Memo in `own-abc/step7-memos/round10/`.
+
+**What the release does.** `iccHaveI` (144 outside vocabulary) proves CN in two parts: the midpoint bound for
+finite-range x, y, which needs `measureIntegrableBound` (79): ⟨z,x⟩ + ⟨z,y⟩ ≤ ⟨z, x ⊞ y⟩, from a layer-cake formula
+(`prodIdentityIdentity_4`), integrated rank modularity (`prodIdentityBound_2`) and `degBoundInProof_2`, which is Choquet
+superadditivity on the grid of two chains (Choquet/Schmeidler, Shapley–Edmonds greedy, Birkhoff distributivity); then
+extension to all pairs by density, completeness and Cauchy (`priorityNormedAddCommGroup`) and dyadic t-points
+(`distBound_175`).
+
+**Ours (`cn_of`).** CN at every t for the explicit point (1−t)x ⊞ t y, with no completeness and no dyadic step: the
+same superadditivity applied to (1−t)x and t y (dilation keeps the range finite), and the limit point is known in
+advance, since the apartment identities give (1−t)⟨p,x⟩ + t⟨p,y⟩ = |p|² (`addIdentity_498`, `addIdentity_579`,
+`convolution_comm`), forcing the t-points of finite-range approximants to converge to p. One layer down: `superFin_of`
+(pointwise `infMod_of` from the lattice class fields alone, then integrated), `denseFin_of` (discretise, then truncate).
+`subLeGen_r10_of` = round 9's assembly with `JetCN` replaced.
+
+| measured | before | now |
+|---|---|---|
+| `JetCN` | 154 | 117 (release density) / 127 (ours) |
+| `Quad` | 154 | 127 |
+| finite-range superadditivity | 79 | 75 |
+| `subLeGen` (closure / beyond 479 vocabulary) | 746 / 267 | **705 / 226** (release 824 / 345) |
+
+**Correction to round 9:** density cannot be bypassed (ranks are real-valued, so filtrations need not have finite
+range); completeness and the dyadic step can.
+
+## Ranked residue after round 10
+
+1. `degBoundInProof_2` (58 / 34 own): `stepIdentity_44` 21 (steps of ⊞ at finite range), `framePreIdentity_10` 13 (two
+   chains generate a distributive sublattice), `univFilterBound` 13 (Choquet superadditivity via a greedy core vector; next).
+2. Apartment identities `MomConv`/`MomConvSq` (~42 shared), from `evalIffEqMeasure`.
+3. From round 9: GL₂ coordinate change, `PairStep`/`JetStepInt` 30, `DistMax` 24, new `DiscDist` 16; earlier residue.
