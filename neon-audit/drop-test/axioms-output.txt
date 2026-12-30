@@ -1,0 +1,4 @@
+fields: top_sub_le present; nonneg, top_le absent
+'Abc.absLogHeight₁_le_slope_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberField.riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FontaineMazurTheory.weightZeroImpliesFiniteImage' depends on axioms: [propext, Classical.choice, Quot.sound]

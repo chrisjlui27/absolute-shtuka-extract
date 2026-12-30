@@ -1,0 +1,193 @@
+diff --git a/AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean b/AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean
+index 84a5cbd59..64b41c0b4 100644
+--- a/AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean
++++ b/AutomorphicForms/EigenvalueOneQuarter/Model/ProfileLaw.lean
+@@ -994,16 +994,18 @@ theorem exists_degree {η} (h : η ∈ heights G Λ) : ∃ d : SubspaceHeight Λ
+   let d : SubspaceHeight Λ G.definableSubspaces :=
+     { isClosedUnderMatrices := closed, top_mem
+       η A := if mem : A ∈ G.definableSubspaces _ then η ⟨A, mem⟩ else 0
+-      nonneg A hA := by simpa [hA, hη.1] using hη.2 ⟨A, hA⟩ 0 0 GlobalLattices.isBuiltFrom_zero
+       directSum A hA B hB := by simpa [hA, hB, closed.directSum] using! additive ⟨A, hA⟩ ⟨B, hB⟩
+       infKer_add_le A hA p s n := by
+         have kernel := closed.infKer (p.mapAlgebraMap K) A hA
+         simpa [hA, kernel, ← add_sub_assoc, le_sub_iff_add_le] using
+           hη.2 ⟨A, hA⟩ ⟨_, kernel⟩ (p.hadamardSize - Λ.index s n p A) (.infKer p s n .refl (by simp))
+-      top_le ι _ := by
+-        have built := GlobalLattices.isBuiltFrom_box (L := Λ) fun _ : ι => G.top_mem_range_step
+-        rw [← Sub.pow, Sub.top_pow] at built
+-        simpa [closed.top top_mem, hη.1] using hη.2 0 ⟨⊤, closed.top top_mem ι⟩ _ built }
++      top_sub_le ι _ A hA := sub_le_iff_le_add.2 <| le_add_of_nonneg_of_le
++        (by simpa [hA, hη.1] using hη.2 ⟨A, hA⟩ 0 0 GlobalLattices.isBuiltFrom_zero)
++        (by
++          have built := GlobalLattices.isBuiltFrom_box (L := Λ) fun _ : ι => G.top_mem_range_step
++          rw [← Sub.pow, Sub.top_pow] at built
++          simpa [closed.top top_mem, hη.1] using hη.2 0 ⟨⊤, closed.top top_mem ι⟩ _ built
++        ) }
+   have same (g : LocalPerm) {ι : Type} [Fintype ι] (A) (hA : A ∈ G.definableSubspaces ι) :
+       d.η (g • A) = d.η A := by
+     simpa [d, hA, G.smul_mem_definableSubspaces g hA] using! invariant g ⟨A, hA⟩
+@@ -1216,10 +1218,10 @@ theorem scalar_eq {m : ℕ} (hm : m ≠ 0) (𝔭 : Prime K) : ∀ᶠ n : ℕ in
+       rw [← Real.log_mul two_ne_zero (by positivity)]
+       simpa [t, Matrix.hadamardSize, Matrix.rowNorm, this] using
+         Real.log_le_log (by positivity) (by linarith : (m : ℝ) + 1 ≤ 2 * m)
+-    have top := A.degree.top_le Unit
+-    rw [Fintype.card_unit, Nat.cast_one] at top
+-    linarith [A.degree.infKer_add_le ⊤ A.degree.top_mem t s n,
+-      A.degree.nonneg _ (A.degree.isClosedUnderMatrices.infKer (t.mapAlgebraMap K) _ A.degree.top_mem)]
++    have low := A.degree.top_sub_le Unit _
++      (A.degree.isClosedUnderMatrices.infKer (t.mapAlgebraMap K) _ A.degree.top_mem)
++    rw [Fintype.card_unit, Nat.cast_one] at low
++    linarith [A.degree.infKer_add_le ⊤ A.degree.top_mem t s n]
+   filter_upwards [s.eventually_all.2 fun 𝔮 _ =>
+     tendsto_natCast_atTop_atTop.eventually_ge_atTop (𝔮.ord (m : K) : ℝ)] with n large
+   have sum : ∑ 𝔮 ∈ s, w 𝔮 * coker (A.lattices 𝔮).place m n ≤ Real.log m := by
+diff --git a/GaussianModel/AbcAndZeta/Model/Adelic/Degree/Existence.lean b/GaussianModel/AbcAndZeta/Model/Adelic/Degree/Existence.lean
+index fb1d840c7..a9f631565 100644
+--- a/GaussianModel/AbcAndZeta/Model/Adelic/Degree/Existence.lean
++++ b/GaussianModel/AbcAndZeta/Model/Adelic/Degree/Existence.lean
+@@ -135,7 +135,6 @@ theorem HadamardBound.exists_invariant_subspaceHeight :
+     { isClosedUnderMatrices := closed
+       top_mem
+       η A := if mem : A ∈ G.definableSubspaces _ then η ⟨A, mem⟩ else 0
+-      nonneg A hA := by simpa [hA, hη.1] using hη.2 ⟨A, hA⟩ 0 0 isBuiltFrom_zero
+       directSum A hA B hB := by simpa [hA, hB, closed.directSum] using! additive ⟨A, hA⟩ ⟨B, hB⟩
+       infKer_add_le A hA p s n := by
+         have kernel := closed.infKer (p.mapAlgebraMap K) A hA
+@@ -143,10 +142,13 @@ theorem HadamardBound.exists_invariant_subspaceHeight :
+           .infKer p s n .refl (by simp)
+         simpa [hA, kernel, ← add_sub_assoc, le_sub_iff_add_le] using
+           hη.2 ⟨A, hA⟩ ⟨_, kernel⟩ _ built
+-      top_le ι _ := by
+-        have built := isBuiltFrom_box (L := L) fun _ : ι => G.top_mem_range_step
+-        rw [← Sub.pow, Sub.top_pow] at built
+-        simpa [closed.top top_mem, hη.1] using hη.2 0 ⟨⊤, closed.top top_mem ι⟩ _ built }
++      top_sub_le ι _ A hA := sub_le_iff_le_add.2 <| le_add_of_nonneg_of_le
++        (by simpa [hA, hη.1] using hη.2 ⟨A, hA⟩ 0 0 isBuiltFrom_zero)
++        (by
++          have built := isBuiltFrom_box (L := L) fun _ : ι => G.top_mem_range_step
++          rw [← Sub.pow, Sub.top_pow] at built
++          simpa [closed.top top_mem, hη.1] using hη.2 0 ⟨⊤, closed.top top_mem ι⟩ _ built
++        ) }
+   have same (g : LocalPerm) {ι : Type} [Fintype ι] (A) (hA : A ∈ G.definableSubspaces ι) :
+       d.η (g • A) = d.η A := by
+     simpa [d, hA, G.smul_mem_definableSubspaces g hA] using! invariant g ⟨A, hA⟩
+diff --git a/GaussianModel/AbcAndZeta/Model/Adelic/Degree/SubspaceHeight.lean b/GaussianModel/AbcAndZeta/Model/Adelic/Degree/SubspaceHeight.lean
+index 248c386d3..9757007eb 100644
+--- a/GaussianModel/AbcAndZeta/Model/Adelic/Degree/SubspaceHeight.lean
++++ b/GaussianModel/AbcAndZeta/Model/Adelic/Degree/SubspaceHeight.lean
+@@ -14,12 +14,11 @@ structure SubspaceHeight (𝒟 : M.toValuedModule.SubspaceFamily) where
+   isClosedUnderMatrices : 𝒟.IsClosedUnderMatrices
+   top_mem : ⊤ ∈ 𝒟 Unit
+   η : ∀ {ι : Type} [Fintype ι], M.Sub ι → ℝ
+-  nonneg : ∀ {ι : Type} [Fintype ι], ∀ A ∈ 𝒟 ι, 0 ≤ η A
+   directSum : ∀ {ι κ : Type} [Fintype ι] [Fintype κ], ∀ A ∈ 𝒟 ι, ∀ B ∈ 𝒟 κ,
+     η (A.directSum B) = η A + η B
+   infKer_add_le : ∀ {ι κ : Type} [Fintype ι] [Fintype κ], ∀ A ∈ 𝒟 κ, ∀ (p : Matrix ι κ (𝓞 K)) s n,
+     η (A.infKer (p.mapAlgebraMap K)) + L.index s n p A ≤ η A + p.hadamardSize
+-  top_le : ∀ (ι : Type) [Fintype ι], η (⊤ : M.Sub ι) ≤ Fintype.card ι * Real.log 2
++  top_sub_le : ∀ (ι : Type) [Fintype ι], ∀ A ∈ 𝒟 ι, η (⊤ : M.Sub ι) - Fintype.card ι * Real.log 2 ≤ η A
+ 
+ namespace SubspaceHeight
+ 
+@@ -67,8 +66,12 @@ theorem hasSum_index : HasSum (fun 𝔮 => 𝔮.normalizedLogNorm * (L 𝔮).ind
+ theorem deg_le : P.deg ≤ P.p.hadamardSize := sub_le_iff_le_add'.2 <|
+   le_sub_iff_add_le'.1 (hasSum_le_of_sum_le P.hasSum_index P.sum_mul_index_le)
+ 
+-theorem neg_le_deg : -d.η P.A ≤ P.deg := neg_le_sub_iff_le_add.2 <| by
+-  simpa using! add_nonneg (d.nonneg _ P.kernel_mem) (tsum_nonneg P.mul_index_nonneg)
++theorem top_sub_le_deg :
++    d.η (⊤ : M.Sub P.κ) - Fintype.card P.κ * Real.log 2 - d.η P.A ≤ P.deg := by
++  have h1 := d.top_sub_le _ _ P.kernel_mem
++  have h2 : 0 ≤ P.index := tsum_nonneg P.mul_index_nonneg
++  have h3 : P.deg = d.η P.kernel + P.index - d.η P.A := rfl
++  linarith
+ 
+ abbrev mapSup : d.Presentation κ :=
+   ⟨P.A.directSum Q.A, (t * P.p).fromCols Q.p, d.isClosedUnderMatrices.directSum P.mem Q.mem⟩
+@@ -249,8 +252,10 @@ theorem Presentation.FitsIn.deg_sub_le (fits : P.FitsIn x ϱ) :
+   have one_le : (1 : ℝ) ≤ q := mod_cast pos
+   let t : Matrix ι ι (𝓞 K) := (q : 𝓞 K) • 1
+   let T := self d (d.isClosedUnderMatrices.top d.top_mem ι)
+-  have whole : -(Fintype.card ι * Real.log 2) ≤ T.deg :=
+-    (neg_le_neg (d.top_le ι)).trans T.neg_le_deg
++  have whole : -(Fintype.card ι * Real.log 2) ≤ T.deg := by
++    have h : d.η (⊤ : M.Sub ι) - Fintype.card ι * Real.log 2 - d.η (⊤ : M.Sub ι) ≤ T.deg :=
++      T.top_sub_le_deg
++    linarith
+   have gain : T.deg + P.deg + Real.log q * (Fintype.card ι - dim P.image) ≤
+       (T.infComap t P).deg + (T.mapSup t P).deg := by
+     simpa only [T, image_self, top_sup_eq, dim_top] using T.deg_add_deg_add_log_mul_le P pos.ne'
+@@ -288,10 +293,18 @@ theorem boxDeg_le_sum (hS : S ∈ 𝒟 ι) (pos : ∀ j, 0 < ϱ j) :
+   obtain ⟨y, P, rfl, fits, lt⟩ := (eventually_exists_of_lt_boxDeg hS pos lt).exists
+   exact lt.le.trans fits.deg_sub_le
+ 
+-theorem neg_le_boxDeg (hS : S ∈ 𝒟 ι) : -d.η S ≤ d.boxDeg 1 S := by
++theorem top_sub_le_boxDeg (hS : S ∈ 𝒟 ι) :
++    d.η (⊤ : M.Sub ι) - Fintype.card ι * Real.log 2 - d.η S ≤ d.boxDeg 1 S := by
+   classical
+   have fits : (self d hS).FitsIn 1 1 := ⟨one_pos, by simp⟩
+-  simpa using (sub_le_sub_right (neg_le_deg _) _).trans (fits.le_boxDeg (image_self ..))
++  have h : d.η (⊤ : M.Sub ι) - Fintype.card ι * Real.log 2 - d.η S ≤ (self d hS).deg :=
++    (self d hS).top_sub_le_deg
++  simpa using (sub_le_sub_right h _).trans (fits.le_boxDeg (image_self ..))
++
++theorem neg_card_le_boxDeg_top (h : (⊤ : M.Sub ι) ∈ 𝒟 ι) :
++    -(Fintype.card ι * Real.log 2) ≤ d.boxDeg (1 : ι → ℝ) (⊤ : M.Sub ι) := by
++  have := top_sub_le_boxDeg (d := d) h
++  linarith
+ 
+ theorem boxDeg_smul (hS : S ∈ 𝒟 ι) (pos : ∀ j, 0 < ϱ j) (hx : 0 < x) :
+     d.boxDeg (x • ϱ) S = d.boxDeg ϱ S + Real.log x * dim S := by
+@@ -313,7 +326,10 @@ variable (d)
+     simp +contextual [deg_eq_zero, dim_bot, @eq_comm ℝ 0]
+ 
+ theorem deg_top : d.deg ⊤ = 0 :=
+-  min_eq_left (by grw [← neg_le_boxDeg d.top_mem, d.top_le]; simp)
++  min_eq_left (by
++    have := neg_card_le_boxDeg_top (d := d) d.top_mem
++    simp at this
++    linarith)
+ 
+ theorem deg_bot : d.deg ⊥ = 0 := by simp [deg, Real.log_nonneg]
+ 
+diff --git a/GaussianModel/AbcAndZeta/Model/Adelic/Pencil/Capacity.lean b/GaussianModel/AbcAndZeta/Model/Adelic/Pencil/Capacity.lean
+index 953cdc322..b0bb76ca6 100644
+--- a/GaussianModel/AbcAndZeta/Model/Adelic/Pencil/Capacity.lean
++++ b/GaussianModel/AbcAndZeta/Model/Adelic/Pencil/Capacity.lean
+@@ -144,7 +144,7 @@ theorem sum_log_le_boxDeg_top {ϱ : κ → ℝ} (pos : ∀ k, 0 < ϱ k) :
+       simpa [value, mem_S, funext_iff, Unique.forall_iff] using
+         ⟨(by simpa using · k hk), by simp +contextual⟩
+     have line : Real.log (ϱ k / 2) - Real.log 2 ≤ d.boxDeg ((ϱ k / 2) • 1) (⊤ : M.Sub Unit) := by
+-      grw [boxDeg_smul d.top_mem (by simp) (half_pos (pos k)), ← neg_le_boxDeg d.top_mem, d.top_le]
++      grw [boxDeg_smul d.top_mem (by simp) (half_pos (pos k)), ← neg_card_le_boxDeg_top (d := d) d.top_mem]
+       simp [dim_top]
+     have mem : S I ∈ 𝒟 κ := d.isClosedUnderMatrices.box_mem fun k =>
+       ite_mem.2 ⟨fun _ => d.top_mem, fun _ => d.isClosedUnderMatrices.bot _⟩
+diff --git a/Reciprocity/FontaineMazur/GrowingRank/DirectSumsOfCopies.lean b/Reciprocity/FontaineMazur/GrowingRank/DirectSumsOfCopies.lean
+index fa3066a5a..fa58f4153 100644
+--- a/Reciprocity/FontaineMazur/GrowingRank/DirectSumsOfCopies.lean
++++ b/Reciprocity/FontaineMazur/GrowingRank/DirectSumsOfCopies.lean
+@@ -49,8 +49,8 @@ theorem degAtLeast_bot : DegAtLeast X (⊥ : X.M.Sub ι) 0 := ⟨X.degree.isClos
+ 
+ theorem degAtLeast_top : DegAtLeast X (⊤ : X.M.Sub ι) (-card ι) :=
+   have mem := X.degree.isClosedUnderMatrices.top X.degree.top_mem ι
+-  ⟨mem, (neg_le_neg ((X.degree.top_le ι).trans (mul_le_of_le_one_right (by positivity)
+-    (by linarith [Real.log_two_lt_d9])))).trans (SubspaceHeight.neg_le_boxDeg mem)⟩
++  ⟨mem, (neg_le_neg (mul_le_of_le_one_right (by positivity)
++    (by linarith [Real.log_two_lt_d9]))).trans (SubspaceHeight.neg_card_le_boxDeg_top mem)⟩
+ 
+ theorem slope_of_rowNorm {t : Matrix κ ι (𝓞 K)} (one : 1 ≤ R) (rows : ∀ j, t.rowNorm j + 1 ≤ R) (s : Finset _)
+     (a : _ → ι → ℝ) (b : _ → κ → ℝ) (le : ∀ 𝔭 j i, t j i ≠ 0 → a 𝔭 i ≤ b 𝔭 j) (hS : S ∈ X.definableSubspaces ι)
+diff --git a/Reciprocity/FontaineMazur/Model/Limit/Degree.lean b/Reciprocity/FontaineMazur/Model/Limit/Degree.lean
+index 2e7966d86..0f9d4bb45 100644
+--- a/Reciprocity/FontaineMazur/Model/Limit/Degree.lean
++++ b/Reciprocity/FontaineMazur/Model/Limit/Degree.lean
+@@ -121,7 +121,7 @@ theorem degGE_top : T.DegGE (⊤ : T.W.Sub ι) 0 := by
+   refine degGE_lim (tendsto_div_scale (-(Fintype.card ι * Real.log 2))) (.of_forall fun k => ?_)
+   have mem := (T.model k).degree.isClosedUnderMatrices.top (T.model k).degree.top_mem ι
+   exact ⟨mem, div_le_div_of_nonneg_right
+-    ((neg_le_neg ((T.model k).degree.top_le ι)).trans (SubspaceHeight.neg_le_boxDeg mem)) (by positivity)⟩
++    (SubspaceHeight.neg_card_le_boxDeg_top mem) (by positivity)⟩
+ 
+ @[simp] theorem deg_bot : T.deg (⊥ : T.W.Sub ι) = 0 := (deg_nonpos _).antisymm degGE_bot.le_deg
+ 
