@@ -534,3 +534,33 @@ pull-jets `pullEqStep` 160 own; truncations converge `tendstoGtDist_2` 25; quadr
 1. q-jet asymptotics: jet stabilisation `matrixIdentity_699`, jet rank `mulIdentity_17`, pull-jets `pullEqStep`.
 2. The 479 object vocabulary (would need redefining the lattice instance on `submonoidEnd_2`).
 3. Level-0 facts and density (round 7 items 2–3); Gaussian groundwork (other thread); earlier residue.
+
+---
+
+# Round 9 (Dec 30): q-jet asymptotics under Frobenius
+
+Lean in `own-abc/OwnAbc/S07R9Jet/Jet.lean` (38 new theorems, each 0 beyond vocabulary; round 8's `subLeGen` chain copied
+in and re-audited). Memo in `own-abc/step7-memos/round9/`.
+
+With release leaves plugged in, `subLeGen` drops to **746 / 267** (closure / beyond the 479 vocabulary; round 8 800 / 321,
+release 824 / 345), assembled as `subLeGen_r9_of` from 36 named leaves.
+
+| leaf | before → ours (closure / outside vocabulary) | plain math |
+|---|---|---|
+| jet stabilisation `matrixIdentity_699` | 440/112 → 410/82 | bookkeeping on two exact sequences of jet modules: the top step adds rk (`truncTop_of`), a zero bottom constraint shifts one order (`truncShift_of`); not Castelnuovo–Mumford regularity |
+| jet rank `mulIdentity_17` | 187/47 → 181/41 | the chart translates jets at g to standard jets (`chartFam_of`, `jetRk_of`); standard jets have rank q·r (`stdRk_of`, `slopeQ_of`): Hilbert slope + saturation (divisibility by X) + an exactness count |
+| pull-jets `pullEqMatrix` / `pullEqStep` | 458/101 → 439/82; 405/61 → 394/50 | `pullJet_of` ← `pullEqStep_of` ← `pullSum_of` ← `pullFam_of`; `pullEqFam` = inclusion + rank count n·r = Σ_r ⌈(n−r)/p⌉·r |
+| truncation `tendstoGtDist_2` | 25 → 24 | dominated convergence (`tendstoTrunc_of`); all cost in `distEqMax` |
+| quadrilateral | 162 → 154 | `quadT_of`, `quad4_of`, `quadPair_of` from Mathlib alone, given CN at every t (Reshetnyak / Berg–Nikolaev) |
+
+**Correction to round 8:** the quadrilateral leaf costs 162 as used, not 18, because of the L² CAT(0) instance `iccHaveI`.
+The biggest remaining block under `subLeGen` is L² cone geometry, not jets; the jet-specific residue is about 30.
+
+## Ranked residue after round 9
+
+1. **`JetCN`** (154 / 139 own): `measureIntegrableBound` 79, `dense_finiteRange` 23, `completeSpace` 20, `distBound_175` 9.
+   The quadrilateral needs only CN at all t, not completeness. Next: prove CN at t for (1−t)x ⊞ t y directly,
+   generalising the midpoint bound.
+2. GL₂ coordinate change (`ChartSat` 26, `PullJetLe` 35; `comapSubmoduleEqMatrix`, `matrixNeZero_2`).
+3. L² step integral (`PairStep`/`JetStepInt` 30 each, 2 own); `DistMax` 24.
+4. Earlier residue (rounds 5–8); Gaussian groundwork (other thread).
