@@ -601,3 +601,27 @@ range); completeness and the dyadic step can.
    chains generate a distributive sublattice), `univFilterBound` 13 (Choquet superadditivity via a greedy core vector; next).
 2. Apartment identities `MomConv`/`MomConvSq` (~42 shared), from `evalIffEqMeasure`.
 3. From round 9: GL₂ coordinate change, `PairStep`/`JetStepInt` 30, `DistMax` 24, new `DiscDist` 16; earlier residue.
+
+---
+
+# Round 11 (Dec 30): the leaves under `subLeGen`, one by one
+
+Lean in `own-abc/OwnAbc/S07R11Leaves/Leaves.lean` (each new theorem 0 beyond vocabulary). Memo in `own-abc/step7-memos/round11/`.
+
+**`subLeGen` with release leaves plugged in: 596 / 117** (closure / beyond the 479 vocabulary; round 10 705 / 226,
+release 824 / 345). `subLeGen_r11_of` with all leaves as hypotheses: 492 = its vocabulary.
+
+| leaf | before → now (outside 479) | how |
+|---|---|---|
+| Choquet superadditivity `degBoundInProof_2` | 58 → 9 (own 0) | Birkhoff two-chain distributivity `twoChain_inf`, greedy core (Shapley–Edmonds) `greedy_core`, `choquet_super`, all from Mathlib alone; only input is rank continuity along chains (inside vocabulary). `SuperFin` 75 → 29 |
+| apartment identities `MomConv`/`MomConvSq` | 42/43 → 9/9 (own 0) | quadrant values, uniqueness of the measure on quadrants, inclusion–exclusion via Birkhoff (`quadDiag_of`); `JointConv` 41 → 9, `ConvComm` 11 → 0 |
+| functional calculus `DistMaxL` / `DiscDist` / `DistComp` | 24/16/7 → 10/3/1 | truncation and discretisation are monotone reparametrisations; dist(x, φ∘x)² = ∫(a − φa)² dμ_x gives both |
+| `PairStep` / `JetStepInt` | 30 → 17 each | what remains is `StepForm` |
+| GL₂ step `ChartSat` | 26 → 2 | **no inverse matrices and no det Sym^e g ≠ 0 needed**: only the intertwining Sym^{e+1}g·(αX+β) = (α′X+β′)·Sym^e g |
+
+## Ranked residue after round 11
+
+`PullJetLe` 35/13, `ChartRkPieces` 18/2 (rest of the GL₂ block; same no-inverse route via `matrixIdentity_16`,
+`matrixEqOne_3`), `DegForm` 18/3 and `StepForm` 17/1 (layer-cake pair), `OneStepPair` 15/6, `Scale` 13/9, then a tail
+of ≤ 7 each. Beyond `subLeGen`: the 479 object vocabulary; level-0 facts and density (round 7); Gaussian groundwork
+(other thread); earlier residue.
