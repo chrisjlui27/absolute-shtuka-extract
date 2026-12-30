@@ -1,0 +1,24 @@
+import OwnAbc.S07R5Pyth.Pyth
+import OwnAbc.S07G1.Cmds
+open ArithmeticProofFramework ArithmeticProofFramework.ResidueGeometry
+#g1_table ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ArithmeticProofFramework.HasGaussianChainLaw.algebraMapMapRingHom ;
+  ArithmeticProofFramework.RenamingLeBotIffTheory.unionEqAdd_3
+  ArithmeticProofFramework.ResidueGeometry.matrixEqZero_31
+  ArithmeticProofFramework.ResidueGeometry.valueEqZero_304
+  ArithmeticProofFramework.ResidueGeometry.valueEqZero_92
+  ArithmeticProofFramework.ResidueGeometry.rNonposRoot
+  ArithmeticProofFramework.ResidueGeometry.pairwiseGtDisjoint_3
+  ArithmeticProofFramework.ResidueGeometry.moveIdentity_13
+  ArithmeticProofFramework.ResidueGeometry.natAbsStep
+  ArithmeticProofFramework.ResidueGeometry.matrixEqZero_119
+  ArithmeticProofFramework.ResidueGeometry.matrixIdentity_660
+  ArithmeticProofFramework.ResidueGeometry.matrixConditionNatAbs
+  ArithmeticProofFramework.ResidueGeometry.matrixCondition_32
+  ArithmeticProofFramework.ResidueGeometry.stepWord
+  ArithmeticProofFramework.ResidueGeometry.matrixEqZero_8
+  ArithmeticProofFramework.ResidueGeometry.isClosedInProof_5
+  ArithmeticProofFramework.L2Filtration.measureIdentity
+  ArithmeticProofFramework.L2Filtration.lowIdentity
+  ArithmeticProofFramework.L2Filtration.powEqIntegral
+  ArithmeticProofFramework.L2Filtration.measureEqStep_2
+  ArithmeticProofFramework.RadialMetricAction.powEqMatrix
