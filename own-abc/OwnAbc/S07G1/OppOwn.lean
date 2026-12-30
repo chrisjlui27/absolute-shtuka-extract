@@ -128,6 +128,7 @@ class SL : Prop where
   oc : OnCoord
   on : OnNeg
 
+section Main
 variable {p : ℕ} [Fact p.Prime] {W : ResidueGaussianGeometry p} [OppFacts W] [OL] [SL] {I J : Finset MixedAlphabetIndex}
 
 /-! ## Coordinate pairs of disjoint blocks -/
@@ -385,9 +386,13 @@ theorem truncOpp {j : ℕ} {B : FamElimInrDepNilData} {E : MixedSampleSpace → 
     (digitFix hE (Finset.mem_range.1 ha) (hγ a))
 end Rule
 
+end Main
+
 /-- **(OppositeFrom), ours down to the `OL`/`SL` leaves.** -/
 theorem oppositeFrom_of (ol : OL) (sl : SL) : OwnAbc.S07G1.Opp.OppositeFrom := by
   intro p _ W _ o f D j E hE
+  haveI := ol
+  haveI := sl
   obtain ⟨B, hB⟩ := indRange_of sl.fu sl.hg sl.di sl.id sl.lp sl.dl sl.ml hE
   exact ⟨_, (truncOpp (D := D) hE hB).1, (truncOpp (D := D) hE hB).2⟩
 

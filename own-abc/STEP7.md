@@ -463,6 +463,14 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
   mod p^j into independent groups, written as renaming representations (76 + 36 + 68 + 25 + small 72). No Gaussian input.
 * Pythagoras count unchanged (735). Open targets: T1 none; T2 and T4 sharper (power axiom pinned).
 
+## Gaussian groundwork G6 (opposite pair and two-embedding rebuilt; S07G1/SplitOwn, OppOwn, EmbOwn, Assemble8; memo step7-memos/gaussian-g6/)
+
+* Ours (0/0): digit splitting layers, `oppositeFrom_of` (whole `matrixSpanRange` argument), `embed_of` (`existsSub_3`,
+  charts, radius identity). Remaining release citations are explicit leaf classes (`OL`, `EL` via `type_of%`; `SL`, `SubL`).
+* Pythagoras 735 → 727 (chain-law free). The count only falls when leaves are proved from scratch. The content of
+  the leaves: finite-cube homogeneity, fresh coordinates, approximation of fixed vectors, realisability and weight
+  extension. About 20 recurring theorems are `mixedRenamingGroup` vocabulary.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
