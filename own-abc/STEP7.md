@@ -437,6 +437,15 @@ Memo `step7-memos/gaussian-g2/gaussian-g2-memo.md`. Ours (0 cited, 0 beyond voca
 Count: digit orthogonality 608 → 506; Pythagoras 912 → 910. The release chain law now enters Pythagoras only through
 `DigitOpposite` (208, `matrixSpanRange`) and `DigitMeasureLog` (130, `D.m = logMeasure`).
 
+## Gaussian groundwork round G3 (`S07G1/Opp`, `Meas`): Pythagoras no longer reaches the release Gaussian law
+
+Memo `step7-memos/gaussian-g3/gaussian-g3-memo.md`. Ours (0 cited, 0 beyond vocabulary): `oppFacts_of`,
+`digitOpposite_of` (= `matrixSpanRange`), `entropyAdditive_of` (= `matrixIdentity_74`), `radius_entropy`
+(= `radius_sq_entropyFiltration_eq_entropy`), `measFacts_of`, `digitMeasureLog_of` (= `measureIdentity_2`); constructions
+kept as leaves `OppositeFrom` 277, `AdditiveFrom` 187, `MeasureFrom` 436. Pythagoras 910 → 738, and `#g1_has` confirms
+its closure no longer contains `HasGaussianChainLaw.algebraMapMapRingHom`. Remaining 738 is non-Gaussian: averaging,
+renaming, box-sum constructions, and the digit-measure argument (self-similarity + Weyl).
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
