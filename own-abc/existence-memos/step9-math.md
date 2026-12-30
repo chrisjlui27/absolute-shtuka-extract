@@ -1,0 +1,67 @@
+# Step 9 in our own words (own-existence thread, Dec 30)
+
+Step 9 proves the dyadic cycle lower bound **LB** by contradiction from step 8. Lean: `OwnAbc.Step9` (files
+`own-abc/OwnAbc/S09*.lean`). Every theorem named "ours" below has **0 release theorems** in its proof closure
+(`#audit_ours`); it uses only Mathlib and the release's *definitions*.
+
+## 1. Shape
+
+Without LB:
+
+1. no flat is monotone for the polynomial threshold class `memC` (`n₀(C) ≤ a·C³`) — **rerouting bound**, imported
+   (`Rerouting`, release `notPosHdiam`, 271 release theorems);
+2. so no valuation on four points breaks the tree inequality — **four-point ⇒ flat**, imported (`FourPointFlat`,
+   release `MaxCondition_2.finsuppEqAdd`, 595; its gap CN belongs to step 10);
+3. so cheap crossing (C1) — **ours** (`cheapCrossing_own`), given **duality** (imported, `Duality`, release
+   `MemExpCondition.expBound_12`, 247);
+4. and cheap routing (C2) — imported for now (`Routing`, release `hspanCond`);
+5. contradicting step 8.
+
+`step9_own : Duality memC → FourPointFlat memC → Rerouting → Routing → (C1 → C2 → False) → LB` is ours (0).
+`S09Bridge.lowerBound_own` feeds it the release's four inputs and step 8.
+
+## 2. Pairings (`S09Val`)
+
+A tensor valuation `F` (fields `val, zero, mono, mul, push, add, const`) on labels `P`, `d(p,q) = F(E₂ at p,q)/log 2`.
+
+* *Leg maps.* If `S(x) = T(f(x))` leg-wise, then `S` is a restriction of `T` (`A_v(a,b) = [b = f_v a]`), so
+  `F S ≤ F T`; maps both ways give equality.
+* *One bit.* The pairing `[x_a = x_b]` on `Bool` legs equals, by leg maps both ways, `push` of the two-leg
+  equality along `![a,b]`; `push` gives `log 2 · d(y_a, y_b)`.
+* *`L` bits.* On `Fin L → Bool`, `mul` adds bits: value `L log 2 · d(y_a,y_b)` (`L = 0` by `v = v + v`).
+* *Two disjoint pairings* `[x_a=x_b][x_c=x_d]`: leg maps to the Kronecker product, then `mul`.
+* *Comparison.* `crossT = [z₀=z₂][z₁=z₃]`; `sumT` = direct sum of `[z₀=z₁][z₂=z₃]` and `[z₀=z₃][z₁=z₂]`, each leg
+  carrying a bit for the summand. Each summand is a leg-map restriction of `sumT`. The tree inequality
+  `d₀₂+d₁₃ ≤ max(d₀₁+d₂₃, d₀₃+d₁₂)` gives `F(crossT) ≤ F(sumT)`.
+
+## 3. Unpacking (`S09Unpack`, `S09Cycle`, `S09Assemble`)
+
+One coordinate of `sumT` is a sum of point masses: `sumT(w) = Σ_{ω,s,t} [w = ψ(ω,s,t)]` with `ψ₀=(ω,s)`,
+`ψ₁=(ω, ω?s:t)`, `ψ₂=(ω,t)`, `ψ₃=(ω, ω?t:s)`. So a sign restriction of `sumT^{⊗l}` is
+`Σ_{ω,s,t} Π_v A_v(x_v, Ψ_v)`, and for fixed `ω` vertex 0 reads `s`, vertex 2 reads `t`, vertex 1 reads `s|ω, t|¬ω`,
+vertex 3 reads `t|ω, s|¬ω`: a square with sides `a=s|ω` (0–1), `b=t|ω` (2–3), `c=s|¬ω` (3–0), `d=t|¬ω` (1–2).
+
+On `Fin (2^n)` with `n = L l + r`, a leg is `(x', x'') ∈ Q^l × Fin 2^r`. Sides `a,b ∈ Fin 2^{Lm} ≅ Q^ω`,
+`c,d ∈ Fin 2^{n−Lm} ≅ Q^{¬ω} × Fin 2^r` with the `Fin 2^r` part pinned to 0, and `x''` matched to `(u,w)` along the
+diagonals. Summed over `(ω,u,w)` this is `E_r(x'') · (restriction)(x')`, and `E_n = E_{Ll}(x')·E_r(x'')`. A square
+network is exactly the release's `SignTypeCondition resultantIffRoots ![p,p,n−p,n−p]`, entries `≤ 4^n`.
+
+## 4. Dyadic format (`S09House`)
+
+From `|2^{−hi}E − Σ_k s_k/2^{h_k} − Z| ≤ 2^{−(hi+acc+1)}` with `≤ 2^n` terms: multiply by `2^hi`; terms with
+`h_k = 0` go into `Z`, terms with `h_k > hi+lo` into the error (`≤ 2^{3n−lo−1}`), the rest keep exponent
+`hi−h_k ∈ [−lo,hi)`. Needs `lo ≥ acc+3n+1`, `z ≥ 3n+2`. Unused slots get the zero network.
+
+## 5. Counting (`S09Crossing`)
+
+Given `ρ`: `L = 4ρ`, `η = log 2`, `n = Ll + r`, power `l`, accuracy `e^{−C₁ l}`, `C₁ = 2L(C+C′)+1`. Count
+`J·2^l·4^r ≤ 2^{2l+2r} ≤ 2^{4l} ≤ 2^{n/ρ}` once `l ≥ 4ρ`; threshold `n₀ = L(27⌈a⌉L³ + 4ρ + 2)`, `β = 5`.
+
+## 6. Still imported in step 9
+
+| input | release theorem | size | plan |
+|---|---|---|---|
+| duality | `MemExpCondition.expBound_12` | 247 | next after routing |
+| routing (C2) | `hspanCond` | 333 (shares duality) | in progress: comap, Gromov-product cut lemma, Fourier expander on rank-one generators, unpacking on the Cayley graph |
+| rerouting | `notPosHdiam` | 271 | after duality |
+| four-point ⇒ flat | `MaxCondition_2.finsuppEqAdd` | 595 | step 10 thread (CN) |
