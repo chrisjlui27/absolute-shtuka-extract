@@ -1,0 +1,1 @@
+(run 5 killed after 45 min at 7.7 GB RSS: the projection-aware traversal usedP is not memoized on shared subterms; no output.)

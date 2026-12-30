@@ -157,3 +157,68 @@ Not ours despite the file name: `S07R2Select.Derive.lowGam_of` adds 231, believe
 - The smallest sub-lemmas round 1 named are settled: (b) is `Op.mul`, elementary and ours; (c) is `outPrime_12`, a span over the binomial basis.
 - `logBoundRed`/`fibreWide` are not cheap glue (946 / 1,796 beyond vocabulary).
 - Of `maxConditionCardCondition`'s 9 non-elementary parts, 8 are trivial; all the weight is `hzErrPartsDep`.
+
+---
+
+# Round 3 (Dec 30): level-condition calculus and the lifting model
+
+Lean in `own-abc/OwnAbc/S07R3Level`, `S07R3Model`. Memos are in `own-abc/step7-memos/round3/`.
+
+## Level-condition calculus: confirmed as window bookkeeping
+
+`leRfl_26` and `leRflCast` destructure `maxConditionCardCondition` but read only its mono/and2 fields. That drags
+the prime-window construction `hzErrPartsDep` (1,455) into every lemma touching the bundle `leRflHyPrimes`. In our
+rewrite (`S07R3Level/Level.lean`), `*_of` takes the parts it reads as hypotheses, and `*'` is a drop-in with the
+release's inputs:
+
+| lemma | release | ours `*_of` | drop-in `*'` |
+|---|---|---|---|
+| `leRfl_26`, `leRflCast` | 1,545 each | 0, 0 | 22, 20 |
+| `leRflHyPrimes` (bundle without the window) | 1,611 | — | 727 |
+| `mono` / `smul` / `valEMembership` / `distLevel` | ~1,610–1,628 | 9 / 23 / 0 / 17 | 9 / 57 / 6 / 220 |
+| `renameToRingHom` / `levelInProof` / `levelConditionIff_2` | 1,612 / 2,040 / 1,614 | 0 / 0 / 2 | 22 / 181 / 31 |
+| frame lemma `levelInProof_3` | 1,618 | — | 186 (180 = equidistribution) |
+| (I2)'s level condition | 1,630 | 39 (`levelCond_of`) | 77 |
+
+Three lemmas stay at 276–503 because of a real estimate (the degree of a box sum, as in piece 5): `succBoxMem`
+1,937 → 503, `levelConditionGeMul` 1,613 → 276, `valuationLeSize` 1,621 → 284.
+
+Consumers, as counterfactual closures with our drop-ins substituted (type-checked, not re-proved: they use private
+release helpers): `depInProof_89` 1,632 → 89, `levelLevelCondition` 1,744 → 560, `levelLog` 1,787 → 864,
+`logLeLogFinrank` 1,980 → 852, `fieldIdentity_15` 2,270 → 1,461, `fieldIdentity_11` 2,398 → 1,653.
+What stops them: the 10-part bundle `PrimesStepTheory.sumCongrMatrixBound` (1,196, holding round 2's Liouville
+leaves), the three degree lemmas, `distLevel`'s pigeonhole, place geometry (~215) and equidistribution (180).
+
+## Lifting model `massSubgroupZMod`: four layers ours, weight traced
+
+Ours (`S07R3Model/Model.lean`, each 0 beyond vocabulary): `modelExists_of`, `spectral_of`, `specBig_of`, `closure_of`.
+With release leaves plugged in: 6,618 (release 6,619).
+
+Plain math: the lifting model is a **directional ultralimit T** together with a **weighted projective model Z**.
+- T is an ultralimit over d → ∞ (hyperfilter on ℕ) of transversal spaces at ideal points [V_d], V_d = `coordBoxSum G d`,
+  with distance inf_t d(x ⊞ tV, y ⊞ tV), built from the associated graded of V_d, an ultraproduct of mass systems and
+  glued GL actions. It costs only 70 theorems of its own. Its kin: Karpelevich and Leeb (transversal spaces), Kleiner–Leeb (ultralimits of buildings).
+- Z is a point–hyperplane model with a spectral representation: a measure on [1, p) and a functional calculus
+  γ ↦ X_γ (classical in form: integral against an orthogonally scattered measure). Its weights are the γ the lifts use.
+- The weight sits in the spectral theorem `ResidueGeometry.measurableSetEqIoc` (5,059) and in the rank invariance of the
+  limit data `matrixConditionGtFinsuppSingle` (4,425; 1,334 outside the spectral theorem). Together they cover 6,539 of 6,619.
+- Inside the spectral theorem, the route is partner existence `algebraMapEqIsUnit` (4,235), with its seven steps P1–P7 measured. The deepest
+  step is the tail signature `powBoundInProof_565` (3,940). **Where it stops:** `matrixBound_54`, ε-approximate tail
+  signatures from cell decompositions of P¹ (3,153; 1,290 of its own), not read.
+- Frobenius-limit existence `tendstoGtValuationBound` (1,483) is not a separate block. It lies inside the spectral
+  theorem's dense-data step.
+- No classical source is known for the star-extremal "partners" (equality p − 1 = |N| − 2 in the off-node bound),
+  their existence, or their p-periodic monotonicity. GIT/Kempf–Ness, HN/Langer, Bruhat–Tits and Faltings–Totaro are not involved.
+
+## Ranked residue after round 3
+
+1. **Partner existence / tail signatures** in the spectral theorem (`algebraMapEqIsUnit` 4,235 → `matrixBound_54` 3,153). This is the core
+   of the lifting model, with no known source.
+2. **Rank invariance of the limit data** (1,334 outside the spectral theorem). It is the cheapest large lifting-model target.
+3. **The bundle `sumCongrMatrixBound`** (1,196) under `fieldIdentity_11/15`. Next step: re-prove `subgroupEquiv_16`,
+   `logBoundLtOfLtOfLe`, `hyHB_3` with only bundle parts 4 and 32 as hypotheses.
+4. Witt-action nodes 11–14 (round 2); the box-sum degree estimate (shared by three level lemmas and piece 5).
+5. Tent lift via `lab`, rounding limit, good-of-lift (not reached this round).
+
+Correction to round 2: "ultralimit plus weighted projective model" describes the structure, not where the weight is.
+"No classical source" holds only for the partners.
