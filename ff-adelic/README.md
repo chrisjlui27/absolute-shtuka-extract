@@ -66,6 +66,7 @@ Consequences:
 | file | contents |
 |---|---|
 | `New/FF/SeedReduction.lean` | `house`, `instValuedSeminormedRing`, `HasNonTreeFunctionalOver`, `exists_orthogonal_zmod`, `CrossingCollapse`, the reduction theorems |
+| `New/FF/WeilCircle.lean` | residue sizes generate q^ℤ over F_q[t]; log 2, log 3 dense over ℚ (interface test, `interface-test/memo.md`) |
 | `New/FF/AdelicModel.lean` | `FFAdelic.LocalLattices`, `GlobalLattices`, `weight`, `hadamardSize`, `FFAdelicModel`, `Existence` |
 | `CheckFF.lean`, `check-output.txt` | axioms: `propext`, `Classical.choice`, `Quot.sound` only; no `sorry` |
 | `setup.sh` | builds the two files in a fresh copy of Sernau's tree |
