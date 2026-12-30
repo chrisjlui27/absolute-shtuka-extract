@@ -1,0 +1,208 @@
+OwnAbc.S07R6Cell.eq_of_le_rank: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.swapIdentityEq_of: 449 repository theorems in closure, 449 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.proj_indep: 449 repository theorems in closure, 449 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.hzEq_of: 449 repository theorems in closure, 449 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.pullEval_of: 518 repository theorems in closure, 518 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.eq_of_le_rank: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.swapIdentityEq_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.proj_indep: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.hzEq_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.pullEval_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.onePointInfty_of: 97 repository theorems in closure, 97 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.rangeIdentity_12_of: 97 repository theorems in closure, 97 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.sumIdentity_3_of: 134 repository theorems in closure, 134 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.sumIdentity_236_of: 263 repository theorems in closure, 263 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_of: 650 repository theorems in closure, 650 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.lift_of: 478 repository theorems in closure, 478 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.short_of: 317 repository theorems in closure, 623 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.dense_of: 650 repository theorems in closure, 650 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.cellFacts_of: 650 repository theorems in closure, 650 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_of_deep: 650 repository theorems in closure, 650 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.count_sub: 0 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.step_fiber: 97 repository theorems in closure, 97 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.smul_z: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.smul_z': 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.satLe: 68 repository theorems in closure, 68 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Cell.onePointInfty_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.rangeIdentity_12_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.sumIdentity_3_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.sumIdentity_236_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.lift_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.short_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.dense_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.cellFacts_of: release theorems cited directly 0: []
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_of_deep: release theorems cited directly 0: []
+'OwnAbc.S07R6Cell.existsSubmonoidEndSub_of_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Cell.sumIdentity_236_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R6Cell.onePointInfty_of: vocabulary 97; by constant: [(97,
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.fiber),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.step),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sumR),
+ (67, ArithmeticProofFramework.BinaryForms.Data),
+ (67, ArithmeticProofFramework.BinaryForms.IsIntegerStepWithin),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sectionCoeffCountAt),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily)]
+OwnAbc.S07R6Cell.rangeIdentity_12_of: vocabulary 97; by constant: [(97,
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.fiber),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.step),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sectionCoeffCountAt),
+ (67, ArithmeticProofFramework.BinaryForms.Data),
+ (67, ArithmeticProofFramework.FiniteMassSubmoduleSystem.instCompleteRankLatticeSub),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sections),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sumR),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily),
+ (0, ArithmeticProofFramework.L2Filtration.step)]
+OwnAbc.S07R6Cell.sumIdentity_3_of: vocabulary 134; by constant: [(97,
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.fiber),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.step),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration),
+ (67, ArithmeticProofFramework.BinaryForms.Data.z),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sectionCoeffCountAt),
+ (67, ArithmeticProofFramework.FiniteMassSubmoduleSystem.instCompleteRankLatticeSub),
+ (67, ArithmeticProofFramework.BinaryForms.Data),
+ (46, ArithmeticProofFramework.L2Filtration.firstMoment),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily)]
+OwnAbc.S07R6Cell.sumIdentity_236_of: vocabulary 263; by constant: [(235,
+  ArithmeticProofFramework.ResidueGeometry.onePoint_10),
+ (97, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.fiber),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.step),
+ (84, ArithmeticProofFramework.BinaryForms.SaturatedFiltration),
+ (67, ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.subInProof_112),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sectionCoeffCountAt),
+ (67, ArithmeticProofFramework.BinaryForms.Data.sumR),
+ (67, ArithmeticProofFramework.BinaryForms.Data.R),
+ (67, ArithmeticProofFramework.BinaryForms.Data.g),
+ (67, ArithmeticProofFramework.BinaryForms.Data.z),
+ (67, ArithmeticProofFramework.FiniteMassSubmoduleSystem.instCompleteRankLatticeSub),
+ (67, ArithmeticProofFramework.BinaryForms.Data),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub)]
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_of: vocabulary 650; by constant: [(650,
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.OnePointSubmonoidEndSubGenData),
+ (398, ArithmeticProofFramework.BinaryForms.TopIntSmulSubData),
+ (67, ArithmeticProofFramework.BinaryForms.submonoidEnd_2),
+ (67, ArithmeticProofFramework.FiniteMassSubmoduleSystem.instCompleteRankLatticeSub),
+ (67, ArithmeticProofFramework.BinaryForms.submonoidEnd_2.instPartialOrder),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (0, ArithmeticProofFramework.CompleteRankLattice.toCompleteLattice),
+ (0, ArithmeticProofFramework.BinaryForms.Frobenius)]
+OwnAbc.S07R6Cell.onePointInfty_imported: 548 repository theorems (502 without projections)
+OwnAbc.S07R6Cell.rangeIdentity_12_imported: 548 repository theorems (502 without projections)
+OwnAbc.S07R6Cell.sumIdentity_3_imported: 548 repository theorems (502 without projections)
+OwnAbc.S07R6Cell.sumIdentity_236_imported: 567 repository theorems (521 without projections)
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_imported: 1058 repository theorems (1003 without projections)
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_imported_deep: 1051 repository theorems (996 without projections)
+ArithmeticProofFramework.BinaryForms.Data.onePointInfty: 551 repository theorems (505 without projections)
+ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12: 549 repository theorems (503 without projections)
+ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3: 554 repository theorems (508 without projections)
+ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.sumIdentity_236: 574 repository theorems (528 without projections)
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub: 1059 repository theorems (1004 without projections)
+OwnAbc.S07R6Cell.sumIdentity_236_imported: 521; minus ∪ leaves: 14; outside core: 18; outside tendstoGt: 18
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.tendstoNhdsUniqueEq: 128 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqMatrixZMod: 471 (own outside other leaves: 7; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst: 227 (own outside other leaves: 5; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedEqConst_2: 460 (own outside other leaves: 3; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqS: 88 (own outside other leaves: 3; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.valueEqZero_77: 70 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.Data.addEqSum_2: 368 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.IsIntegerStepWithin.addEqRange: 276 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.submoduleIdentityIdentity: 73 (own outside other leaves: 2; outside core: 2; outside tendstoGt: 2)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.submoduleIdentityEqRange: 80 (own outside other leaves: 0; outside core: 3; outside tendstoGt: 3)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.rangeIdentity_145: 36 (own outside other leaves: 0; outside core: 1; outside tendstoGt: 1)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.rangeEqMul: 288 (own outside other leaves: 0; outside core: 10; outside tendstoGt: 10)
+  ArithmeticProofFramework.ResidueGeometry.SubVecMulTheory.mulIdentity_666: 335 (own outside other leaves: 2; outside core: 16; outside tendstoGt: 16)
+ArithmeticProofFramework.BinaryForms.Data.saturatedFiltration: 490; minus ∪ children: 0; minus core: 0
+  ArithmeticProofFramework.BinaryForms.Data.rangeGtIsSaturated: 216 (own outside other children: 1; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.Data.saturatedFiltration._proof_1: 473 (own outside other children: 18; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.Data.antitoneGtIsSaturated: 219 (own outside other children: 1; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.Data.iocEqIsSaturated: 216 (own outside other children: 1; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqConst_4: 461 (own outside other children: 3; outside core: 0)
+  ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqConst_3: 228 (own outside other children: 5; outside core: 0)
+ArithmeticProofFramework.BinaryForms.Data.saturatedHull: 214; minus ∪ children: 0; minus core: 0
+  ArithmeticProofFramework.BinaryForms.Data.isSaturated_3: 214 (own outside other children: 214; outside core: 0)
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_imported_deep: 996; minus ∪ leaves: 0; outside core: 199; outside tendstoGt: 199
+  ArithmeticProofFramework.RealValuedLattice.existsShortDense: 28 (own outside other leaves: 5; outside core: 5; outside tendstoGt: 5)
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.hzEq: 799 (own outside other leaves: 14; outside core: 184; outside tendstoGt: 184)
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.smulIdentity_17: 853 (own outside other leaves: 29; outside core: 180; outside tendstoGt: 180)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullIdentity_2: 178 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.subfieldEqAlgebraMap: 189 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoInfLeInfRightLe: 74 (own outside other leaves: 3; outside core: 2; outside tendstoGt: 2)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.swapIdentityEq: 784 (own outside other leaves: 1; outside core: 173; outside tendstoGt: 173)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_7: 318 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.HasFiniteDegree.degreeOfLeN: 149 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_2: 313 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.iffSubBoundMonotone: 322 (own outside other leaves: 5; outside core: 0; outside tendstoGt: 0)
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_imported: 1003; minus ∪ leaves: 0; outside core: 206; outside tendstoGt: 206
+  ArithmeticProofFramework.RealValuedLattice.existsShortDense: 28 (own outside other leaves: 5; outside core: 5; outside tendstoGt: 5)
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.exists_liftImpl: 882 (own outside other leaves: 0; outside core: 197; outside tendstoGt: 197)
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.xMembership_9: 992 (own outside other leaves: 6; outside core: 198; outside tendstoGt: 198)
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.hzEq: 799 (own outside other leaves: 0; outside core: 184; outside tendstoGt: 184)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoInfLeInfRightLe: 74 (own outside other leaves: 3; outside core: 2; outside tendstoGt: 2)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.swapIdentityEq: 784 (own outside other leaves: 1; outside core: 173; outside tendstoGt: 173)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_7: 318 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.HasFiniteDegree.degreeOfLeN: 149 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_2: 313 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.hzEq: 799; minus ∪ children: 1; minus core: 184
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.oneSmulHzEq: 796 (own outside other children: 796; outside core: 182)
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.matrixNeZero_3: 2 (own outside other children: 2; outside core: 1)
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.smulIdentity_17: 853; minus ∪ children: 1; minus core: 180
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.subInProof_82.eq_1: 68 (own outside other children: 1; outside core: 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullIdentity_4: 850 (own outside other children: 783; outside core: 178)
+  ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84: 1 (own outside other children: 1; outside core: 0)
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.swapIdentityEq: 784; minus ∪ children: 1; minus core: 173
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentityEq: 783 (own outside other children: 783; outside core: 172)
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.hzEq: vocabulary 398; by constant: [(398,
+  ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.z),
+ (398, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.subInProof_82),
+ (398, ArithmeticProofFramework.BinaryForms.TopIntSmulSubData),
+ (398, ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.z'),
+ (67, ArithmeticProofFramework.FiniteMassSubmoduleSystem.F),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub),
+ (0, ArithmeticProofFramework.BinaryForms.Frobenius)]
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.smulIdentity_17: vocabulary 477; by constant: [(425,
+  ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.smul),
+ (398, ArithmeticProofFramework.BinaryForms.TopIntSmulSubData),
+ (398, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.subInProof_82),
+ (119, ArithmeticProofFramework.BinaryForms.SaturatedFamily.pull),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.Sub),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (0, ArithmeticProofFramework.BinaryForms.Frobenius),
+ (0, ArithmeticProofFramework.BinaryForms.Frobenius.q)]
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.swapIdentityEq: vocabulary 398; by constant: [(398,
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.subInProof_12),
+ (398, ArithmeticProofFramework.BinaryForms.TopIntSmulSubData),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily.rank),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem),
+ (1, ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank),
+ (1, ArithmeticProofFramework.BinaryForms.SaturatedFamily)]
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_imported_C: 1051 repository theorems (996 without projections)
+OwnAbc.S07R6Cell.existsSubmonoidEndSub_imported_C: 996; minus ∪ leaves: 14; outside core: 199; outside tendstoGt: 199
+  ArithmeticProofFramework.RealValuedLattice.existsShortDense: 28 (own outside other leaves: 5; outside core: 5; outside tendstoGt: 5)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.swapIdentity: 618 (own outside other leaves: 0; outside core: 131; outside tendstoGt: 131)
+  ArithmeticProofFramework.BinaryForms.TopIntSmulSubData.topIntMatrixEq: 529 (own outside other leaves: 0; outside core: 85; outside tendstoGt: 85)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.addIdentityBotIdentityEq: 740 (own outside other leaves: 0; outside core: 131; outside tendstoGt: 131)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.subIdentityWittVectorEq: 730 (own outside other leaves: 3; outside core: 129; outside tendstoGt: 129)
+  ArithmeticProofFramework.BinaryForms.IntSubTheory.pullIdentity_4: 849 (own outside other leaves: 28; outside core: 177; outside tendstoGt: 177)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullIdentity_2: 178 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.subfieldEqAlgebraMap: 189 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoInfLeInfRightLe: 74 (own outside other leaves: 3; outside core: 2; outside tendstoGt: 2)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_7: 318 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.HasFiniteDegree.degreeOfLeN: 149 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_2: 313 (own outside other leaves: 1; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.iffSubBoundMonotone: 322 (own outside other leaves: 5; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.Frobenius.addIdentity_84: 1 (own outside other leaves: 0; outside core: 0; outside tendstoGt: 0)
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.matrixNeZero_3: 2 (own outside other leaves: 1; outside core: 1; outside tendstoGt: 1)

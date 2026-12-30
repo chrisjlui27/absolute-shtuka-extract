@@ -1,0 +1,352 @@
+own-abc/OwnAbc/S07R6Frob/Frob.lean:581:0: warning: automatically included section variable(s) unused in theorem `OwnAbc.S07R6Frob.updown_of`:
+  [Infinite K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Infinite K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+own-abc/OwnAbc/S07R6Frob/Frob.lean:587:0: warning: automatically included section variable(s) unused in theorem `OwnAbc.S07R6Frob.qpos_of`:
+  [Infinite K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Infinite K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+own-abc/OwnAbc/S07R6Frob/Frob.lean:702:0: warning: automatically included section variable(s) unused in theorem `OwnAbc.S07R6Frob.rounding_imported`:
+  [Infinite K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Infinite K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+OwnAbc.S07R6Frob.dist_sq_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.pairing_comm_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.pairing_self_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.tendsto_pairing_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.stab_of: 828 repository theorems in closure, 828 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.cauchy_of: 828 repository theorems in closure, 828 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.tendsto_point_of: 828 repository theorems in closure, 828 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.closed_of: 828 repository theorems in closure, 828 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.tendstoGtValuationBound_of: 938 repository theorems in closure, 938 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.submoduleIdentity_2_of: 658 repository theorems in closure, 658 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.submoduleInProof_52_of: 938 repository theorems in closure, 938 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.lipschitz_of: 938 repository theorems in closure, 938 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.continuous_of: 938 repository theorems in closure, 938 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.fibre_lipschitz_of: 945 repository theorems in closure, 945 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.mixedLip_of: 836 repository theorems in closure, 836 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.qpos_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.updown_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.starPosSpec_of: 842 repository theorems in closure, 842 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.labGt_2_of: 665 repository theorems in closure, 952 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.eRealSubmonoidEnd_of: 836 repository theorems in closure, 836 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R6Frob.dist_sq_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.pairing_comm_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.pairing_self_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.tendsto_pairing_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.stab_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.cauchy_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.tendsto_point_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.closed_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.tendstoGtValuationBound_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.submoduleIdentity_2_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.submoduleInProof_52_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.lipschitz_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.continuous_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.fibre_lipschitz_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.mixedLip_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.qpos_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.updown_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.starPosSpec_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.labGt_2_of: release theorems cited directly 0: []
+OwnAbc.S07R6Frob.eRealSubmonoidEnd_of: release theorems cited directly 0: []
+'OwnAbc.S07R6Frob.tendstoGtValuationBound_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Frob.submoduleIdentity_2_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Frob.submoduleInProof_52_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Frob.fibre_lipschitz_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Frob.mixedLip_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Frob.starPosSpec_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Frob.labGt_2_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R6Frob.eRealSubmonoidEnd_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported: 1555 repository theorems (1480 without projections)
+OwnAbc.S07R6Frob.submoduleIdentity_2_imported: 1556 repository theorems (1481 without projections)
+OwnAbc.S07R6Frob.submoduleInProof_52_imported: 1563 repository theorems (1488 without projections)
+OwnAbc.S07R6Frob.continuous_imported: 1563 repository theorems (1488 without projections)
+OwnAbc.S07R6Frob.fibre_lipschitz_imported: 1564 repository theorems (1489 without projections)
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deep: 1547 repository theorems (1472 without projections)
+OwnAbc.S07R6Frob.submoduleIdentity_2_imported_deep: 1548 repository theorems (1473 without projections)
+OwnAbc.S07R6Frob.submoduleInProof_52_imported_deep: 1555 repository theorems (1480 without projections)
+OwnAbc.S07R6Frob.labGt_2_imported_deep: 1542 repository theorems (1467 without projections)
+OwnAbc.S07R6Frob.mixedLip_imported_deep: 1215 repository theorems (1153 without projections)
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deeper: 1545 repository theorems (1470 without projections)
+OwnAbc.S07R6Frob.submoduleIdentity_2_imported_deeper: 1546 repository theorems (1471 without projections)
+OwnAbc.S07R6Frob.submoduleInProof_52_imported_deeper: 1553 repository theorems (1478 without projections)
+OwnAbc.S07R6Frob.labGt_2_imported_deeper: 1540 repository theorems (1465 without projections)
+OwnAbc.S07R6Frob.eRealSubmonoidEnd_imported_deep: 1493 repository theorems (1421 without projections)
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported: 1480; minus ∪ leaves: 0
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.labGt_2: 1473 (own outside other leaves: 319)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.tendstoGtLab: 279 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_7: 1154 (own outside other leaves: 2)
+  ArithmeticProofFramework.L2Filtration.completeSpace: 143 (own outside other leaves: 0)
+  main-only sample: []
+OwnAbc.S07R6Frob.submoduleIdentity_2_imported: 1481; minus ∪ leaves: 0
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.labGt_2: 1473 (own outside other leaves: 217)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.tendstoGtLab: 279 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_7: 1154 (own outside other leaves: 2)
+  ArithmeticProofFramework.L2Filtration.completeSpace: 143 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.submonoidEndEq: 666 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.distBound_21: 522 (own outside other leaves: 1)
+  main-only sample: []
+OwnAbc.S07R6Frob.submoduleInProof_52_imported: 1488; minus ∪ leaves: 0
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.labGt_2: 1473 (own outside other leaves: 303)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.tendstoGtLab: 279 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_7: 1154 (own outside other leaves: 2)
+  ArithmeticProofFramework.L2Filtration.completeSpace: 143 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5: 1153 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.valueEqZero_801: 848 (own outside other leaves: 1)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeLiminf: 854 (own outside other leaves: 7)
+  main-only sample: []
+union of [OwnAbc.S07R6Frob.tendstoGtValuationBound_imported,
+ OwnAbc.S07R6Frob.submoduleIdentity_2_imported,
+ OwnAbc.S07R6Frob.submoduleInProof_52_imported]: 1489 repository theorems
+union of [OwnAbc.S07R6Frob.tendstoGtValuationBound_imported,
+ OwnAbc.S07R6Frob.submoduleIdentity_2_imported,
+ OwnAbc.S07R6Frob.submoduleInProof_52_imported,
+ ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub]: 1696 repository theorems
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deep: 1472; minus ∪ leaves: 1
+  ArithmeticProofFramework.BinaryForms.Data.eRealSubmonoidEnd: 1423 (own outside other leaves: 173)
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.matrixIdentity_709: 869 (own outside other leaves: 18)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.mulIdentity_37: 850 (own outside other leaves: 4)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixIdentity_64: 487 (own outside other leaves: 2)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_4: 30 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.valuationBoundIdentity_25: 346 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.submonoidEndEq: 666 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.submonoidEndStepEq: 335 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixMatrixIdentityEq: 479 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.labEqZIdentity: 249 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.tendstoGtLab: 279 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange: 886 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14: 958 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5: 1153 (own outside other leaves: 0)
+  ArithmeticProofFramework.L2Filtration.completeSpace: 143 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.matrixIff_5]
+union of [OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deep,
+ OwnAbc.S07R6Frob.submoduleIdentity_2_imported_deep,
+ OwnAbc.S07R6Frob.submoduleInProof_52_imported_deep]: 1481 repository theorems
+union of [OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deep,
+ OwnAbc.S07R6Frob.submoduleIdentity_2_imported_deep,
+ OwnAbc.S07R6Frob.submoduleInProof_52_imported_deep,
+ ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub]: 1688 repository theorems
+ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound: 1483; vocabulary 651; beyond vocabulary 832
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.labGt_2: 1473; outside vocabulary 822; own outside vocabulary and other leaves 221
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.tendstoGtLab: 279; outside vocabulary 32; own outside vocabulary and other leaves 5
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_7: 1154; outside vocabulary 601; own outside vocabulary and other leaves 2
+  ArithmeticProofFramework.L2Filtration.completeSpace: 143; outside vocabulary 20; own outside vocabulary and other leaves 0
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deep: 1472; vocabulary 651; beyond vocabulary 821
+  ArithmeticProofFramework.BinaryForms.Data.eRealSubmonoidEnd: 1423; outside vocabulary 774; own outside vocabulary and other leaves 173
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.matrixIdentity_709: 869; outside vocabulary 328; own outside vocabulary and other leaves 18
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.mulIdentity_37: 850; outside vocabulary 306; own outside vocabulary and other leaves 4
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixIdentity_64: 487; outside vocabulary 15; own outside vocabulary and other leaves 2
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_4: 30; outside vocabulary 28; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.valuationBoundIdentity_25: 346; outside vocabulary 18; own outside vocabulary and other leaves 2
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.submonoidEndEq: 666; outside vocabulary 15; own outside vocabulary and other leaves 3
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.submonoidEndStepEq: 335; outside vocabulary 6; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixMatrixIdentityEq: 479; outside vocabulary 9; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.labEqZIdentity: 249; outside vocabulary 3; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.tendstoGtLab: 279; outside vocabulary 32; own outside vocabulary and other leaves 5
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange: 886; outside vocabulary 336; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14: 958; outside vocabulary 406; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5: 1153; outside vocabulary 600; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.L2Filtration.completeSpace: 143; outside vocabulary 20; own outside vocabulary and other leaves 0
+ArithmeticProofFramework.ResidueGeometry.submoduleInProof_52: 1498; vocabulary 938; beyond vocabulary 560
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeLiminf: 854; outside vocabulary 43; own outside vocabulary and other leaves 7
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5: 1153; outside vocabulary 313; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.valueEqZero_801: 848; outside vocabulary 17; own outside vocabulary and other leaves 1
+  ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound: 1483; outside vocabulary 545; own outside vocabulary and other leaves 217
+ArithmeticProofFramework.ResidueGeometry.submoduleIdentity_2: 1537; vocabulary 658; beyond vocabulary 879
+  ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound: 1483; outside vocabulary 825; own outside vocabulary and other leaves 363
+  ArithmeticProofFramework.ResidueGeometry.tendstoAtTop_5: 1081; outside vocabulary 515; own outside vocabulary and other leaves 53
+ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genLeMul: 878 repository theorems (828 without projections)
+ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.existsSubmonoidEndGenCondition: 877 repository theorems (827 without projections)
+ArithmeticProofFramework.BinaryForms.Data.eRealSubmonoidEnd: 1423; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.injectiveInProof_27: 2 (own 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixENNRealLe: 348 (own 0)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.matrixBound_85: 1412 (own 214)
+  ArithmeticProofFramework.RadialMetricAction.matrixEqPow: 1 (own 0)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.powBoundInProof_308: 1207 (own 6)
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14: 958; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist_7: 750 (own 15)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.StepConst2.0.ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.matrixNeZero_3: 1 (own 0)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.StepConst2.0.ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.distIdentity_122: 756 (own 38)
+  ArithmeticProofFramework.RadialMetricAction.distIdentity: 1 (own 0)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.StepConst2.0.ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subIdentity_13: 882 (own 72)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.StepConst2.0.ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.starPos: 1 (own 0)
+ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange: 886; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distBound_134: 885 (own 885)
+ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.matrixIdentity_709: 869; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.onePointIdentity_2: 1 (own 1)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixIdentity_252: 865 (own 865)
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.addEqMul_6: 1 (own 1)
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.lamMemAdd: 1 (own 1)
+ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.lowerSemicontinuousMatrix: 853; minus ∪ direct citations: 1
+  ArithmeticProofFramework.L2Filtration.DegMatrixCondition.lowerSemicontinuousDeg: 389 (own 14)
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.eRealSubmonoidEnd_2: 835 (own 158)
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.eRealSubmonoidEnd: 490 (own 2)
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.integrableEqStep_3: 471 (own 1)
+ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5: 1153; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_5: 1152 (own 1152)
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deep: 1472; minus ∪ leaves: 566
+  ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub: 1004 (own outside other leaves: 605)
+  ArithmeticProofFramework.BinaryForms.Data.onePointInfty: 505 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12: 503 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3: 508 (own outside other leaves: 1)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constEqMatrix,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.evalNeZero_10,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableEqStep,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.integrableGtStep_4,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedBound_2,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isSaturatedHs,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.matrixEqRange_5,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.rangeIsSaturated,
+ ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.valueNeZero_82,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.aevalIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.coeffEqSupport,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.monotoneGtAdd,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.natAbsInProof,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.GenCondition_4.tendstoGtAtTop_5,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_372,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addBound_63,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.addEqMul_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.adjoinEqPow,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.cBound_2,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_23,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_25,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.eNNRealBound_31,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.evalEqGerm,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.existsSubmonoidEndGenCondition,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.exists_liftImpl,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genBound_7,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genEqAeval,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIdentity_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genIff,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.genLeENNReal,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixIdentity_801,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.matrixNeZero_4,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.natAbsEqAdd_4,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.pullIdentity_6,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.pullIdentity_7,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.starPosLt,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.subBound_37,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.subBound_38,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.subLeGen,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoBound_24,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoGtAtTop_79,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.tendstoGtAtTop_8,
+ ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.valueEqZero_560,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.natAbsInProof,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.inlMemInr,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_19,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleMatrix_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.constIdentity,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.coordIdentity,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffIffForallAndGt,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixBound_164,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixEqDet_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.satMkEqZero,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.tendstoGt_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncLe,
+ ArithmeticProofFramework.BinaryForms.Data.TotalDegreeTopCondition.eq_1,
+ ArithmeticProofFramework.BinaryForms.Data.antisymmGeOfTendstoEq,
+ ArithmeticProofFramework.BinaryForms.Data.eRealSubmonoidEnd]
+ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub minus ∪[OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deep,
+ OwnAbc.S07R6Frob.submoduleIdentity_2_imported_deep,
+ OwnAbc.S07R6Frob.submoduleInProof_52_imported_deep]: 207 repository theorems
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deeper: 1470; minus ∪ leaves: 2
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.matrixBound_183: 1188 (own outside other leaves: 2)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.tendstoBound_9: 1177 (own outside other leaves: 24)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.powBoundInProof_308: 1207 (own outside other leaves: 6)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixENNRealLe: 348 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.matrixIdentity_709: 869 (own outside other leaves: 18)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.mulIdentity_37: 850 (own outside other leaves: 4)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixIdentity_64: 487 (own outside other leaves: 2)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_4: 30 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.valuationBoundIdentity_25: 346 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.submonoidEndEq: 666 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.submonoidEndStepEq: 335 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixMatrixIdentityEq: 479 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.labEqZIdentity: 249 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.tendstoGtLab: 279 (own outside other leaves: 5)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange: 886 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14: 958 (own outside other leaves: 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5: 1153 (own outside other leaves: 0)
+  ArithmeticProofFramework.L2Filtration.completeSpace: 143 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.injectiveInProof_27,
+ ArithmeticProofFramework.BinaryForms.matrixIff_5]
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deeper: 1470; vocabulary 651; beyond vocabulary 819
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.matrixBound_183: 1188; outside vocabulary 539; own outside vocabulary and other leaves 2
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.tendstoBound_9: 1177; outside vocabulary 624; own outside vocabulary and other leaves 24
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.powBoundInProof_308: 1207; outside vocabulary 558; own outside vocabulary and other leaves 9
+  ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.matrixIdentity_709: 869; outside vocabulary 328; own outside vocabulary and other leaves 28
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.mulIdentity_37: 850; outside vocabulary 306; own outside vocabulary and other leaves 4
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange: 886; outside vocabulary 336; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14: 958; outside vocabulary 406; own outside vocabulary and other leaves 0
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5: 1153; outside vocabulary 600; own outside vocabulary and other leaves 0
+union of [OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deeper,
+ OwnAbc.S07R6Frob.submoduleIdentity_2_imported_deeper,
+ OwnAbc.S07R6Frob.submoduleInProof_52_imported_deeper]: 1479 repository theorems
+union of [OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deeper,
+ OwnAbc.S07R6Frob.submoduleIdentity_2_imported_deeper,
+ OwnAbc.S07R6Frob.submoduleInProof_52_imported_deeper,
+ ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub]: 1686 repository theorems
+ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.matrixBound_183 minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 316 repository theorems
+ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.tendstoBound_9 minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 381 repository theorems
+ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.powBoundInProof_308 minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 332 repository theorems
+ArithmeticProofFramework.BinaryForms.LeOfTendstoOfTendstoSqueezeZeroTheory.matrixIdentity_709 minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 132 repository theorems
+ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_5 minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 358 repository theorems
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14 minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 198 repository theorems
+ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 148 repository theorems
+ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLeLiminf minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 118 repository theorems
+OwnAbc.S07R6Frob.tendstoGtValuationBound_imported_deeper minus ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub,
+ ArithmeticProofFramework.BinaryForms.Data.onePointInfty,
+ ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12,
+ ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3]: 564 repository theorems
+ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.matrixBound_183: 1188; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.dataImageIdentity_2: 899 (own 60)
+  ArithmeticProofFramework.BinaryForms.Frobenius.starPos: 1 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_2: 30 (own 0)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.dataImageIdentity: 939 (own 101)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixIdentity_123: 755 (own 31)
+  ArithmeticProofFramework.BinaryForms.Data.finrankPos: 870 (own 21)
+ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.tendstoBound_9: 1177; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.continuousGtSum: 1154 (own 274)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.distLeAdd_15: 902 (own 22)
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_5: 1152; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.isClosedLeClosureSubsetLe_2: 887 (own 41)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.continuousInProof_16: 1089 (own 11)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.valueEqZero_29: 846 (own 1)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14: 958 (own 4)
+  ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.tendstoGtAtTop_13: 1094 (own 9)
+  ArithmeticProofFramework.L2Filtration.tendstoGeAtTop: 167 (own 0)
