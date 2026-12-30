@@ -67,7 +67,7 @@ says its finite-Galois-level argument runs "with no quaternionic realization of 
 - Both theories use the same two-axis Riemann–Roch shape: a product of adjusted widths minus a Hermitian energy.
 - SAC I takes the zeros as known and builds cohomology whose H¹-length is the energy at the zeros.
 - gln turns this around into a spectral (Hilbert–Pólya) form. H is spanned by rational-point classes. The energy is the Gram
-  form of those classes. The zeros appear as the spectrum of the flow on H, and RH follows from unitarity.
+  form of those classes. The zeros appear as the spectrum of the flow on H. My reading, not checked in the proofs: the flow being unitary is what puts them on a line.
 - In gln, the cup ω plus the quaternion J play the part that SAC I's |P(ρ)|² sum plays, with the ε-sign and
   4·Re(…) corrections.
 - This is the strongest shared design we have found between gln and the OpenAI release, but it is a comparison of
