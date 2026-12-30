@@ -222,3 +222,78 @@ Plain math: the lifting model is a **directional ultralimit T** together with a 
 
 Correction to round 2: "ultralimit plus weighted projective model" describes the structure, not where the weight is.
 "No classical source" holds only for the partners.
+
+---
+
+# Round 4 (Dec 30): rank invariance and the partner construction
+
+Lean in `own-abc/OwnAbc/S07R4Rank`, `S07R4Partner`. Memos are in `own-abc/step7-memos/round4/`.
+
+## Rank invariance `matrixConditionGtFinsuppSingle`: the 1,334 is one identity
+
+Ours (`S07R4Rank/Rank.lean`, each 0 beyond vocabulary): `rank_of` (R0), `transport_of`, `split_of` (R1),
+`moveLimit_of`, `hyperplaneSplit_of`, `oppositePair_of` (R2), assembled as `rank_of_leaves` from 14 named leaves.
+With release leaves plugged in: 4,400 (release 4,425); outside the spectral theorem 1,309 (release 1,334).
+
+- **1,100 of the 1,334 are one finite-level fact, `rowHaEq`**: the subspace filtration of a good rule does not depend
+  on the adapted basis. Every finite-level leaf (equivariance, square integrability, hyperplane split, opposite pair)
+  reaches it; their closures intersect in exactly that block.
+- Ours (`S07R4Rank/Core.lean`): `rowHaEq_of`, `boxRow_of`, assembled as `rowHaEq_of_leaves`. Plain math: Gaussian
+  elimination over Z/p^{j+1} plus three invariances of the box sum (unit scaling, shear, digit carry). With release
+  leaves: 4,132 (release 4,135), residue 0.
+- **932 of the 1,100 sit in one identity, `IsGoodRule.injectiveNotMemRange`**: G(E) ⊞ Off(E) = Ent(E) with
+  ⟨G, Off⟩ = 0, the equality case of a Pythagoras estimate (memo §4).
+- Budget of the 1,334: 932 in that identity, 168 in the rest of the core, 207 in limit-layer leaves outside the core
+  (FinAdd 88, FinOpp 82, Swap 57, USI 56, HypAt 46, AtTop 36, …), 25 replaced by our own elementary lemmas.
+- **Where it stops:** the digit-filtration calculus under the identity, not read: `spanRangeIdentity` 697,
+  `spanRange_5` 677, `matrixSpanRange` 636, `spanRangeIdentity_2` 565 (chain rule over digits), `matrixIdentity_74` 374,
+  `IsGoodRule.powEqFinrank` (129 own). Classical shadow: the entropy chain rule for the digits of a uniform variable.
+
+## Partner construction: `matrixBound_54` read, four layers ours
+
+Ours (`S07R4Partner/Partner.lean`, each 0 beyond vocabulary): `matrixBound_54_of`, `icoEqTop_of`, `icoGe_2_of`,
+`extremal_of`. With release leaves plugged in: 3,148 (release 3,153).
+
+Plain math (memo §2): the tail signature is the fibre at 0 of the Frobenius limit of the lines through e₀, read after
+an elementary modification along the rounded pair p^j·(f₀, h₀), with a phase θ. That Frobenius limit is Langer's strong
+HN filtration (track 37), the object of Brenner's HK slopes, Trivedi, and Han–Monsky's δ* in rank 2 with three points.
+The proof is three steps plus an inequality chase: **Cut** (`existsSubalgebraEndSubmoduleSystem`, projecting onto a cell
+balances the signature against every model), **Sig** (`icoEqTop`, the explicit signature meets all signature conditions),
+**Align** (`icoGe_2`, random-phase rounding averaged, then convergence at a fixed Frobenius level). The p^j rescaling with a
+phase resembles Monsky–Teixeira p-fractals; phase averaging is the standard random-shift argument.
+
+| leaf | closure | own |
+|---|---|---|
+| plane count `ResidueGeometry.finsuppEqAdd` | 2,078 | 222 |
+| phase averaging `zIdentityLeMul` | 1,352 | 175 |
+| fixed-level convergence `distGe_4` | 1,935 | 146 |
+| 15 small facts | 1,200 | 104 |
+| `elimInr` bound | 2,041 | 59 |
+| cut | 2,063 | 40 |
+
+Shared core (Frobenius limit plus cell evaluation) 1,759; `matrixBound_54` minus the core 1,394.
+
+- **The one inequality with no source we know: the plane count.** Over the p²+p+1 points and lines of PG(2,p),
+  (sum of squared line limits) − p·(sum of squared point radii) ≤ (iterated limit)². It makes the signature extremal.
+  It splits as `countImpl` (1,214: lower bound `finitePlaceLeInfinitePlace` 70 own, upper bound by degree recursion
+  `logHeightLeFinrank_3` 569 own) plus `lhsLeRhs` (863 outside `countImpl`, passing the count to Frobenius limits).
+- Still not read: private `stepLeReal_2` (blocks averaging), fixed-level cell approximation `submonoidEndBound_2` (1,232),
+  cut transfer `ComputableSizedCondition.finsuppEqAdd` (159 outside the core), and the other half of
+  `powBoundInProof_565` (`existsLimSig`, `existsDiagAct`, `matrixLeMul_5`).
+
+## Corrections to round 3
+
+- Rank invariance is "bookkeeping on top of equivariance" only in the limit layer; its weight is the basis-independence
+  fact `rowHaEq`. `appCone_2` is small (57); `moveSubgroupZModEq` and `linearMapIdentity_3` own only 12 and 18.
+- The "cells" in `matrixBound_54` are integer splittings of the mass system (apartments), not cell decompositions of P¹
+  or Farey cells. Its "1,290 own" was measured against siblings in `powBoundInProof_565`; its own assembly is 107.
+- "No classical source" for the partners narrows: the core object is Langer's strong HN filtration; the unsourced
+  piece is the PG(2,p) plane count.
+
+## Ranked residue after round 4
+
+1. **Plane count** `countImpl` (1,214) and its transfer `lhsLeRhs` (863). Next: `countImpl_of`.
+2. **The identity `injectiveNotMemRange`** (932). Next: `injectiveNotMemRange_of` with the span lemmas as hypotheses,
+   then read `spanRangeIdentity_2`.
+3. Other half of `powBoundInProof_565`; `submonoidEndBound_2`; `stepLeReal_2`.
+4. Bundle `sumCongrMatrixBound` (1,196); Witt nodes 11–14; box-sum degree estimate; tent lift, rounding, good-of-lift.

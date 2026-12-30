@@ -1,0 +1,105 @@
+OwnAbc.S07R4Rank.split_of: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.transport_of: release theorems cited directly 1: [ArithmeticProofFramework.RadialMetricAction.box.congr_simp]
+OwnAbc.S07R4Rank.rank_of: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.moveLimit_of: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.hyperplaneSplit_of: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.oppositePair_of: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.rank_of_leaves: release theorems cited directly 1: [ArithmeticProofFramework.RadialMetricAction.box.congr_simp]
+OwnAbc.S07R4Rank.actsBelow_eventually: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.mem_coord_eventually: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.tagBelow_eventually: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.tagSpace_le: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.coord_map_le: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.coord_map_eq: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.tagSpace_move: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.move_isLeft: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.tagBelow_move: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.coord_mono: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.actsBelow_mono: release theorems cited directly 0: []
+OwnAbc.S07R4Rank.rank_of_leaves: 451 repository theorems in closure, 749 reached by the statement's vocabulary, 6 beyond the vocabulary: [ArithmeticProofFramework.RadialMetricAction.box.congr_simp,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.Tag.move.eq_2,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.existsIsUnitFactorial.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.lowOnePoint.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.coordSubspace.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.hyperplaneFiltrationAt.eq_1]
+OwnAbc.S07R4Rank.rank_of: 447 repository theorems in closure, 749 reached by the statement's vocabulary, 2 beyond the vocabulary: [ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.Tag.move.eq_2,
+ ArithmeticProofFramework.ResidueGeometry.coordSubspace.eq_1]
+OwnAbc.S07R4Rank.transport_of: 403 repository theorems in closure, 402 reached by the statement's vocabulary, 1 beyond the vocabulary: [ArithmeticProofFramework.RadialMetricAction.box.congr_simp]
+OwnAbc.S07R4Rank.moveLimit_of: 444 repository theorems in closure, 748 reached by the statement's vocabulary, 2 beyond the vocabulary: [ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.existsIsUnitFactorial.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.lowOnePoint.eq_1]
+OwnAbc.S07R4Rank.hyperplaneSplit_of: 443 repository theorems in closure, 748 reached by the statement's vocabulary, 1 beyond the vocabulary: [ArithmeticProofFramework.ResidueGeometry.hyperplaneFiltrationAt.eq_1]
+OwnAbc.S07R4Rank.oppositePair_of: 442 repository theorems in closure, 748 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R4Rank.rank_imported: 4724 repository theorems (4404 without projections)
+ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.matrixConditionGtFinsuppSingle: 4745 repository theorems (4425 without projections)
+base size 5059
+OwnAbc.S07R4Rank.rank_imported: 4404 | outside base 1313
+OwnAbc.S07R4Rank.liftBelow_imp: 17 | outside base 17
+OwnAbc.S07R4Rank.finiteMove_imp: 4153 | outside base 1118
+OwnAbc.S07R4Rank.subspaceUSI_imp: 4196 | outside base 1158
+OwnAbc.S07R4Rank.hyperplaneAt_imp: 4183 | outside base 1148
+OwnAbc.S07R4Rank.finiteAdditive_imp: 4225 | outside base 1190
+OwnAbc.S07R4Rank.finiteOpposite_imp: 4219 | outside base 1184
+OwnAbc.S07R4Rank.botIsBox_imp: 4140 | outside base 1105
+OwnAbc.S07R4Rank.lowEventually_imp: 422 | outside base 11
+OwnAbc.S07R4Rank.embedAct_imp: 90 | outside base 1
+OwnAbc.S07R4Rank.embedBox_imp: 1231 | outside base 31
+OwnAbc.S07R4Rank.oppositeLimit_imp: 1242 | outside base 39
+OwnAbc.S07R4Rank.oppositeSwap_imp: 1312 | outside base 57
+OwnAbc.S07R4Rank.coneFunctorial_imp: 520 | outside base 2
+OwnAbc.S07R4Rank.zeroColumn_imp: 69 | outside base 0
+OwnAbc.S07R4Rank.rank_imported: 4404; outside base 1313; residue outside base ∪ leaves 5: [ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.Tag.move.eq_2,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.existsIsUnitFactorial.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.lowOnePoint.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.toLinearMapInProof,
+ ArithmeticProofFramework.ResidueGeometry.coordSubspace.eq_1]
+OwnAbc.S07R4Rank.liftBelow_imp: 17 | outside base 17 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.finiteMove_imp: 4153 | outside base 1118 | own (outside base ∪ others) 5
+OwnAbc.S07R4Rank.subspaceUSI_imp: 4196 | outside base 1158 | own (outside base ∪ others) 1
+OwnAbc.S07R4Rank.hyperplaneAt_imp: 4183 | outside base 1148 | own (outside base ∪ others) 12
+OwnAbc.S07R4Rank.finiteAdditive_imp: 4225 | outside base 1190 | own (outside base ∪ others) 3
+OwnAbc.S07R4Rank.finiteOpposite_imp: 4219 | outside base 1184 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.botIsBox_imp: 4140 | outside base 1105 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.lowEventually_imp: 422 | outside base 11 | own (outside base ∪ others) 2
+OwnAbc.S07R4Rank.embedAct_imp: 90 | outside base 1 | own (outside base ∪ others) 1
+OwnAbc.S07R4Rank.embedBox_imp: 1231 | outside base 31 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.oppositeLimit_imp: 1242 | outside base 39 | own (outside base ∪ others) 7
+OwnAbc.S07R4Rank.oppositeSwap_imp: 1312 | outside base 57 | own (outside base ∪ others) 57
+OwnAbc.S07R4Rank.coneFunctorial_imp: 520 | outside base 2 | own (outside base ∪ others) 2
+OwnAbc.S07R4Rank.zeroColumn_imp: 69 | outside base 0 | own (outside base ∪ others) 0
+base size 6161
+OwnAbc.S07R4Rank.rank_imported: 4404 | outside base 211
+OwnAbc.S07R4Rank.liftBelow_imp: 17 | outside base 0
+OwnAbc.S07R4Rank.finiteMove_imp: 4153 | outside base 16
+OwnAbc.S07R4Rank.subspaceUSI_imp: 4196 | outside base 56
+OwnAbc.S07R4Rank.hyperplaneAt_imp: 4183 | outside base 46
+OwnAbc.S07R4Rank.finiteAdditive_imp: 4225 | outside base 88
+OwnAbc.S07R4Rank.finiteOpposite_imp: 4219 | outside base 82
+OwnAbc.S07R4Rank.botIsBox_imp: 4140 | outside base 3
+OwnAbc.S07R4Rank.lowEventually_imp: 422 | outside base 10
+OwnAbc.S07R4Rank.embedAct_imp: 90 | outside base 1
+OwnAbc.S07R4Rank.embedBox_imp: 1231 | outside base 29
+OwnAbc.S07R4Rank.oppositeLimit_imp: 1242 | outside base 36
+OwnAbc.S07R4Rank.oppositeSwap_imp: 1312 | outside base 57
+OwnAbc.S07R4Rank.rank_imported: 4404; outside base 211; residue outside base ∪ leaves 5: [ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.Tag.move.eq_2,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.existsIsUnitFactorial.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.lowOnePoint.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.SupportedEqSpanSingleSupportSingleTheory.toLinearMapInProof,
+ ArithmeticProofFramework.ResidueGeometry.coordSubspace.eq_1]
+OwnAbc.S07R4Rank.liftBelow_imp: 17 | outside base 0 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.finiteMove_imp: 4153 | outside base 16 | own (outside base ∪ others) 5
+OwnAbc.S07R4Rank.subspaceUSI_imp: 4196 | outside base 56 | own (outside base ∪ others) 1
+OwnAbc.S07R4Rank.hyperplaneAt_imp: 4183 | outside base 46 | own (outside base ∪ others) 12
+OwnAbc.S07R4Rank.finiteAdditive_imp: 4225 | outside base 88 | own (outside base ∪ others) 3
+OwnAbc.S07R4Rank.finiteOpposite_imp: 4219 | outside base 82 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.botIsBox_imp: 4140 | outside base 3 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.lowEventually_imp: 422 | outside base 10 | own (outside base ∪ others) 2
+OwnAbc.S07R4Rank.embedAct_imp: 90 | outside base 1 | own (outside base ∪ others) 1
+OwnAbc.S07R4Rank.embedBox_imp: 1231 | outside base 29 | own (outside base ∪ others) 0
+OwnAbc.S07R4Rank.oppositeLimit_imp: 1242 | outside base 36 | own (outside base ∪ others) 7
+OwnAbc.S07R4Rank.oppositeSwap_imp: 1312 | outside base 57 | own (outside base ∪ others) 57
+OwnAbc.S07R4Rank.coneFunctorial_imp: 520 | outside base 2 | own (outside base ∪ others) 2
+OwnAbc.S07R4Rank.zeroColumn_imp: 69 | outside base 0 | own (outside base ∪ others) 0
+
+real	11m43.287s
+user	11m43.322s
+sys	0m1.363s
