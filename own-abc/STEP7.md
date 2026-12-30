@@ -428,6 +428,15 @@ are: averaging lemma (Avg/Ort 155), renaming bookkeeping (~130), CancelSteps (14
 other round-5 leaves (digit flats 79, opposite 89, digit measure 118) still reach the release chain separately.
 Next: CancelSteps from the chain law at lifts; reroute `entropyFlat`/`digitOpposite` through `Orth`; averaging lemma.
 
+## Gaussian groundwork round G2 (`S07G1/Lift`, `Flats`): the Gaussian law at lifts is ours
+
+Memo `step7-memos/gaussian-g2/gaussian-g2-memo.md`. Ours (0 cited, 0 beyond vocabulary): `pairing_chain`
+(= `matrixIdentity_249`, chain law at a lift gives a bivariate Gaussian tail, pairing 0), `cancel_lift`
+(= `valuationBound_40`), `cancelSteps_of` (= `comapBound`), `orthFacts_of`, `digitFacts_of`, `entropyFlat_of`
+(= `zModStrictBound`), `digitFlat_of` (= `PrimeDigitModel.flat`); flat construction kept as leaves `FlatOf`, `ModelFlat`.
+Count: digit orthogonality 608 → 506; Pythagoras 912 → 910. The release chain law now enters Pythagoras only through
+`DigitOpposite` (208, `matrixSpanRange`) and `DigitMeasureLog` (130, `D.m = logMeasure`).
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
