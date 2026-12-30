@@ -40,6 +40,7 @@ transcribed onto the step-generated subspaces of `A`:
 | E1: Δ^im(t, S) = 0 if st = 1 | `Own.globalDefect_eq_zero_of_leftInverse` | 0 | 42 |
 | E2, subadditive: Δ(st,S) ≤ Δ(s,tS) + Δ(t,S) | `Own.globalDefect_mul_le` | 0 | exact identity: 57 |
 | Schmidt law | `Own.schmidt_law_own` | 0 | old `schmidt_law`: 74 |
+| 6.B submodularity with defect | `Own.submodularity_own` (`SubmodOwn.lean`) | 0 | `degBoundInProof`: 382 |
 
 Proof of the core lemma: rank 0 gives rel(Y, πo) = 0 (finite, ≤ rel(o, πo) = |ι|), so Y ≤ πo by strictness; purity
 gives Y = πY, so Y ≤ πⁿo for all n (π is monotone on C because, after adding a ball, it is a shift, an order
@@ -49,7 +50,7 @@ the statement's own constants already reach (67, the same for every statement he
 `ArithmeticGaussianGeometry` is built with proofs); structure-field projections count as axioms. The strict
 `#audit_ours` counts (vocabulary and projections included) are in `own-audit-output.txt`. Standard axioms.
 
-Not redone: the exact E2 identity with its kernel term; 6.A, 6.B, the nine estimates; `top_le` (deg ⊤ = 0).
+Not redone: the exact E2 identity with its kernel term; 6.A, the nine estimates; `top_le` (deg ⊤ = 0, needs F(0) = 0 from the Gaussian chain law).
 
 Files: `Step6Map/SchmidtLaw.lean`, `Step6Map/Existence.lean`, `Step6Map/Check.lean` (+ `check-output.txt`),
 `Step6Map/AuditRun.lean` (+ `audit-output.txt`, the `#audit_ours` lists), `Step6Map/E1E2Own.lean`,

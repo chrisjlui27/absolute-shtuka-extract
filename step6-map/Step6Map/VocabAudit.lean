@@ -1,5 +1,5 @@
 import OwnAbc.Audit
-import Step6Map.SchmidtOwn
+import Step6Map.SubmodOwn
 
 open Lean Meta Elab Command
 
@@ -46,3 +46,6 @@ elab "#audit_beyond " ids:ident* : command => do
     logInfo m!"{c}: {all.size} repository theorems (projections excluded), {voc.size} reached by the statement's vocabulary, {extra.size} beyond it: {(extra.qsort (·.toString < ·.toString)).toList}"
 
 #audit_beyond Step6Map.Own.realize_bot Step6Map.Own.realize_map_of_leftInverse Step6Map.Own.globalDefect_eq_zero_of_leftInverse Step6Map.Own.localDefect_mul_le Step6Map.Own.globalDefect_mul_le Step6Map.Own.schmidt_law_own Step6Map.schmidt_law ArithmeticProofFramework.MatrixDegreeCalculus.globalImageDefect_eq_zero_of_leftInverse ArithmeticProofFramework.MatrixDegreeCalculus.globalImageDefect_comp_add_restrictedKernel
+
+#audit_beyond Step6Map.Own.submodularity_own ArithmeticProofFramework.MatrixDegreeCalculus.degBoundInProof
+#print axioms Step6Map.Own.submodularity_own
