@@ -1,0 +1,91 @@
+# S07R3Level audit summary (runs 1-4; run 5 appended when done). Sizes = release theorems beyond the statement's vocabulary.
+## level-run1.txt
+OwnAbc.S07R3Level.leRfl26_of: closure 35975 constants; repository non-theorem constants 30; repository theorems 3
+OwnAbc.S07R3Level.leRflCast_of: closure 28983 constants; repository non-theorem constants 26; repository theorems 3
+OwnAbc.S07R3Level.leRfl26': 24 repository theorems in closure, 980 vocab, 22 beyond
+OwnAbc.S07R3Level.leRflCast': 22 repository theorems in closure, 980 vocab, 20 beyond
+ExplicitBounds.polynomialZMod: 23 repository theorems in closure, 1 vocab, 22 beyond
+ExplicitBounds.pushNotInProof_5: 21 repository theorems in closure, 1 vocab, 20 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.leRfl_26: 2372 repository theorems in closure, 980 vocab, 1545 beyond
+ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes: 2438 repository theorems in closure, 980 vocab, 1611 beyond
+OwnAbc.S07R3Level.leRflHyPrimes': 1214 repository theorems in closure, 980 vocab, 727 beyond
+depends on axioms: [propext, Classical.choice, Quot.sound]
+## level-run2.txt
+OwnAbc.S07R3Level.Calc.part11: 190 repository theorems in closure, 980 vocab, 0 beyond
+OwnAbc.S07R3Level.Calc.mono_of: 200 repository theorems in closure, 980 vocab, 9 beyond
+OwnAbc.S07R3Level.Calc.smul_of: 233 repository theorems in closure, 980 vocab, 23 beyond
+OwnAbc.S07R3Level.Calc.valEMembership_of: 190 repository theorems in closure, 980 vocab, 0 beyond
+OwnAbc.S07R3Level.Calc.succBoxMem_of: 1096 repository theorems in closure, 980 vocab, 503 beyond
+OwnAbc.S07R3Level.Calc.levelConditionGeMul_of: 738 repository theorems in closure, 980 vocab, 276 beyond
+OwnAbc.S07R3Level.Calc.distLevel_of: 264 repository theorems in closure, 980 vocab, 17 beyond
+OwnAbc.S07R3Level.Calc.levelConditionIff_of: 192 repository theorems in closure, 980 vocab, 2 beyond
+OwnAbc.S07R3Level.Calc.levelCond_of: 370 repository theorems in closure, 981 vocab, 39 beyond
+OwnAbc.S07R3Level.Calc.mono': 200 repository theorems in closure, 980 vocab, 9 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.mono: 2447 repository theorems in closure, 980 vocab, 1620 beyond
+OwnAbc.S07R3Level.Calc.smul': 268 repository theorems in closure, 980 vocab, 57 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.smul: 2440 repository theorems in closure, 980 vocab, 1613 beyond
+OwnAbc.S07R3Level.Calc.valEMembership': 196 repository theorems in closure, 980 vocab, 6 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.valEMembership: 2439 repository theorems in closure, 980 vocab, 1612 beyond
+OwnAbc.S07R3Level.Calc.succBoxMem': 1174 repository theorems in closure, 980 vocab, 569 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.succBoxMem: 2898 repository theorems in closure, 980 vocab, 1937 beyond
+OwnAbc.S07R3Level.Calc.levelConditionGeMul': 744 repository theorems in closure, 980 vocab, 281 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.levelConditionGeMul: 2440 repository theorems in closure, 980 vocab, 1613 beyond
+OwnAbc.S07R3Level.Calc.distLevel': 676 repository theorems in closure, 980 vocab, 220 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.distLevel: 2455 repository theorems in closure, 980 vocab, 1628 beyond
+OwnAbc.S07R3Level.Calc.levelInProof3': 206 repository theorems in closure, 980 vocab, 186 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.levelInProof_3: 2445 repository theorems in closure, 980 vocab, 1618 beyond
+OwnAbc.S07R3Level.Calc.levelConditionIff': 222 repository theorems in closure, 980 vocab, 31 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.levelConditionIff_2: 2441 repository theorems in closure, 980 vocab, 1614 beyond
+OwnAbc.S07R3Level.Calc.levelCond_release: 2516 repository theorems in closure, 981 vocab, 1630 beyond
+OwnAbc.S07R3Level.Calc.levelCond': 409 repository theorems in closure, 981 vocab, 77 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.levelLog: 2762 repository theorems in closure, 980 vocab, 1787 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.depInProof_89: 2460 repository theorems in closure, 981 vocab, 1632 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.logLeLogFinrank: 2956 repository theorems in closure, 981 vocab, 1980 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: 3376 repository theorems in closure, 981 vocab, 2398 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15: 3248 repository theorems in closure, 981 vocab, 2270 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.levelLevelCondition: 2643 repository theorems in closure, 981 vocab, 1744 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.levelLog [subst 1, block 0]: 1563 repository theorems in closure, 980 vocab, 926 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.depInProof_89 [subst 1, block 0]: 1236 repository theorems in closure, 981 vocab, 748 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.logLeLogFinrank [subst 1, block 0]: 1765 repository theorems in closure, 981 vocab, 1120 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11 [subst 1, block 0]: 3373 repository theorems in closure, 981 vocab, 2395 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15 [subst 1, block 0]: 2372 repository theorems in closure, 981 vocab, 1525 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.levelLevelCondition [subst 1, block 0]: 1440 repository theorems in closure, 981 vocab, 879 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.levelLog [subst 9, block 0]: 1501 repository theorems in closure, 980 vocab, 864 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.depInProof_89 [subst 9, block 0]: 1236 repository theorems in closure, 981 vocab, 748 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.logLeLogFinrank [subst 9, block 0]: 1492 repository theorems in closure, 981 vocab, 852 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11 [subst 9, block 0]: 3369 repository theorems in closure, 981 vocab, 2391 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15 [subst 9, block 0]: 2370 repository theorems in closure, 981 vocab, 1523 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.levelLevelCondition [subst 9, block 0]: 1109 repository theorems in closure, 981 vocab, 560 beyond
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+## level-run3.txt
+OwnAbc.S07R3Level.Calc.lawLocSubMass': 1368 repository theorems in closure, 980 vocab, 747 beyond
+ExplicitBounds.DependsOnRenamingTheory.lawLocSubMass: 1371 repository theorems in closure, 980 vocab, 750 beyond
+OwnAbc.S07R3Level.Calc.leRflZMod_of: 216 repository theorems in closure, 980 vocab, 6 beyond
+OwnAbc.S07R3Level.Calc.submoduleCondition9_of: 210 repository theorems in closure, 980 vocab, 0 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11 [subst 10, block 0]: 3366 repository theorems in closure, 981 vocab, 2388 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11 [subst 10, block 1]: 2500 repository theorems in closure, 981 vocab, 1653 beyond
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+## level-run4.txt
+OwnAbc.S07R3Level.Calc.renameToRingHom_of: 190 repository theorems in closure, 980 vocab, 0 beyond
+OwnAbc.S07R3Level.Calc.renameToRingHom': 213 repository theorems in closure, 980 vocab, 22 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.renameToRingHom: 2439 repository theorems in closure, 980 vocab, 1612 beyond
+OwnAbc.S07R3Level.Calc.valuationLeSize_of: 746 repository theorems in closure, 980 vocab, 284 beyond
+OwnAbc.S07R3Level.Calc.valuationLeSize': 752 repository theorems in closure, 980 vocab, 289 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.valuationLeSize: 2448 repository theorems in closure, 980 vocab, 1621 beyond
+OwnAbc.S07R3Level.Calc.levelInProof_of: 210 repository theorems in closure, 980 vocab, 0 beyond
+OwnAbc.S07R3Level.Calc.levelInProof': 392 repository theorems in closure, 980 vocab, 181 beyond
+ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.levelInProof: 3001 repository theorems in closure, 980 vocab, 2040 beyond
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11 [subst 13, block 0]: 3366 repository theorems in closure, 981 vocab, 2388 beyond
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+depends on axioms: [propext, Classical.choice, Quot.sound]
+## level-run5.txt: killed (see file)
