@@ -446,6 +446,14 @@ kept as leaves `OppositeFrom` 277, `AdditiveFrom` 187, `MeasureFrom` 436. Pythag
 its closure no longer contains `HasGaussianChainLaw.algebraMapMapRingHom`. Remaining 738 is non-Gaussian: averaging,
 renaming, box-sum constructions, and the digit-measure argument (self-similarity + Weyl).
 
+## Gaussian groundwork round G4 (`S07G1/MeasOwn`, `AvgOwn`): digit measure and averaging lemma ours
+
+Memo `step7-memos/gaussian-g4/gaussian-g4-memo.md`. Ours (0 cited, 0 beyond vocabulary): `mass_of`, `selfSim_of`,
+`measure_log_of`, `digitMeasureLog_of'` (= `measureIdentity_2`: mass + self-similarity under `μ ↦ √2μ mod p` + Weyl
+uniqueness), `rNonpos_own`, `nonpos_of` (= `valueNonpos_21`), `avg_of` (= `valueEqZero_304`), `ort_of` (= `matrixEqZero_31`).
+Pythagoras 738 → 735; residue by leaf: two-embedding existence `Embed` 286, box-sum opposite construction 141,
+weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts 29, lift paths 27, rest small.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
