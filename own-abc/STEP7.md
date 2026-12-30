@@ -490,3 +490,47 @@ Overlap: the Lipschitz pieces have essentially 0 outside the HN trio; this layer
 3. Density `existsIsAlgebraicEval` 121, `distLeAdd_34` 120, `distLeAdd_24` 21; Frobenius one step `matrixIdentity_252`
    (`valuationBoundEqMul` 369 own); Frobenius stepwise inclusion `famIdentity_21` 40.
 4. Gaussian groundwork (other thread); earlier residue (rounds 4–6).
+
+---
+
+# Round 8 (Dec 30): the parabolic weight by its explicit formula, and `subLeGen`
+
+Lean in `own-abc/OwnAbc/S07R8Phi/Phi.lean` (74 theorems, each 0 beyond vocabulary). Memo in `own-abc/step7-memos/round8/`.
+
+## Φ' by the McShane formula
+
+The release's extension (read in `genLeMul`'s proof) is McShane's: Φ_lat(s,z)(x) = inf over (f, 𝔟) of
+w_f(𝔟) + |z|·√rd(x, gen_f 𝔟); the cone weight is its integrated degree. Ours: `phiLat_lip` (the Lipschitz bound, no
+hypothesis: if the terms are unbounded below Φ' ≡ 0), `phiLat_gen`/`phiLat_genCond` (values on generators and the full
+`GenCondition_4`, from an explicit hypothesis `GenCompat`, which is also necessary), `genCond_unique_of` →
+`latEq_of`/`coneEq_of` (Φ' = Φ by density of generators, `genBound_4`). All round-7 layers restated for Φ':
+`phi_subLeDist_5/7/14`, `phi_isAdmissibleEqRange`, `phi_matrixIdentity_709`.
+
+- **Statement vocabulary: Φ 828 → Φ' 479.** The 479 left is the objects themselves (lattice 317, weights 258, cone 405).
+- **Closures with release leaves do not move** (`phi_subLeDist_5/7` 1,132, `_14` 959, `_709` 866): every consumer uses
+  the values on generators, and for Φ' those are exactly the compatibility. The 348 are no longer hidden in a `choose`;
+  they are one named hypothesis, `GenCompat` = `subLeGen`.
+
+## The compatibility `subLeGen`: q-jet asymptotics
+
+Ours: `subLeGen_of`/`subLeGen_deep_of` = `lifts_of` (`pullAt_of`, `pullWeight_of`; Mathlib-only `up_down_of`,
+`coords_up_of`, `coords_ne_of`) + `sameLevel_of` + `famLip_of` (replaces `SaturatedFamily.subLeMatrix`: the
+quadrilateral inequality for one-step jet filtrations) with `famQLim_of` (replaces `tendstoGtMatrix_3`: truncation plus
+Cauchy, via `jetLip_of`, `pairLip_of`, `arith_lim_of`, `approx_lim_of`) and `pullWeight_of_jets` (replaces `pullEqMul`).
+Sizes with release leaves: `subLeGen` 824 → 800 (beyond vocabulary 345 → 321); `subLeMatrix` 661 → 649;
+`exists_liftImpl` 705 → 695; `tendstoGtMatrix_3` 635 → 645 (our route uses the jet-rank and pairing leaves).
+
+Lifting and same-level are bookkeeping (≤ 2 outside vocabulary each). The real leaves (outside the 479): jet
+stabilisation `SaturatedFamily.matrixIdentity_699` 112; jet rank `ComapEqTruncTheory.mulIdentity_17` 47 (186 own);
+pull-jets `pullEqStep` 160 own; truncations converge `tendstoGtDist_2` 25; quadrilateral `matrixLeDist_3` 18.
+
+## Corrections to round 7
+
+- The McShane redefinition removes the ~828 floor from *statements*, not from closures with release leaves.
+- `subLeGen`'s content is the q-jet asymptotics, not lifting.
+
+## Ranked residue after round 8
+
+1. q-jet asymptotics: jet stabilisation `matrixIdentity_699`, jet rank `mulIdentity_17`, pull-jets `pullEqStep`.
+2. The 479 object vocabulary (would need redefining the lattice instance on `submonoidEnd_2`).
+3. Level-0 facts and density (round 7 items 2–3); Gaussian groundwork (other thread); earlier residue.
