@@ -161,5 +161,10 @@ Sums, worked out further (Dec 31, 05:10 UTC):
   multiplicative monotone `φ`, but the valuation's `add` axiom (`val(S+T) ≤ max + val GHZ_2`) needs `φ(F⊕F') ≤
   φ(F)+φ(F')`, which only the additive structure provides.
 
-Size estimate: sums ≈ 600 lines; rank function and amplification ≈ 300; compactness and Zorn ≈ 400 (Mathlib's
+**Done in Lean (Dec 31, 06:20 UTC):** `S09DualProd` (`loose_exact`, `loose_prod`), `S09DualBlock` (`loose_block`),
+`S09DualWord` (`dsum`, patterns, `blockEquiv`, `extM`, `loose_fin`), `S09DualSum` (`loose_dsum`), `S09DualSumMem`
+(`per_power`: approximations of every `F^{⊗m}`, `m ≤ n`, at error `e^{-Cn}`; **`mem_dsum`**: `F ≲ T, F' ≲ T' ⇒
+F ⊕ F' ≲ T ⊕ T'` for integral nonzero `T, T'` and integral `F'`). 0 release theorems.
+
+Size estimate (before the sums were done): sums ≈ 600 lines; rank function and amplification ≈ 300; compactness and Zorn ≈ 400 (Mathlib's
 Tychonoff and Zorn); valuation step ≈ 300. Several sessions.
