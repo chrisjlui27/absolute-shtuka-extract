@@ -1,5 +1,5 @@
 import OwnAbc.S07G1.Assemble12
-import OwnAbc.S07G1.EntOwn
+import OwnAbc.S07G1.AddOwn
 import OwnAbc.S07G1.PPathOwn
 
 /-! # Gaussian groundwork G7: Pythagoras with the probability leaves proved from scratch (measurement) -/
@@ -23,7 +23,7 @@ theorem leaves_g4 : Leaves where
   ri := OwnAbc.S07G1.Gauss.radInt_imp
   bn := boxNorm_imp
   ao := OwnAbc.S07G1.PPathOwn.addOn_own
-  pa := OwnAbc.S07G1.Gauss.profAdd_imp
+  pa := OwnAbc.S07G1.AddOwn.profAdd_own
   sp := OwnAbc.S07G1.PPathOwn.spread_own
   rt := root_imp
   mv := OwnAbc.S07G1.Pair.moveF_imp

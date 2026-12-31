@@ -480,6 +480,14 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
   vocabulary ~20 reached ~108 times; partition-path filtration calculus). Single leaves now give 0–3 each. The next
   drop needs the PartitionPaths filtration calculus owned as a unit.
 
+## Gaussian groundwork G8 (partition-path toolkit as one unit; S07G1/FiltOwn, ProfOwn, EntOwn, AddOwn, Assemble13; memo step7-memos/gaussian-g8/)
+
+* Ours (0/0): filtration calculus (move, support, renamings, step paths, disjoint and finite sums) swapped into all
+  copies; entropy profiles (quantiles, Cauchy–Schwarz, lift path, one-step profile, kernel entropy = Shannon,
+  additivity over disjoint blocks via product cubes and quantile laws).
+* Pythagoras 700 → 613; partition-path share 309 → 222. The remaining share is renaming vocabulary, keyed variables
+  and independence/range lemmas behind the copied flat/opposite proofs.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
