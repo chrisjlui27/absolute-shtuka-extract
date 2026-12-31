@@ -826,3 +826,59 @@ needed. (3) `ConePairCof`'s arithmetic input costs 1 beyond vocabulary; the rest
 3. Small: `comapSym` 4, `jetCoord`/`coordIdentity` 7, one-step integral leaves, `chart_r16` 55.
 4. The two round-16 files are parallel branches; merging them into one composite is bookkeeping.
 5. Gaussian groundwork (other thread); 479 object vocabulary; rounds 4–6 residue.
+
+---
+
+# Round 17 (Dec 31): the evaluation exact sequence, cone leaves, and the merged composite
+
+Lean in `own-abc/OwnAbc/S07R17Eval`, `S07R17Cone` (the latter merges both round-16 halves). Memos in
+`own-abc/step7-memos/round17/`. All new layers cite 0 release theorems under the strict check (except `geoSpec_r17`,
+which cites the definition of `geodesicPoint`); 0 beyond vocabulary up to equation lemmas. Axioms propext,
+Classical.choice, Quot.sound.
+
+## EvalSplit proved outright; the Gram theory's arithmetic is ours
+
+`EvalSplit` 103/102 → 1/0 (`evalSplit17`), no hypotheses: over K the sequence 0 → K^e → K^{e+1} → K → 0 (multiply by
+ℓ_p, evaluate at p) is split exact (`splitMat17_of`: ℓ_p·r + s·ev_p = 1); the splitting carries to W-valued forms, so
+ker ev = im ℓ in any submodule system (`kerIm17_of` 91/24 → 1/0) and ℓ is injective (`lmulBot17_of`); rank–nullity from
+the structure fields `rel_add`, `rel_inf`, `rel_map`. `RankNull`, `SupVal` now ours. **`MeetRankLim` 70/0** (release
+190/120). `ConstFilt` 285 → 282/0 (`constFilt17_of`; only `SymInv` left, free under consumers); `JetConstPi` 210/127 →
+99/16; own constant filtration `constF17`; `FibLim` 415/152 → 300/37 (nothing arithmetic left).
+
+## Cone leaves and density
+
+`jetSuper` 424/26 → 398/0; `jetBox` 459/40 → 433/14 (`ShiftPairL`, `PiPair`); `oneStepInt`, `botZero`, `finTail` → 0
+beyond; `jetCoord` 103/36 → 79/12 (`SymRow` = `matrixEqDet_17`); `finApprox`/`avgApprox` 475/70 → 422/17; `densePairs`,
+`isAdmissibleEqRange` ~500/86 → 447/33; `rangeStrictBound_3` 484 → 429. JetSuper and JetBox are generic CAT(0)-cone
+facts from the defining property of geodesic points.
+
+## Consumers (merged, release leaves plugged in; closure / beyond vocabulary)
+
+| consumer | release | round 16 (best half) | round 17 |
+|---|---|---|---|
+| `phi_subLeDist_5/7` | 1,152 | 922/443 | 861/382 (Cone file); 948 (Eval file) |
+| `phi_subLeDist_14` | 959 | 612/125 | 599/112 |
+| `matrixBound_3` | 690 | 403/120 | 384/101 |
+| `addBound_8` | 806 | 668/224 (merged) | 615/171 (Cone); 656 (Eval) |
+
+The two round-17 files are again parallel; their gains are complementary.
+
+## Flags: what is left is mostly definitions, not proofs
+
+1. **Vocabulary effect.** Of `phi_subLeDist_5/7`'s ~382 beyond vocabulary, ~150–170 is the CAT(0) geodesic theory reached
+   through `⊞₂`, which is not in phi's statement; `jetSuper`/`jetBox` are 0 beyond their own vocabulary. No further leaf
+   proof can remove it; only widening phi's statement vocabulary (or reporting per leaf) does.
+2. **Release definitions.** Most of the remaining names under the consumers sit inside release *definitions*: e.g. the
+   release jet filtration `SaturatedFiltration.supportMemIdeal`, whose well-formedness proof alone brings 113 names
+   (including the release EvalSplit and `constIdentity` chains). The lever is our own jet filtration (same steps, our
+   field proofs), which means restating `JetGeneric`, `JetNorm`, `JetGram`, `FiltLim`, `QLim`: a refactor, not a new leaf.
+3. Larger own pieces left: `rescale_r16` (235 own; all of `satMixed`/`subLeDist`'s 163), `qLim_r16` (133), `constW_r16`.
+
+## Ranked residue after round 17
+
+1. Decide the measurement convention for the consumers (flag 1).
+2. Own jet filtration refactor (flag 2); `rescale_r16`, `qLim_r16`.
+3. Small: `ShiftPairL`, `PiPair`, `SymRow`, `SymInv`, L² pairing facts at `Unit`; merge the two round-17 files.
+4. Outside this branch: Gaussian groundwork (other thread); rounds 4–6 residue (other half of `powBoundInProof_565`,
+   `submonoidEndBound_2`, `stepLeReal_2`, bundle `sumCongrMatrixBound`, Witt nodes 11–14, box-sum degree estimate, tent
+   lift, rounding).
