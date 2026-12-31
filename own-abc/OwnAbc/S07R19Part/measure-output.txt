@@ -1,0 +1,89 @@
+@SubDegLowFlagData.existsNullCondition_3 : ∀ {K : Type} [inst : Field K] {p : ℕ} [inst_1 : Fact (Nat.Prime p)]
+  (O : FamIsClosedIInterData K ↥(eventuallyFixingGL p)) (Q : SubDegLowFlagData O.a),
+  Q.AtTopHQCondition →
+    ∃ O' d P,
+      (∀ (v : FpSpace p), v ≠ 0 → P.F v = d.linearMapIff (Q.F v)) ∧
+        ∀ (G : PointHyperplaneModel O.a), Q.AtTopCondition_3 G → ∃ G', d.NullCondition G G' ∧ G'.Compatible P
+core ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54]: 3153
+  ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: closure 1457; outside core 680
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: closure 2715; outside core 646
+  ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: closure 1365; outside core 623
+  ArithmeticProofFramework.ResidueGeometry.logBound_8: closure 573; outside core 255
+  union outside core 884; shared by ≥ 2: 554; in all: 227
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 541
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 541
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.logBound_8: 234
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound / ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 540
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound / ArithmeticProofFramework.ResidueGeometry.logBound_8: 229
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3 / ArithmeticProofFramework.ResidueGeometry.logBound_8: 228
+  own ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: 130
+  own ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 101
+  own ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 80
+  own ArithmeticProofFramework.ResidueGeometry.logBound_8: 19
+core ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54, ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub, ArithmeticProofFramework.ResidueGeometry.existsSubGtCls]: 3655
+  ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: closure 1457; outside core 178
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: closure 2715; outside core 145
+  ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: closure 1365; outside core 122
+  ArithmeticProofFramework.ResidueGeometry.logBound_8: closure 573; outside core 28
+  union outside core 382; shared by ≥ 2: 52; in all: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 40
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 40
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.logBound_8: 7
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound / ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 39
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound / ArithmeticProofFramework.ResidueGeometry.logBound_8: 3
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3 / ArithmeticProofFramework.ResidueGeometry.logBound_8: 2
+  own ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: 130
+  own ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 101
+  own ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 80
+  own ArithmeticProofFramework.ResidueGeometry.logBound_8: 19
+core ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54, ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub, ArithmeticProofFramework.ResidueGeometry.existsSubGtCls, ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565]: 3940
+  ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: closure 1457; outside core 114
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: closure 2715; outside core 39
+  ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: closure 1365; outside core 82
+  ArithmeticProofFramework.ResidueGeometry.logBound_8: closure 573; outside core 8
+  union outside core 237; shared by ≥ 2: 5; in all: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 3
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5 / ArithmeticProofFramework.ResidueGeometry.logBound_8: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound / ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound / ArithmeticProofFramework.ResidueGeometry.logBound_8: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3 / ArithmeticProofFramework.ResidueGeometry.logBound_8: 0
+  own ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: 110
+  own ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 35
+  own ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 80
+  own ArithmeticProofFramework.ResidueGeometry.logBound_8: 7
+shared block outside core: 554
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: covers 503 of shared; outside core 503; reached by 3
+  ArithmeticProofFramework.ResidueGeometry.DistLeCoePosTheory.existsZModFix: covers 502 of shared; outside core 502; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: covers 501 of shared; outside core 501; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.ultrafilterLeAtTop: covers 489 of shared; outside core 489; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.ultrafilterLeAtTop_2: covers 488 of shared; outside core 488; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.lamGtTopGt: covers 298 of shared; outside core 298; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.topGtClsGt: covers 236 of shared; outside core 236; reached by 3
+  ArithmeticProofFramework.ResidueGeometry.existsSubGtCls: covers 198 of shared; outside core 198; reached by 2
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.appGtGt_2: covers 192 of shared; outside core 192; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.subGt: covers 146 of shared; outside core 146; reached by 4
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsLimUniv: covers 145 of shared; outside core 145; reached by 4
+  ArithmeticProofFramework.UltrafilterLeNhdsLimTheory.surjectiveEqRel: covers 141 of shared; outside core 141; reached by 4
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.distGe: covers 136 of shared; outside core 136; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.topGt_4: covers 131 of shared; outside core 131; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.stepStrictBound: covers 117 of shared; outside core 117; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.powGt_52: covers 116 of shared; outside core 116; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentityLeTotalGt_2: covers 114 of shared; outside core 114; reached by 3
+  ArithmeticProofFramework.MeasuredSubmoduleSystem.surjectiveEqRel: covers 113 of shared; outside core 113; reached by 4
+  ArithmeticProofFramework.RelAddEdistTheory.surjectiveEqRel: covers 112 of shared; outside core 112; reached by 4
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentityLeTotalGt: covers 111 of shared; outside core 111; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.subEqApp: covers 103 of shared; outside core 103; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.matrixIdentity_124: covers 103 of shared; outside core 103; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.stepIdentity_70: covers 102 of shared; outside core 102; reached by 3
+  ArithmeticProofFramework.AppSubTheory.subEqApp: covers 102 of shared; outside core 102; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepConditionIdentity_4: covers 101 of shared; outside core 101; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepCondition_8: covers 99 of shared; outside core 99; reached by 3
+  ArithmeticProofFramework.AppSubTheory.stepCondition_8: covers 98 of shared; outside core 98; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixIdentity_371: covers 97 of shared; outside core 97; reached by 3
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixIdentity_335: covers 96 of shared; outside core 96; reached by 3
+  ArithmeticProofFramework.AppSubTheory.isComplInProof_3: covers 95 of shared; outside core 95; reached by 3
+
+real	9m32.262s
+user	9m30.376s
+sys	0m1.711s

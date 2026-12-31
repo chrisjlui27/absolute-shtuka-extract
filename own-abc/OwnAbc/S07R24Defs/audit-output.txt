@@ -1,0 +1,434 @@
+=== lake env lean own-abc/OwnAbc/S07R24Defs/Jet.lean ===
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6408:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6410:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6629:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6631:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6703:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6703:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6704:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:6704:32: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9340:49: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9341:64: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9344:45: warning: `if_true` has been deprecated: Use `ite_true` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9856:11: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9856:35: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9857:11: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9857:48: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9877:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9880:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9902:90: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9905:36: warning: `if_false` has been deprecated: Use `ite_false` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:9936:45: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:10070:17: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:10812:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:10816:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:10973:4: warning: Unused tactic linter: `change radius _ ^ 2 = radius _ ^ 2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11009:4: warning: Unused tactic linter: `change radius _ ^ 2 = radius _ ^ 2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11605:55: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11606:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11619:58: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11620:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11659:86: warning: `if_true` has been deprecated: Use `ite_true` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11743:4: warning: Unused tactic linter: `change
+  arithmeticAction M.W (linearMulMatrix p.2 (-p.1) e) (arithmeticAction M.W r x) = x` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11981:25: warning: `if_true` has been deprecated: Use `ite_true` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11982:25: warning: `if_false` has been deprecated: Use `ite_false` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:11972:33: warning: This simp argument is unused:
+  ite_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ι, (Fin.castSucc_lt_last _).ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:12326:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/user/absolute-shtuka-extract/own-abc/OwnAbc/S07R24Defs/Jet.lean:12328:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+OwnAbc.S07R17Cone.addBound_8_r17: closure 615; vocabulary 444; beyond vocabulary 171
+OwnAbc.S07R24Defs.addBound_8_m24: closure 597; vocabulary 444; beyond vocabulary 153
+OwnAbc.S07R24Defs.addBound_8_j24: closure 554; vocabulary 444; beyond vocabulary 110
+OwnAbc.S07R17Cone.subLeDist_r17m: closure 446; vocabulary 283; beyond vocabulary 163
+OwnAbc.S07R24Defs.subLeDist_m24: closure 438; vocabulary 283; beyond vocabulary 155
+OwnAbc.S07R24Defs.subLeDist_j24: closure 382; vocabulary 283; beyond vocabulary 99
+OwnAbc.S07R17Cone.phi_subLeDist_5_r17: closure 861; vocabulary 479; beyond vocabulary 382
+OwnAbc.S07R24Defs.phi_subLeDist_5_m24: closure 851; vocabulary 479; beyond vocabulary 372
+OwnAbc.S07R24Defs.phi_subLeDist_5_j24: closure 812; vocabulary 479; beyond vocabulary 333
+OwnAbc.S07R17Cone.phi_subLeDist_7_r17: closure 861; vocabulary 479; beyond vocabulary 382
+OwnAbc.S07R24Defs.phi_subLeDist_7_m24: closure 851; vocabulary 479; beyond vocabulary 372
+OwnAbc.S07R24Defs.phi_subLeDist_7_j24: closure 812; vocabulary 479; beyond vocabulary 333
+OwnAbc.S07R17Cone.phi_subLeDist_14_r17: closure 599; vocabulary 487; beyond vocabulary 112
+OwnAbc.S07R24Defs.phi_subLeDist_14_m24: closure 591; vocabulary 487; beyond vocabulary 104
+OwnAbc.S07R24Defs.phi_subLeDist_14_j24: closure 538; vocabulary 487; beyond vocabulary 51
+OwnAbc.S07R24Defs.tendstoGtAtTop_33_j24: closure 428; vocabulary 393; beyond vocabulary 35
+OwnAbc.S07R24Defs.qLim_m24: closure 428; vocabulary 393; beyond vocabulary 35
+OwnAbc.S07R24Defs.addBound_8_m24: 597; outside ∪: 43: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.natDegreeNeEval,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.chartIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_19,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.constIdentity,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.elimIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAndSelf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixIdentity_708,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.monotoneGtTrunc,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_670,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLeOne,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powerSeriesIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.tendstoGtAtTop_23,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncLe,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.algebraMapInProof_7,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constIdentity,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constIdentity_3,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoSubmoduleSystemLe_2,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.stepGt_21,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.addIdentity_104,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtComapSubmodule,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtMatrix,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.matrixEqComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.matrixEqOne_3,
+ ArithmeticProofFramework.BinaryForms.matrixIdentity_16,
+ ArithmeticProofFramework.BinaryForms.matrixInProof_66.eq_1,
+ ArithmeticProofFramework.BinaryForms.submoduleSystemSub_5,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleEqBot_4,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.xMemSub]
+OwnAbc.S07R24Defs.addBound_8_j24: 554; outside ∪: 0: []
+OwnAbc.S07R24Defs.subLeDist_m24: 438; outside ∪: 56: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.natDegreeNeEval,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.chartIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_19,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.constIdentity,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.elimIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAndSelf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixIdentity_708,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.monotoneGtTrunc,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_670,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLeOne,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powerSeriesIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.tendstoGtAtTop_23,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncLe,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.algebraMapInProof_7,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constIdentity,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constIdentity_3,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoSubmoduleSystemLe_2,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.stepGt_21,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.addIdentity_104,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtComapSubmodule,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtMatrix,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.matrixEqComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixEqOne_3,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixIdentity_16,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixIdentity_35,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixIdentity_38,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixEqAdd,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixEqPow,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixIdentity,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixNeZero_2,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.natDegreeLeN,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.natDegreeLeOne_2,
+ ArithmeticProofFramework.BinaryForms.matrixEqOne_3,
+ ArithmeticProofFramework.BinaryForms.matrixIdentity_16,
+ ArithmeticProofFramework.BinaryForms.matrixInProof_66.eq_1,
+ ArithmeticProofFramework.BinaryForms.matrixNeZero_2,
+ ArithmeticProofFramework.BinaryForms.submoduleSystemSub_5,
+ ArithmeticProofFramework.BinaryForms.symPowMatrix.eq_1,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleEqBot_4,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.xMemSub]
+OwnAbc.S07R24Defs.subLeDist_j24: 382; outside ∪: 0: []
+OwnAbc.S07R24Defs.phi_subLeDist_14_m24: 591; outside ∪: 53: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.chartIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_19,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.constIdentity,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.elimIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAndSelf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixIdentity_708,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.monotoneGtTrunc,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_670,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powerSeriesIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.tendstoGtAtTop_23,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncLe,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.algebraMapInProof_7,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constIdentity,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoSubmoduleSystemLe_2,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.stepGt_21,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.addIdentity_104,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtComapSubmodule,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtMatrix,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.matrixEqComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixEqOne_3,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixIdentity_16,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixIdentity_35,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixIdentity_38,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixEqAdd,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixEqPow,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixIdentity,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixMatrixIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.matrixNeZero_2,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.natDegreeLeN,
+ ArithmeticProofFramework.BinaryForms.ValInjValAddNatTheory.natDegreeLeOne_2,
+ ArithmeticProofFramework.BinaryForms.matrixEqOne_3,
+ ArithmeticProofFramework.BinaryForms.matrixIdentity_16,
+ ArithmeticProofFramework.BinaryForms.matrixInProof_66.eq_1,
+ ArithmeticProofFramework.BinaryForms.matrixNeZero_2,
+ ArithmeticProofFramework.BinaryForms.submoduleSystemSub_5,
+ ArithmeticProofFramework.BinaryForms.symPowMatrix.eq_1,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleEqBot_4,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.xMemSub]
+OwnAbc.S07R24Defs.phi_subLeDist_5_m24: 851; outside ∪: 39: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.polynomialMvPolynomial_16,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.chartIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_5,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqMatrix,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqSub_3,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_19,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.constIdentity,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.elimIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.famGtComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffAndSelf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixIdentity_708,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.monotoneGtTrunc,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_670,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powerSeriesIdentity_4,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.tendstoGtAtTop_23,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncIdentity_4,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.algebraMapInProof_7,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constIdentity,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.iSupMonoSubmoduleSystemLe_2,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.stepGt_21,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.addIdentity_104,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtComapSubmodule,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.famGtMatrix,
+ ArithmeticProofFramework.BinaryForms.ValCastSuccValSuccTheory.matrixEqComapSubmodule_2,
+ ArithmeticProofFramework.BinaryForms.matrixEqOne_3,
+ ArithmeticProofFramework.BinaryForms.matrixIdentity_16,
+ ArithmeticProofFramework.BinaryForms.matrixInProof_66.eq_1,
+ ArithmeticProofFramework.BinaryForms.submoduleSystemSub_5,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleEqBot_4,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.xMemSub]
+OwnAbc.S07R24Defs.phi_subLeDist_5_j24: 812; outside ∪: 0: []
+users (0):
+OwnAbc.S07R24Defs.jetF: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetAnti: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetLeft: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetLow: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetHigh: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetF_eq: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetF_step: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.botValJ: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.botValJ_eq: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.qLimJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.filtLayerJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.filtLimJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetNormJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetGramJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.constJetJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.constGramJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetGenericJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.jetDistJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.satMixedJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.satLeftGJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.satLeftJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.satMixedT_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.satSuperGJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.satSuperJ_of: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.phiPair_of: release theorems cited directly 82: [ArithmeticProofFramework.BinaryForms.CofiniteLatticeTheory.cofiniteEq,
+ ArithmeticProofFramework.BinaryForms.CofiniteLatticeTheory.isGLBInProof,
+ ArithmeticProofFramework.BinaryForms.CofiniteLatticeTheory.tendstoGtCofinite,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.aEqB_9,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eqZeroOrPosSubsingletonLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.matrixEqDet_17,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullBound,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullEqSum_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.pullIdentity_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.truncLe,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.mul,
+ ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.submonoidEndIdentity_8,
+ ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.stepConstEqSubmonoidEnd,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.HasFiniteDegree.algebraicIndependentAlgebraic,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.HasFiniteDegree.degreeOfLeN,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqS,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqZero,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.drop,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullIdentity_2,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.pullIdentity_3,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.tendstoGtAtTop_21,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.valueNonneg_33,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixTendstoNhdsUniqueEq,
+ ArithmeticProofFramework.BinaryForms.matrixIdentity_142,
+ ArithmeticProofFramework.BinaryForms.stepExactsGt,
+ ArithmeticProofFramework.BinaryForms.subEqTop,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd.distBound_21,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd.matrixLintegralCongrEq,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd.orderHomClassMonoEq,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.aevalEqEval_2,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_2,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_8,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.iffSubBoundMonotone,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.subEqTop_4,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.submonoidEndEqBot,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.submonoidEndEqTop,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.tendstoGt_2,
+ ArithmeticProofFramework.BinaryForms.sumIdentity_7,
+ ArithmeticProofFramework.CompleteRankLattice.infLeInfLeftRelBoundEq,
+ ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_6,
+ ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_7,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.comapSubmoduleSel,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemEqSum,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.constEqZero_9,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqAdd_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.evalIffEqMul_6,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.measureIdentity_33,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.measureIdentity_35,
+ ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.integrableEqStep_5,
+ ArithmeticProofFramework.L2Filtration.botEqZero,
+ ArithmeticProofFramework.L2Filtration.distBound_35,
+ ArithmeticProofFramework.L2Filtration.distIdentity_19,
+ ArithmeticProofFramework.L2Filtration.iccMembership_6,
+ ArithmeticProofFramework.L2Filtration.integrableEqStep,
+ ArithmeticProofFramework.L2Filtration.integrableGtStep_2,
+ ArithmeticProofFramework.L2Filtration.jointRankMeasure_Ici_prod_Ici,
+ ArithmeticProofFramework.L2Filtration.matrixIdentity_29,
+ ArithmeticProofFramework.L2Filtration.matrixIdentity_33,
+ ArithmeticProofFramework.L2Filtration.measurableSndEq,
+ ArithmeticProofFramework.L2Filtration.measureIdentity,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_12,
+ ArithmeticProofFramework.L2Filtration.memLpGtMeasure,
+ ArithmeticProofFramework.L2Filtration.memLpGtMeasure_2,
+ ArithmeticProofFramework.L2Filtration.memLpInProof,
+ ArithmeticProofFramework.L2Filtration.rankMeasure_univ,
+ ArithmeticProofFramework.L2Filtration.stepIdentityApplyIteEq,
+ ArithmeticProofFramework.L2Filtration.stepIdentity_30,
+ ArithmeticProofFramework.L2Filtration.subLeDist_25,
+ ArithmeticProofFramework.L2Filtration.tendstoGeAtTop,
+ ArithmeticProofFramework.L2Filtration.topIdentity_3,
+ ArithmeticProofFramework.RadialMetricAction.boxIdentity,
+ ArithmeticProofFramework.RadialMetricAction.matrixIdentity_4,
+ ArithmeticProofFramework.RadialMetricAction.xIdentity,
+ ArithmeticProofFramework.ResidueGeometry.LeOfTendstoOfTendstoSqueezeZeroTheory.negOneSmulNegNeZeroEq,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity_2,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIff,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.monotoneSetoid,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.sIdentity_2]
+'OwnAbc.S07R24Defs.jetF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.jetF_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.jetGenericJ_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.addBound_8_j24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.subLeDist_j24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.phi_subLeDist_5_j24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.phi_subLeDist_7_j24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.phi_subLeDist_14_j24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.tendstoGtAtTop_33_j24' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	4m6.626s
+user	5m33.217s
+sys	0m4.786s
+
+=== lake env lean own-abc/OwnAbc/S07R24Defs/Graded.lean ===
+core 3153
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: 1140 (outside core 482) → blocked 1140 (outside core 482); removed 0: []
+OwnAbc.S07R19Opp.existsSub_imp_all: 1140 (outside core 482) → blocked 1140 (outside core 482); removed 0: []
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3915 (outside core 762) → blocked 3915 (outside core 762); removed 0: []
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4211 (outside core 1058) → blocked 4211 (outside core 1058); removed 0: []
+core 3153
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: 1131 (outside core 474) → blocked 1131 (outside core 474); removed 0: []
+OwnAbc.S07R19Opp.existsSub_imp_all: 1131 (outside core 474) → blocked 1131 (outside core 474); removed 0: []
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3907 (outside core 754) → blocked 3907 (outside core 754); removed 0: []
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4206 (outside core 1053) → blocked 4206 (outside core 1053); removed 0: []
+OwnAbc.S07R24Defs.surjEqRelJ: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.completeImageJ: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.quotRelJ: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.congrJ: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.relSqueezeJ: release theorems cited directly 0: []
+OwnAbc.S07R24Defs.surjEqRelJ: closure 1; vocabulary 1; beyond vocabulary 0
+OwnAbc.S07R24Defs.surjEqRel_imp: closure 118; vocabulary 1; beyond vocabulary 117
+ArithmeticProofFramework.RelAddEdistTheory.surjectiveEqRel: closure 153; vocabulary 1; beyond vocabulary 152
+ArithmeticProofFramework.MeasuredSubmoduleSystem.surjectiveEqRel: closure 154; vocabulary 1; beyond vocabulary 153
+ArithmeticProofFramework.SubmoduleSystem.surjectiveIff: closure 118; vocabulary 1; beyond vocabulary 117
+core 3153
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: 1140 (outside core 482) → blocked 1047 (outside core 394); removed 93: [ArithmeticProofFramework.ElimCompMapPullTheory.Le.congr, ArithmeticProofFramework.ElimCompMapPullTheory.Le.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.Le.elim, ArithmeticProofFramework.ElimCompMapPullTheory.Le.pullInProof, ArithmeticProofFramework.ElimCompMapPullTheory.Le.relBound_17, ArithmeticProofFramework.ElimCompMapPullTheory.Le.trans, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.elimInrLtDepth, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.injectiveElimBound, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.natDegreeIdentity.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.pre.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.rangeSubsetElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.subringElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.appIff, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_123, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_25, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapIdentity_26, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapSubmoduleEqComap_3, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.directSumSubmodulesMatrixEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffComapIdentitySubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffSubmoduleMapLeIffLeComap, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.infEqLeftLe, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.linearMapEqSub, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.rangeGt, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqBot_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_21, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subIff_50, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveApp, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveInProof_24, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveSubmoduleEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.φ.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjErase, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjInProof_60, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.insertUpdate, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.mvPolynomialNeAeval_2, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.valuationCondition_3, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.aevalIdentity_74, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.depthInProof_13, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.mono, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.natDegreeIdentity, ArithmeticProofFramework.ElimCompMapPullTheory.addIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.aevalAevalEqEvalEval, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionBound_2, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionEqComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionIdentity_61, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqComap_4, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqS, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqSel_2, ArithmeticProofFramework.ElimCompMapPullTheory.conj.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.conjBound, ArithmeticProofFramework.ElimCompMapPullTheory.conjInProof_49, ArithmeticProofFramework.ElimCompMapPullTheory.depEqConstantCoeff, ArithmeticProofFramework.ElimCompMapPullTheory.directSumSubmodulesIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.inj, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.injEq, ArithmeticProofFramework.ElimCompMapPullTheory.elimInrEqInjective, ArithmeticProofFramework.ElimCompMapPullTheory.evalIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.frameIff, ArithmeticProofFramework.ElimCompMapPullTheory.iffHformComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.iffIff_9, ArithmeticProofFramework.ElimCompMapPullTheory.iffInterIdentityInterSelf, ArithmeticProofFramework.ElimCompMapPullTheory.infInfComm, ArithmeticProofFramework.ElimCompMapPullTheory.isUnitEqFinsupp, ArithmeticProofFramework.ElimCompMapPullTheory.liftEqPull, ArithmeticProofFramework.ElimCompMapPullTheory.liftIdentity_14, ArithmeticProofFramework.ElimCompMapPullTheory.mvPolynomialIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.polynomialNeNum, ArithmeticProofFramework.ElimCompMapPullTheory.pullComap, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_20, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_9, ArithmeticProofFramework.ElimCompMapPullTheory.pullInProof_4, ArithmeticProofFramework.ElimCompMapPullTheory.sLeT_5, ArithmeticProofFramework.ElimCompMapPullTheory.submoduleMonoEq, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.mono, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.pullOfLe, ArithmeticProofFramework.ElimCompMapPullTheory.subringInf, ArithmeticProofFramework.ElimCompMapPullTheory.subringPull, ArithmeticProofFramework.ElimCompMapPullTheory.subringTop]
+OwnAbc.S07R19Opp.existsSub_imp_all: 1140 (outside core 482) → blocked 1047 (outside core 394); removed 93: [ArithmeticProofFramework.ElimCompMapPullTheory.Le.congr, ArithmeticProofFramework.ElimCompMapPullTheory.Le.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.Le.elim, ArithmeticProofFramework.ElimCompMapPullTheory.Le.pullInProof, ArithmeticProofFramework.ElimCompMapPullTheory.Le.relBound_17, ArithmeticProofFramework.ElimCompMapPullTheory.Le.trans, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.elimInrLtDepth, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.injectiveElimBound, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.natDegreeIdentity.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.pre.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.rangeSubsetElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.subringElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.appIff, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_123, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_25, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapIdentity_26, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapSubmoduleEqComap_3, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.directSumSubmodulesMatrixEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffComapIdentitySubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffSubmoduleMapLeIffLeComap, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.infEqLeftLe, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.linearMapEqSub, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.rangeGt, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqBot_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_21, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subIff_50, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveApp, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveInProof_24, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveSubmoduleEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.φ.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjErase, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjInProof_60, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.insertUpdate, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.mvPolynomialNeAeval_2, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.valuationCondition_3, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.aevalIdentity_74, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.depthInProof_13, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.mono, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.natDegreeIdentity, ArithmeticProofFramework.ElimCompMapPullTheory.addIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.aevalAevalEqEvalEval, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionBound_2, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionEqComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionIdentity_61, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqComap_4, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqS, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqSel_2, ArithmeticProofFramework.ElimCompMapPullTheory.conj.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.conjBound, ArithmeticProofFramework.ElimCompMapPullTheory.conjInProof_49, ArithmeticProofFramework.ElimCompMapPullTheory.depEqConstantCoeff, ArithmeticProofFramework.ElimCompMapPullTheory.directSumSubmodulesIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.inj, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.injEq, ArithmeticProofFramework.ElimCompMapPullTheory.elimInrEqInjective, ArithmeticProofFramework.ElimCompMapPullTheory.evalIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.frameIff, ArithmeticProofFramework.ElimCompMapPullTheory.iffHformComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.iffIff_9, ArithmeticProofFramework.ElimCompMapPullTheory.iffInterIdentityInterSelf, ArithmeticProofFramework.ElimCompMapPullTheory.infInfComm, ArithmeticProofFramework.ElimCompMapPullTheory.isUnitEqFinsupp, ArithmeticProofFramework.ElimCompMapPullTheory.liftEqPull, ArithmeticProofFramework.ElimCompMapPullTheory.liftIdentity_14, ArithmeticProofFramework.ElimCompMapPullTheory.mvPolynomialIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.polynomialNeNum, ArithmeticProofFramework.ElimCompMapPullTheory.pullComap, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_20, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_9, ArithmeticProofFramework.ElimCompMapPullTheory.pullInProof_4, ArithmeticProofFramework.ElimCompMapPullTheory.sLeT_5, ArithmeticProofFramework.ElimCompMapPullTheory.submoduleMonoEq, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.mono, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.pullOfLe, ArithmeticProofFramework.ElimCompMapPullTheory.subringInf, ArithmeticProofFramework.ElimCompMapPullTheory.subringPull, ArithmeticProofFramework.ElimCompMapPullTheory.subringTop]
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3915 (outside core 762) → blocked 3827 (outside core 674); removed 88: [ArithmeticProofFramework.ElimCompMapPullTheory.Le.congr, ArithmeticProofFramework.ElimCompMapPullTheory.Le.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.Le.elim, ArithmeticProofFramework.ElimCompMapPullTheory.Le.pullInProof, ArithmeticProofFramework.ElimCompMapPullTheory.Le.relBound_17, ArithmeticProofFramework.ElimCompMapPullTheory.Le.trans, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.elimInrLtDepth, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.injectiveElimBound, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.natDegreeIdentity.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.pre.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.rangeSubsetElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.subringElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.appIff, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_123, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_25, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapIdentity_26, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapSubmoduleEqComap_3, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.directSumSubmodulesMatrixEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffComapIdentitySubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffSubmoduleMapLeIffLeComap, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.infEqLeftLe, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.linearMapEqSub, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.rangeGt, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqBot_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_21, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subIff_50, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveApp, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveInProof_24, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveSubmoduleEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.φ.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjErase, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjInProof_60, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.insertUpdate, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.mvPolynomialNeAeval_2, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.valuationCondition_3, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.aevalIdentity_74, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.depthInProof_13, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.mono, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.natDegreeIdentity, ArithmeticProofFramework.ElimCompMapPullTheory.addIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.aevalAevalEqEvalEval, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionBound_2, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionEqComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionIdentity_61, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqComap_4, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqS, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqSel_2, ArithmeticProofFramework.ElimCompMapPullTheory.conj.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.conjBound, ArithmeticProofFramework.ElimCompMapPullTheory.conjInProof_49, ArithmeticProofFramework.ElimCompMapPullTheory.depEqConstantCoeff, ArithmeticProofFramework.ElimCompMapPullTheory.directSumSubmodulesIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.inj, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.injEq, ArithmeticProofFramework.ElimCompMapPullTheory.elimInrEqInjective, ArithmeticProofFramework.ElimCompMapPullTheory.evalIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.frameIff, ArithmeticProofFramework.ElimCompMapPullTheory.iffHformComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.iffIff_9, ArithmeticProofFramework.ElimCompMapPullTheory.iffInterIdentityInterSelf, ArithmeticProofFramework.ElimCompMapPullTheory.infInfComm, ArithmeticProofFramework.ElimCompMapPullTheory.isUnitEqFinsupp, ArithmeticProofFramework.ElimCompMapPullTheory.liftEqPull, ArithmeticProofFramework.ElimCompMapPullTheory.liftIdentity_14, ArithmeticProofFramework.ElimCompMapPullTheory.mvPolynomialIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.polynomialNeNum, ArithmeticProofFramework.ElimCompMapPullTheory.pullComap, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_20, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_9, ArithmeticProofFramework.ElimCompMapPullTheory.pullInProof_4, ArithmeticProofFramework.ElimCompMapPullTheory.sLeT_5, ArithmeticProofFramework.ElimCompMapPullTheory.submoduleMonoEq, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.mono, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.pullOfLe, ArithmeticProofFramework.ElimCompMapPullTheory.subringInf, ArithmeticProofFramework.ElimCompMapPullTheory.subringPull, ArithmeticProofFramework.ElimCompMapPullTheory.subringTop]
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4211 (outside core 1058) → blocked 4124 (outside core 971); removed 87: [ArithmeticProofFramework.ElimCompMapPullTheory.Le.congr, ArithmeticProofFramework.ElimCompMapPullTheory.Le.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.Le.elim, ArithmeticProofFramework.ElimCompMapPullTheory.Le.pullInProof, ArithmeticProofFramework.ElimCompMapPullTheory.Le.relBound_17, ArithmeticProofFramework.ElimCompMapPullTheory.Le.trans, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.elimInrLtDepth, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.injectiveElimBound, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.natDegreeIdentity.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.pre.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.rangeSubsetElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubElimInrDepthData.subringElimInr, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.appIff, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_123, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.arithmeticActionIdentity_25, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapIdentity_26, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.comapSubmoduleEqComap_3, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.directSumSubmodulesMatrixEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffComapIdentitySubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.iffSubmoduleMapLeIffLeComap, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.infEqLeftLe, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.linearMapEqSub, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.rangeGt, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqBot_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_20, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subEqTop_21, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.subIff_50, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveApp, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveInProof_24, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.surjectiveSubmoduleEq, ArithmeticProofFramework.ElimCompMapPullTheory.SubmoduleSystemSubSubmoduleData.φ.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjErase, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.conjInProof_60, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.insertUpdate, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.mvPolynomialNeAeval_2, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationCondition.valuationCondition_3, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.aevalIdentity_74, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.depthInProof_13, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.mono, ArithmeticProofFramework.ElimCompMapPullTheory.ValuationConditionConjCondition.natDegreeIdentity, ArithmeticProofFramework.ElimCompMapPullTheory.addIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.aevalAevalEqEvalEval, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionBound_2, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionEqComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.arithmeticActionIdentity_61, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqComap_4, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqS, ArithmeticProofFramework.ElimCompMapPullTheory.comapSubmoduleEqSel_2, ArithmeticProofFramework.ElimCompMapPullTheory.conj.eq_1, ArithmeticProofFramework.ElimCompMapPullTheory.conjBound, ArithmeticProofFramework.ElimCompMapPullTheory.conjInProof_49, ArithmeticProofFramework.ElimCompMapPullTheory.depEqConstantCoeff, ArithmeticProofFramework.ElimCompMapPullTheory.directSumSubmodulesIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.inj, ArithmeticProofFramework.ElimCompMapPullTheory.elimInr.elimBound.injEq, ArithmeticProofFramework.ElimCompMapPullTheory.elimInrEqInjective, ArithmeticProofFramework.ElimCompMapPullTheory.evalIdentity_16, ArithmeticProofFramework.ElimCompMapPullTheory.frameIff, ArithmeticProofFramework.ElimCompMapPullTheory.iffHformComapSubmodule, ArithmeticProofFramework.ElimCompMapPullTheory.iffIff_9, ArithmeticProofFramework.ElimCompMapPullTheory.iffInterIdentityInterSelf, ArithmeticProofFramework.ElimCompMapPullTheory.infInfComm, ArithmeticProofFramework.ElimCompMapPullTheory.isUnitEqFinsupp, ArithmeticProofFramework.ElimCompMapPullTheory.liftEqPull, ArithmeticProofFramework.ElimCompMapPullTheory.liftIdentity_14, ArithmeticProofFramework.ElimCompMapPullTheory.mvPolynomialIdentity_11, ArithmeticProofFramework.ElimCompMapPullTheory.polynomialNeNum, ArithmeticProofFramework.ElimCompMapPullTheory.pullComap, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_20, ArithmeticProofFramework.ElimCompMapPullTheory.pullIdentity_9, ArithmeticProofFramework.ElimCompMapPullTheory.pullInProof_4, ArithmeticProofFramework.ElimCompMapPullTheory.sLeT_5, ArithmeticProofFramework.ElimCompMapPullTheory.submoduleMonoEq, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.degreeOfLeN, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.mono, ArithmeticProofFramework.ElimCompMapPullTheory.subringInProof_3.pullOfLe, ArithmeticProofFramework.ElimCompMapPullTheory.subringInf, ArithmeticProofFramework.ElimCompMapPullTheory.subringPull, ArithmeticProofFramework.ElimCompMapPullTheory.subringTop]
+core 3153
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: 1140 (outside core 482) → blocked 1075 (outside core 431); removed 65: [ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.finrankBoundBound_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_19, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_23, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.comapSubmoduleBound_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.directSumSubmodulesIdentity_12, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.liftIffLiftIdentityLe, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemBound, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemIff_2, ArithmeticProofFramework.FiniteMassSubmoduleSystem.relEqSub, ArithmeticProofFramework.MapRelIffMapInfTheory.arithmeticActionIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqA_3, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqSel, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleIff_6, ArithmeticProofFramework.MapRelIffMapInfTheory.detEqFromCols.eq_1, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_2, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_8, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIffInl_2, ArithmeticProofFramework.MapRelIffMapInfTheory.iffIffSubSub, ArithmeticProofFramework.MapRelIffMapInfTheory.iffSub_5, ArithmeticProofFramework.MapRelIffMapInfTheory.leTopSubIdentityLe, ArithmeticProofFramework.MapRelIffMapInfTheory.monotoneSubLe, ArithmeticProofFramework.MapRelIffMapInfTheory.relEqSub_3, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_45, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_57, ArithmeticProofFramework.MapRelIffMapInfTheory.selEqOne_2, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentityBotLeLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.subLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subSupLeSupLe, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_3, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_4, ArithmeticProofFramework.MapRelIffMapInfTheory.xIdentity_36, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relEqCard_2, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_10, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_12, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_21, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_31, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_32, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_6, ArithmeticProofFramework.RelAddEdistTheory.relEqCard_2, ArithmeticProofFramework.SubmoduleSystem.Sub.algebraMapEqI, ArithmeticProofFramework.SubmoduleSystem.Sub.arithmeticActionSumMemLe, ArithmeticProofFramework.SubmoduleSystem.Sub.comapEqV, ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleEqBot, ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity, ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity_3, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesBound, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_3, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_5, ArithmeticProofFramework.SubmoduleSystem.Sub.leInfInfLeLeftLe, ArithmeticProofFramework.SubmoduleSystem.Sub.monoIdentity, ArithmeticProofFramework.SubmoduleSystem.Sub.subDirectSumSubmodules, ArithmeticProofFramework.SubmoduleSystem.Sub.subIff_3, ArithmeticProofFramework.SubmoduleSystem.comapGtSubmodule, ArithmeticProofFramework.SubmoduleSystem.supLeSupRightInfLeInfRightLe, ArithmeticProofFramework.arithmeticActionIdentity, ArithmeticProofFramework.arithmeticActionIdentity_4, ArithmeticProofFramework.oneIdentity_6]
+OwnAbc.S07R19Opp.existsSub_imp_all: 1140 (outside core 482) → blocked 1075 (outside core 431); removed 65: [ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.finrankBoundBound_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_19, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_23, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.comapSubmoduleBound_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.directSumSubmodulesIdentity_12, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.liftIffLiftIdentityLe, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemBound, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemIff_2, ArithmeticProofFramework.FiniteMassSubmoduleSystem.relEqSub, ArithmeticProofFramework.MapRelIffMapInfTheory.arithmeticActionIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqA_3, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqSel, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleIff_6, ArithmeticProofFramework.MapRelIffMapInfTheory.detEqFromCols.eq_1, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_2, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_8, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIffInl_2, ArithmeticProofFramework.MapRelIffMapInfTheory.iffIffSubSub, ArithmeticProofFramework.MapRelIffMapInfTheory.iffSub_5, ArithmeticProofFramework.MapRelIffMapInfTheory.leTopSubIdentityLe, ArithmeticProofFramework.MapRelIffMapInfTheory.monotoneSubLe, ArithmeticProofFramework.MapRelIffMapInfTheory.relEqSub_3, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_45, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_57, ArithmeticProofFramework.MapRelIffMapInfTheory.selEqOne_2, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentityBotLeLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.subLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subSupLeSupLe, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_3, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_4, ArithmeticProofFramework.MapRelIffMapInfTheory.xIdentity_36, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relEqCard_2, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_10, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_12, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_21, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_31, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_32, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_6, ArithmeticProofFramework.RelAddEdistTheory.relEqCard_2, ArithmeticProofFramework.SubmoduleSystem.Sub.algebraMapEqI, ArithmeticProofFramework.SubmoduleSystem.Sub.arithmeticActionSumMemLe, ArithmeticProofFramework.SubmoduleSystem.Sub.comapEqV, ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleEqBot, ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity, ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity_3, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesBound, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_3, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_5, ArithmeticProofFramework.SubmoduleSystem.Sub.leInfInfLeLeftLe, ArithmeticProofFramework.SubmoduleSystem.Sub.monoIdentity, ArithmeticProofFramework.SubmoduleSystem.Sub.subDirectSumSubmodules, ArithmeticProofFramework.SubmoduleSystem.Sub.subIff_3, ArithmeticProofFramework.SubmoduleSystem.comapGtSubmodule, ArithmeticProofFramework.SubmoduleSystem.supLeSupRightInfLeInfRightLe, ArithmeticProofFramework.arithmeticActionIdentity, ArithmeticProofFramework.arithmeticActionIdentity_4, ArithmeticProofFramework.oneIdentity_6]
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3915 (outside core 762) → blocked 3864 (outside core 711); removed 51: [ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.finrankBoundBound_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_19, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_23, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.comapSubmoduleBound_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.directSumSubmodulesIdentity_12, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.liftIffLiftIdentityLe, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemBound, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemIff_2, ArithmeticProofFramework.MapRelIffMapInfTheory.arithmeticActionIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqA_3, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqSel, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleIff_6, ArithmeticProofFramework.MapRelIffMapInfTheory.detEqFromCols.eq_1, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_2, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_8, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIffInl_2, ArithmeticProofFramework.MapRelIffMapInfTheory.iffIffSubSub, ArithmeticProofFramework.MapRelIffMapInfTheory.iffSub_5, ArithmeticProofFramework.MapRelIffMapInfTheory.leTopSubIdentityLe, ArithmeticProofFramework.MapRelIffMapInfTheory.monotoneSubLe, ArithmeticProofFramework.MapRelIffMapInfTheory.relEqSub_3, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_45, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_57, ArithmeticProofFramework.MapRelIffMapInfTheory.selEqOne_2, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentityBotLeLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.subLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subSupLeSupLe, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_3, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_4, ArithmeticProofFramework.MapRelIffMapInfTheory.xIdentity_36, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relEqCard_2, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_10, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_21, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_31, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_32, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_6, ArithmeticProofFramework.RelAddEdistTheory.relEqCard_2, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesBound, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_3, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_5, ArithmeticProofFramework.SubmoduleSystem.comapGtSubmodule, ArithmeticProofFramework.SubmoduleSystem.supLeSupRightInfLeInfRightLe, ArithmeticProofFramework.oneIdentity_6]
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4211 (outside core 1058) → blocked 4160 (outside core 1007); removed 51: [ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.finrankBoundBound_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_19, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_23, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_3, ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.comapSubmoduleBound_4, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.directSumSubmodulesIdentity_12, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.liftIffLiftIdentityLe, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemBound, ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemIff_2, ArithmeticProofFramework.MapRelIffMapInfTheory.arithmeticActionIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqA_3, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleEqSel, ArithmeticProofFramework.MapRelIffMapInfTheory.comapSubmoduleIff_6, ArithmeticProofFramework.MapRelIffMapInfTheory.detEqFromCols.eq_1, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_2, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_8, ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIffInl_2, ArithmeticProofFramework.MapRelIffMapInfTheory.iffIffSubSub, ArithmeticProofFramework.MapRelIffMapInfTheory.iffSub_5, ArithmeticProofFramework.MapRelIffMapInfTheory.leTopSubIdentityLe, ArithmeticProofFramework.MapRelIffMapInfTheory.monotoneSubLe, ArithmeticProofFramework.MapRelIffMapInfTheory.relEqSub_3, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_45, ArithmeticProofFramework.MapRelIffMapInfTheory.relIdentity_57, ArithmeticProofFramework.MapRelIffMapInfTheory.selEqOne_2, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentityBotLeLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subIdentity_65, ArithmeticProofFramework.MapRelIffMapInfTheory.subLe, ArithmeticProofFramework.MapRelIffMapInfTheory.subSupLeSupLe, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_3, ArithmeticProofFramework.MapRelIffMapInfTheory.submoduleSystemGtRel_4, ArithmeticProofFramework.MapRelIffMapInfTheory.xIdentity_36, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound, ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relEqCard_2, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_10, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_21, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_3, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_31, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_32, ArithmeticProofFramework.MeasuredSubmoduleSystem.relIdentity_6, ArithmeticProofFramework.RelAddEdistTheory.relEqCard_2, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesBound, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_3, ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_5, ArithmeticProofFramework.SubmoduleSystem.comapGtSubmodule, ArithmeticProofFramework.SubmoduleSystem.supLeSupRightInfLeInfRightLe, ArithmeticProofFramework.oneIdentity_6]
+own-abc/OwnAbc/S07R24Defs/Graded.lean:1999:193: warning: `SubAntiAntitoneCastSuccLeSuccData.grImpl._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+'OwnAbc.S07R24Defs.surjEqRelJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R24Defs.surjEqRel_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	7m6.937s
+user	6m28.355s
+sys	0m6.623s

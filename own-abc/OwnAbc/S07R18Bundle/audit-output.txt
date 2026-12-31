@@ -1,0 +1,134 @@
+# S07R18Bundle audit output (runs 1-9; long name lists cut at 400 chars). Line numbers refer to the file as it was at each run.
+
+## run1 (real	1m28.431s)
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 2500; beyond vocabulary 1653
+  ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes in closure: false; named by: [ExplicitBounds.PrimeLevels.levelFieldIdentity, ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11]
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: true; named by: []
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15: closure 2306; beyond vocabulary 1461
+  ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes in closure: false; named by: []
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: false; named by: []
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.levelLog: closure 1501; beyond vocabulary 864
+  ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes in closure: false; named by: []
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: false; named by: []
+ExplicitBounds.PrimeLevels.ValuationCondition_4.logLeLogFinrank: closure 1492; beyond vocabulary 852
+  ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes in closure: false; named by: []
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: false; named by: []
+own-abc/OwnAbc/S07R18Bundle/Bundle.lean:1073:0: error: unknown attr
+own-abc/OwnAbc/S07R18Bundle/Bundle.lean:1075:0: error: unknown attr
+
+## run2 (real	11m44.078s)
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 1934; beyond vocabulary 1288
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5 reads [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: true; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [ExplicitBounds.PrimeLevels.levelFieldIdentity 1213, ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5 1075, OwnAbc.S07R18Bundle.R3.Calc.lawLocSubMass' 747, OwnAbc.S07R18Bundle.R3.leRflHyPrimes' 727, ExplicitBounds.PrimeLevels.ValuationCondition_4.locCastNonneg 606, ExplicitBounds.PrimesStepTheory.hnPolynomialLog 378, A
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15: closure 1696; beyond vocabulary 1067
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15 reads [ExplicitBounds.PrimesStepTheory.matrixBound_148, ExplicitBounds.PrimesStepTheory.submoduleHN_4]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.matrixBound_148, ExplicitBounds.PrimesStepTheory.submoduleHN_4]
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound 802, OwnAbc.S07R18Bundle.R3.Calc.valuationLeSize' 289, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3' 186, ExplicitBounds.NegAddRevTheory.addIdentityNegAddRevEq_2 35, Arithmetic
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.levelLog: closure 1501; beyond vocabulary 864
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: []
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: []
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.R3.Calc.levelConditionGeMul' 281, _private.P.GaussianGeometryEstimates.LevelPackages.SubgroupEquivDistConditionComp.0.ExplicitBounds.PrimeLevels.distBound_98 220, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3'
+ExplicitBounds.PrimeLevels.ValuationCondition_4.logLeLogFinrank: closure 1492; beyond vocabulary 852
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: []
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: []
+  OwnAbc.S07R18Bundle.R3.leRflHyPrimes' in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.R3.Calc.succBoxMem' 569, ArithmeticProofFramework.GeometryPlace.distBound_26 221, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3' 186, OwnAbc.S07R18Bundle.R3.Calc.smul' 57, ArithmeticProofFramework.ArithmeticGaussianGeometry.placeEq 53, OwnAbc.S07R18Bundle.R3.Calc.levelCondition
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 1875; beyond vocabulary 1229
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5 reads [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5 1075, ExplicitBounds.PrimeLevels.levelFieldIdentity 935, OwnAbc.S07R18Bundle.Ren.lawLocSubMass'' 773, ExplicitBounds.PrimeLevels.ValuationCondition_4.locCastNonneg 606, ExplicitBounds.PrimesStepTheory.hnPolynomialLog 378, ArithmeticProofFramework.GeometryPlace.integralI
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15: closure 1696; beyond vocabulary 1067
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15 reads [ExplicitBounds.PrimesStepTheory.matrixBound_148, ExplicitBounds.PrimesStepTheory.submoduleHN_4]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.matrixBound_148, ExplicitBounds.PrimesStepTheory.submoduleHN_4]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound 802, OwnAbc.S07R18Bundle.R3.Calc.valuationLeSize' 289, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3' 186, ExplicitBounds.NegAddRevTheory.addIdentityNegAddRevEq_2 35, Arithmetic
+ExplicitBounds.PrimeLevels.LevelLevelData.BaseAlgebraMapCondition.levelLog: closure 1501; beyond vocabulary 864
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: []
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: []
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.R3.Calc.levelConditionGeMul' 281, _private.P.GaussianGeometryEstimates.LevelPackages.SubgroupEquivDistConditionComp.0.ExplicitBounds.PrimeLevels.distBound_98 220, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3'
+ExplicitBounds.PrimeLevels.ValuationCondition_4.logLeLogFinrank: closure 1492; beyond vocabulary 852
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: []
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: []
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.R3.Calc.succBoxMem' 569, ArithmeticProofFramework.GeometryPlace.distBound_26 221, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3' 186, OwnAbc.S07R18Bundle.R3.Calc.smul' 57, ArithmeticProofFramework.ArithmeticGaussianGeometry.placeEq 53, OwnAbc.S07R18Bundle.R3.Calc.levelCondition
+
+## run4 (real	1m26.832s)
+own-abc/OwnAbc/S07R18Bundle/Bundle.lean:229:14: error: mutable variable `roots` cannot be shadowed
+OwnAbc.S07R18Bundle.Ren.subgroupEquiv16_strict: closure 432; vocabulary 980; beyond 6: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.isometryCone, ArithmeticProofFramework.GaussianGeometry.instIsIsometricSMulSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupRenamingGroupFM, ArithmeticProofFramework.GaussianGeometry.isometryInProof_2, ArithmeticProofFramework.L2Filtration.distIdentity_30, Ar
+OwnAbc.S07R18Bundle.Ren.logBoundLtOfLtOfLe_strict: closure 426; vocabulary 980; beyond 0: []
+OwnAbc.S07R18Bundle.Ren.hyHB3_strict: closure 425; vocabulary 980; beyond 0: []
+OwnAbc.S07R18Bundle.Ren.subgroupEquiv16'': closure 871; vocabulary 980; beyond 395: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.relBound_59, ArithmeticProofFramework.ArakelovDegree.relDistinct_13, ArithmeticProofFrame
+OwnAbc.S07R18Bundle.Ren.logBoundLtOfLtOfLe'': closure 1386; vocabulary 980; beyond 762: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.logBound_30, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.relBound_59, ArithmeticProofFram
+OwnAbc.S07R18Bundle.Ren.hyHB3'': closure 864; vocabulary 980; beyond 387: [ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.relBound_59, ArithmeticProofFramework.ArakelovDegree.relDistinct_13, ArithmeticProofFramework.ArakelovDegree.summableGtLog_2, ArithmeticProofFramework.A
+OwnAbc.S07R18Bundle.Ren.seFacts: closure 723; vocabulary 548; beyond 297: [ArithmeticProofFramework.ArithmeticGaussianGeometry.distBound_3, ArithmeticProofFramework.ArithmeticGaussianGeometry.resIdentity_5, ArithmeticProofFramework.CastRingHomSeparableCondition.isometryDistEqEq_3, ArithmeticProofFramework.CastRingHomSeparableCondition.psiLeEq, ArithmeticProofFramework.ContinuousDifferentiableCondi
+OwnAbc.S07R18Bundle.Ren.lbFacts: closure 1123; vocabulary 543; beyond 580: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.logBound_30, ArithmeticProofFramework.ArakelovDegree.scalarColumnImageBound_3, ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10, ArithmeticProofFramework.ArakelovDegree.summableGtLog_2, ArithmeticProofFramework.ArakelovD
+own-abc/OwnAbc/S07R18Bundle/Bundle.lean:1337:0: error: elaboration function for `«command#b18!__With_,,Block_Bundle_Watch_Add_»` has not been implemented
+own-abc/OwnAbc/S07R18Bundle/Bundle.lean:1339:0: error: elaboration function for `«command#b18!__With_,,Block_Bundle_Watch_Add_»` has not been implemented
+
+## run5 (real	2m28.723s)
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 1875; beyond vocabulary 1229
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5 reads [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]
+  ExplicitBounds.DependsOnRenamingTheory.lawLocSubMass in closure: false; named by: [ExplicitBounds.PrimeLevels.levelFieldIdentity, ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11]
+  OwnAbc.S07R18Bundle.Ren.lawLocSubMass'' in closure: true; named by: []
+  ExplicitBounds.submoduleConditionLocMeasure in closure: true; named by: [ExplicitBounds.PrimeLevels.ValuationCondition_4.distLeLogFinrank, ExplicitBounds.PrimeLevels.levelFieldIdentity, ExplicitBounds.SubalgebraDifferentiableOnCondition.oneLePowPos, ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11]
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15: closure 1696; beyond vocabulary 1067
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15 reads [ExplicitBounds.PrimesStepTheory.matrixBound_148, ExplicitBounds.PrimesStepTheory.submoduleHN_4]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.matrixBound_148, ExplicitBounds.PrimesStepTheory.submoduleHN_4]
+  ExplicitBounds.DependsOnRenamingTheory.lawLocSubMass in closure: false; named by: []
+  OwnAbc.S07R18Bundle.Ren.lawLocSubMass'' in closure: false; named by: []
+  ExplicitBounds.submoduleConditionLocMeasure in closure: true; named by: [ExplicitBounds.SubalgebraDifferentiableOnCondition.oneLePowPos]
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 1750; beyond vocabulary 1104
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5 reads [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.degLogAct, ExplicitBounds.PrimesStepTheory.hnPolynomialLog, ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3]
+  ExplicitBounds.submoduleConditionLocMeasure in closure: true; named by: [ExplicitBounds.PrimeLevels.ValuationCondition_4.distLeLogFinrank, ExplicitBounds.PrimeLevels.levelFieldIdentity, ExplicitBounds.SubalgebraDifferentiableOnCondition.oneLePowPos, ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11]
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5 1075, ExplicitBounds.PrimeLevels.ValuationCondition_4.locCastNonneg 606, ExplicitBounds.PrimesStepTheory.hnPolynomialLog 378, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, ExplicitBounds.PrimeLevels.levelFieldIdentity 197, ExplicitBounds.submodule
+
+## run6 (real	3m57.765s)
+OwnAbc.S07R18Bundle.Cons.valuationIdentity5_of: closure 2775; vocabulary 981; beyond 1799: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDeg
+OwnAbc.S07R18Bundle.Cons.valuationIdentity5': closure 2976; vocabulary 981; beyond 2000: [ArithmeticProofFramework.ArakelovDegree.D.eq_1, ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.degIdentity, ArithmeticProofFramework.ArakelovDegree.depEqOne, Ar
+ExplicitBounds.PrimeLevels.ValuationCondition_4.valuationIdentity_5: closure 3248; vocabulary 981; beyond 2270: [ArithmeticProofFramework.AddNeTopToRealLeAddTheory.addBound_75, ArithmeticProofFramework.AddNeTopToRealLeAddTheory.addBound_76, ArithmeticProofFramework.AddNeTopToRealLeAddTheory.eNNRealLeRel, ArithmeticProofFramework.AddNeTopToRealLeAddTheory.relBound_23, ArithmeticProofFramework.AddNe
+OwnAbc.S07R18Bundle.Cons.fieldIdentity15_of: closure 2748; vocabulary 981; beyond 1791: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree
+OwnAbc.S07R18Bundle.Cons.fieldIdentity15': closure 2944; vocabulary 981; beyond 1982: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.m
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_15: closure 3248; vocabulary 981; beyond 2270: [ArithmeticProofFramework.AddNeTopToRealLeAddTheory.addBound_75, ArithmeticProofFramework.AddNeTopToRealLeAddTheory.addBound_76, ArithmeticProofFramework.AddNeTopToRealLeAddTheory.eNNRealLeRel, ArithmeticProofFramework.AddNeTopToRealLeAddTheory.relBound_23, ArithmeticProofFramework.AddNeTop
+OwnAbc.S07R18Bundle.Cons.fieldIdentity15': closure 1695; beyond vocabulary 1066
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+OwnAbc.S07R18Bundle.Cons.fieldIdentity15_of: closure 1482; beyond vocabulary 865
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+OwnAbc.S07R18Bundle.Cons.valuationIdentity5_of: closure 1284; beyond vocabulary 655
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 1749; beyond vocabulary 1103
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.Cons.valuationIdentity5' 1074, ExplicitBounds.PrimeLevels.ValuationCondition_4.locCastNonneg 606, ExplicitBounds.PrimesStepTheory.hnPolynomialLog 378, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, ExplicitBounds.PrimeLevels.levelFieldIdentity 197, ExplicitBounds.submoduleConditionLocMeasure 179
+
+## run7 (real	2m21.813s)
+ArithmeticProofFramework.ArakelovDegree.logBound_30: closure 1054; vocabulary 541; beyond 532: [ArithmeticProofFramework.ArakelovDegree.logBound_30, ArithmeticProofFramework.ArakelovDegree.scalarColumnImageBound_3, ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10, ArithmeticProofFramework.ArakelovDegree.summableGtLog_2, ArithmeticProofFramework.ArakelovDegree.toRingHomEqFinrank, Arithme
+ArithmeticProofFramework.ArakelovDegree.scalarColumnImageBound_3: closure 1051; vocabulary 541; beyond 529: [ArithmeticProofFramework.ArakelovDegree.scalarColumnImageBound_3, ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10, ArithmeticProofFramework.ArakelovDegree.toRingHomEqFinrank, ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.degreeOfLeN, Ar
+ArithmeticProofFramework.ArakelovDegree.summableGtLog_2: closure 485; vocabulary 539; beyond 83: [ArithmeticProofFramework.ArakelovDegree.summableGtLog_2, ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.degreeOfLeN, ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.submoduleEqTop, ArithmeticProofFramework.ArithmeticGau
+ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10: closure 518; vocabulary 539; beyond 116: [ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10, ArithmeticProofFramework.ArakelovDegree.toRingHomEqFinrank, ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.degreeOfLeN, ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.Valu
+ArithmeticProofFramework.ArakelovDegree.toRingHomEqFinrank: closure 512; vocabulary 539; beyond 110: [ArithmeticProofFramework.ArakelovDegree.toRingHomEqFinrank, ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.degreeOfLeN, ArithmeticProofFramework.ArithmeticGaussianGeometry.InrInlCondition_3.ValuationCondition.submoduleEqTop, ArithmeticProofFramework.Arithm
+ArithmeticProofFramework.Ultralimits.TransIsBigOCeilLtAddOneTheory.logBound_70: closure 1069; vocabulary 539; beyond 549: [ArithmeticProofFramework.ArakelovDegree.logBound_30, ArithmeticProofFramework.ArakelovDegree.scalarColumnImageBound_3, ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10, ArithmeticProofFramework.ArakelovDegree.summableGtLog_2, ArithmeticProofFramework.ArakelovDegree.
+ExplicitBounds.PrimeLevels.LevelLevelData.SupportMonomialCondition_6.succBoxMem: closure 1082; vocabulary 980; beyond 496: [ArithmeticProofFramework.ArakelovDegree.logBound_30, ArithmeticProofFramework.ArakelovDegree.scalarColumnImageBound_3, ArithmeticProofFramework.ArakelovDegree.stepBoundInProof_10, ArithmeticProofFramework.ArakelovDegree.summableGtLog_2, ArithmeticProofFramework.ArakelovDegree
+ExplicitBounds.PrimeLevels.LevelLevelData.SupportMonomialCondition_6.valuationLeSize: closure 731; vocabulary 980; beyond 275: [ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteSte
+ExplicitBounds.PrimeLevels.LevelLevelData.SupportMonomialCondition_5.smulMonoGe: closure 732; vocabulary 980; beyond 276: [ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGene
+ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3: closure 1323; vocabulary 541; beyond 786: [ArithmeticProofFramework.ArakelovDegree.D.eq_1, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.degIdentity, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.natAbsE
+ExplicitBounds.PrimesStepTheory.logLogNatCastNonneg_3: closure 1200; beyond vocabulary 663
+ArithmeticProofFramework.Ultralimits.TransIsBigOCeilLtAddOneTheory.logBound_70: closure 773; beyond vocabulary 254
+ExplicitBounds.PrimeLevels.LevelLevelData.SupportMonomialCondition_6.succBoxMem: closure 805; beyond vocabulary 247
+ArithmeticProofFramework.ArakelovDegree.logBound_30: closure 464; beyond vocabulary 2
+ArithmeticProofFramework.ArakelovDegree.scalarColumnImageBound_3: closure 990; beyond vocabulary 468
+ArithmeticProofFramework.ArakelovDegree.summableGtLog_2: closure 485; beyond vocabulary 83
+
+## run 3 (strict check)
+subgroupEquiv16_strict / logBoundLtOfLtOfLe_strict / hyHB3_strict / powEqDist2_strict: release theorems cited directly (strict) 0
+## run 8
+logBound30_of: strict 0; closure 462, beyond 0. logBound30': beyond 531 (release logBound_30: 532)
+## run 9
+scalarColumnImageBound_3: beyond 529; constituents stepIdentity_5 371, addBound_86 144, subEqZero_4 144, stepBoundInProof_10 116, subEqZero_5 115, IsFiniteStepGenerated.box 22
+## final check: file compiles, no errors, no sorry; axioms propext/Classical.choice/Quot.sound

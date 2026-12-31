@@ -1,0 +1,462 @@
+# S07R24Weyl audit output (round 24; lines truncated to 300 chars). Commands run on a scratch copy of Weyl.lean
+# with the commands appended (M5, M6), or with OwnAbc.S07R23Real.Real also imported (A6; tool keywords renamed).
+# (pairwise ∩ lines of the M4/M5 blocks omitted)
+
+## run M0 (release leaves of the Weyl block)
+### commands
+#r24_deps SubalgebraEndUZeroStabData.morGtIdentity_17 | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.morGtIdentity_13 | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.mulEqTor | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.morGtIdentity_10 | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.submonoidInProof_26 | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.morGtIdentity_9 | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.mulEqTor_3 | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.addEqMul_49 | massSubgroupZMod
+#r24_deps SubalgebraEndIdemSupportIdentityData_2.mulIdentity_803 | massSubgroupZMod
+#r24_deps SubalgebraEndIdemSupportIdentityData_2.torIdentity_7 | massSubgroupZMod
+#r24_deps SubalgebraEndUZeroStabData.submonoidInProof_25 | massSubgroupZMod
+### output
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_17: 256; outside core 102; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10: 248; outside core 94; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_18: 239; outside core 85; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtEqMatrix: 238; outside core 84; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.submonoidInProof_26: 209; outside core 58; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.submonoidInProof_5.mul: 205; outside core 54; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.submonoidInProof_5.cEqOne: 204; outside core 53; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.submonoidInProof_25: 28; outside core 3; own 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_13: 259; outside core 105; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_17: 256; outside core 102; own 78
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndSignDegStabData.unitsEq: 148; outside core 23; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndSignDegStabData.mvPolynomialIdentity.congr_simp: 148; outside core 23; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.signInl: 26; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.signInr: 26; outside core 1; own 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor: 250; outside core 96; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_18: 239; outside core 85; own 6
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtEqMatrix: 238; outside core 84; own 5
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.torIdentity_7: 206; outside core 55; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor_3: 201; outside core 50; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtEqTor: 201; outside core 50; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.torIdentity_6: 176; outside core 35; own 2
+  ArithmeticProofFramework.ResidueGeometry.addLeMax_2.eq_1: 1; outside core 1; own 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_10: 248; outside core 94; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtEqMatrix: 238; outside core 84; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_6: 228; outside core 74; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_9: 227; outside core 73; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_3: 220; outside core 66; own 4
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.wIdentity_24: 151; outside core 26; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.addIdentity_378: 151; outside core 26; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_11: 151; outside core 26; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtEqW: 151; outside core 26; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_15: 151; outside core 26; own 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.submonoidInProof_26: 209; outside core 58; outside core ∪ citations 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_803: 204; outside core 53; own 53
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.signInl: 26; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndSignDegStabData.wittVector_3: 26; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_9: 227; outside core 73; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.torIdentity_5: 214; outside core 60; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.torEqMatrix: 214; outside core 60; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor_3: 201; outside core 50; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtEqTor: 201; outside core 50; own 2
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor_3: 201; outside core 50; outside core ∪ citations 5
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndSignDegStabData.mulIdentity_306: 195; outside core 44; own 44
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.signInl: 26; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.addEqMul_49: 150; outside core 25; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndSignDegStabData.isUnitInProof_6: 148; outside core 23; own 23
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.signInl: 26; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_803: 204; outside core 53; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_15: 201; outside core 50; own 31
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_271: 146; outside core 21; own 2
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.torIdentity_7: 206; outside core 55; outside core ∪ citations 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_803: 204; outside core 53; own 22
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39: 165; outside core 27; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG: 101; outside core 4; own 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.submonoidInProof_25: 28; outside core 3; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndSignDegStabData.wittVector_3: 26; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.signInr: 26; outside core 1; own 1
+
+## run M1 (release leaves of part (b))
+### commands
+#r24_deps SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound | massSubgroupZMod
+#r24_deps SubAddChooseEqTheory.ComplIsComplStepRevData.rangeEqPow_3 | massSubgroupZMod
+#r24_deps SubAddChooseEqTheory.ComplIsComplStepRevData.logDetNonneg | massSubgroupZMod
+#r24_deps SubAddChooseEqTheory.ComplIsComplStepRevData.rangeLeLogDet | massSubgroupZMod
+#r24_deps SubAddChooseEqTheory.sumMemNotInPrime | massSubgroupZMod
+#r24_deps SubAddChooseEqTheory.wMemNotInPrime | massSubgroupZMod
+#r24_deps IdemStabTheory.algebraMapMemCardIdentity | massSubgroupZMod
+#r24_deps IdemStabTheory.mulIdentityISupCongrEq | massSubgroupZMod
+#r24_deps IdemStabTheory.mulIdentity_297 | massSubgroupZMod
+#r24_p SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound SubAddChooseEqTheory.sumMemNotInPrime IdemStabTheory.algebraMapMemCardIdentity IdemStabTheory.mulIdentityISupCongrEq SubalgebraEndUZeroStabData.morGtIdentity_17 SubalgebraEndUZeroStabData.mulEqTor
+### output
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound: 579; outside core 36; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeLeLogDet: 108; outside core 23; own 10
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.logDetNonneg: 97; outside core 13; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeEqPow_3: 548; outside core 8; own 5
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageNonneg: 78; outside core 8; own 5
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.algebraicClosureLePow: 1; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeEqPow_3: 548; outside core 8; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.mulIdentity_350: 71; outside core 4; own 4
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeEqPow_12: 541; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.addEqZero_13: 278; outside core 1; own 1
+  ArithmeticProofFramework.BinaryForms.Data.rangeEqSum: 513; outside core 0; own 0
+  ArithmeticProofFramework.BinaryForms.IsIntegerStepWithin.mono: 69; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.logDetNonneg: 97; outside core 13; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.aevalIdentityLeRangeBound: 90; outside core 8; own 8
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.botIdentity_22: 72; outside core 3; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.subEqBot_21: 68; outside core 1; own 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.powLePowLeftSuccLeSuccLe: 68; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot: 3; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.valueNonneg_5: 2; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeLeLogDet: 108; outside core 23; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.addLeRange: 82; outside core 11; own 11
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.aevalIdentityLeRangeBound: 90; outside core 8; own 7
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.monotoneInProof_36: 68; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.subEqBot_21: 68; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.P.eq_1: 68; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.monotoneInProof_5: 68; outside core 1; own 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.powLePowLeftSuccLeSuccLe: 68; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.valueNonneg_5: 2; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.sumMemNotInPrime: 210; outside core 63; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.wMemNotInPrime: 205; outside core 58; own 14
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.eqOrNeSubMulMem: 183; outside core 41; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.supportIdentityMem: 181; outside core 39; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_78: 174; outside core 33; own 2
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.wMemNotInPrime: 205; outside core 58; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.icoMembership_4: 202; outside core 55; own 54
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.leRflMem: 90; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.hALe: 68; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.algebraMapMemCardIdentity: 230; outside core 68; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsImCIdem: 210; outside core 52; own 4
+  ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.addIdentity_554: 198; outside core 50; own 7
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 191; outside core 45; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.botIdentity_15: 185; outside core 39; own 4
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.topIdentity_18: 90; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.antitoneInProof_7: 89; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.monotoneInProof_21: 89; outside core 1; own 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_64: 69; outside core 0; own 0
+  ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_6: 12; outside core 0; own 0
+  ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_7: 11; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.powLePowLeftSuccLeSuccLe: 68; outside core 0; own 0
+  ArithmeticProofFramework.CompleteRankLattice.aEqBot: 2; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.aEqB_4: 68; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentityISupCongrEq: 208; outside core 57; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentity_297: 204; outside core 53; own 19
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: 178; outside core 36; own 2
+  ArithmeticProofFramework.ResidueGeometry.mulBoundInProof_24: 92; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentity_297: 204; outside core 53; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulEqZero_18: 192; outside core 46; own 37
+  ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentity_167: 137; outside core 15; own 6
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound: closure 579; vocabulary 502; beyond 77: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd, ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.isS
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.sumMemNotInPrime: closure 210; vocabulary 163; beyond 47: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.subIdentity_11, ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.eqOrNeSubMulMem, ArithmeticProofFramework.ResidueG
+ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.algebraMapMemCardIdentity: closure 230; vocabulary 88; beyond 142: [ArithmeticProofFramework.CompLeftFromRowsTheory.comapIdentity_12, ArithmeticProofFramework.CompLeftFromRowsTheory.existsLinearMapProj, ArithmeticProofFramework.CompLeftFromRows
+ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentityISupCongrEq: closure 208; vocabulary 88; beyond 120: [ArithmeticProofFramework.CompLeftFromRowsTheory.comapIdentity_12, ArithmeticProofFramework.CompLeftFromRowsTheory.inrIff_8, ArithmeticProofFramework.ComplSubsetComplComplUnionTheo
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_17: closure 256; vocabulary 149; beyond 107: [ArithmeticProofFramework.CompLeftFromRowsTheory.arithmeticActionEqCompLeft, ArithmeticProofFramework.ComplSubsetComplComplUnionTheory.addBound_38, ArithmeticProofFramework.
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor: closure 250; vocabulary 196; beyond 54: [ArithmeticProofFramework.CompLeftFromRowsTheory.arithmeticActionEqCompLeft, ArithmeticProofFramework.ComplSubsetComplComplUnionTheory.addZero_2, ArithmeticProofFramework.ComplSubset
+
+
+## run M4 (drop-ins vs release leaves, block)
+### commands
+#r24_block ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_17 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_13 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.algebraMapMemCardIdentity ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.sumMemNotInPrime ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentityISupCongrEq ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow OwnAbc.S07R24Weyl.Plug.morGtIdentity17' OwnAbc.S07R24Weyl.Plug.morGtIdentity13' OwnAbc.S07R24Weyl.Plug.mulEqTorS' OwnAbc.S07R24Weyl.Plug.algebraMapMemCardIdentity' OwnAbc.S07R24Weyl.Plug.sumMemNotInPrime' OwnAbc.S07R24Weyl.Plug.scalarColumnImageStrictBound' OwnAbc.S07R24Weyl.Plug.mulIdentityISupCongrEq' OwnAbc.S07R24Weyl.Plug.stepLePow'
+### output
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_17: closure 256; outside core 102
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_13: closure 259; outside core 105
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor: closure 250; outside core 96
+  ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.algebraMapMemCardIdentity: closure 230; outside core 68
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.sumMemNotInPrime: closure 210; outside core 63
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound: closure 579; outside core 36
+  ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentityISupCongrEq: closure 208; outside core 57
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow: closure 269; outside core 115
+  OwnAbc.S07R24Weyl.Plug.morGtIdentity17': closure 217; outside core 63
+  OwnAbc.S07R24Weyl.Plug.morGtIdentity13': closure 217; outside core 63
+  OwnAbc.S07R24Weyl.Plug.mulEqTorS': closure 217; outside core 63
+  OwnAbc.S07R24Weyl.Plug.algebraMapMemCardIdentity': closure 228; outside core 66
+  OwnAbc.S07R24Weyl.Plug.sumMemNotInPrime': closure 203; outside core 56
+  OwnAbc.S07R24Weyl.Plug.scalarColumnImageStrictBound': closure 571; outside core 28
+  OwnAbc.S07R24Weyl.Plug.mulIdentityISupCongrEq': closure 202; outside core 51
+  OwnAbc.S07R24Weyl.Plug.stepLePow': closure 219; outside core 65
+  union outside core 198; shared by ≥ 2: 172; in all: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_17: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.morGtIdentity_13: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.mulEqTor: 0
+  own ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.algebraMapMemCardIdentity: 2
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.sumMemNotInPrime: 7
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.scalarColumnImageStrictBound: 8
+  own ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulIdentityISupCongrEq: 5
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow: 4
+  own OwnAbc.S07R24Weyl.Plug.morGtIdentity17': 0
+  own OwnAbc.S07R24Weyl.Plug.morGtIdentity13': 0
+  own OwnAbc.S07R24Weyl.Plug.mulEqTorS': 0
+  own OwnAbc.S07R24Weyl.Plug.algebraMapMemCardIdentity': 0
+  own OwnAbc.S07R24Weyl.Plug.sumMemNotInPrime': 0
+  own OwnAbc.S07R24Weyl.Plug.scalarColumnImageStrictBound': 0
+  own OwnAbc.S07R24Weyl.Plug.mulIdentityISupCongrEq': 0
+  own OwnAbc.S07R24Weyl.Plug.stepLePow': 0
+
+## run M5 (strict check, closures, residual leaves after round 24)
+### commands
+#r24_direct2 OwnAbc.S07R24Weyl.Weyl.weylU OwnAbc.S07R24Weyl.Weyl.weylV OwnAbc.S07R24Weyl.Weyl.torus OwnAbc.S07R24Weyl.Weyl.rigid OwnAbc.S07R24Weyl.Weyl.sl2Torus OwnAbc.S07R24Weyl.Weyl.idealBound2_of OwnAbc.S07R24Weyl.Weyl.stepLePow_of OwnAbc.S07R24Weyl.Defect.pigeonhole OwnAbc.S07R24Weyl.Defect.defectBound_of OwnAbc.S07R24Weyl.Slab.sumMemNotInPrime_of OwnAbc.S07R24Weyl.Regrade.algebraMapMemCardIdentity_of OwnAbc.S07R24Weyl.Regrade.mulIdentityISupCongrEq_of
+#r24_p OwnAbc.S07R24Weyl.Weyl.weylU OwnAbc.S07R24Weyl.Weyl.weylV OwnAbc.S07R24Weyl.Weyl.torus OwnAbc.S07R24Weyl.Weyl.rigid OwnAbc.S07R24Weyl.Weyl.sl2Torus OwnAbc.S07R24Weyl.Weyl.idealBound2_of OwnAbc.S07R24Weyl.Weyl.stepLePow_of OwnAbc.S07R24Weyl.Defect.pigeonhole OwnAbc.S07R24Weyl.Defect.defectBound_of OwnAbc.S07R24Weyl.Slab.sumMemNotInPrime_of OwnAbc.S07R24Weyl.Regrade.algebraMapMemCardIdentity_of OwnAbc.S07R24Weyl.Regrade.mulIdentityISupCongrEq_of
+#r24_block ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod | ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.labLeMul ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.notInPrimeBound_2 ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.distBound_21 ArithmeticProofFramework.ResidueGeometry.existsStepStab ArithmeticProofFramework.ResidueGeometry.existsSpecialLinearGroup ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG_2 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_78 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_91 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_284 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40 ArithmeticProofFramework.ResidueGeometry.Stab.sIdentity_19 ArithmeticProofFramework.SubmoduleSystem.Sub.addBound_11 ArithmeticProofFramework.SubmoduleSystem.Sub.mulIdentity_15 ArithmeticProofFramework.SubmoduleSystem.Sub.monotoneLLe ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.aevalIdentityLeRangeBound ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeEqPow_3 ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.addLeRange ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.botIdentity_22 ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.valBound ArithmeticProofFramework.FiniteMassSubmoduleSystem.powLePowLeftSuccLeSuccLe ArithmeticProofFramework.FiniteMassSubmoduleSystem.valueNonneg_5 ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem_2 ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.leISupLe_2 ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.leISupLe_3 ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.subalgebraEndLeS ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.hALe ArithmeticProofFramework.SubmoduleSystem.Sub.addIff_3 ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iffIffSub_3 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67 ArithmeticProofFramework.ResidueGeometry.mulIff ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.leISupOfLeLe_2 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsImCIdem ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity_2 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_88 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.antitoneInProof_7 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.monotoneInProof_21 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.topIdentity_18 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.botIdentity_15 ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_145 ArithmeticProofFramework.ResidueGeometry.stabEq ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_64 ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_7 ArithmeticProofFramework.CompleteRan
+#r24_deps ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_78 | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+#r24_deps ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40 | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+#r24_deps ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+#r24_deps ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsImCIdem | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+#r24_deps ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+### output
+OwnAbc.S07R24Weyl.Weyl.weylU: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Weyl.weylV: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Weyl.torus: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Weyl.rigid: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Weyl.sl2Torus: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Weyl.idealBound2_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Weyl.stepLePow_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Defect.pigeonhole: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Defect.defectBound_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Slab.sumMemNotInPrime_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Regrade.algebraMapMemCardIdentity_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Regrade.mulIdentityISupCongrEq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R24Weyl.Weyl.weylU: closure 197; vocabulary 192; beyond 5: [ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.instMulIdentityCard.eq_1, ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39, ArithmeticProofFramework.Res
+OwnAbc.S07R24Weyl.Weyl.weylV: closure 197; vocabulary 192; beyond 5: [ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.instMulIdentityCard.eq_1, ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39, ArithmeticProofFramework.Res
+OwnAbc.S07R24Weyl.Weyl.torus: closure 197; vocabulary 196; beyond 1: [ArithmeticProofFramework.ResidueGeometry.addLeMax_2.eq_1]
+OwnAbc.S07R24Weyl.Weyl.rigid: closure 88; vocabulary 163; beyond 0: []
+OwnAbc.S07R24Weyl.Weyl.sl2Torus: closure 0; vocabulary 0; beyond 0: []
+OwnAbc.S07R24Weyl.Weyl.idealBound2_of: closure 197; vocabulary 196; beyond 1: [ArithmeticProofFramework.ResidueGeometry.addLeMax_2.eq_1]
+OwnAbc.S07R24Weyl.Weyl.stepLePow_of: closure 197; vocabulary 163; beyond 34: [ArithmeticProofFramework.CompleteRankLattice.isLUBGt, ArithmeticProofFramework.CompleteRankLattice.leTopOrdNonnegLe, ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_7, ArithmeticProofFramework.FiniteMassSubmodu
+OwnAbc.S07R24Weyl.Defect.pigeonhole: closure 0; vocabulary 0; beyond 0: []
+OwnAbc.S07R24Weyl.Defect.defectBound_of: closure 503; vocabulary 502; beyond 1: [ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.P.eq_1]
+OwnAbc.S07R24Weyl.Slab.sumMemNotInPrime_of: closure 163; vocabulary 163; beyond 0: []
+OwnAbc.S07R24Weyl.Regrade.algebraMapMemCardIdentity_of: closure 164; vocabulary 163; beyond 1: [ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.degreeOfEqMinpoly.eq_1]
+OwnAbc.S07R24Weyl.Regrade.mulIdentityISupCongrEq_of: closure 164; vocabulary 163; beyond 1: [ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.degreeOfEqMinpoly.eq_1]
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.labLeMul: closure 557; outside core 9
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.notInPrimeBound_2: closure 146; outside core 7
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.distBound_21: closure 1112; outside core 8
+  ArithmeticProofFramework.ResidueGeometry.existsStepStab: closure 637; outside core 70
+  ArithmeticProofFramework.ResidueGeometry.existsSpecialLinearGroup: closure 3; outside core 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: closure 219; outside core 62
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG: closure 101; outside core 4
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG_2: closure 136; outside core 14
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_78: closure 174; outside core 33
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39: closure 165; outside core 27
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_91: closure 173; outside core 32
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_284: closure 95; outside core 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: closure 199; outside core 48
+  ArithmeticProofFramework.ResidueGeometry.Stab.sIdentity_19: closure 114; outside core 6
+  ArithmeticProofFramework.SubmoduleSystem.Sub.addBound_11: closure 30; outside core 0
+  ArithmeticProofFramework.SubmoduleSystem.Sub.mulIdentity_15: closure 31; outside core 0
+  ArithmeticProofFramework.SubmoduleSystem.Sub.monotoneLLe: closure 30; outside core 0
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.aevalIdentityLeRangeBound: closure 90; outside core 8
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeEqPow_3: closure 548; outside core 8
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.addLeRange: closure 82; outside core 11
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.botIdentity_22: closure 72; outside core 3
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.valBound: closure 76; outside core 7
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.powLePowLeftSuccLeSuccLe: closure 68; outside core 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.valueNonneg_5: closure 2; outside core 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot: closure 3; outside core 0
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem: closure 179; outside core 37
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem_2: closure 179; outside core 37
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.leISupLe_2: closure 89; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.leISupLe_3: closure 89; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.subalgebraEndLeS: closure 89; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: closure 191; outside core 45
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.hALe: closure 68; outside core 1
+  ArithmeticProofFramework.SubmoduleSystem.Sub.addIff_3: closure 1; outside core 0
+  ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iffIffSub_3: closure 1; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: closure 176; outside core 35
+  ArithmeticProofFramework.ResidueGeometry.mulIff: closure 94; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.leISupOfLeLe_2: closure 89; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsImCIdem: closure 210; outside core 52
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity_2: closure 178; outside core 37
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity: closure 177; outside core 35
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_88: closure 167; outside core 29
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.antitoneInProof_7: closure 89; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.monotoneInProof_21: closure 89; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.topIdentity_18: closure 90; outside core 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.botIdentity_15: closure 185; outside core 39
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_145: closure 80; outside core 4
+  ArithmeticProofFramework.ResidueGeometry.stabEq: closure 30; outside core 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_64: closure 69; outside core 0
+  ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_7: closure 11; outside core 0
+  ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_6: closure 12; outside core 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.aEqB_4: closure 68; outside core 0
+  ArithmeticProofFramework.CompleteRankLattice.aEqBot: closure 2; outside core 0
+  ArithmeticProofFramework.CompleteRankLattice.val_bot: closure 0; outside core 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: closure 178; outside core 36
+  ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulEqSupport: closure 136; outside core 14
+  ArithmeticProofFramework.ResidueGeometry.mulBoundInProof_24: closure 92; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iioIdentity: closure 177; outside core 35
+  union outside core 147; shared by ≥ 2: 78; in all: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.labLeMul: 6
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.SubringGenEvalCanData.notInPrimeBound_2: 6
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.distBound_21: 5
+  own ArithmeticProofFramework.ResidueGeometry.existsStepStab: 3
+  own ArithmeticProofFramework.ResidueGeometry.existsSpecialLinearGroup: 3
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG_2: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_78: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_91: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_284: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: 2
+  own ArithmeticProofFramework.ResidueGeometry.Stab.sIdentity_19: 6
+  own ArithmeticProofFramework.SubmoduleSystem.Sub.addBound_11: 0
+  own ArithmeticProofFramework.SubmoduleSystem.Sub.mulIdentity_15: 0
+  own ArithmeticProofFramework.SubmoduleSystem.Sub.monotoneLLe: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.aevalIdentityLeRangeBound: 5
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.ComplIsComplStepRevData.rangeEqPow_3: 5
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.addLeRange: 6
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.botIdentity_22: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.valBound: 3
+  own ArithmeticProofFramework.FiniteMassSubmoduleSystem.powLePowLeftSuccLeSuccLe: 0
+  own ArithmeticProofFramework.FiniteMassSubmoduleSystem.valueNonneg_5: 0
+  own ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem_2: 2
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.leISupLe_2: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.leISupLe_3: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.subalgebraEndLeS: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.hALe: 0
+  own ArithmeticProofFramework.SubmoduleSystem.Sub.addIff_3: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iffIffSub_3: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: 0
+  own ArithmeticProofFramework.ResidueGeometry.mulIff: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.leISupOfLeLe_2: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsImCIdem: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity_2: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_88: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.antitoneInProof_7: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.monotoneInProof_21: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.topIdentity_18: 2
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.botIdentity_15: 4
+  own ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_145: 0
+  own ArithmeticProofFramework.ResidueGeometry.stabEq: 1
+  own ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_64: 0
+  own ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_7: 0
+  own ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_6: 0
+  own ArithmeticProofFramework.FiniteMassSubmoduleSystem.aEqB_4: 0
+  own ArithmeticProofFramework.CompleteRankLattice.aEqBot: 0
+  own ArithmeticProofFramework.CompleteRankLattice.val_bot: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: 0
+  own ArithmeticProofFramework.ResidueGeometry.IdemStabTheory.mulEqSupport: 1
+  own ArithmeticProofFramework.ResidueGeometry.mulBoundInProof_24: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iioIdentity: 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_78: 174; outside core 33; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39: 165; outside core 27; own 27
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG: 101; outside core 4; own 4
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_76: 26; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: 199; outside core 48; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: 176; outside core 35; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.framePreIdentity_3: 176; outside core 34; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_78: 174; outside core 33; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.degreeOfEqMinpoly.eq_1: 164; outside core 26; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.fEqG_2: 136; outside core 14; own 5
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.oneLeValuation.eq_1: 89; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.mulIff: 94; outside core 1; own 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 191; outside core 45; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity: 177; outside core 35; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: 176; outside core 35; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.subIdentity_163: 176; outside core 35; own 3
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iioIdentity: 177; outside core 35; own 1
+  ArithmeticProofFramework.SubmoduleSystem.Sub.isComplSub: 39; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsImCIdem: 210; outside core 52; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 191; outside core 45; own 43
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_145: 80; outside core 4; own 2
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.aLeB_4: 72; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.addBound_309: 90; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.mulIff: 94; outside core 1; own 1
+  ArithmeticProofFramework.SubmoduleSystem.mulEqSub: 33; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot: 3; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.aEqB_4: 68; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_64: 69; outside core 0; own 0
+  ArithmeticProofFramework.CompleteRankLattice.tendstoGtAtTop_6: 12; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.SubAddChooseEqTheory.iSupMem: 179; outside core 37; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: 178; outside core 36; own 36
+
+## run M6 (the shared grading-calculus base)
+### commands
+#r24_deps ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+#r24_deps ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2 | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+#r24_deps ArithmeticProofFramework.ResidueGeometry.existsStepStab | ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod
+#r24_block ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod | ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142 ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40 ArithmeticProofFramework.ResidueGeometry.existsStepStab ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2
+### output
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39: 165; outside core 27; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.instMulIdentityCard.eq_1: 164; outside core 26; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsSpanUniv: 163; outside core 25; own 0
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 219; outside core 62; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabInProof: 200; outside core 46; own 14
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity_2: 178; outside core 37; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iciIdentity: 177; outside core 35; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.subIdentity_163: 176; outside core 35; own 2
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.iioIdentity: 177; outside core 35; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: 176; outside core 35; own 3
+  ArithmeticProofFramework.ResidueGeometry.Stab.intermediateFieldGt: 94; outside core 1; own 1
+  ArithmeticProofFramework.SubmoduleSystem.subIff_10: 30; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.existsStepStab: 637; outside core 70; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 219; outside core 62; own 15
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.existsImCIdem: 210; outside core 52; own 4
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 191; outside core 45; own 0
+  ArithmeticProofFramework.L2Filtration.IsOpposite.sEqStep_3: 433; outside core 1; own 1
+  ArithmeticProofFramework.L2Filtration.summableGtStep: 58; outside core 1; own 1
+  ArithmeticProofFramework.L2Filtration.IsOpposite.isComplLinearMap: 370; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.aEqB_4: 68; outside core 0; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.addIdentity_64: 69; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.IsOpposite.isComplMemIoi: 372; outside core 0; own 0
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39: closure 165; outside core 27
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: closure 176; outside core 35
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: closure 191; outside core 45
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: closure 178; outside core 36
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: closure 199; outside core 48
+  ArithmeticProofFramework.ResidueGeometry.existsStepStab: closure 637; outside core 70
+  ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: closure 219; outside core 62
+  union outside core 74; shared by ≥ 2: 63; in all: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 / ArithmeticProofFramework.ResidueGeometry.existsStepStab: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: 31
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67 / ArithmeticProofFramework.ResidueGeometry.existsStepStab: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: 39
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap / ArithmeticProofFramework.ResidueGeometry.existsStepStab: 45
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 44
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: 34
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142 / ArithmeticProofFramework.ResidueGeometry.existsStepStab: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40 / ArithmeticProofFramework.ResidueGeometry.existsStepStab: 45
+  ∩ ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40 / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 45
+  ∩ ArithmeticProofFramework.ResidueGeometry.existsStepStab / ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 62
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_39: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_67: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.isComplLinearMap: 0
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIdentity_142: 1
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.mulIff_40: 3
+  own ArithmeticProofFramework.ResidueGeometry.existsStepStab: 7
+  own ArithmeticProofFramework.ResidueGeometry.SubalgebraEndIdemSupportIdentityData_2.stabIff_2: 0
+
+## run A6 (consumers: release leaves substituted by drop-ins; rows = round-23 drop-ins / round-24 drop-ins / both)
+### commands
+#sub24 ArithmeticProofFramework.ResidueGeometry.OnePointFlagTheory.stepEqOnePoint ArithmeticProofFramework.ResidueGeometry.hLMonoFibreGt ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow | ArithmeticProofFr
+#sub24 ArithmeticProofFramework.ResidueGeometry.OnePointFlagTheory.stepEqOnePoint ArithmeticProofFramework.ResidueGeometry.hLMonoFibreGt ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow | ArithmeticProofFr
+#sub24 ArithmeticProofFramework.ResidueGeometry.OnePointFlagTheory.stepEqOnePoint ArithmeticProofFramework.ResidueGeometry.hLMonoFibreGt ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow | ArithmeticProofFr
+### output
+ArithmeticProofFramework.ResidueGeometry.OnePointFlagTheory.stepEqOnePoint: closure 1471; outside core 246
+ArithmeticProofFramework.ResidueGeometry.hLMonoFibreGt: closure 2819; outside core 952
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 7973; outside core 1509
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow: closure 267; outside core 113
+ArithmeticProofFramework.ResidueGeometry.OnePointFlagTheory.stepEqOnePoint: closure 1440; outside core 215
+ArithmeticProofFramework.ResidueGeometry.hLMonoFibreGt: closure 2810; outside core 943
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 7964; outside core 1500
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow: closure 219; outside core 65
+ArithmeticProofFramework.ResidueGeometry.OnePointFlagTheory.stepEqOnePoint: closure 1410; outside core 185
+ArithmeticProofFramework.ResidueGeometry.hLMonoFibreGt: closure 2780; outside core 913
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 7934; outside core 1470
+ArithmeticProofFramework.ResidueGeometry.SubalgebraEndUZeroStabData.stepLePow: closure 219; outside core 65

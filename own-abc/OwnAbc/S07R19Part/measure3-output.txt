@@ -1,0 +1,62 @@
+shared block outside core: 69
+  ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLow: covers 67 of shared; outside core 67; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.atTopLow_2: covers 66 of shared; outside core 66; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.atTopLow_2: covers 63 of shared; outside core 63; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.matrixEqFinrank_2: covers 39 of shared; outside core 39; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.finiteDimensionalZModEq_2: covers 38 of shared; outside core 38; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.matrixBound_213: covers 37 of shared; outside core 37; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: covers 36 of shared; outside core 36; reached by 2
+  ArithmeticProofFramework.ResidueGeometry.Top.epsilonSpecIsomorphicEq: covers 36 of shared; outside core 36; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.botEqZero_5: covers 36 of shared; outside core 36; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.BotStepLinesCases.isomorphicImpl: covers 34 of shared; outside core 34; reached by 5
+  ArithmeticProofFramework.ResidueGeometry.Top.BotStepLinesCases.finrankZModMem: covers 33 of shared; outside core 33; reached by 5
+  ArithmeticProofFramework.ResidueGeometry.Top.powEqFinrank_3: covers 26 of shared; outside core 26; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.BotStepLinesCases.swap: covers 23 of shared; outside core 23; reached by 5
+  ArithmeticProofFramework.ResidueGeometry.Top.BotStepLinesCases.powEqFinrank: covers 22 of shared; outside core 22; reached by 5
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.TopComapBoundLowIdentityCastSuccLe.distIdentity_6: covers 20 of shared; outside core 20; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.BotStepLinesCases.supportIdentity: covers 19 of shared; outside core 19; reached by 5
+  ArithmeticProofFramework.RadialMetricAction.distIdentity_54: covers 18 of shared; outside core 18; reached by 4
+  ArithmeticProofFramework.IsCompleteCAT0.distIdentity_60: covers 14 of shared; outside core 14; reached by 4
+  ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.distIdentity_60: covers 13 of shared; outside core 13; reached by 4
+  ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.valuationPrimes.toAffinePoint_22: covers 12 of shared; outside core 12; reached by 4
+  ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.valuationPrimes.all: covers 9 of shared; outside core 9; reached by 4
+  ArithmeticProofFramework.ResidueGeometry.Top.powIdentity_12: covers 8 of shared; outside core 8; reached by 5
+  ArithmeticProofFramework.ResidueGeometry.Top.BotStepLinesCases.valueNonneg_140: covers 7 of shared; outside core 7; reached by 5
+  ArithmeticProofFramework.ResidueGeometry.Top.atTopIdentity: covers 6 of shared; outside core 6; reached by 5
+  ArithmeticProofFramework.IsCompleteCAT0.MetricSpaceMidTheory.valuationPrimes.lamInProof_2: covers 5 of shared; outside core 5; reached by 4
+ArithmeticProofFramework.ResidueGeometry.Top.matrixEqLinearMap_3: 660; outside core 74; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.Top.matrixIdentity_283: 650; outside core 68; own 2
+  ArithmeticProofFramework.ResidueGeometry.Top.atTopLow_2: 643; outside core 63; own 0
+  ArithmeticProofFramework.ResidueGeometry.Top.finrankLeMatrix_2: 607; outside core 46; own 2
+  ArithmeticProofFramework.ResidueGeometry.Top.powEqFinrank_2: 605; outside core 45; own 1
+  ArithmeticProofFramework.ResidueGeometry.Top.finrankIdentity_14: 3; outside core 3; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.valueNonneg: 1; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.wIdentity: 39; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.IsOpposite.matrixNonpos: 368; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.powEqMatrix: 39; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320; outside core 0; own 0
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap: 169; outside core 45; outside core ∪ citations 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.subRange: 168; outside core 44; own 44
+ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 678; outside core 48; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.existsGen_2: 140; outside core 29; own 6
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.genEqUniv: 131; outside core 24; own 2
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.rangeIff_4: 126; outside core 20; own 0
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.exists_liftImpl: 608; outside core 13; own 13
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneEqY: 104; outside core 3; own 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.sMembership_3: 69; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.appMembership_3: 92; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 1596; outside core 22; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.univNonpos: 1582; outside core 16; own 16
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixLeN: 51; outside core 4; own 1
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.wIdentityMatrixIdentityEq: 54; outside core 4; own 1
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.powIdentity_122: 40; outside core 1; own 0
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.valuationIdentity_3: 5; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_2: 30; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.powEqMatrix: 39; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.valueNonneg: 1; outside core 0; own 0
+
+real	5m3.000s
+user	5m0.817s
+sys	0m2.056s
