@@ -504,6 +504,8 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
 - G11b/c: weight extension by disjoint blocks (`spanIdentity_40`, S07G1/SpanCopy, Assemble17) and digit-measure uniqueness by Weyl (`mEqMeasure_2`, S07G1/WeylCopy, Assemble18) owned: Pythagoras 529 → 509 → 495. 
 - G12: NatAbs (S07G1/NatCopy, Assemble19) and orthogonal-cones-as-product (S07G1/BoxCopy in FlatCopy) owned: Pythagoras 495 → 479 → 469. Remaining frontier ≤ 10 per piece (conj', coneAck, indepZMod, indicatorBaseIdentity); ~315 shared vocabulary.
 
+- Paused Dec 31 (Lui: pause for the week). Handoff: step7-memos/gaussian-handoff/HANDOFF-tue.md.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
