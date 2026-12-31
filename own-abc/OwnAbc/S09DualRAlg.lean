@@ -89,8 +89,10 @@ theorem rs_smul (v₀ : V) (c : ℚ) (S : (∀ v, X v) → ℚ) :
 
 theorem rs_smul' (v₀ : V) {c : ℚ} (hc : c ≠ 0) (S : (∀ v, X v) → ℚ) :
     IsRationalTensorRestriction S (fun x => c * S x) := by
-  have := rs_smul v₀ c⁻¹ (fun x => c * S x)
-  simpa [← mul_assoc, inv_mul_cancel₀ hc] using this
+  have h := rs_smul v₀ c⁻¹ (fun x => c * S x)
+  have e : (fun x => c⁻¹ * (c * S x)) = S := funext fun x => by rw [← mul_assoc, inv_mul_cancel₀ hc, one_mul]
+  rw [e] at h
+  exact h
 
 /-- The unit tensor is a restriction of any nonzero tensor. -/
 theorem rs_unit (v₀ : V) {T : (∀ v, Y v) → ℚ} {t : ∀ v, Y v} (ht : T t ≠ 0) :
