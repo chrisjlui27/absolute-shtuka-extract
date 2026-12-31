@@ -1,0 +1,214 @@
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6360:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6362:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6581:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6583:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6655:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6655:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6656:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R15Lattice/Lattice.lean:6656:32: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+OwnAbc.S07R15Lattice.filt_ext_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.smulStep15_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.const_step_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.zero_step_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.shift_step_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.ofLat_step_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.const_shift_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.smul_const_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.intDegOfLat_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.famZero_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.q_zero_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.down_zero_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.w0_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.wZero_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.latZero_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.zeroData_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.famMono_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.famShift_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.famConst_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.wConst_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.wMono_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.genTop_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.genBot_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.top_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.bot_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.latEval_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.val_lip_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.phi_tendsto_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.latConst_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.meet_rd_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.pairLe_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.monoZ_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.upDown_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.downUp_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.pairEq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.cofLim_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R15Lattice.filt_ext_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.smulStep15_of: 176 repository theorems in closure, 176 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.const_step_of: 16 repository theorems in closure, 16 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.zero_step_of: 176 repository theorems in closure, 176 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.shift_step_of: 29 repository theorems in closure, 29 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.ofLat_step_of: 16 repository theorems in closure, 16 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.const_shift_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.smul_const_of: 176 repository theorems in closure, 176 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.intDegOfLat_of: 16 repository theorems in closure, 16 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.famZero_of: 258 repository theorems in closure, 258 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.q_zero_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.down_zero_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.w0_of: 258 repository theorems in closure, 258 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.wZero_of: 258 repository theorems in closure, 258 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.latZero_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.zeroData_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.famMono_of: 259 repository theorems in closure, 259 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.famShift_of: 258 repository theorems in closure, 258 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.famConst_of: 258 repository theorems in closure, 258 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.wConst_of: 258 repository theorems in closure, 258 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.wMono_of: 259 repository theorems in closure, 259 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.genTop_of: 312 repository theorems in closure, 312 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.genBot_of: 312 repository theorems in closure, 312 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.top_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.bot_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.latEval_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.val_lip_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.phi_tendsto_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.latConst_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.meet_rd_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.pairLe_of: 317 repository theorems in closure, 317 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.monoZ_of: 479 repository theorems in closure, 479 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.upDown_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.downUp_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.pairEq_of: 484 repository theorems in closure, 484 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R15Lattice.cofLim_of: 487 repository theorems in closure, 487 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+'OwnAbc.S07R15Lattice.monoZ_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R15Lattice.latConst_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R15Lattice.top_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R15Lattice.zeroData_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R15Lattice.pairEq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R15Lattice.phi_subLeDist_5_r15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R15Lattice.phi_subLeDist_7_r15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R15Lattice.phi_subLeDist_14_r15' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R15Lattice.monoZ_tr14: closure 844; vocabulary 479; beyond vocabulary 365
+OwnAbc.S07R15Lattice.monoZ_r15rel: closure 522; vocabulary 479; beyond vocabulary 43
+OwnAbc.S07R15Lattice.monoZ_r15: closure 521; vocabulary 479; beyond vocabulary 42
+OwnAbc.S07R15Lattice.latZero_tr14: closure 845; vocabulary 479; beyond vocabulary 366
+OwnAbc.S07R15Lattice.latZero_r15: closure 479; vocabulary 479; beyond vocabulary 0
+OwnAbc.S07R15Lattice.zeroData_tr14: closure 846; vocabulary 479; beyond vocabulary 367
+OwnAbc.S07R15Lattice.zeroData_r15: closure 479; vocabulary 479; beyond vocabulary 0
+OwnAbc.S07R15Lattice.latEval_tr14: closure 853; vocabulary 479; beyond vocabulary 374
+OwnAbc.S07R15Lattice.latEval_r15: closure 556; vocabulary 479; beyond vocabulary 77
+OwnAbc.S07R15Lattice.top_tr14: closure 850; vocabulary 479; beyond vocabulary 371
+OwnAbc.S07R15Lattice.top_r15: closure 556; vocabulary 479; beyond vocabulary 77
+OwnAbc.S07R15Lattice.bot_tr14: closure 850; vocabulary 479; beyond vocabulary 371
+OwnAbc.S07R15Lattice.bot_r15: closure 556; vocabulary 479; beyond vocabulary 77
+OwnAbc.S07R15Lattice.latConst_tr14: closure 853; vocabulary 479; beyond vocabulary 374
+OwnAbc.S07R15Lattice.latConst_r15rel: closure 563; vocabulary 479; beyond vocabulary 84
+OwnAbc.S07R15Lattice.latConst_r15: closure 562; vocabulary 479; beyond vocabulary 83
+OwnAbc.S07R15Lattice.latEq_r13: closure 834; vocabulary 828; beyond vocabulary 6
+ArithmeticProofFramework.BinaryForms.submonoidEnd_2.subBound_11: closure 844; vocabulary 828; beyond vocabulary 16
+ArithmeticProofFramework.BinaryForms.submonoidEnd_2.isConstructibleMemAsIdeal: closure 845; vocabulary 828; beyond vocabulary 17
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.valueEqZero_29: closure 846; vocabulary 828; beyond vocabulary 18
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.submonoidEndIdentity: closure 847; vocabulary 828; beyond vocabulary 19
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.submonoidEndIdentity_2: closure 844; vocabulary 828; beyond vocabulary 16
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.submonoidEndEqZero: closure 844; vocabulary 828; beyond vocabulary 16
+ArithmeticProofFramework.BinaryForms.submonoidEnd_2.natAbsEqAdd_2: closure 848; vocabulary 828; beyond vocabulary 20
+OwnAbc.S07R15Lattice.jetInc_imported: closure 299; vocabulary 259; beyond vocabulary 40
+OwnAbc.S07R15Lattice.jetShiftW_imported: closure 404; vocabulary 258; beyond vocabulary 146
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.subBound_11: closure 639; vocabulary 259; beyond vocabulary 380
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.natAbsEqAdd_2: closure 639; vocabulary 258; beyond vocabulary 381
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.isConstructibleMemAsIdeal: closure 637; vocabulary 258; beyond vocabulary 379
+OwnAbc.S07R15Lattice.constFin_imported: closure 151; vocabulary 83; beyond vocabulary 68
+OwnAbc.S07R15Lattice.constFib_imported: closure 88; vocabulary 83; beyond vocabulary 5
+OwnAbc.S07R15Lattice.topBotFib_imported: closure 314; vocabulary 312; beyond vocabulary 2
+OwnAbc.S07R15Lattice.meetFin_imported: closure 149; vocabulary 4; beyond vocabulary 145
+OwnAbc.S07R15Lattice.genMeet_r15: closure 312; vocabulary 312; beyond vocabulary 0
+OwnAbc.S07R15Lattice.genVal_r15: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R15Lattice.pairDense_imported: closure 323; vocabulary 317; beyond vocabulary 6
+OwnAbc.S07R15Lattice.pairDense_r14: closure 322; vocabulary 317; beyond vocabulary 5
+OwnAbc.S07R15Lattice.latDense_imported: closure 323; vocabulary 317; beyond vocabulary 6
+OwnAbc.S07R15Lattice.latDense_r14: closure 322; vocabulary 317; beyond vocabulary 5
+OwnAbc.S07R15Lattice.compat_r13: closure 479; vocabulary 479; beyond vocabulary 0
+OwnAbc.S07R15Lattice.famQLim_r13: closure 326; vocabulary 258; beyond vocabulary 68
+OwnAbc.S07R15Lattice.constW_r14d: closure 414; vocabulary 271; beyond vocabulary 143
+OwnAbc.S07R15Lattice.toZeroDet_of: closure 0; vocabulary 0; beyond vocabulary 0
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixIdentity_123: closure 755; vocabulary 477; beyond vocabulary 278
+OwnAbc.S07R15Lattice.pairEq_imported: closure 755; vocabulary 477; beyond vocabulary 278
+OwnAbc.S07R15Lattice.pairEq_r15: closure 755; vocabulary 477; beyond vocabulary 278
+OwnAbc.S07R15Lattice.cofLim_imported: closure 733; vocabulary 486; beyond vocabulary 247
+OwnAbc.S07R15Lattice.cofLim_r15: closure 732; vocabulary 486; beyond vocabulary 246
+OwnAbc.S07R15Lattice.conePairCof_imported: closure 720; vocabulary 475; beyond vocabulary 245
+OwnAbc.S07R15Lattice.fibLim_imported: closure 428; vocabulary 263; beyond vocabulary 165
+ArithmeticProofFramework.BinaryForms.submonoidEnd.tendstoGtMatrix: closure 720; vocabulary 475; beyond vocabulary 245
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtMatrix_7: closure 428; vocabulary 263; beyond vocabulary 165
+OwnAbc.S07R15Lattice.phi_subLeDist_5_r14: closure 1115; vocabulary 479; beyond vocabulary 636
+OwnAbc.S07R15Lattice.phi_subLeDist_5_r15a: closure 1073; vocabulary 479; beyond vocabulary 594
+OwnAbc.S07R15Lattice.phi_subLeDist_5_r15: closure 991; vocabulary 479; beyond vocabulary 512
+OwnAbc.S07R15Lattice.phi_subLeDist_7_r14: closure 1115; vocabulary 479; beyond vocabulary 636
+OwnAbc.S07R15Lattice.phi_subLeDist_7_r15a: closure 1073; vocabulary 479; beyond vocabulary 594
+OwnAbc.S07R15Lattice.phi_subLeDist_7_r15: closure 991; vocabulary 479; beyond vocabulary 512
+OwnAbc.S07R15Lattice.phi_subLeDist_14_r14: closure 839; vocabulary 487; beyond vocabulary 352
+OwnAbc.S07R15Lattice.phi_subLeDist_14_r15: closure 839; vocabulary 487; beyond vocabulary 352
+OwnAbc.S07R15Lattice.phi_isAdmissibleEqRange: closure 884; vocabulary 414; beyond vocabulary 470
+OwnAbc.S07R15Lattice.phi_isAdmissibleEqRange_r15: closure 500; vocabulary 414; beyond vocabulary 86
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_5: closure 1152; vocabulary 828; beyond vocabulary 324
+ArithmeticProofFramework.BinaryForms.submonoidEnd.subLeDist_7: closure 1154; vocabulary 828; beyond vocabulary 326
+ArithmeticProofFramework.BinaryForms.OfLeAddMulLipschitzWithTheory.subLeDist_14: closure 958; vocabulary 836; beyond vocabulary 122
+ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange: closure 886; vocabulary 414; beyond vocabulary 472
+OwnAbc.S07R15Lattice.phi_subLeDist_7_r15: 991; vocabulary 479; beyond vocabulary 512
+  OwnAbc.S07R15Lattice.rescale_r14: 569; outside vocabulary 90; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.satMixed_r14: 518; outside vocabulary 134; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.satLeft_r14: 512; outside vocabulary 128; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.finUpper_r14: 797; outside vocabulary 318; own outside vocabulary and other leaves 39
+  OwnAbc.S07R15Lattice.satSuper_r14: 742; outside vocabulary 350; own outside vocabulary and other leaves 46
+  OwnAbc.S07R15Lattice.conePairCof_imported: 720; outside vocabulary 249; own outside vocabulary and other leaves 6
+  OwnAbc.S07R15Lattice.fibLim_imported: 428; outside vocabulary 57; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.jetInc_imported: 299; outside vocabulary 37; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.jetShiftW_imported: 404; outside vocabulary 78; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.compat_r13: 479; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.famQLim_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.constW_r14d: 414; outside vocabulary 75; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.densePairs_r14: 500; outside vocabulary 64; own outside vocabulary and other leaves 6
+  OwnAbc.S07R15Lattice.latDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.pairDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.truncTo_imported: 226; outside vocabulary 25; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.intLip_imported: 410; outside vocabulary 5; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.intPair_imported: 500; outside vocabulary 31; own outside vocabulary and other leaves 3
+  OwnAbc.S07R15Lattice.stepConst_imported: 354; outside vocabulary 20; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.ofLatDist_imported: 488; outside vocabulary 19; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.fibreOfLat_imported: 342; outside vocabulary 10; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.evLip_imported: 522; outside vocabulary 51; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.intForm_imported: 482; outside vocabulary 3; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.toZeroDet_of: 0; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.constFin_imported: 151; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.constFib_imported: 88; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.topBotFib_imported: 314; outside vocabulary 2; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.meetFin_imported: 149; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.genMeet_r15: 312; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.genVal_r15: 317; outside vocabulary 0; own outside vocabulary and other leaves 0
+OwnAbc.S07R15Lattice.phi_subLeDist_5_r15: 991; vocabulary 479; beyond vocabulary 512
+  OwnAbc.S07R15Lattice.rescale_r14: 569; outside vocabulary 90; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.satMixed_r14: 518; outside vocabulary 134; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.satLeft_r14: 512; outside vocabulary 128; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.finUpper_r14: 797; outside vocabulary 318; own outside vocabulary and other leaves 39
+  OwnAbc.S07R15Lattice.satSuper_r14: 742; outside vocabulary 350; own outside vocabulary and other leaves 46
+  OwnAbc.S07R15Lattice.conePairCof_imported: 720; outside vocabulary 249; own outside vocabulary and other leaves 6
+  OwnAbc.S07R15Lattice.fibLim_imported: 428; outside vocabulary 57; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.jetInc_imported: 299; outside vocabulary 37; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.jetShiftW_imported: 404; outside vocabulary 78; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.compat_r13: 479; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.famQLim_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.constW_r14d: 414; outside vocabulary 75; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.densePairs_r14: 500; outside vocabulary 64; own outside vocabulary and other leaves 6
+  OwnAbc.S07R15Lattice.latDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.pairDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Lattice.truncTo_imported: 226; outside vocabulary 25; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.intLip_imported: 410; outside vocabulary 5; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.intPair_imported: 500; outside vocabulary 31; own outside vocabulary and other leaves 3
+  OwnAbc.S07R15Lattice.stepConst_imported: 354; outside vocabulary 20; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.ofLatDist_imported: 488; outside vocabulary 19; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Lattice.fibreOfLat_imported: 342; outside vocabulary 10; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.evLip_imported: 522; outside vocabulary 51; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Lattice.intForm_imported: 482; outside vocabulary 3; own outside vocabulary and other leaves 0
+OwnAbc.S07R15Lattice.phi_subLeDist_14_r15: 839; vocabulary 487; beyond vocabulary 352
+  OwnAbc.S07R15Lattice.rescale_r14: 569; outside vocabulary 82; own outside vocabulary and other leaves 3
+  OwnAbc.S07R15Lattice.satMixed_r14: 518; outside vocabulary 132; own outside vocabulary and other leaves 16
+  OwnAbc.S07R15Lattice.conePairCof_imported: 720; outside vocabulary 248; own outside vocabulary and other leaves 216
+  OwnAbc.S07R15Lattice.fibLim_imported: 428; outside vocabulary 55; own outside vocabulary and other leaves 1

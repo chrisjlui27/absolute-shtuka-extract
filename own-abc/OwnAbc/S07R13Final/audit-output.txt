@@ -1,0 +1,216 @@
+OwnAbc.S07R13Final.UIdx: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.uPt: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.upper_cover: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_upper_iff: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.upper_sup: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.upper_dir: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.iSup_inf_iSup_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.jointComp_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.intOn_scale: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.val_nonneg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.val_le_top_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.val_sup_le_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.val_inf_ge_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.eq_of_le_val: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.supInfDir_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.conv13: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.preConv: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.preConv_ge: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.preConv_le: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.reg_ge: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.reg_le: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.convWD_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.tPoint13: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.tPoint13_sq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.tPoint13_pair_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.tPoint13_superFin_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.tPoint13_tendsto_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.tPoint13_super_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.cn13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.superFin13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.conv13_step_fin: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.step_conv13: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.degBound13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.momConv13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.momConvSq13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.conv13_step_diag: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.convComm13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.jointConv13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.trunc13: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.disc13: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.distMaxL13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.discDist13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.comp_comp_step: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.finRange_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.discTrunc_fin_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.truncTendsto13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.denseFin13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.truncLow13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.truncSeq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.famQLim13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.subLeGen_deep13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.subLeGen_core13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.subLeGen_r13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.sub_ext_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_comap_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_map_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_bot_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_inf_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.gc_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.rank_bot_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_iInf_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_pi_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_comap_sel_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mem_piSub_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.truncPi13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.shiftPi13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mulRank13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.jetMono13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.truncMulPoly13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.mapISup13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.stdMono13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.leStd13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.stdTrunc13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.stdMulInto13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.shiftKer13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.truncKer13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.kerSplit13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.genLattice13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.frame13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.pullSplit13_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.truncPi_of: release theorems cited directly (strict) 3: [ArithmeticProofFramework.BinaryForms.iffEquivIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.aEqB,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.submoduleSystemIffArithmeticAction]
+OwnAbc.S07R13Final.shiftPi_of: release theorems cited directly (strict) 4: [ArithmeticProofFramework.BinaryForms.iffEquivIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.aEqB,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.specIffTop,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.subIff_3]
+OwnAbc.S07R13Final.mulRank_of: release theorems cited directly (strict) 5: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_eq_rank_map_add_rank_inf_ker,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.aEqB,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.subIff_3,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.submoduleSystemIffArithmeticAction]
+OwnAbc.S07R13Final.jetMono_of: release theorems cited directly (strict) 2: [ArithmeticProofFramework.SubmoduleSystem.Sub.monoIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.monotoneSetoid]
+OwnAbc.S07R13Final.stdMono_of: release theorems cited directly (strict) 5: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eqZeroOrPosSubsingletonLe,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.mul,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.hIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.monoIdentity]
+OwnAbc.S07R13Final.stdTrunc_of: release theorems cited directly (strict) 2: [ArithmeticProofFramework.SubmoduleSystem.Sub.galoisConnectionSub_2,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.hIdentity]
+OwnAbc.S07R13Final.stdMulInto_of: release theorems cited directly (strict) 6: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eqZeroOrPosSubsingletonLe,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.mul,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.galoisConnectionSub_2,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.hIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.monoIdentity]
+OwnAbc.S07R13Final.kerSplit_of: release theorems cited directly (strict) 7: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_eq_rank_map_add_rank_inf_ker,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.aEqB,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleEqSub,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.specIffTop,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.subIff_3,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.submoduleSystemIffArithmeticAction]
+OwnAbc.S07R13Final.genLattice_of: release theorems cited directly (strict) 4: [ArithmeticProofFramework.BinaryForms.CofiniteLatticeTheory.cofiniteEq,
+ ArithmeticProofFramework.BinaryForms.CofiniteLatticeTheory.isGLBInProof,
+ ArithmeticProofFramework.BinaryForms.CofiniteLatticeTheory.tendstoGtCofinite,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.HasFiniteDegree.degreeOfLeN]
+OwnAbc.S07R13Final.pullSplit_of: release theorems cited directly (strict) 8: [ArithmeticProofFramework.BinaryForms.iffEquivIdentity,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.comapSubmoduleSel,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.iffIInfLeOfFinite,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.submoduleSystemEqSum,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.aEqB,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIff_2,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.iffIff,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.submoduleSystemIff]
+OwnAbc.S07R13Final.meetLe_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.satDiv_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.symInter_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.lenSum_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R13Final.comap_comap_of: release theorems cited directly (strict) 0: []
+'OwnAbc.S07R13Final.jointComp_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R13Final.supInfDir_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R13Final.convWD_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R13Final.cn13_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R13Final.denseFin13_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R13Final.subLeGen_r13_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R13Final.subLeGen_r13ab_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R13Final.subLeGen_r13_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R13Final.jointComp_imported: closure 73; vocabulary 60; beyond vocabulary 13
+OwnAbc.S07R13Final.jointComp_r13: closure 66; vocabulary 60; beyond vocabulary 6
+OwnAbc.S07R13Final.supInfDir_imported: closure 13; vocabulary 0; beyond vocabulary 13
+OwnAbc.S07R13Final.supInfDir_r13: closure 12; vocabulary 0; beyond vocabulary 12
+OwnAbc.S07R13Final.convWD_r13: closure 16; vocabulary 0; beyond vocabulary 16
+OwnAbc.S07R13Final.subLeGen_r13_of: closure 479; vocabulary 479; beyond vocabulary 0
+ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.subLeGen: closure 824; vocabulary 479; beyond vocabulary 345
+OwnAbc.S07R13Final.subLeGen_r12_deep: closure 493; vocabulary 479; beyond vocabulary 14
+OwnAbc.S07R13Final.subLeGen_r13ab_deep: closure 479; vocabulary 479; beyond vocabulary 0
+OwnAbc.S07R13Final.subLeGen_r13_deep: closure 479; vocabulary 479; beyond vocabulary 0
+OwnAbc.S07R13Final.subLeGen_r12_deep: outside 14: [ArithmeticProofFramework.CompleteRankLattice.supLeSupLeftSupLeSupRightEq,
+ ArithmeticProofFramework.L2Filtration.iioGt,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_10,
+ ArithmeticProofFramework.L2Filtration.stepGt_17,
+ ArithmeticProofFramework.L2Filtration.stepGt_6,
+ ArithmeticProofFramework.LeIInfLeISupTheory.LimTendstoAtTopAntiData.add,
+ ArithmeticProofFramework.LeIInfLeISupTheory.directedGtStep,
+ ArithmeticProofFramework.LeIInfLeISupTheory.iioGt,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepEqIio_3,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_10,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_17,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_6,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_8,
+ ArithmeticProofFramework.RealValuedLattice.relLeENNReal]
+OwnAbc.S07R13Final.subLeGen_r13ab_deep: outside 0: []
+OwnAbc.S07R13Final.subLeGen_r13_deep: outside 0: []
+OwnAbc.S07R13Final.subLeGen_r13_of: outside 0: []
+OwnAbc.S07R13Final.jointComp_r13: outside 0: []
+OwnAbc.S07R13Final.convWD_r13: outside 0: []
+OwnAbc.S07R13Final.supInfDir_r13: outside 0: []
+OwnAbc.S07R13Final.subLeGen_r13_deep: 479; vocabulary 479; beyond vocabulary 0
+  OwnAbc.S07R13Final.pullFin_imported: 178; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.pullFib_imported: 175; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.pullBnd_imported: 77; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.pullLen_imported: 80; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.pullRank_imported: 128; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.jetFilt_imported: 146; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.rankMapLe_imported: 68; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.supVal_imported: 70; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.hilbSlope_imported: 127; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.mapLeIff_imported: 69; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.eqOfLeRank_imported: 68; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.truncNullity_imported: 68; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.projFormula_imported: 1; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.comapMono_imported: 69; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.rankZero_imported: 69; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.sqIntL_imported: 57; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.momDist_imported: 124; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.momZero_imported: 97; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.momDil_imported: 95; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.infSupDir_imported: 12; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.rankMono_imported: 11; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.rankAnti_imported: 12; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.jointFinite_imported: 47; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.jointQuad_imported: 47; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.quadUnique_imported: 50; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.momFst_imported: 63; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.momSnd_imported: 65; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.jointL2_imported: 65; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.distJoint_imported: 115; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.jointDiag_imported: 58; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.rankUniv_imported: 55; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.rankFinite_imported: 48; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.piRank_imported: 78; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.rankNull_imported: 68; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.polyMulComp_imported: 3; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.satMulLe_imported: 93; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.selRank_imported: 71; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.piSum_imported: 44; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.cofVal_imported: 129; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.gLBLim_imported: 260; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.cofMeet_imported: 197; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R13Final.finDegMeet_imported: 149; outside vocabulary 0; own outside vocabulary and other leaves 0
+
+real	2m5.623s
+user	2m39.927s
+sys	0m3.091s

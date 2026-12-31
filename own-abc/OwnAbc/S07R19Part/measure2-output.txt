@@ -1,0 +1,76 @@
+ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: 1457; outside core 178; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.subIdentity_55: 191; outside core 53; own 47
+  ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 678; outside core 48; own 29
+  ArithmeticProofFramework.ResidueGeometry.existsChainIsChain: 790; outside core 25; own 25
+  ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 575; outside core 24; own 24
+  ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 608; outside core 21; own 11
+  ArithmeticProofFramework.ResidueGeometry.fixFix: 607; outside core 16; own 15
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.nullCondition_6: 596; outside core 11; own 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.impMonoSubset: 73; outside core 3; own 2
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: 1163; outside core 2; own 2
+  ArithmeticProofFramework.SubmoduleSystem.Hom.appIdentity_6: 2; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubAppZModLeComapData.zModEq: 90; outside core 1; own 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.appIdentity_14: 69; outside core 1; own 1
+  ArithmeticProofFramework.SubmoduleSystem.Hom.appEqTop: 2; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.ext: 1; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 2715; outside core 145; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powBoundInProof_176: 2236; outside core 95; own 3
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 1614; outside core 58; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 599; outside core 27; own 0
+  ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 575; outside core 24; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 1596; outside core 22; own 22
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.redIdentity_5: 1515; outside core 19; own 0
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powIdentity_130: 669; outside core 16; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_4: 665; outside core 14; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 664; outside core 13; own 0
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixEqPow_15: 626; outside core 13; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixLePow_8: 1963; outside core 12; own 0
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.nullCondition_6: 596; outside core 11; own 10
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqPow_2: 625; outside core 11; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 614; outside core 9; own 3
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.coeffIdentity_10: 518; outside core 6; own 1
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixIdentity_274: 492; outside core 6; own 0
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.finrankBoundIdentity_2: 519; outside core 6; own 1
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringIdentity_12: 472; outside core 4; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixIdentity_355: 703; outside core 4; own 2
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixIdentity_201: 239; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.IsBalancedAt.eq_1: 240; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.DifferentiableOnIccCondition.eq_1: 405; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.linearMapIff.eq_1: 89; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.AtTopCondition_3.eq_1: 240; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powEqAevalIdentity: 520; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.subAppEq_2: 69; outside core 1; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_2: 30; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.zModEqZero_5: 619; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.finsuppLapplyIdentity: 1; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModIdentity_10: 1; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.negNonposMatrix: 534; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.box.congr_simp: 11; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.boxMidIdentityEq: 23; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.powIdentity_12: 303; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.valueNeZero_3: 1; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.valueNeZero_5: 3; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixIdentityLipschitzWithEq: 286; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.integrableOnEqIoi: 2; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.valuationIdentity_3: 5; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.zModMatrix_5: 698; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.eqOrNeElim: 483; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.finsuppLapplyIdentity_2: 1; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.eventuallyGtAtTopMono: 2; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 1365; outside core 122; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.Top.existsNullCondition_3: 1364; outside core 121; own 121
+ArithmeticProofFramework.ResidueGeometry.logBound_8: 573; outside core 28; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.existsDiagAct: 537; outside core 16; own 7
+  ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity: 364; outside core 10; own 5
+  ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5: 353; outside core 6; own 1
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.tendstoGtLim: 346; outside core 3; own 1
+  ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_4: 235; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_6: 235; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.zModEq: 90; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.valuationPrimes.const: 230; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.tendstoIdentity: 17; outside core 1; own 1
+
+real	4m32.456s
+user	4m30.509s
+sys	0m1.709s

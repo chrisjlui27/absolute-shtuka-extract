@@ -1,0 +1,189 @@
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8: closure 806; vocabulary 444; beyond vocabulary 362
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq: closure 882; vocabulary 836; beyond vocabulary 46
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist: closure 743; vocabulary 283; beyond vocabulary 460
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: closure 690; vocabulary 283; beyond vocabulary 407
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: closure 665; vocabulary 393; beyond vocabulary 272
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtMatrix_2: closure 664; vocabulary 393; beyond vocabulary 271
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixBound_3: closure 664; vocabulary 258; beyond vocabulary 406
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.mulLeMatrix_5: closure 683; vocabulary 392; beyond vocabulary 291
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8: closure 663; vocabulary 272; beyond vocabulary 391
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.integrableEqStep_2: closure 427; vocabulary 393; beyond vocabulary 34
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.tendstoGtMatrix_3: closure 635; vocabulary 258; beyond vocabulary 377
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8: 806; minus ∪ direct citations: 1
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.BinaryForms.rangeStep_10.aLeB_12: 1 (own 1)
+  ArithmeticProofFramework.BinaryForms.rangeStep_10.tendstoGtAtTop_17: 1 (own 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: 665 (own 69)
+  ArithmeticProofFramework.RadialMetricAction.matrixBound: 36 (own 18)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LimUnderLeMatrix.0.ArithmeticProofFramework.BinaryForms.SaturatedFiltration.botValBotGt.eq_1: 391 (own 0)
+  ArithmeticProofFramework.BinaryForms.distDistIdentityGt: 459 (own 29)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.mulLeMatrix_5: 683 (own 87)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq: 882; minus ∪ direct citations: 6
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqZero: 151 (own 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_4: 829 (own 1)
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.submonoidEndIdentity_8: 156 (own 2)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.subEqTop_4: 315 (own 2)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd_2.matrixIdentity_50: 840 (own 11)
+  ArithmeticProofFramework.L2Filtration.topIdentity_3: 198 (own 1)
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.integrableGtStep_4: 93 (own 7)
+  ArithmeticProofFramework.L2Filtration.botEqZero: 179 (own 1)
+  ArithmeticProofFramework.RadialMetricAction.matrixEqZero_2: 4 (own 0)
+  ArithmeticProofFramework.BinaryForms.submonoidEnd.isIntegralToSubring.eq_1: 829 (own 1)
+  ArithmeticProofFramework.L2Filtration.degIdentity_2: 2 (own 2)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.isIntegralToSubring.eq_1: 259 (own 1)
+  ArithmeticProofFramework.BinaryForms.Frobenius.starPos: 1 (own 0)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.MatrixEqZero.0.ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq._simp_1_2: 0 (own 0)
+  ArithmeticProofFramework.L2Filtration.mulIdentity_2: 376 (own 18)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist: 743; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.rangeStep_10.aLeB_12: 1 (own 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: 665 (own 66)
+  ArithmeticProofFramework.BinaryForms.rangeStep_10.tendstoGtAtTop_17: 1 (own 1)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LimUnderLeMatrix.0.ArithmeticProofFramework.BinaryForms.SaturatedFiltration.botValBotGt.eq_1: 391 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2 (own 0)
+  ArithmeticProofFramework.BinaryForms.rangeStep_10.mulIdentity_361: 1 (own 1)
+  ArithmeticProofFramework.BinaryForms.distIdentity_40: 270 (own 0)
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.LimUnderLeMatrix.0.ArithmeticProofFramework.BinaryForms.SaturatedFiltration.mulIdentity_662: 496 (own 74)
+  ArithmeticProofFramework.RadialMetricAction.matrixLeDist: 22 (own 0)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: 690; minus ∪ direct citations: 5
+  ArithmeticProofFramework.BinaryForms.rowPolynomial._proof_1: 0 (own 0)
+  ArithmeticProofFramework.BinaryForms.onePointMatrix.eq_1: 1 (own 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqMatrix_2: 655 (own 4)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqS: 88 (own 0)
+  ArithmeticProofFramework.L2Filtration.botEqZero: 179 (own 1)
+  ArithmeticProofFramework.RadialMetricAction.matrixEqZero_2: 4 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.integralCongrAeFilterUpwardsEq: 272 (own 1)
+  ArithmeticProofFramework.L2Filtration.topIdentity_3: 198 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2 (own 0)
+  ArithmeticProofFramework.BinaryForms.MonoMonotoneTopValEqData.matrixIdentity_270: 282 (own 1)
+  ArithmeticProofFramework.BinaryForms.oneMulGt: 143 (own 3)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.integralMonoTopLe: 94 (own 8)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixBound_3: 664 (own 13)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: 665; minus ∪ direct citations: 1
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.BotValBotGt.0.ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33._simp_1_2: 0 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtMatrix_2: 664 (own 664)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtMatrix_2: 664; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.integrableEqStep_2: 427 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8: 663 (own 236)
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixBound_3: 664; minus ∪ direct citations: 1
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.tendstoGtMatrix_3: 635 (own 202)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixBound_138: 461 (own 28)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.mulLeMatrix_5: 683; minus ∪ direct citations: 1
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.StepConst.0.ArithmeticProofFramework.BinaryForms.aLeB_11: 0 (own 0)
+  ArithmeticProofFramework.L2Filtration.rangeStrictBound_2: 152 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtMatrix_21: 439 (own 43)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixLeDist_9: 524 (own 3)
+  ArithmeticProofFramework.BinaryForms.MonoMonotoneTopValEqData.mulLeMatrix_3: 368 (own 5)
+  ArithmeticProofFramework.BinaryForms.constIdentityMulIdentityGt: 215 (own 2)
+  ArithmeticProofFramework.BinaryForms.distIdentity_61: 265 (own 4)
+  ArithmeticProofFramework.RadialMetricAction.matrixLeDist: 22 (own 0)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.valueNonneg: 1 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.stepConstIdentity: 281 (own 2)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8: 663; minus ∪ direct citations: 1
+  _private.P.Framework.BinaryFormFiltrations.SaturatedFamilies.NatAbsInlBound.0.ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8._simp_1_1: 0 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.integrableEqStep_2: 427 (own 7)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixDist: 568 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixEqZero_32: 259 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.monotoneLeTopLe: 129 (own 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqTop: 85 (own 1)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqMatrix_3: 408 (own 0)
+  ArithmeticProofFramework.L2Filtration.topEqConst: 20 (own 0)
+  ArithmeticProofFramework.L2Filtration.matrixEqMul: 194 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqBot_2: 85 (own 1)
+  ArithmeticProofFramework.L2Filtration.botEqZero: 179 (own 1)
+  ArithmeticProofFramework.RadialMetricAction.matrixEqZero_2: 4 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.tendstoGtMatrix_3: 635 (own 53)
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.integrableEqStep_2: 427; minus ∪ direct citations: 7
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqMatrix_3: 408 (own 6)
+  ArithmeticProofFramework.L2Filtration.topEqConst: 20 (own 1)
+  ArithmeticProofFramework.L2Filtration.matrixEqMul: 194 (own 2)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2 (own 0)
+  ArithmeticProofFramework.BinaryForms.subEqTop: 70 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.constIdentity: 210 (own 0)
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixInProof_209.eq_1: 259 (own 0)
+  ArithmeticProofFramework.L2Filtration.integrableGtStep_2: 194 (own 1)
+  ArithmeticProofFramework.L2Filtration.integrableEqStep: 194 (own 1)
+against ∪[ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.BinaryForms.Data.onePointInfty, ArithmeticProofFramework.BinaryForms.Data.rangeIdentity_12, ArithmeticProofFramework.BinaryForms.Data.sumIdentity_3] (1113):
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8: 806; outside: 139
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq: 882; outside: 131
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist: 743; outside: 108
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: 690; outside: 97
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: 665; outside: 77
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtMatrix_2: 664; outside: 76
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixBound_3: 664; outside: 82
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.mulLeMatrix_5: 683; outside: 60
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtStep_8: 663; outside: 75
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.integrableEqStep_2: 427; outside: 19
+  ArithmeticProofFramework.BinaryForms.SaturatedFamily.tendstoGtMatrix_3: 635; outside: 64
+against ∪[ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.existsIsAlgebraicEval, ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_34, ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_24] (908):
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8: 806; outside: 106
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq: 882; outside: 57
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist: 743; outside: 45
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: 690; outside: 35
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: 665; outside: 15
+against ∪[ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33] (981):
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.existsIsAlgebraicEval: 856; outside: 44
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_34: 858; outside: 36
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_24: 901; outside: 75
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8: 806; minus ∪ leaves: 49
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq: 882 (own outside other leaves: 168)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist: 743 (own outside other leaves: 20)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: 690 (own outside other leaves: 17)
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: 665 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.MonoMonotoneTopValEqData.mulLeMatrix_3,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixLeDist_9,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.mulLeMatrix_5,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.oneMulSqrtSqEq,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.stepConstEqY,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.stepConstIdentity,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtMatrix_21,
+ ArithmeticProofFramework.BinaryForms.distDistIdentityGt,
+ ArithmeticProofFramework.BinaryForms.rangeStep_10.iocEqStep_2,
+ ArithmeticProofFramework.BinaryForms.stepIdentitySumIdentityGt,
+ ArithmeticProofFramework.IsCompleteCAT0.geodesicPoint.congr_simp,
+ ArithmeticProofFramework.IsCompleteCAT0.mid.eq_1,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addIdentity_498,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distIdentity_70,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.infinitePlaceLeLogHeight,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.natAbsBound_12,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.natAbsIdentity_23,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepBoundInProof_53,
+ ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.convolution_comm,
+ ArithmeticProofFramework.L2Filtration.LowStepFtopData.of_applyInProof,
+ ArithmeticProofFramework.L2Filtration.addIdentity,
+ ArithmeticProofFramework.L2Filtration.arithmeticActionLeftMulMatrix,
+ ArithmeticProofFramework.L2Filtration.convolution_comm,
+ ArithmeticProofFramework.L2Filtration.distEvalIffEq,
+ ArithmeticProofFramework.L2Filtration.evalIffEqMeasure,
+ ArithmeticProofFramework.L2Filtration.existsHxStep,
+ ArithmeticProofFramework.L2Filtration.integrableGt_2,
+ ArithmeticProofFramework.L2Filtration.integralEqIffOfAeLeIntegrableGtEq,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_7,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_9,
+ ArithmeticProofFramework.L2Filtration.natAbsEqX,
+ ArithmeticProofFramework.L2Filtration.natAbsIdentity,
+ ArithmeticProofFramework.L2Filtration.natAbsIdentity_2,
+ ArithmeticProofFramework.L2Filtration.nullIciLe,
+ ArithmeticProofFramework.L2Filtration.stepBoundInProof_3,
+ ArithmeticProofFramework.L2Filtration.stepBoundInProof_5,
+ ArithmeticProofFramework.L2Filtration.stepEqIcc,
+ ArithmeticProofFramework.L2Filtration.stepGt_10,
+ ArithmeticProofFramework.L2Filtration.stepGt_8,
+ ArithmeticProofFramework.L2Filtration.stepInProof_2,
+ ArithmeticProofFramework.L2Filtration.xEqY_5,
+ ArithmeticProofFramework.L2Filtration.zIdentity_6,
+ ArithmeticProofFramework.RadialMetricAction.ZeroSmulMetricSpaceTheory.aNonpos_2,
+ ArithmeticProofFramework.RadialMetricAction.ZeroSmulMetricSpaceTheory.latticeIffDen,
+ ArithmeticProofFramework.RadialMetricAction.ZeroSmulMetricSpaceTheory.matrixBound,
+ ArithmeticProofFramework.RadialMetricAction.ZeroSmulMetricSpaceTheory.matrixInProof_147,
+ ArithmeticProofFramework.RadialMetricAction.box.eq_1,
+ ArithmeticProofFramework.RadialMetricAction.matrixBound]
+union of [ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33]: 981 repository theorems

@@ -29,3 +29,19 @@ height package (`degEqZero_2`, deg ⊤ = 0). *Later Dec 30:* 6.B is ours too (ro
 E2, Schmidt, submodularity) are ours; the **existence** of a degree (6.A) and the estimates are not. deg ⊤ = 0 is not
 cheap: its lower half needs ⊤ to be a step subspace, i.e. `F(0) = 0`, a consequence of the Gaussian chain law
 (release `HasGaussianChainLaw.algebraMapMapRingHom`), so it belongs with the Gaussian side, not with step 6's calculus.
+
+**Dec 31: step 6.A, layers 1 and 2 ours; layer 3 mapped.** `step6-map/Step6Map/MonoidZorn.lean`
+(`Own.exists_addMonoidHom_of_noFreeGain`, Lemma 6.4.1: a maximal monoid without free gain gives an additive function,
+Zorn) and `InvariantSolution.lean` (`Own.exists_invariant_solution`, Lemma 6.4.2: an invariant solution of an
+equivariant linear system with (span) and (no cycle gains), by averaging over finite subgroups). Mathlib only, **0**
+release theorems, standard axioms. They replace the release's `sumIdentity_166` (10 beyond its vocabulary).
+
+What is left of 6.A (`step6-map/audit-6A.txt`, counts beyond the statement's vocabulary): `nonempty_arakelovDegree`
+802, of which (no cycle gains) `SubmoduleCondition_48.eNonpos` 717 and (span) `matrixCondition_57` 309 (overlapping;
+both run on the release's monoid `subsemiringDep A` of step-generated subspaces up to reindexing, under direct sum).
+(No cycle gains) is the content: a cancelling combination becomes one composite move next to a catalyst
+(`submoduleInProof_28.vLeH`, amplified n times), and the move's gain is ≤ 0 by
+`SubWordMatrixWordData.mvPolynomialNonpos`: direct powers `S^(L^k)` with `L = 2k` (`pairIdentity_3`) against the
+linear bound `B(S)` (`existsImpSub`), with the per-prime product inequality (`primeDefectBound`, a geometry axiom)
+inside `SubSupportMonomialCondition`. Next: write that argument as mathematics (status [S] in human-proof-6-11), then
+Lean.

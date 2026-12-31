@@ -1,3 +1,4 @@
+import Step6Map.InvariantSolution
 import Step6Map.SchmidtOwn
 import Step6Map.SchmidtLaw
 import Step6Map.Existence
@@ -11,3 +12,7 @@ import Step6Map.Existence
 #print axioms Step6Map.Own.globalDefect_eq_zero_of_leftInverse
 #print axioms Step6Map.Own.globalDefect_mul_le
 #print axioms Step6Map.Own.schmidt_law_own
+
+-- Dec 31: step 6.A, layers 1 and 2 (Mathlib only)
+#print axioms Step6Map.Own.exists_addMonoidHom_of_noFreeGain
+#print axioms Step6Map.Own.exists_invariant_solution

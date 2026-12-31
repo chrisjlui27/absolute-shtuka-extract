@@ -1,0 +1,38 @@
+against ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54] (3153):
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsExistsSubTriv: 1162; outside: 502
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: 1161; outside: 501
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.ultrafilterLeAtTop: 1137; outside: 489
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: 1163; outside: 503
+  ArithmeticProofFramework.ResidueGeometry.matrixLePow_8: 1963; outside: 513
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_325: 1958; outside: 509
+  ArithmeticProofFramework.ResidueGeometry.eraseBound_2: 1392; outside: 6
+  ArithmeticProofFramework.ResidueGeometry.sumBound_5: 1096; outside: 0
+  ArithmeticProofFramework.ResidueGeometry.existsSubGtCls: 486; outside: 198
+against ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54, ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub, ArithmeticProofFramework.ResidueGeometry.existsSubGtCls] (3655):
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powBoundInProof_176: 2236; outside: 95
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: 1163; outside: 2
+  ArithmeticProofFramework.ResidueGeometry.matrixLePow_8: 1963; outside: 12
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3940; outside: 285
+  ArithmeticProofFramework.ResidueGeometry.existsDiagAct: 537; outside: 16
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.existsLimSig: 1631; outside: 130
+  ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4235; outside: 580
+union of [ArithmeticProofFramework.ResidueGeometry.existsZModFix,
+ ArithmeticProofFramework.ResidueGeometry.matrixLePow_8]: 1965 repository theorems
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_325: 1958; minus ∪ direct citations: 1
+  _private.P.Framework.PointHyperplaneModels.SpectralRepresentations.PowLeCard.0.ArithmeticProofFramework.ResidueGeometry.powBoundInProof_325._proof_1_1: 0 (own 0)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsExistsSubTriv: 1162 (own 540)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.eraseBound_2: 1392 (own 170)
+  ArithmeticProofFramework.RadialMetricAction.powEqMatrix: 39 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.valuationIdentity_3: 5 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_2: 30 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.matrixIdentityLipschitzWithEq: 286 (own 1)
+  _private.P.Framework.PointHyperplaneModels.SpectralRepresentations.PowLeCard.0.ArithmeticProofFramework.ResidueGeometry.powBoundInProof_325._proof_1_2: 0 (own 0)
+  ArithmeticProofFramework.RadialMetricAction.valueNonneg: 1 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.smulContLe: 1147 (own 13)
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.ultrafilterLeAtTop: 1137; minus ∪ direct citations: 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.ultrafilterLeAtTop_2: 1136 (own 1136)
+
+real	2m59.608s
+user	2m58.088s
+sys	0m1.731s

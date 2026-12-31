@@ -1,0 +1,320 @@
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6375:22: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6377:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6596:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6598:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6670:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6670:18: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6671:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:6671:32: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:9307:49: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:9308:64: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+own-abc/OwnAbc/S07R16Meet/Meet.lean:9311:45: warning: `if_true` has been deprecated: Use `ite_true` instead
+OwnAbc.S07R16Gram.rank16_mono: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.rank16_mod: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.map16_mono: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.map16_sup: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.le_fiber16: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.meetFibre16_le: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.rank16_ge: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.drop16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.cof16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.meetRankLim_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.addNe16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.rank16_bot: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.rank16_nonneg: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.rank16_zero: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.interp16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.evRow16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.evalMul16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.swapNe16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.valMono16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.incr16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.fibreRank16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.lext16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.jetShiftStep16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.momOfLat16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.jetShiftW16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.modInc16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.rankInc16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.piStep16_mono: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.jetInc16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.botRank16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.piBot16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.constJetBot16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.piTop16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.truncSelf16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.comapTop16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.jetTop16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.constJetTop16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.constJetTB16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.constW16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Gram.meetRankLim_of: 70 repository theorems in closure, 70 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.drop16_of: 70 repository theorems in closure, 70 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.interp16_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.evalMul16_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.fibreRank16_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.jetShiftW16_of: 259 repository theorems in closure, 259 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.jetInc16_of: 259 repository theorems in closure, 259 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.constW16_of: 271 repository theorems in closure, 271 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.constJetTB16_of: 272 repository theorems in closure, 272 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.constJetTop16_of: 271 repository theorems in closure, 271 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.jetTop16_of: 83 repository theorems in closure, 83 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Gram.botRank16_of: 83 repository theorems in closure, 83 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+'OwnAbc.S07R16Gram.meetRankLim_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.jetShiftW_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.jetInc_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.constW_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.subLeDist_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.addBound_8_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.phi_subLeDist_5_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.phi_subLeDist_7_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Gram.phi_subLeDist_14_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.tendstoGt_2: closure 190; vocabulary 70; beyond vocabulary 120
+OwnAbc.S07R16Gram.meetRankLim_rel: closure 190; vocabulary 70; beyond vocabulary 120
+OwnAbc.S07R16Gram.meetRankLim_r16a: closure 133; vocabulary 70; beyond vocabulary 63
+OwnAbc.S07R16Gram.meetRankLim_r16b: closure 130; vocabulary 70; beyond vocabulary 60
+OwnAbc.S07R16Gram.meetRankLim_r16: closure 109; vocabulary 70; beyond vocabulary 39
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixIdentity_352: closure 404; vocabulary 258; beyond vocabulary 146
+OwnAbc.S07R16Gram.jetShiftW_rel: closure 404; vocabulary 258; beyond vocabulary 146
+OwnAbc.S07R16Gram.jetShiftW_r16: closure 344; vocabulary 258; beyond vocabulary 86
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixBound_94: closure 299; vocabulary 259; beyond vocabulary 40
+OwnAbc.S07R16Gram.jetInc_rel: closure 299; vocabulary 259; beyond vocabulary 40
+OwnAbc.S07R16Gram.jetInc_r16: closure 276; vocabulary 259; beyond vocabulary 17
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqMatrix_2: closure 655; vocabulary 271; beyond vocabulary 384
+OwnAbc.S07R16Gram.constW_rel: closure 414; vocabulary 271; beyond vocabulary 143
+OwnAbc.S07R16Gram.constW_r16: closure 354; vocabulary 271; beyond vocabulary 83
+OwnAbc.S07R16Meet.constJetTB_imported: closure 412; vocabulary 271; beyond vocabulary 141
+OwnAbc.S07R16Gram.constJetTB_r16: closure 354; vocabulary 271; beyond vocabulary 83
+OwnAbc.S07R16Gram.jetConstPi_imported: closure 210; vocabulary 83; beyond vocabulary 127
+OwnAbc.S07R16Gram.interp0_imported: closure 128; vocabulary 1; beyond vocabulary 127
+OwnAbc.S07R16Gram.interp0_r16: closure 103; vocabulary 1; beyond vocabulary 102
+OwnAbc.S07R16Gram.evalSplit_imported: closure 103; vocabulary 1; beyond vocabulary 102
+OwnAbc.S07R16Gram.evalMul_imported: closure 80; vocabulary 67; beyond vocabulary 13
+OwnAbc.S07R16Gram.evalMul16_of: closure 67; vocabulary 67; beyond vocabulary 0
+OwnAbc.S07R16Gram.fibreRank_imported: closure 128; vocabulary 67; beyond vocabulary 61
+OwnAbc.S07R16Gram.fibreRank_r16: closure 106; vocabulary 67; beyond vocabulary 39
+OwnAbc.S07R16Gram.supValU_imported: closure 70; vocabulary 67; beyond vocabulary 3
+OwnAbc.S07R16Gram.jetNorm_r15: closure 478; vocabulary 386; beyond vocabulary 92
+OwnAbc.S07R16Gram.jetNorm_r16: closure 439; vocabulary 386; beyond vocabulary 53
+OwnAbc.S07R16Gram.jetGram_r15: closure 478; vocabulary 386; beyond vocabulary 92
+OwnAbc.S07R16Gram.jetGram_r16: closure 439; vocabulary 386; beyond vocabulary 53
+OwnAbc.S07R16Gram.fibreCS_r15: closure 517; vocabulary 265; beyond vocabulary 252
+OwnAbc.S07R16Gram.fibreCS_r16: closure 500; vocabulary 265; beyond vocabulary 235
+OwnAbc.S07R16Gram.constLim_r15: closure 488; vocabulary 331; beyond vocabulary 157
+OwnAbc.S07R16Gram.constLim_r16: closure 448; vocabulary 331; beyond vocabulary 117
+OwnAbc.S07R16Gram.constGram_r15: closure 452; vocabulary 400; beyond vocabulary 52
+OwnAbc.S07R16Gram.constGram_r16: closure 449; vocabulary 400; beyond vocabulary 49
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist: closure 743; vocabulary 283; beyond vocabulary 460
+OwnAbc.S07R16Gram.subLeDist_r15: closure 490; vocabulary 283; beyond vocabulary 207
+OwnAbc.S07R16Gram.subLeDist_r16: closure 446; vocabulary 283; beyond vocabulary 163
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8: closure 806; vocabulary 444; beyond vocabulary 362
+OwnAbc.S07R16Gram.addBound_8_r15: closure 715; vocabulary 444; beyond vocabulary 271
+OwnAbc.S07R16Gram.addBound_8_r16: closure 674; vocabulary 444; beyond vocabulary 230
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.tendstoGtAtTop_33: closure 665; vocabulary 393; beyond vocabulary 272
+OwnAbc.S07R16Gram.tendstoGtAtTop_33_r15: closure 432; vocabulary 393; beyond vocabulary 39
+OwnAbc.S07R16Gram.tendstoGtAtTop_33_r16: closure 432; vocabulary 393; beyond vocabulary 39
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: closure 690; vocabulary 283; beyond vocabulary 407
+OwnAbc.S07R16Gram.matrixBound_3_r15: closure 474; vocabulary 283; beyond vocabulary 191
+OwnAbc.S07R16Gram.matrixBound_3_r16: closure 474; vocabulary 283; beyond vocabulary 191
+OwnAbc.S07R16Gram.constSubmonoidEndEq_r15: closure 567; vocabulary 487; beyond vocabulary 80
+OwnAbc.S07R16Gram.constSubmonoidEndEq_r16: closure 516; vocabulary 487; beyond vocabulary 29
+OwnAbc.S07R16Meet.phi_subLeDist_5_r15: closure 991; vocabulary 479; beyond vocabulary 512
+OwnAbc.S07R16Gram.phi_subLeDist_5_r15: closure 1106; vocabulary 479; beyond vocabulary 627
+OwnAbc.S07R16Gram.phi_subLeDist_5_r16: closure 977; vocabulary 479; beyond vocabulary 498
+OwnAbc.S07R16Meet.phi_subLeDist_7_r15: closure 991; vocabulary 479; beyond vocabulary 512
+OwnAbc.S07R16Gram.phi_subLeDist_7_r15: closure 1106; vocabulary 479; beyond vocabulary 627
+OwnAbc.S07R16Gram.phi_subLeDist_7_r16: closure 977; vocabulary 479; beyond vocabulary 498
+OwnAbc.S07R16Meet.phi_subLeDist_14_r15: closure 839; vocabulary 487; beyond vocabulary 352
+OwnAbc.S07R16Gram.phi_subLeDist_14_r15: closure 830; vocabulary 487; beyond vocabulary 343
+OwnAbc.S07R16Gram.phi_subLeDist_14_r16: closure 828; vocabulary 487; beyond vocabulary 341
+OwnAbc.S07R16Gram.phi_subLeDist_7_r16: 977; vocabulary 479; beyond vocabulary 498
+  OwnAbc.S07R16Gram.rescale_r16: 516; outside vocabulary 37; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.satMixed_r16: 446; outside vocabulary 103; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.satLeft_r16: 446; outside vocabulary 103; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.finUpper_r16: 798; outside vocabulary 319; own outside vocabulary and other leaves 8
+  OwnAbc.S07R16Gram.satSuper_r16: 674; outside vocabulary 320; own outside vocabulary and other leaves 43
+  OwnAbc.S07R16Meet.conePairCof_imported: 720; outside vocabulary 249; own outside vocabulary and other leaves 6
+  OwnAbc.S07R16Meet.fibLim_imported: 428; outside vocabulary 57; own outside vocabulary and other leaves 20
+  OwnAbc.S07R16Gram.jetInc_r16: 276; outside vocabulary 17; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.jetShiftW_r16: 344; outside vocabulary 18; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.compat_r13: 479; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.famQLim_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.constW_r16: 354; outside vocabulary 22; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.densePairs_r14: 500; outside vocabulary 64; own outside vocabulary and other leaves 6
+  OwnAbc.S07R16Meet.latDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.pairDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.truncTo_imported: 226; outside vocabulary 25; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Meet.intLip_imported: 410; outside vocabulary 5; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Meet.intPair_imported: 500; outside vocabulary 31; own outside vocabulary and other leaves 3
+  OwnAbc.S07R16Meet.stepConst_imported: 354; outside vocabulary 20; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Meet.ofLatDist_imported: 488; outside vocabulary 19; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Meet.fibreOfLat_imported: 342; outside vocabulary 10; own outside vocabulary and other leaves 1
+  OwnAbc.S07R16Meet.evLip_imported: 522; outside vocabulary 51; own outside vocabulary and other leaves 1
+  OwnAbc.S07R16Meet.intForm_imported: 482; outside vocabulary 3; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.jetUpper_imported: 461; outside vocabulary 123; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.csL_imported: 410; outside vocabulary 166; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.meetRankLim_r16: 109; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.evalSplit_imported: 103; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.supValU_imported: 70; outside vocabulary 0; own outside vocabulary and other leaves 0
+OwnAbc.S07R16Gram.subLeDist_r16: 446; vocabulary 283; beyond vocabulary 163
+  OwnAbc.S07R16Meet.famQLim_r13: 326; outside vocabulary 57; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.layerCake_imported: 195; outside vocabulary 17; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Meet.topPair_imported: 198; outside vocabulary 18; own outside vocabulary and other leaves 6
+  OwnAbc.S07R16Gram.ospU_imported: 252; outside vocabulary 15; own outside vocabulary and other leaves 3
+  OwnAbc.S07R16Meet.oneStepPair_r13: 326; outside vocabulary 57; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.jetRank_r13: 326; outside vocabulary 57; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.meetRankLim_r16: 109; outside vocabulary 31; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.evalSplit_imported: 103; outside vocabulary 29; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.supValU_imported: 70; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.meetLat_imported: 75; outside vocabulary 6; own outside vocabulary and other leaves 4
+  OwnAbc.S07R16Gram.botRank_r16: 83; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.fibreMono_imported: 72; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.constFibre_imported: 88; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.jetTop_r16: 83; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.piOfLat_imported: 146; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R16Gram.piPair_imported: 262; outside vocabulary 8; own outside vocabulary and other leaves 3
+  OwnAbc.S07R16Gram.shiftPairL_imported: 189; outside vocabulary 11; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.rankLeMass_imported: 129; outside vocabulary 47; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Meet.constBounds_imported: 90; outside vocabulary 4; own outside vocabulary and other leaves 4
+OwnAbc.S07R16Gram.addBound_8_r16: 674; vocabulary 444; beyond vocabulary 230
+  OwnAbc.S07R16Meet.famQLim_r13: 326; outside vocabulary 57; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.layerCake_imported: 195; outside vocabulary 12; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Meet.topPair_imported: 198; outside vocabulary 18; own outside vocabulary and other leaves 4
+  OwnAbc.S07R16Gram.ospU_imported: 252; outside vocabulary 10; own outside vocabulary and other leaves 3
+  OwnAbc.S07R16Meet.oneStepPair_r13: 326; outside vocabulary 57; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.jetRank_r13: 326; outside vocabulary 57; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.meetRankLim_r16: 109; outside vocabulary 31; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.evalSplit_imported: 103; outside vocabulary 29; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.supValU_imported: 70; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.meetLat_imported: 75; outside vocabulary 6; own outside vocabulary and other leaves 4
+  OwnAbc.S07R16Gram.botRank_r16: 83; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.fibreMono_imported: 72; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.constFibre_imported: 88; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.jetTop_r16: 83; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.piOfLat_imported: 146; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R16Gram.piPair_imported: 262; outside vocabulary 8; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Gram.shiftPairL_imported: 189; outside vocabulary 11; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.rankLeMass_imported: 129; outside vocabulary 47; own outside vocabulary and other leaves 1
+  OwnAbc.S07R16Meet.constBounds_imported: 90; outside vocabulary 4; own outside vocabulary and other leaves 4
+  OwnAbc.S07R16Gram.constFilt_imported: 285; outside vocabulary 124; own outside vocabulary and other leaves 66
+  OwnAbc.S07R16Gram.csL_imported: 410; outside vocabulary 12; own outside vocabulary and other leaves 6
+  OwnAbc.S07R16Meet.jetSuper_imported: 424; outside vocabulary 26; own outside vocabulary and other leaves 18
+  OwnAbc.S07R16Meet.jetBox_imported: 459; outside vocabulary 40; own outside vocabulary and other leaves 29
+  OwnAbc.S07R16Meet.denseFin_r13: 190; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Meet.constJetDist_imported: 265; outside vocabulary 11; own outside vocabulary and other leaves 3
+@SaturatedFamily.tendstoGt_2 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {𝔟 limInProof_3 : SaturatedFamily M} [Infinite K],
+  𝔟.HasFiniteDegree →
+    limInProof_3.HasFiniteDegree →
+      Filter.Tendsto
+        (fun s =>
+          FiniteMassSubmoduleSystem.rank (𝔟.fiber (homogeneousCoords s) ⊓ limInProof_3.fiber (homogeneousCoords s)))
+        Filter.cofinite (nhds (𝔟.degreeOfLeN limInProof_3).rank)
+@SaturatedFamily.drop : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {𝔟 limInProof_3 : SaturatedFamily M} [Infinite K],
+  𝔟.HasFiniteDegree →
+    limInProof_3.HasFiniteDegree →
+      ∀ (T : Finset (OnePoint K)),
+        (𝔟.algebraicIndependentAlgebraic limInProof_3).degree + (𝔟.degreeOfLeN limInProof_3).degree +
+            ∑ s ∈ T,
+              (FiniteMassSubmoduleSystem.rank
+                  (𝔟.fiber (homogeneousCoords s) ⊓ limInProof_3.fiber (homogeneousCoords s)) -
+                (𝔟.degreeOfLeN limInProof_3).rank) ≤
+          𝔟.degree + limInProof_3.degree
+@ValCastSuccValSuccTheory.rangeBound_14 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (T : Finset (OnePoint K)) (A : M.Sub (Fin T.card)),
+  FiniteMassSubmoduleSystem.rank A ≤
+    ∑ s ∈ T, FiniteMassSubmoduleSystem.rank (SubmoduleSystem.Sub.map (monomialRow (homogeneousCoords s) T.card) A)
+@ValCastSuccValSuccTheory.cardIdentity_10 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (T : Finset (OnePoint K)),
+  ∃ q,
+    ValCastSuccValSuccTheory.ConsDirectedCases q T.card ∧
+      ∀ (e e' : ℕ),
+        e' = e + T.card →
+          ∀ (A : M.Sub (Fin e')),
+            FiniteMassSubmoduleSystem.rank A ≤
+              ∑ s ∈ T,
+                  FiniteMassSubmoduleSystem.rank (SubmoduleSystem.Sub.map (monomialRow (homogeneousCoords s) e') A) +
+                FiniteMassSubmoduleSystem.rank (SubmoduleSystem.Sub.comap (polyMulMatrix q e e') A)
+@ValCastSuccValSuccTheory.tendstoCofinite : ∀ {ι : Type} {f : ι → ℝ} {c : ℝ},
+  (∀ (i : ι), 0 ≤ f i) → (∀ (T : Finset ι), ∑ i ∈ T, f i ≤ c) → Filter.Tendsto f Filter.cofinite (nhds 0)
+@ValCastSuccValSuccTheory.comapSubmoduleEq : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {p : K × K},
+  p ≠ 0 →
+    ∀ {e : ℕ} (A : M.Sub (Fin (e + 1))),
+      FiniteMassSubmoduleSystem.rank A =
+        FiniteMassSubmoduleSystem.rank (SubmoduleSystem.Sub.map (monomialRow p (e + 1)) A) +
+          FiniteMassSubmoduleSystem.rank (SubmoduleSystem.Sub.comap (linearMulMatrix p.2 (-p.1) e) A)
+@ValCastSuccValSuccTheory.comapSubmoduleLeAdd : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {p : K × K} {α β : K},
+  α * p.1 + β * p.2 ≠ 0 →
+    ∀ {e : ℕ} (A : M.Sub (Fin (e + 1))),
+      SubmoduleSystem.Sub.map (monomialRow p e) (SubmoduleSystem.Sub.comap (linearMulMatrix α β e) A) ≤
+        SubmoduleSystem.Sub.map (monomialRow p (e + 1)) A
+@ValCastSuccValSuccTheory.addIdentity_258 : ∀ {K : Type} [inst : Field K] (p : K × K) (α β : K) (e : ℕ),
+  monomialRow p (e + 1) * linearMulMatrix α β e = (α * p.1 + β * p.2) • monomialRow p e
+@ValCastSuccValSuccTheory.valueNeZero_37 : ∀ {K : Type} [inst : Field K] {p : K × K}, p ≠ 0 → (p.2, -p.1) ≠ 0
+@ValCastSuccValSuccTheory.depMemFinsupp_2 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {a : GradedFamily M},
+  a.FamIsSaturatedCondition → ∀ {p : K × K}, p ≠ 0 → Monotone fun e => SubmoduleSystem.Sub.map (monomialRow p e) (a e)
+@ValCastSuccValSuccTheory.addNeZero_14 : ∀ {K : Type} [inst : Field K] {s s' : OnePoint K},
+  s' ≠ s → (homogeneousCoords s).2 * (homogeneousCoords s').1 + -(homogeneousCoords s).1 * (homogeneousCoords s').2 ≠ 0
+@SaturatedFamily.satAddSubCancelRight : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 : SaturatedFamily M) {p : K × K},
+  p ≠ 0 →
+    ∀ (e : ℕ),
+      FiniteMassSubmoduleSystem.rank (SubmoduleSystem.Sub.map (monomialRow p (e + 1)) (𝔟.b (e + 1))) =
+        FiniteMassSubmoduleSystem.rank (𝔟.b (e + 1)) - FiniteMassSubmoduleSystem.rank (𝔟.b e)
+@SaturatedFamily.tendstoNhdsUniqueEq : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 : SaturatedFamily M) {p : K × K}, p ≠ 0 → FiniteMassSubmoduleSystem.rank (𝔟.fiber p) = 𝔟.rank
+@SaturatedFamily.leInfInfLeLeftLe_2 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} [Infinite K]
+  (𝔟 limInProof_3 : SaturatedFamily M) {p : K × K},
+  p ≠ 0 → (𝔟.degreeOfLeN limInProof_3).rank ≤ FiniteMassSubmoduleSystem.rank (𝔟.fiber p ⊓ limInProof_3.fiber p)
+@SaturatedFamily.matrixIdentity_352 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 : SaturatedFamily M) {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 →
+    ∀ (z : M.F) (a : ℝ) (q : ℕ),
+      𝔟.matrixInProof_209 g (L2Filtration.shift z a) q = 𝔟.matrixInProof_209 g z q + a * 𝔟.rank * ↑q
+@SaturatedFamily.matrixBound_94 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 limInProof_3 : SaturatedFamily M) {g : Matrix (Fin 2) (Fin 2) K},
+  limInProof_3 ≤ 𝔟 →
+    ∀ {z z' : M.F},
+      (∀ (a : ℝ), z.step a ≤ z'.step a) →
+        ∀ (q : ℕ),
+          limInProof_3.matrixInProof_209 g z' q - limInProof_3.matrixInProof_209 g z q ≤
+            𝔟.matrixInProof_209 g z' q - 𝔟.matrixInProof_209 g z q
+@SaturatedFamily.constEqMatrix_2 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 →
+    ∀ (S : M.Sub Unit) (z : M.F),
+      (SaturatedFamily.const S).isIntegralToSubring g z =
+        RadialMetricAction.conePairing (L2Filtration.ofLatticeElement S) z
+@SaturatedFamily.constEqZero_6 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K},
+  (SaturatedFamily.const ⊥).rank = 0
+@natAbsIdentity_11 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} (z : M.F) (a : ℝ) (q : ℕ),
+  subInProof_25 (L2Filtration.shift z a) q = (subInProof_25 z q).shift a
+@L2Filtration.matrixIdentity_33 : ∀ {L : Type u_1} [inst : CompleteRankLattice L] (x y : L2Filtration L) (c : ℝ),
+  RadialMetricAction.conePairing (x.shift c) y = RadialMetricAction.conePairing x y + c * y.firstMoment
+@L2Filtration.matrixIdentityEq : ∀ {L : Type u_1} [inst : CompleteRankLattice L] (S : L),
+  (L2Filtration.ofLatticeElement S).firstMoment = val S
+@L2Filtration.topIdentity_3 : ∀ {L : Type u_1} [inst : CompleteRankLattice L] (x : L2Filtration L),
+  RadialMetricAction.conePairing (L2Filtration.ofLatticeElement ⊤) x = x.firstMoment
+@subEqTop : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} {J : Type} [inst_1 : Fintype J],
+  (piSubspace fun x => ⊤) = ⊤
+@CompleteRankLattice.tendstoGtAtTop_7 : ∀ {L : Type u_1} [inst : CompleteRankLattice L] {ι : Type u_2}
+  [inst_1 : SemilatticeSup ι] [Nonempty ι] {a : ι → L},
+  Monotone a → Filter.Tendsto (fun i => val (a i)) Filter.atTop (nhds (val (⨆ i, a i)))
+@FiniteMassSubmoduleSystem.rank_sup_add_rank_inf : ∀ {R : Type} [inst : CommRing R] {M : FiniteMassSubmoduleSystem R}
+  {ι : Type} [inst_1 : Fintype ι] (A B : M.Sub ι),
+  FiniteMassSubmoduleSystem.rank (A ⊔ B) + FiniteMassSubmoduleSystem.rank (A ⊓ B) =
+    FiniteMassSubmoduleSystem.rank A + FiniteMassSubmoduleSystem.rank B
+@FiniteMassSubmoduleSystem.powLePowLeftSuccLeSuccLe : ∀ {R : Type} [inst : CommRing R] {M : FiniteMassSubmoduleSystem R}
+  {ι : Type} [inst_1 : Fintype ι] {A B : M.Sub ι},
+  A ≤ B → FiniteMassSubmoduleSystem.rank A ≤ FiniteMassSubmoduleSystem.rank B
+@SubmoduleSystem.Sub.monoIdentity : ∀ {R : Type} [inst : CommRing R] {M : SubmoduleSystem R} {ι κ : Type}
+  [inst_1 : Fintype ι] [inst_2 : Fintype κ] (t : Matrix κ ι R) {A B : M.Sub ι},
+  A ≤ B → SubmoduleSystem.Sub.map t A ≤ SubmoduleSystem.Sub.map t B
+@SubmoduleSystem.Sub.subDirectSumSubmodules : ∀ {R : Type} [inst : CommRing R] {M : SubmoduleSystem R} {ι κ : Type}
+  [inst_1 : Fintype ι] [inst_2 : Fintype κ] (t : Matrix κ ι R) (A B : M.Sub ι),
+  SubmoduleSystem.Sub.map t (A ⊔ B) = SubmoduleSystem.Sub.map t A ⊔ SubmoduleSystem.Sub.map t B
+

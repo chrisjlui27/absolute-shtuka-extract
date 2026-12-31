@@ -1,0 +1,336 @@
+OwnAbc.S07R14Density.val_mono_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rank_self_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rank_comm_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rank_tri_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rank_nonneg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rel_le_rank_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rel_nonneg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rel_zero_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rel_anti_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rel_sup_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.eq_of_le_val_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.quad1_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.quad_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rel_finsetSup_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.stepLeft_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.intOn_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.compIs_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.monoApprox_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.denseMem_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.support_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.stepMeas_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.stepInt_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.qpos_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.q_succ_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.coords_ne_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.coords_up_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.up_down_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.pullAt_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.liftGen_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.lift_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.genIff_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.gen_congr_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.genBound4_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degAt: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.deg_eq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degApprox_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degLe_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.genDeg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degLsc_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.genTop_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.genBot_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degTop_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degBot_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.genSupInf_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degSup_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.existsIsAlgebraicEval_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.VC.mono: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.vcTop_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.vcBot_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.toRealBound_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.appEqRel_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.chain_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.monoFam_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.satFilt: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.distLeAdd34_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degData_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.stepFin_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.rangeStrictBound3_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.distLeAdd24_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.isAdmissibleEqRange_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.densePairs_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.evDense_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.latDense_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.degDense_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.finStepApprox_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.finStepLevel_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R14Density.denseMem_of: closure 114; vocabulary 114; beyond vocabulary 0
+OwnAbc.S07R14Density.monoApprox_of: closure 0; vocabulary 0; beyond vocabulary 0
+OwnAbc.S07R14Density.compIs_of: closure 0; vocabulary 0; beyond vocabulary 0
+OwnAbc.S07R14Density.support_of: closure 0; vocabulary 0; beyond vocabulary 0
+OwnAbc.S07R14Density.stepInt_of: closure 0; vocabulary 0; beyond vocabulary 0
+OwnAbc.S07R14Density.genBound4_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.lift_of: closure 120; vocabulary 120; beyond vocabulary 0
+OwnAbc.S07R14Density.degApprox_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.degLe_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.degLsc_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.degSup_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.existsIsAlgebraicEval_of: closure 405; vocabulary 405; beyond vocabulary 0
+OwnAbc.S07R14Density.toRealBound_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.appEqRel_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.chain_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.monoFam_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.satFilt: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.distLeAdd34_of: closure 414; vocabulary 414; beyond vocabulary 0
+OwnAbc.S07R14Density.degData_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.stepFin_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.rangeStrictBound3_of: closure 405; vocabulary 405; beyond vocabulary 0
+OwnAbc.S07R14Density.distLeAdd24_of: closure 414; vocabulary 414; beyond vocabulary 0
+OwnAbc.S07R14Density.evDense_of: closure 414; vocabulary 414; beyond vocabulary 0
+OwnAbc.S07R14Density.isAdmissibleEqRange_of: closure 414; vocabulary 414; beyond vocabulary 0
+OwnAbc.S07R14Density.latDense_of: closure 317; vocabulary 317; beyond vocabulary 0
+OwnAbc.S07R14Density.degDense_of: closure 414; vocabulary 414; beyond vocabulary 0
+OwnAbc.S07R14Density.finStepApprox_of: closure 405; vocabulary 405; beyond vocabulary 0
+OwnAbc.S07R14Density.finStepLevel_of: closure 414; vocabulary 414; beyond vocabulary 0
+'OwnAbc.S07R14Density.existsIsAlgebraicEval_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R14Density.distLeAdd34_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R14Density.distLeAdd24_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R14Density.genBound4_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R14Density.distLeAdd24_r14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R14Density.existsIsAlgebraicEval_r14' depends on axioms: [propext, Classical.choice, Quot.sound]
+ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.existsIsAlgebraicEval: closure 856; vocabulary 405; beyond vocabulary 451
+OwnAbc.S07R14Density.existsIsAlgebraicEval_r14: closure 488; vocabulary 405; beyond vocabulary 83
+ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_34: closure 858; vocabulary 414; beyond vocabulary 444
+OwnAbc.S07R14Density.distLeAdd34_r14: closure 431; vocabulary 414; beyond vocabulary 17
+ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_24: closure 901; vocabulary 414; beyond vocabulary 487
+OwnAbc.S07R14Density.distLeAdd24_r14: closure 502; vocabulary 414; beyond vocabulary 88
+ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.rangeStrictBound_3: closure 866; vocabulary 405; beyond vocabulary 461
+OwnAbc.S07R14Density.rangeStrictBound3_r14: closure 484; vocabulary 405; beyond vocabulary 79
+ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genBound_4: closure 323; vocabulary 317; beyond vocabulary 6
+OwnAbc.S07R14Density.genBound4_r14: closure 322; vocabulary 317; beyond vocabulary 5
+ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distBound_134: closure 885; vocabulary 414; beyond vocabulary 471
+OwnAbc.S07R14Density.evDense_r14: closure 500; vocabulary 414; beyond vocabulary 86
+ArithmeticProofFramework.BinaryForms.submonoidEnd.isAdmissibleEqRange: closure 886; vocabulary 414; beyond vocabulary 472
+OwnAbc.S07R14Density.isAdmissibleEqRange_r7: closure 884; vocabulary 414; beyond vocabulary 470
+OwnAbc.S07R14Density.isAdmissibleEqRange_r14: closure 500; vocabulary 414; beyond vocabulary 86
+ArithmeticProofFramework.BinaryForms.submonoidEnd.distLeAdd_15: closure 902; vocabulary 414; beyond vocabulary 488
+OwnAbc.S07R14Density.degDense_r14: closure 502; vocabulary 414; beyond vocabulary 88
+OwnAbc.S07R14Density.latDense_r14: closure 322; vocabulary 317; beyond vocabulary 5
+OwnAbc.S07R14Density.distLeAdd24_r14: 502; vocabulary 414; beyond vocabulary 88
+  OwnAbc.S07R14Density.avgApprox_imported: 477; outside vocabulary 71; own outside vocabulary and other leaves 71
+  OwnAbc.S07R14Density.distSupp_imported: 409; outside vocabulary 4; own outside vocabulary and other leaves 4
+  OwnAbc.S07R14Density.ptDist_imported: 322; outside vocabulary 5; own outside vocabulary and other leaves 5
+  OwnAbc.S07R14Density.pullFin_imported: 178; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.pullFib_imported: 175; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.pullDeg_imported: 178; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.famFin_imported: 186; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.genMeet_imported: 313; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R14Density.genJoin_imported: 313; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R14Density.famDrop_imported: 188; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.degNonneg_imported: 131; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.constDeg_imported: 151; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.constFib_imported: 88; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.topBotFib_imported: 314; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.constBounds_imported: 90; outside vocabulary 6; own outside vocabulary and other leaves 6
+OwnAbc.S07R14Density.existsIsAlgebraicEval_r14: 488; vocabulary 405; beyond vocabulary 83
+  OwnAbc.S07R14Density.finApprox_imported: 475; outside vocabulary 70; own outside vocabulary and other leaves 70
+  OwnAbc.S07R14Density.distSupp_imported: 409; outside vocabulary 4; own outside vocabulary and other leaves 4
+  OwnAbc.S07R14Density.ptDist_imported: 322; outside vocabulary 5; own outside vocabulary and other leaves 5
+  OwnAbc.S07R14Density.pullFin_imported: 178; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.pullFib_imported: 175; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.pullDeg_imported: 178; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.famFin_imported: 186; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.genMeet_imported: 313; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R14Density.genJoin_imported: 313; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R14Density.famDrop_imported: 188; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.degNonneg_imported: 131; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.constDeg_imported: 151; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.constFib_imported: 88; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.topBotFib_imported: 314; outside vocabulary 2; own outside vocabulary and other leaves 2
+OwnAbc.S07R14Density.genBound4_r14: 322; vocabulary 317; beyond vocabulary 5
+  OwnAbc.S07R14Density.ptDist_imported: 322; outside vocabulary 5; own outside vocabulary and other leaves 5
+  OwnAbc.S07R14Density.pullFin_imported: 178; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Density.pullFib_imported: 175; outside vocabulary 0; own outside vocabulary and other leaves 0
+OwnAbc.S07R14Density.distLeAdd24_r14: outside 0: []
+OwnAbc.S07R14Density.existsIsAlgebraicEval_r14: outside 1: [ArithmeticProofFramework.L2Filtration.rangeStrictBound]
+OwnAbc.S07R14Density.isAdmissibleEqRange_r14: outside 1: [ArithmeticProofFramework.L2Filtration.rangeStrictBound]
+against ∪[ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist, ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3] (981):
+  OwnAbc.S07R14Density.distLeAdd24_r14: 502; outside: 26
+  OwnAbc.S07R14Density.existsIsAlgebraicEval_r14: 488; outside: 23
+  OwnAbc.S07R14Density.distLeAdd34_r14: 431; outside: 10
+  OwnAbc.S07R14Density.genBound4_r14: 322; outside: 5
+  OwnAbc.S07R14Density.isAdmissibleEqRange_r14: 500; outside: 23
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_24: 901; outside: 75
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.existsIsAlgebraicEval: 856; outside: 44
+against ∪[OwnAbc.S07R14Density.distLeAdd24_r14, OwnAbc.S07R14Density.existsIsAlgebraicEval_r14] (504):
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.addBound_8: 806; outside: 425
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.constSubmonoidEndEq: 882; outside: 405
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.subLeDist: 743; outside: 363
+  ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: 690; outside: 353
+voc_phiCone: closure 479; vocabulary 479; beyond vocabulary 0
+against ∪[voc_phiCone] (479):
+  OwnAbc.S07R14Density.distLeAdd24_r14: 502; outside: 66
+  OwnAbc.S07R14Density.existsIsAlgebraicEval_r14: 488; outside: 54
+  OwnAbc.S07R14Density.distLeAdd34_r14: 431; outside: 23
+  OwnAbc.S07R14Density.genBound4_r14: 322; outside: 5
+  OwnAbc.S07R14Density.finApprox_imported: 475; outside: 41
+  OwnAbc.S07R14Density.avgApprox_imported: 477; outside: 43
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.distLeAdd_24: 901; outside: 422
+  ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.existsIsAlgebraicEval: 856; outside: 377
+OwnAbc.S07R14Density.finApprox_imported: outside 41: [ArithmeticProofFramework.CompleteRankLattice.supLeSupLeftSupLeSupRightEq,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addGt_91,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addMemIcc_3,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.dLeReal,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqIntegral,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqIntegral_5,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqMax,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distLeMul,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.inlBoundIdentity,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithGtLam,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithGtMax_2,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithInProof_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.maxGt_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.maxIdentity_43,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.monotoneId,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.monotoneIdEqX,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepBoundInProof_51,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepEqBot_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepEqTop_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepIdentityLeMaxLeftEq,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepIdentity_21,
+ ArithmeticProofFramework.L2Filtration.distEqMax,
+ ArithmeticProofFramework.L2Filtration.distLeMul,
+ ArithmeticProofFramework.L2Filtration.inlBoundEqStep,
+ ArithmeticProofFramework.L2Filtration.lipschitzWithGtLam,
+ ArithmeticProofFramework.L2Filtration.lowIteEqLeft,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_10,
+ ArithmeticProofFramework.L2Filtration.rangeInlBound,
+ ArithmeticProofFramework.L2Filtration.rangeStrictBound,
+ ArithmeticProofFramework.L2Filtration.stepGt_17,
+ ArithmeticProofFramework.L2Filtration.stepGt_6,
+ ArithmeticProofFramework.L2Filtration.stepIdentity,
+ ArithmeticProofFramework.L2Filtration.tendstoGtDist_2,
+ ArithmeticProofFramework.LeIInfLeISupTheory.LimTendstoAtTopAntiData.add,
+ ArithmeticProofFramework.LeIInfLeISupTheory.directedGtStep,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepEqIio_3,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_10,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_17,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_6,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_8,
+ ArithmeticProofFramework.RealValuedLattice.relLeENNReal]
+OwnAbc.S07R14Density.avgApprox_imported: outside 43: [ArithmeticProofFramework.CompleteRankLattice.supLeSupLeftSupLeSupRightEq,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addGt_91,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addMemIcc_3,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.dLeReal,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqIntegral,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqIntegral_5,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqMax,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distLeMul,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.inlBoundIdentity,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithGtLam,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithGtMax_2,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithInProof_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.maxGt_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.maxIdentity_43,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.monotoneId,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.monotoneIdEqX,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepBoundInProof_51,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepEqBot_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepEqTop_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepIdentityLeMaxLeftEq,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepIdentity_21,
+ ArithmeticProofFramework.L2Filtration.distEqMax,
+ ArithmeticProofFramework.L2Filtration.distLeMul,
+ ArithmeticProofFramework.L2Filtration.inlBoundEqStep,
+ ArithmeticProofFramework.L2Filtration.lipschitzWithGtLam,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_10,
+ ArithmeticProofFramework.L2Filtration.rangeInlBound,
+ ArithmeticProofFramework.L2Filtration.stepGt_17,
+ ArithmeticProofFramework.L2Filtration.stepGt_6,
+ ArithmeticProofFramework.L2Filtration.stepIdentity,
+ ArithmeticProofFramework.L2Filtration.tendstoGtDist_2,
+ ArithmeticProofFramework.LeIInfLeISupTheory.LimTendstoAtTopAntiData.add,
+ ArithmeticProofFramework.LeIInfLeISupTheory.directedGtStep,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepEqIio_3,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_10,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_17,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_6,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_8,
+ ArithmeticProofFramework.RealValuedLattice.relLeENNReal,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.BotTopRankBoundLiminfData.existsIsAlgebraicEval,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.BotTopRankBoundLiminfData.lintegralMonoStepIdentityLe,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.BotTopRankBoundLiminfData.measurableGtStep_3,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.integralBound_11]
+OwnAbc.S07R14Density.distLeAdd24_r14: outside 66: [ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.constBound,
+ ArithmeticProofFramework.BinaryForms.MonotoneOnToRealTheory.constBound_2,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqBot_2,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.constEqTop,
+ ArithmeticProofFramework.BinaryForms.SaturatedFiltration.submonoidEndGt,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.aevalEqEval_2,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_2,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.genIdentity_8,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.iffSubBoundMonotone,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.sGt,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.subEqBot_7,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.subEqTop_4,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.submonoidEndEqBot,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.submonoidEndEqTop,
+ ArithmeticProofFramework.BinaryForms.submonoidEnd_2.tendstoGt_2,
+ ArithmeticProofFramework.CompleteRankLattice.supLeSupLeftSupLeSupRightEq,
+ ArithmeticProofFramework.IsL2Filtration.lowInt,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addGt_91,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.addMemIcc_3,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.dLeReal,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqIntegral,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqIntegral_5,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distEqMax,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.distLeMul,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.inlBoundIdentity,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithGtLam,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithGtMax_2,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.lipschitzWithInProof_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.maxGt_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.maxIdentity_43,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.monotoneId,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.monotoneIdEqX,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepBoundInProof_51,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepEqBot_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepEqTop_4,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepIdentityLeMaxLeftEq,
+ ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.stepIdentity_21,
+ ArithmeticProofFramework.L2Filtration.distBound_35,
+ ArithmeticProofFramework.L2Filtration.distEqIoi,
+ ArithmeticProofFramework.L2Filtration.distEqMax,
+ ArithmeticProofFramework.L2Filtration.distLeMul,
+ ArithmeticProofFramework.L2Filtration.inlBoundEqStep,
+ ArithmeticProofFramework.L2Filtration.integrableOnGtIoi,
+ ArithmeticProofFramework.L2Filtration.iocBound_4,
+ ArithmeticProofFramework.L2Filtration.lipschitzWithGtLam,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_10,
+ ArithmeticProofFramework.L2Filtration.rangeInlBound,
+ ArithmeticProofFramework.L2Filtration.stepGt_17,
+ ArithmeticProofFramework.L2Filtration.stepGt_6,
+ ArithmeticProofFramework.L2Filtration.stepIdentity,
+ ArithmeticProofFramework.L2Filtration.tendstoGtDist_2,
+ ArithmeticProofFramework.L2Filtration.valueNonneg_34,
+ ArithmeticProofFramework.LeIInfLeISupTheory.LimTendstoAtTopAntiData.add,
+ ArithmeticProofFramework.LeIInfLeISupTheory.directedGtStep,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepEqIio_3,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_10,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_17,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_6,
+ ArithmeticProofFramework.LeIInfLeISupTheory.stepGt_8,
+ ArithmeticProofFramework.RealValuedLattice.relBound_5,
+ ArithmeticProofFramework.RealValuedLattice.relLeENNReal,
+ ArithmeticProofFramework.RealValuedLattice.subBound_4,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.BotTopRankBoundLiminfData.existsIsAlgebraicEval,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.BotTopRankBoundLiminfData.lintegralMonoStepIdentityLe,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.BotTopRankBoundLiminfData.measurableGtStep_3,
+ ArithmeticProofFramework.ValBotLintegralLiminfLeTheory.integralBound_11]
+union of 40 closures (first ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.injectiveInProof_27): 1404 repository theorems
+union of 40 closures (first ArithmeticProofFramework.BinaryForms.OfLeAddMulInfiniteTheory.injectiveInProof_27): 1386 repository theorems
+union of 35 closures (first ArithmeticProofFramework.L2Filtration.subLeDist_25): 1133 repository theorems
+union of 35 closures (first ArithmeticProofFramework.L2Filtration.subLeDist_25): 1099 repository theorems
+real	11m13.129s
+user	11m15.122s
+sys	0m2.085s
