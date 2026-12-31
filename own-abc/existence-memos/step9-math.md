@@ -270,3 +270,18 @@ the add axiom costs one GHZ value per summand, a constant of `Λ`). For `u ≥ 1
 Lean files (planned): `S09RerData` (input), `S09RerCyc` (cycle networks, cells), `S09RerGrid` (grid, wires,
 truncation), `S09RerShift` (placement), `S09RerWire` (contraction ⇒ restriction of `N^{⊗m}`), `S09RerFlat`
 (valuation bounds), `S09RerMain` (assembly).
+
+**Done in Lean (Dec 31).** `OwnAbc.Step9.Rer.rerouting_own : Rerouting`, 0 release theorems in its closure
+(29,229 constants; axioms propext, Classical.choice, Quot.sound). With it, `OwnAbc.Step9.step9_own'''` derives
+`DyadicCycleLowerBound` from step 8's input and `FourPointFlat memC` (step 10) only; also 0 release theorems.
+Files, in order: `S09RerData` (input), `S09RerWire` (contraction ⇒ restriction), `S09RerFlat` (valuation
+bounds), `S09RerCyc`, `S09RerCell` (cycle networks, cells), `S09RerGrid`, `S09RerCoarse` (grid, regrouping),
+`S09RerPlace`, `S09RerShift` (placement, random shift), `S09RerTrunc` (high/bad/good split), `S09RerLoose`
+(loose ⇒ `≲_memC` with entries `B^{(⌈C⌉+1)n}`), `S09RerGood` (good key families are restrictions; cost),
+`S09RerCore` (one loose approximation per `n`), `S09RerMain` (numerics, flat side, final proof).
+Constants actually used: `κ = 100`, `β = 21 000`, input precision `C' = 8000` (`data_of_notLB`), `u ≥ 8000`,
+`h = ⌈C⌉`, `k = ⌊n/h⌋ + 1`, `A = ⌊k g²/1000⌋ + 1`, `λ = 2^{8000u}` in the bad-part weight, `lb = ⌊u/1000⌋ + 2`
+bits per summand name. Cost per copy `≤ 20 890 (n + h) + 4 + |E| ≤ 21 000 n` once `n ≥ 10⁸`, `10⁶ h ≤ n`.
+Count of good families `≤ (10un)^{6g²} ≤ e^{ηn}` by the case split `K L ≤ aC` or `C < K L` with
+`(K log(10un))³ ≤ n` eventually. Flat: `20 000√2 · u log 2 ≤ 21 000 (log 2 · (u + 400) + |E| · ghz)` fails once
+`u ≥ 8000 + 5 |E| ghz`. Masses: `Σ_ℓ wt_ℓ ‖L_ℓ‖₁ ≤ D 2^{7u+4}` (each `L₀`-letter `‖·‖₁ ≤ 2D 64^u`).
