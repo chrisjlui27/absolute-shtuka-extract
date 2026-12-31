@@ -1,0 +1,48 @@
+import OwnAbc.S07R5Pyth.Pyth
+import OwnAbc.S07G1.Cmds
+
+/-! # Gaussian groundwork, round G1: measurement of the ~690 (nothing here is ours) -/
+
+set_option autoImplicit false
+
+section M
+open OwnAbc.S07R5Pyth.Pyth
+#g1_peel pyth_imported2 ; ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ;
+  entropyConst_imp entropyIndep_imp ArithmeticProofFramework.ResidueGeometry.matrixEqZero_3
+  ArithmeticProofFramework.ResidueGeometry.matrixConditionMembership entropyFlat_imp
+  ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.eqvRefl digitOrth_imp
+#g1_list entropyConst_imp ; ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ;
+#g1_list entropyIndep_imp ; ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ; entropyConst_imp
+#g1_list ArithmeticProofFramework.ResidueGeometry.matrixEqZero_3 ; ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ; entropyConst_imp entropyIndep_imp
+#g1_list entropyFlat_imp ; ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ; entropyConst_imp entropyIndep_imp ArithmeticProofFramework.ResidueGeometry.matrixEqZero_3
+#g1_list ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.eqvRefl ; ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ; entropyConst_imp entropyIndep_imp ArithmeticProofFramework.ResidueGeometry.matrixEqZero_3 entropyFlat_imp
+/-! Where the Gaussian law enters `matrixEqZero_8` (disjoint blocks ⇒ orthogonal) -/
+#g1_table ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ;
+  ArithmeticProofFramework.ResidueGeometry.stepIdentity_79
+  ArithmeticProofFramework.GaussianGeometry.matrixEqZero_14
+  ArithmeticProofFramework.GaussianGeometry.normIdentity
+  ArithmeticProofFramework.PartitionPath.normIdentity_10
+  ArithmeticProofFramework.ResidueGeometry.matrixEqZero_31
+  ArithmeticProofFramework.ResidueGeometry.valueEqZero_304
+  ArithmeticProofFramework.ResidueGeometry.valueEqZero_92
+  ArithmeticProofFramework.ResidueGeometry.matrixEqMul_18
+  ArithmeticProofFramework.ResidueGeometry.matrixEqZero_87
+  ArithmeticProofFramework.ResidueGeometry.pairwiseGtDisjoint_3
+  ArithmeticProofFramework.ResidueGeometry.matrixCondition_32
+  ArithmeticProofFramework.ResidueGeometry.matrixConditionNatAbs
+  ArithmeticProofFramework.ResidueGeometry.moveIdentity_13
+  ArithmeticProofFramework.ResidueGeometry.stepIdentity_84
+#g1_peel ArithmeticProofFramework.ResidueGeometry.matrixEqZero_8 ; ArithmeticProofFramework.ResidueGeometry.measurableSetEqIoc ;
+  ArithmeticProofFramework.GaussianGeometry.normIdentity
+  ArithmeticProofFramework.PartitionPath.normIdentity_10
+  ArithmeticProofFramework.GaussianGeometry.matrixEqZero_14
+  ArithmeticProofFramework.ResidueGeometry.stepIdentity_79
+  ArithmeticProofFramework.ResidueGeometry.pairwiseGtDisjoint_3
+  ArithmeticProofFramework.ResidueGeometry.matrixCondition_32
+  ArithmeticProofFramework.ResidueGeometry.matrixConditionNatAbs
+  ArithmeticProofFramework.ResidueGeometry.moveIdentity_13
+  ArithmeticProofFramework.ResidueGeometry.valueEqZero_304
+  ArithmeticProofFramework.ResidueGeometry.matrixEqZero_31
+  ArithmeticProofFramework.ResidueGeometry.valueEqZero_92
+  ArithmeticProofFramework.ResidueGeometry.matrixEqMul_18
+end M

@@ -1,0 +1,304 @@
+union 590 shared 346
+modules (shared, exclusive):
+12 26 P.Framework.PrimePowerFiltrations.AsymptoticGeometry.ProjectionToBaseCongr
+33 3 P.Framework.GaussianModelRealization.PartitionPaths.ProductSubmodules
+11 18 P.Framework.PrimePowerFiltrations.EquivariantRules.SubPower
+21 1 P.Framework.GaussianModelRealization.PartitionPaths.IocMemNhdsLEFinite
+6 16 P.Framework.PrimePowerFiltrations.AsymptoticGeometry.WeightedProjectiveModel
+11 10 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.NonemptyOfIsPushforward
+15 3 P.Framework.GaussianModelRealization.PartitionPaths.BlockCopies
+18 0 P.Framework.GaussianModelRealization.PartitionPaths.ElimInr
+13 4 P.Framework.PointHyperplaneModels.EmbeddingsAndLimits.MoveAct
+12 4 P.Framework.GaussianModelRealization.PartitionPaths.IsUniformLocalComp
+10 6 P.Framework.GaussianModelRealization.PartitionPaths.Restrict
+11 5 P.Framework.GaussianModelRealization.PartitionPaths.RenamingGroup
+15 0 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.ArithmeticAction
+15 0 P.Framework.GaussianModelRealization.PartitionPaths.EquivPerm
+0 14 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.ExpAddCircle
+3 10 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.VarInsertSubsetIff
+13 0 P.Framework.PointHyperplaneModels.ModelConstruction.ArithmeticAction
+8 4 P.Framework.PrimePowerFiltrations.AsymptoticGeometry.ICondition
+10 2 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.StableGL
+4 8 P.Framework.PrimePowerFiltrations.EquivariantRules.MoveMulUnionComm
+9 2 P.Framework.GaussianModelRealization.PartitionPaths.KerFormValues
+1 9 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.MeasureFin
+8 2 P.Framework.PointHyperplaneModels.EmbeddingsAndLimits.Setoid
+1 9 P.Framework.PrimePowerFiltrations.EquivariantRules.MatrixEqMul
+8 2 P.Framework.GaussianModelRealization.GaussianModels.GaussianGeometry
+1 9 P.Framework.PrimePowerFiltrations.AsymptoticGeometry.BoxHxEq
+6 3 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.AevalIdentity
+9 0 P.Framework.GaussianModelRealization.PartitionPaths.ElimActCondition
+3 5 P.Framework.PrimePowerFiltrations.AsymptoticGeometry.AsymptoticDist
+7 1 P.Framework.GaussianModelRealization.PartitionPaths.MvPolynomialEqAlgOfSize
+1 6 P.Framework.SubmoduleSystems.CAT0Geometry.ClosureGtProj
+5 2 P.Framework.GaussianModelRealization.PartitionPaths.Renaming
+3 4 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.OrderDualCondition
+7 0 P.Framework.PointHyperplaneModels.EmbeddingsAndLimits.IsClosed
+2 5 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.ToFunInvFun
+1 5 P.Framework.PrimePowerFiltrations.GoodRuleTowers.IsAdmissibleWindow
+3 3 P.Framework.PrimePowerFiltrations.EquivariantRules.NatAbs
+1 4 P.Framework.SubmoduleSystems.CAT0Geometry.UnivEqProj
+2 3 P.Framework.PrimePowerFiltrations.AsymptoticGeometry.OrderDualCondition
+1 4 P.Framework.PrimePowerFiltrations.AsymptoticGeometry.IRenamingCondition
+1 3 P.Framework.PointHyperplaneModels.EmbeddingsAndLimits.DerivationIntermediateFieldCondition
+0 4 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.ExistsSub
+3 0 P.Framework.SubmoduleSystems.LatticeSystemsAndDegrees.RelBound
+0 3 P.Framework.GaussianModelRealization.PartitionPaths.ArithmeticAction
+0 3 P.Framework.PrimePowerFiltrations.StableGLAndDigitModels.SubmoduleSystemSub
+most shared:
+126 ArithmeticProofFramework.instNeZeroNatSize
+111 ArithmeticProofFramework.ElimCondition.valuationBoundIff
+109 ArithmeticProofFramework.ElimCondition.iffElimCondition
+107 ArithmeticProofFramework.ElimCondition.hnLeInProof
+105 ArithmeticProofFramework.ElimCondition.valuationBoundBound
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.renamingInProof_2
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.restrictEqA
+103 ArithmeticProofFramework.Renaming.fderivIdentity
+103 ArithmeticProofFramework.ElimCondition.renamingInProof
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.renamingInProof_8
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.valuationBoundRestrict
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.injectiveInProof_110
+103 ArithmeticProofFramework.Renaming.mono
+103 ArithmeticProofFramework.Renaming.ackMembership
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.valuationBoundIffRestrict
+103 ArithmeticProofFramework.Renaming.mul
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.exactsEq_2
+103 ArithmeticProofFramework.RenamingMemFinsetImageTheory.toNNRealIdentity_9
+103 ArithmeticProofFramework.IsRenaming.mul
+37 ArithmeticProofFramework.GaussianGeometry.mulIdentity_18
+37 ArithmeticProofFramework.GaussianGeometry.nIdentity_2
+18 ArithmeticProofFramework.ElimCondition.elimInrIff
+18 ArithmeticProofFramework.ElimCondition.elimInrEqY
+18 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.iocMemNhdsLE.eq_1
+18 ArithmeticProofFramework.ElimCondition.monotoneElimInr
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.aevalEqRange
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.computableGt_2
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.valuationBoundEqBot
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.map
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.botIdentity_16
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.iteEqRight
+15 ArithmeticProofFramework.PartitionPath.restrict.eq_1
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.map₂
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.valuationBoundEqY
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.AntiAntitoneLowAntiData.iocIdentity_17
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.PropextCondition.moveInProof
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.yIdentity_23
+15 ArithmeticProofFramework.DisjointUnusedSectionVarsTheory.valuationBound_49
+15 ArithmeticProofFramework.GaussianGeometry.moveIdentity
+14 ArithmeticProofFramework.ResidueGeometry.coordVar.eq_1
+frontier 215
+35/80 ArithmeticProofFramework.ResidueGeometry.mulBoundInProof_63 <- [OwnAbc.S07G1.AvgOwn.rootN_imp]
+23/40 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.spanIdentity_40 <- [OwnAbc.S07G1.EmbOwn.el_imp]
+15/19 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.mEqMeasure_2 <- [OwnAbc.S07G1.MeasOwn.unique_imp]
+12/31 ArithmeticProofFramework.ResidueGeometry.valueEqZero_301 <- [OwnAbc.S07G1.AvgOwn.genZero_imp]
+10/42 ArithmeticProofFramework.ResidueGeometry.conj' <- [OwnAbc.S07G1.Weight.transport_imp, OwnAbc.S07G1.EmbOwn.el_imp]
+10/11 ArithmeticProofFramework.ResidueGeometry.distIdentity_39 <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.distIdentity_51, ArithmeticProofFramework.ResidueGeometry.G1Copy.distIdentity_23]
+8/23 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.SuccCondition.coneAckMembershipNe <- [OwnAbc.S07G1.Weight.coneAck_imp]
+6/39 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.indepZMod <- [OwnAbc.S07G1.OppOwn.ol_imp]
+5/6 ArithmeticProofFramework.ResidueGeometry.IsAdmissibleWindow.indicatorBaseIdentity <- [OwnAbc.S07R5Pyth.Pyth.windowIntegral_imp]
+4/29 ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.on <- [ArithmeticProofFramework.ResidueGeometry.G3Copy.matrixIdentity74C, OwnAbc.S07G1.Orth.fixOn_imp, OwnAbc.S07G1.OppOwn.ol_imp]
+4/4 ArithmeticProofFramework.FiniteMassSubmoduleSystem.projInProof_3 <- [OwnAbc.S07G1.Lift.comapBound_copy, OwnAbc.S07G1.OppOwn.ol_imp]
+4/25 ArithmeticProofFramework.ResidueGeometry.rangeBound_48 <- [OwnAbc.S07G1.AvgOwn.sumBound_imp]
+4/26 ArithmeticProofFramework.ResidueGeometry.rNonposRoot <- [OwnAbc.S07G1.Orth.root_imp]
+4/133 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.allGt_2 <- [OwnAbc.S07G1.EmbOwn.el_imp]
+4/66 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.iffSubringTopSubring <- [OwnAbc.S07G1.SplitOwn.intCongr_imp]
+3/26 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.subringInProof_3.monoSubsetUnionLeft <- [OwnAbc.S07G1.OppOwn.ol_imp]
+3/23 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.zMod_17 <- [OwnAbc.S07G1.OppOwn.ol_imp]
+3/12 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.polynomialIdentityEqZMod_2 <- [OwnAbc.S07G1.OppOwn.ol_imp]
+2/11 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.powEqZMod <- [OwnAbc.S07G1.OppOwn.ol_imp]
+2/33 ArithmeticProofFramework.ResidueGeometry.integralEqSum <- [OwnAbc.S07G1.AvgOwn.avgCopies_imp]
+2/5 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.SupportMonomialCondition.surjectiveUsiEq <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC]
+2/3 ArithmeticProofFramework.ResidueGeometry.IsAsymptotic.castGtNeSec <- [OwnAbc.S07R5Pyth.Pyth.asymptoticRadius_imp]
+2/21 ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.mono <- [OwnAbc.S07G1.FlatOwn.flatG7, OwnAbc.S07G1.OppOwn.ol_imp, ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixConditionEqDist]
+2/2 ArithmeticProofFramework.PartitionPath.add_comm' <- [OwnAbc.S07G1.Lift.sz5]
+2/2 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.existsSub_2 <- [OwnAbc.S07G1.SubOwn.absEmbed_imp]
+2/27 ArithmeticProofFramework.ResidueGeometry.natAbsStep <- [OwnAbc.S07G1.Orth.natAbs_imp]
+2/16 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.xMembership_7 <- [OwnAbc.S07G1.EmbOwn.el_imp]
+2/12 ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.spanIdentity_6 <- [OwnAbc.S07G1.EmbOwn.el_imp]
+2/21 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.Is.top <- [ArithmeticProofFramework.ResidueGeometry.G3Copy.matrixIdentity74C, OwnAbc.S07G1.OppOwn.ol_imp]
+2/4 ArithmeticProofFramework.ResidueGeometry.matrixBound_28 <- [OwnAbc.S07R5Pyth.Pyth.pairingLipschitz_imp]
+2/98 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.allIdentity_2 <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC]
+2/51 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.topEqSubmoduleSize <- [OwnAbc.S07G1.SplitOwn.topEq_imp, ArithmeticProofFramework.ResidueGeometry.G3Copy.topInProofC, ArithmeticProofFramework.ResidueGeometry.G3Copy.topInProof54C]
+2/22 ArithmeticProofFramework.ResidueGeometry.natAbsIdentity_29 <- [OwnAbc.S07G1.Orth.natAbs_imp]
+2/96 ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.existsMvPolynomialAeval <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixConditionEqDist, OwnAbc.S07G1.Orth.fixExt_imp]
+2/2 ArithmeticProofFramework.L2Filtration.matrixIdentity_373 <- [OwnAbc.S07G1.Orth.stepLin_imp]
+1/2 ArithmeticProofFramework.ResidueGeometry.matrixEqZero_56 <- [OwnAbc.S07G1.AvgOwn.integrate_imp]
+1/21 ArithmeticProofFramework.ResidueGeometry.mulNonneg <- [OwnAbc.S07G1.AvgOwn.stepBound_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.evalIffSmul_6 <- [OwnAbc.S07G1.OppOwn.ol_imp]
+1/22 ArithmeticProofFramework.ResidueGeometry.IsPolarToInvariants.g <- [OwnAbc.S07G1.Orth.act_imp, OwnAbc.S07G1.OppOwn.ol_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.icoEqZero <- [OwnAbc.S07G1.MeasOwn.modelSupport_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.existsExistsInjectiveNatPair <- [OwnAbc.S07G1.EmbOwn.el_imp]
+1/94 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.formsInProof_3 <- [OwnAbc.S07G1.Weight.fixH_imp]
+1/5 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.memComapBoundGe <- [OwnAbc.S07G1.EmbOwn.el_imp]
+1/23 ArithmeticProofFramework.ResidueGeometry.submoduleMatrixIsClosed <- [OwnAbc.S07G1.FlatOwn.flatG7, ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixConditionMembership]
+1/2 ArithmeticProofFramework.ResidueGeometry.ExportDependsOnTheory.valuationBoundIdentity_3 <- [OwnAbc.S07G1.OppOwn.ol_imp]
+1/85 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.FilterLocalRangeImageAllEventually.rangeImageIdentity_2 <- [OwnAbc.S07G1.SubOwn.rangeImage_imp]
+1/22 ArithmeticProofFramework.ResidueGeometry.valueEqZero_92 <- [OwnAbc.S07G1.Orth.fm0_imp]
+1/2 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.disjointInProof <- [OwnAbc.S07G1.SubOwn.disjCoord_imp]
+1/2 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.matrixEqZero_7 <- [OwnAbc.S07G1.MeasOwn.coordOrth_imp]
+1/2 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.atTopRange <- [OwnAbc.S07G1.Weight.fixH_imp, OwnAbc.S07G1.Weight.polarH_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.matrixEqMul_18 <- [OwnAbc.S07G1.Orth.mulFM_imp]
+1/2 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.addIdentity_13 <- [OwnAbc.S07G1.ModelOwn.add_own]
+1/3 ArithmeticProofFramework.ResidueGeometry.Indep.symm <- [ArithmeticProofFramework.ResidueGeometry.G3Copy.matrixIdentity74C, OwnAbc.S07G1.FlatOwn.flatG7]
+1/29 ArithmeticProofFramework.ResidueGeometry.setoidInProof_13 <- [ArithmeticProofFramework.ResidueGeometry.G3Copy.topInProofC, OwnAbc.S07G1.OppOwn.ol_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.matrixEqIntegral <- [OwnAbc.S07G1.ModelOwn.pairing_own]
+1/3 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.shiftElimEq <- [OwnAbc.S07R5Pyth.Pyth.flatShift_imp]
+1/12 ArithmeticProofFramework.ResidueGeometry.distLeRange_2 <- [OwnAbc.S07G1.Lift.comapBound_copy, OwnAbc.S07G1.OppOwn.ol_imp]
+1/24 ArithmeticProofFramework.ResidueGeometry.unionIdentity_2 <- [OwnAbc.S07G1.Lift.unionId, OwnAbc.S07G1.OppOwn.ol_imp]
+1/3 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.subgroupEquivEqApp <- [OwnAbc.S07G1.EmbOwn.el_imp]
+1/2 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.zMod_134 <- [OwnAbc.S07G1.OppOwn.ol_imp]
+1/29 ArithmeticProofFramework.ResidueGeometry.indStep <- [OwnAbc.S07G1.OppOwn.ol_imp, ArithmeticProofFramework.ResidueGeometry.G3Copy.topInProof54C]
+1/66 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.locRenamingZIdentity <- [OwnAbc.S07G1.Weight.fixF_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.finsuppSingleEqOfNe <- [OwnAbc.S07G1.FlatOwn.matrixIdentity_173G7]
+1/22 ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.monoSubsetUnionLeft <- [OwnAbc.S07G1.Weight.polarH_imp]
+1/3 ArithmeticProofFramework.ResidueGeometry.matrixEqZero_119 <- [OwnAbc.S07G1.Orth.natAbs_imp]
+1/41 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.isClosedInProof_4 <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.distIdentity_51, ArithmeticProofFramework.ResidueGeometry.G1Copy.nodupEqDist, ArithmeticProofFramework.ResidueGeometry.G1Copy.distIdentity_23]
+1/6 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.finsuppIdentity_7 <- [OwnAbc.S07G1.SubOwn.sumUpdate_imp]
+1/2 ArithmeticProofFramework.ResidueGeometry.SmulBoxSpanDisjointUnionRightData.spanInProof <- [OwnAbc.S07G1.FlatOwn.flatG7, OwnAbc.S07G1.OppOwn.ol_imp, ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixConditionEqDist]
+1/1 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.instIsFiniteMeasureRealM <- [OwnAbc.S07G1.MeasOwn.modelSupport_imp]
+1/26 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.subringIff_2 <- [OwnAbc.S07G1.SplitOwn.fixCongr_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.StepIntegrableCondition.mono <- [OwnAbc.S07G1.SplitOwn.intMono_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.boxSum.congr_simp <- [OwnAbc.S07G1.FlatOwn.flatG7, ArithmeticProofFramework.ResidueGeometry.G1Copy.spanIdentity_152]
+1/20 ArithmeticProofFramework.GaussianGeometry.existsFilter <- [OwnAbc.S07G1.ModelOwn.move_F]
+1/33 ArithmeticProofFramework.BlockCopies.aevalIffIdentity_4 <- [OwnAbc.S07G1.SubOwn.zeroPow_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.OrderDualCondition.injectiveAlgebraMap <- [OwnAbc.S07G1.EmbOwn.el_imp]
+1/20 ArithmeticProofFramework.BlockCopies.pow.eq_1 <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+1/3 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.succCondition_4 <- [OwnAbc.S07G1.Weight.succOrth_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.rangeGt_3 <- [OwnAbc.S07G1.EmbOwn.el_imp]
+1/23 ArithmeticProofFramework.ResidueGeometry.submoduleSizeIdentity_2 <- [OwnAbc.S07G1.Lift.topEqSS, OwnAbc.S07G1.OppOwn.ol_imp]
+1/1 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.LowStepFtopData.cofiniteEqAtTopEventuallyCofinite <- [OwnAbc.S07G1.FlatOwn.matrixIdentity_173G7]
+1/42 ArithmeticProofFramework.ResidueGeometry.actEqS <- [OwnAbc.S07G1.AvgOwn.avgCopies_imp]
+1/22 ArithmeticProofFramework.ResidueGeometry.actIdentity_15 <- [OwnAbc.S07G1.AvgOwn.actInv_imp]
+1/20 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.move <- [OwnAbc.S07G1.ModelOwn.model_at, OwnAbc.S07G1.ModelOwn.move_F, OwnAbc.S07G1.ModelOwn.move_F]
+1/1 ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.indicatorInProof <- [OwnAbc.S07G1.MeasOwn.indBounded_imp]
+1/23 ArithmeticProofFramework.ResidueGeometry.spanIdentity_2 <- [OwnAbc.S07G1.EmbOwn.el_imp]
+1/20 ArithmeticProofFramework.ResidueGeometry.IsPolarToInvariants.smul <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixConditionMembership]
+1/20 ArithmeticProofFramework.ResidueGeometry.Eqv.aevalEqU <- [OwnAbc.S07G1.Digit.weightFixed_imp, OwnAbc.S07G1.FlatOwn.flatG7, OwnAbc.S07G1.OppOwn.ol_imp]
+1/30 ArithmeticProofFramework.ResidueGeometry.subringIsClosed <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixConditionEqDist]
+0/19 ArithmeticProofFramework.ResidueGeometry.DepConditionCondition.elimNeZero <- [OwnAbc.S07G1.AvgOwn.avgCopies_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.productUniformMeasure <- [OwnAbc.S07G1.HomogOwn.transport, OwnAbc.S07G1.UnifOwn.marg, OwnAbc.S07G1.UnifOwn.pairUniform_own]
+0/1 ArithmeticProofFramework.ResidueGeometry.Indep <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.ProbOwn.digitUniform_own, ArithmeticProofFramework.ResidueGeometry.G3Copy.OppFacts.mk]
+0/19 ArithmeticProofFramework.ResidueGeometry.Eqv <- [OwnAbc.S07R5Pyth.Pyth.DigitEqv, OwnAbc.S07G1.OppOwn.OL.mk, OwnAbc.S07R5Pyth.Pyth.fixed_of_eqv]
+0/60 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.leTopMatrixCondition <- [OwnAbc.S07G1.Weight.polarH_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.subringInProof_3 <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixIdentity_362, ArithmeticProofFramework.ResidueGeometry.G1Copy.matrixIdentity_362, OwnAbc.S07G1.SplitOwn.subringTop_of]
+0/2 ArithmeticProofFramework.ResidueGeometry.matrixIdentity_691 <- [OwnAbc.S07G1.Orth.natAbs_imp]
+0/5 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.aevalIdentity_72 <- [OwnAbc.S07G1.MeasOwn.boundedComp_imp, OwnAbc.S07G1.EmbOwn.el_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.measurableAevalIdentity <- [OwnAbc.S07G1.MeasOwn.measT_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.zModIdentity_40 <- [OwnAbc.S07G1.OppOwn.ol_imp]
+0/2 ArithmeticProofFramework.ResidueGeometry.dependsOnIffElimInr <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC, OwnAbc.S07G1.Weight.polarH_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.existsArithmeticAbelianHeights <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.SplitOwn.moveIs, ArithmeticProofFramework.ResidueGeometry.G3Copy.matrixIdentity74C]
+0/1 ArithmeticProofFramework.PartitionPath.entropyProfilePairing <- [OwnAbc.S07G1.Lift.cancelSteps_of, OwnAbc.S07G1.Meas.radius_entropy, OwnAbc.S07G1.Lift.pairing_chain]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.ArithmeticCondition <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.OppOwn.digitPair]
+0/1 ArithmeticProofFramework.ResidueGeometry.boxSum.eq_1 <- [ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.spanEqZero_3G1]
+0/59 ArithmeticProofFramework.ResidueGeometry.coordGt <- [OwnAbc.S07G1.EmbOwn.el_imp]
+0/46 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.subIdentityBackEq <- [OwnAbc.S07G1.OppOwn.ol_imp]
+0/2 ArithmeticProofFramework.IsCompleteCAT0.distBound_14 <- [OwnAbc.S07G1.Lift.comapBound_copy, OwnAbc.S07G1.OppOwn.ol_imp]
+0/79 ArithmeticProofFramework.ResidueGeometry.RenamingDisjointCondition.existsMvPolynomialAeval <- [OwnAbc.S07G1.SplitOwn.fixInt_imp, OwnAbc.S07G1.Lift.comapBound_copy, ArithmeticProofFramework.ResidueGeometry.IsRenamingInvariant.existsMvPolynomialAeval]
+0/1 ArithmeticProofFramework.ResidueGeometry.uniqueApplySymmApply <- [OwnAbc.S07G1.EmbOwn.el_imp]
+0/20 ArithmeticProofFramework.ResidueGeometry.Indep.mono <- [OwnAbc.S07G1.OppOwn.ol_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.one <- [OwnAbc.S07R5Pyth.Pyth.digitChain_of, OwnAbc.S07G1.ModelOwn.mass_own, OwnAbc.S07G1.MeasOwn.mass_of]
+0/21 ArithmeticProofFramework.ResidueGeometry.IsCenteredEquivariant.isCentered <- [OwnAbc.S07G1.FlatOwn.flatG7]
+0/1 ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.add <- [OwnAbc.S07G1.FlatOwn.constMeasureSmulEqG7, OwnAbc.S07G1.FlatOwn.flatG7, OwnAbc.S07G1.ModelOwn.add_own]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.evalEqFderiv <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.Pair.entropyIndep_of, OwnAbc.S07G1.OppOwn.OL.subBack]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.mk <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.SplitOwn.crossInt_of, ArithmeticProofFramework.ResidueGeometry.G1Copy.existsSubmoduleMatrixSubring]
+0/19 ArithmeticProofFramework.BlockCopies.pow <- [OwnAbc.S07G1.SubOwn.UpdatePow, OwnAbc.S07G1.SubOwn.powerPairs_of, ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/1 ArithmeticProofFramework.ResidueGeometry.IndepIsDenseTheory.zMod_46 <- [OwnAbc.S07G1.OppOwn.ol_imp]
+0/21 ArithmeticProofFramework.ResidueGeometry.IsCenteredEquivariant.mk <- [OwnAbc.S07G1.Flats.digitFacts_of]
+0/5 ArithmeticProofFramework.ResidueGeometry.spanIdentity_4 <- [ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.spanIdentity_9G1, OwnAbc.S07R5Pyth.Pyth.flatInsert_imp]
+0/25 ArithmeticProofFramework.ResidueGeometry.natAbsIdentity_24 <- [OwnAbc.S07G1.Orth.natAbs_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.DepConditionCondition <- [OwnAbc.S07G1.AvgOwn.nonpos_of, OwnAbc.S07G1.AvgOwn.rootN_imp, OwnAbc.S07G1.AvgOwn.avgCopies_imp]
+0/1 ArithmeticProofFramework.ElimCondition.valuationBoundIff <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.submoduleConditionIdentity2C]
+0/27 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.locInProof_8 <- [OwnAbc.S07G1.Weight.fixF_imp]
+0/21 ArithmeticProofFramework.GaussianGeometry.instMulActionSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupRenamingGroupFM <- [OwnAbc.S07G1.AvgOwn.ort_of, OwnAbc.S07G1.Lift.cancelSteps_of, OwnAbc.S07G1.OppOwn.OL.indStep]
+0/1 ArithmeticProofFramework.ResidueGeometry.IsGoodRule.mass <- [OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of]
+0/22 ArithmeticProofFramework.ResidueGeometry.EquivPermCondition.renaming <- [OwnAbc.S07G1.AvgOwn.avgCopies_imp]
+0/3 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.dependsOnSubmoduleZMod_2 <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC]
+0/55 ArithmeticProofFramework.ResidueGeometry.submoduleMatrix_3 <- [OwnAbc.S07G1.Flats.fixedEnt_imp, OwnAbc.S07G1.OppOwn.ol_imp, OwnAbc.S07G1.Weight.polarH_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.inlIdentityEqZero <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC]
+0/21 ArithmeticProofFramework.ResidueGeometry.IsCenteredEquivariant.eqv <- [OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of]
+0/21 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.existsCharZeroIsAlgClosed <- [OwnAbc.S07G1.OppOwn.cancelInt, OwnAbc.S07G1.SplitOwn.subringTop_of, OwnAbc.S07G1.SplitOwn.subringTop_of]
+0/1 ArithmeticProofFramework.ResidueGeometry.eventProbability <- [OwnAbc.S07G1.HomogOwn.transport, OwnAbc.S07G1.HomogOwn.transport, OwnAbc.S07G1.ModelOwn.model_at]
+0/41 ArithmeticProofFramework.ResidueGeometry.moveIdentity_4 <- [OwnAbc.S07G1.SplitOwn.fixOn_imp]
+0/3 ArithmeticProofFramework.PartitionPath.aevalIffIdentity_6 <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/24 ArithmeticProofFramework.ResidueGeometry.instSMulCommClassSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupMixedRenamingGroupNNRealFM <- [OwnAbc.S07G1.AvgOwn.rootN_imp, OwnAbc.S07R5Pyth.Pyth.smulBox_imp, OwnAbc.S07G1.Orth.root_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.SubmoduleMatrixSubmoduleSize_2 <- [OwnAbc.S07G1.OppOwn.digitPair, OwnAbc.S07G1.OppOwn.digitPair, OwnAbc.S07G1.OppOwn.boxPairs]
+0/20 ArithmeticProofFramework.ResidueGeometry.valueEqZero_4 <- [OwnAbc.S07R5Pyth.Pyth.smulZero_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.linearIndependentZMod_3 <- [OwnAbc.S07G1.MeasOwn.coordOrth_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.top <- [OwnAbc.S07G1.OppOwn.cancelInt, OwnAbc.S07G1.SplitOwn.subringTop_of, OwnAbc.S07G1.SplitOwn.subringTop_of]
+0/37 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.supportEqAlgebraMap <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC, OwnAbc.S07G1.SubOwn.SupportMove, OwnAbc.S07G1.SubOwn.existsSub7_of]
+0/21 ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.renamingZIdentity <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.existsSubmoduleMatrixSubring]
+0/39 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.FilterLocalRangeImageAllEventually.carry <- [OwnAbc.S07G1.SubOwn.existsSub7_of]
+0/19 ArithmeticProofFramework.BlockCopies.move_coordinatePartition <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/1 ArithmeticProofFramework.ResidueGeometry.matrixIdentity_250 <- [OwnAbc.S07G1.Orth.natAbs_imp, OwnAbc.S07G1.AvgOwn.stepPair_imp]
+0/18 ArithmeticProofFramework.ResidueGeometry.IsUniformLocal.comp <- [OwnAbc.S07G1.EmbOwn.el_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.MutuallyIndependent <- [OwnAbc.S07G1.EmbOwn.embed_of, OwnAbc.S07G1.EmbOwn.etale, ArithmeticProofFramework.ResidueGeometry.G1Copy.existsSubmoduleMatrixSubring]
+0/2 ArithmeticProofFramework.ResidueGeometry.spanIdentity <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/1 ArithmeticProofFramework.ResidueGeometry.SameLaw <- [OwnAbc.S07G1.HomogOwn.homog_own, OwnAbc.S07G1.SplitOwn.sameLaw_pair, OwnAbc.S07G1.SplitOwn.sameLaw_pair]
+0/7 ArithmeticProofFramework.PartitionPath.aevalIffIdentity_2 <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/1 ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.const <- [OwnAbc.S07G1.MeasOwn.oneBounded_imp, OwnAbc.S07G1.FlatOwn.constMeasureSmulEqG7, OwnAbc.S07G1.ModelOwn.one_bdd]
+0/1 ArithmeticProofFramework.partitionEntropy <- [OwnAbc.S07G1.AddOwn.ent_add, OwnAbc.S07G1.AddOwn.ent_add, OwnAbc.S07G1.Gauss.partitionEntropy_nonneg]
+0/1 ArithmeticProofFramework.GaussianGeometry.chain <- [OwnAbc.S07G1.Lift.pairing_chain, OwnAbc.S07G1.Gauss.centred_radius]
+0/21 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.subalgebraMvPolynomial <- [OwnAbc.S07G1.Orth.FixExt, OwnAbc.S07G1.OppOwn.cancelInt, OwnAbc.S07G1.OppOwn.cancelInt]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.cardLeMul <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.SplitOwn.DisjLocSet, OwnAbc.S07G1.SmallOwn.disjLocSet_own]
+0/21 ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.eqv <- [OwnAbc.S07G1.ModelOwn.model_at, OwnAbc.S07G1.EmbOwn.etale, OwnAbc.S07G1.Flats.digitFacts_of]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.g <- [OwnAbc.S07G1.Pair.entropyIndep_of, OwnAbc.S07G1.HomogOwn.cubeEquiv._proof_1, OwnAbc.S07G1.HomogOwn.cubeEquiv._proof_1]
+0/9 ArithmeticProofFramework.ResidueGeometry.moveSubset <- [OwnAbc.S07G1.Lift.comapBound_copy, OwnAbc.S07G1.OppOwn.ol_imp]
+0/3 ArithmeticProofFramework.ResidueGeometry.unionIdentity_7 <- [OwnAbc.S07G1.OppOwn.ol_imp, OwnAbc.S07G1.Lift.scId4]
+0/1 ArithmeticProofFramework.extendByZero <- [OwnAbc.S07G1.UnifOwn.measurable_of_dep, OwnAbc.S07G1.HomogOwn.transport, OwnAbc.S07G1.HomogOwn.cubeEquiv._proof_1]
+0/19 ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer <- [OwnAbc.S07G1.Orth.indep_orth, OwnAbc.S07G1.Orth.indep_orth, OwnAbc.S07G1.Orth.FixExt]
+0/1 ArithmeticProofFramework.ResidueGeometry.IsUniformLocal <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.ProbOwn.digitUniform_own]
+0/23 ArithmeticProofFramework.GaussianGeometry.instIsIsometricSMulSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupRenamingGroupFM <- [OwnAbc.S07G1.AvgOwn.rootN_imp, OwnAbc.S07R5Pyth.Pyth.smulBox_imp, OwnAbc.S07G1.Orth.root_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.SupportMonomialCondition.nonempty_of_isPushforward <- [OwnAbc.S07G1.SubOwn.pushNonempty_imp]
+0/22 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.subalgebraMvPolynomial.eq_1 <- [ArithmeticProofFramework.ResidueGeometry.IsRenamingInvariant.existsMvPolynomialAeval]
+0/19 ArithmeticProofFramework.ResidueGeometry.IsPolarToInvariants <- [OwnAbc.S07G1.AvgOwn.ort_of, OwnAbc.S07G1.AvgOwn.nonpos_of, OwnAbc.S07G1.AvgOwn.nonpos_of]
+0/4 ArithmeticProofFramework.ResidueGeometry.Loc.comp <- [OwnAbc.S07G1.OppOwn.ol_imp]
+0/5 ArithmeticProofFramework.PartitionPath.ofFnEqUniv <- [OwnAbc.S07G1.SubOwn.sumUpdate_imp, ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/3 ArithmeticProofFramework.PartitionPath.emptyEqAevalIff <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.spanIdentity86C, ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.finsuppIdentity_7]
+0/3 ArithmeticProofFramework.ResidueGeometry.leAntisymmSetoidBoundEq <- [OwnAbc.S07G1.OppOwn.ol_imp]
+0/19 ArithmeticProofFramework.BlockCopies.mk <- [OwnAbc.S07G1.SubOwn.powerPairs_of]
+0/19 ArithmeticProofFramework.BlockCopies.move_outsidePartition <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/24 ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.smul <- [ArithmeticProofFramework.ResidueGeometry.G1Copy.existsSubmoduleMatrixSubring]
+0/20 ArithmeticProofFramework.ResidueGeometry.isometrySmulLipschitzWithEq <- [OwnAbc.S07R5Pyth.Pyth.smulBox_imp, OwnAbc.S07G1.OppOwn.ol_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.IsGoodRule.isAsymptotic_digitFiltration <- [OwnAbc.S07R5Pyth.Pyth.injectiveNotMemRange_of, OwnAbc.S07R5Pyth.Pyth.powEqFinrank_of]
+0/2 ArithmeticProofFramework.ResidueGeometry.finsuppEqCoord <- [OwnAbc.S07G1.MeasOwn.coordOrth_imp, OwnAbc.S07G1.EmbOwn.el_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.RenamingDisjointCondition <- [OwnAbc.S07G1.AvgOwn.ort_of, OwnAbc.S07G1.Lift.cancelSteps_of, OwnAbc.S07G1.AvgOwn.nonpos_of]
+0/1 ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.smul <- [OwnAbc.S07G1.FlatOwn.constMeasureSmulEqG7, OwnAbc.S07G1.FlatOwn.flatG7, OwnAbc.S07G1.ModelOwn.smul_own]
+0/66 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.formsInProof_5 <- [OwnAbc.S07G1.Weight.polarH_imp]
+0/4 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.flatIdentity <- [OwnAbc.S07G1.FlatOwn.matrixIdentity_173G7]
+0/1 ArithmeticProofFramework.PartitionPath.insertIdentity <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.spanIdentity86C, ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.finsuppIdentity_7]
+0/19 ArithmeticProofFramework.GaussianGeometry.act <- [OwnAbc.S07G1.AvgOwn.nonpos_of, OwnAbc.S07G1.AvgOwn.ActInv, OwnAbc.S07G1.Orth.natAbs_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.H <- [OwnAbc.S07G1.Meas.radius_entropy, OwnAbc.S07G1.Meas.radius_entropy, ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.MeasFacts.mk]
+0/25 ArithmeticProofFramework.ResidueGeometry.iffCardSubmoduleIndep <- [OwnAbc.S07G1.EmbOwn.el_imp]
+0/19 ArithmeticProofFramework.GaussianGeometry.actFiltration <- [OwnAbc.S07G1.ModelOwn.move_F]
+0/19 ArithmeticProofFramework.renamingGroup <- [OwnAbc.S07G1.AvgOwn.nonpos_of, OwnAbc.S07G1.AvgOwn.ActInv, OwnAbc.S07G1.Orth.natAbs_imp]
+0/19 ArithmeticProofFramework.GaussianGeometry.rank_act <- [OwnAbc.S07G1.EmbOwn.subAI]
+0/19 ArithmeticProofFramework.GaussianGeometry.act_step_eq_step_move <- [OwnAbc.S07G1.Orth.polar_natAbs]
+0/41 ArithmeticProofFramework.ResidueGeometry.moveIdentity_13 <- [OwnAbc.S07G1.Orth.moveDisj_imp]
+0/1 ArithmeticProofFramework.ResidueGeometry.productUniformMeasure._proof_1 <- [OwnAbc.S07G1.LeafOwn.disjIndep_own]
+0/19 ArithmeticProofFramework.BlockCopies.g <- [OwnAbc.S07G1.SubOwn.UpdatePow, OwnAbc.S07G1.SubOwn.powerPairs_of, ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.SetoidKerCondition <- [OwnAbc.S07G1.Pair.entropyIndep_of, OwnAbc.S07G1.Orth.indep_orth, OwnAbc.S07G1.Orth.fixOn_imp]
+0/1 ArithmeticProofFramework.PartitionPath.entropyQuantile <- [OwnAbc.S07G1.Gauss.profile_self_nonneg]
+0/11 ArithmeticProofFramework.ResidueGeometry.isClosedInProof_5 <- [OwnAbc.S07G1.Orth.clos_imp]
+0/2 ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.smulEq <- [OwnAbc.S07G1.ModelOwn.smul_own]
+0/5 ArithmeticProofFramework.ResidueGeometry.smulBoxIdentityGe <- [ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.spanIdentity_9G1]
+0/1 ArithmeticProofFramework.ElimCondition.iffElimCondition <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.submoduleConditionIdentity2C]
+0/1 ArithmeticProofFramework.ResidueGeometry.entropyFiltration.eq_1 <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC]
+0/19 ArithmeticProofFramework.GaussianGeometry.power <- [OwnAbc.S07G1.SubOwn.powerPairs_of]
+0/19 ArithmeticProofFramework.ResidueGeometry.mixedRenamingGroup <- [OwnAbc.S07G1.OppOwn.OL.indStep, OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.AvgOwn.nonpos_of]
+0/57 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.SupportMonomialCondition.move <- [OwnAbc.S07G1.SubOwn.supportMove_imp]
+0/2 ArithmeticProofFramework.ResidueGeometry.valuationBoundIdentity_3 <- [OwnAbc.S07G1.Lift.addId13]
+0/23 ArithmeticProofFramework.ResidueGeometry.moveIdentity_2 <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.updateEqNNRealC]
+0/21 ArithmeticProofFramework.ResidueGeometry.spanRange_15 <- [OwnAbc.S07G1.OppOwn.truncOpp, OwnAbc.S07G1.OppOwn.truncOpp, OwnAbc.S07G1.OppOwn.oppositeFrom_of]
+0/39 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.FilterLocalRangeImageAllEventually.mk <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.allGtC]
+0/27 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.dependsOnForms <- [OwnAbc.S07G1.Weight.polarH_imp]
+0/2 ArithmeticProofFramework.PartitionPath.aevalIffEqX <- [ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.finsuppIdentity_7, OwnAbc.S07G1.Lift.sz10, ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.G3Meas.submoduleConditionIdentity2C]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.Is <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.HomogOwn.cubeEquiv._proof_1]
+0/1 ArithmeticProofFramework.instNeZeroNatSize <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.HomogOwn.transport, OwnAbc.S07G1.AddOwn.ent_add]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.LocSetoidCondition <- [OwnAbc.S07G1.Pair.entropyIndep_of, OwnAbc.S07G1.Orth.indep_orth, OwnAbc.S07G1.Orth.FixExt]
+0/21 ArithmeticProofFramework.ResidueGeometry.matrixIdentity_11 <- [OwnAbc.S07G1.Orth.act_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.moveVar <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.Pair.entropyIndep_of, OwnAbc.S07G1.SplitOwn.moveIs]
+0/19 ArithmeticProofFramework.ResidueGeometry.IsRenamingInvariant <- [OwnAbc.S07G1.Weight.boxPolar_copy, OwnAbc.S07G1.Weight.boxPolar_copy, OwnAbc.S07G1.OppOwn.boxPairs]
+0/1 ArithmeticProofFramework.ResidueGeometry.DupNamespaceIsDenseTheory.finsuppEqZero <- [OwnAbc.S07G1.Weight.fixH_imp, OwnAbc.S07G1.Weight.polarH_imp]
+0/20 ArithmeticProofFramework.GaussianGeometry.moveIdentity <- [OwnAbc.S07G1.Pair.moveF_imp]
+0/19 ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.move <- [OwnAbc.S07G1.SplitOwn.splitPair_of, OwnAbc.S07G1.SplitOwn.moveIs, OwnAbc.S07G1.SmallOwn.moveLocSet_own]
+0/89 ArithmeticProofFramework.ResidueGeometry.DisjointLeftFactTheory.linearIndependentUniqueIffLinear <- [OwnAbc.S07G1.Weight.fixF_imp, OwnAbc.S07G1.Weight.transport_imp]

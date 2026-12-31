@@ -413,6 +413,97 @@ of definition `Data.saturatedFiltration` (490, around `Data.isSaturated_3` 214) 
 - The "Cauchy" step is stability applied to rounded data, not a Frobenius estimate.
 - Our fibre Lipschitz bound (1,489) is larger than the release's `distBound_8` (1,083) alone: ours is not cheaper for every consumer.
 
+## Gaussian groundwork round G1 (`S07G1/`): orthogonality chain ours, the residue is mostly not Gaussian
+
+Memo `step7-memos/gaussian-g1/gaussian-g1-memo.md`, audit `step7-memos/gaussian-g1/audit-output.txt`. Ours (each
+0 cited, 0 beyond vocabulary): `entropyConst_of` (F 0 = 0 from `scale`), `entropyIndep_of` (rename + `add`),
+Gaussian kernel `centred_radius`, `pairing_disjoint`, `ranks_mul_disjoint`; orthogonality chain `polar_F`,
+`pairing_F_off`, `natAbs_pairing_add`, `polar_natAbs`, `ranks_mul_off` (= `stepWord`), `orth_off`, `orth_block`,
+`indep_orth` (= `matrixEqZero_3`); `digitOrth_of`; `opposite_coord` (= `valuationBound_30` from `lift`), `polar_entropy`,
+`pairing_invariant`, `succ_invariant`, `weightPolar_of'` (= `eqvRefl`, polar part).
+
+Count: digit orthogonality 635 → 608; Pythagoras 913 → 912. The chain law now enters the digit branch only through
+the leaf (CancelSteps) = `RenamingDisjointCondition.comapBound` (146). What the "~690 Gaussian foundations" really
+are: averaging lemma (Avg/Ort 155), renaming bookkeeping (~130), CancelSteps (146), digit-model facts (~117); the
+other round-5 leaves (digit flats 79, opposite 89, digit measure 118) still reach the release chain separately.
+Next: CancelSteps from the chain law at lifts; reroute `entropyFlat`/`digitOpposite` through `Orth`; averaging lemma.
+
+## Gaussian groundwork round G2 (`S07G1/Lift`, `Flats`): the Gaussian law at lifts is ours
+
+Memo `step7-memos/gaussian-g2/gaussian-g2-memo.md`. Ours (0 cited, 0 beyond vocabulary): `pairing_chain`
+(= `matrixIdentity_249`, chain law at a lift gives a bivariate Gaussian tail, pairing 0), `cancel_lift`
+(= `valuationBound_40`), `cancelSteps_of` (= `comapBound`), `orthFacts_of`, `digitFacts_of`, `entropyFlat_of`
+(= `zModStrictBound`), `digitFlat_of` (= `PrimeDigitModel.flat`); flat construction kept as leaves `FlatOf`, `ModelFlat`.
+Count: digit orthogonality 608 → 506; Pythagoras 912 → 910. The release chain law now enters Pythagoras only through
+`DigitOpposite` (208, `matrixSpanRange`) and `DigitMeasureLog` (130, `D.m = logMeasure`).
+
+## Gaussian groundwork round G3 (`S07G1/Opp`, `Meas`): Pythagoras no longer reaches the release Gaussian law
+
+Memo `step7-memos/gaussian-g3/gaussian-g3-memo.md`. Ours (0 cited, 0 beyond vocabulary): `oppFacts_of`,
+`digitOpposite_of` (= `matrixSpanRange`), `entropyAdditive_of` (= `matrixIdentity_74`), `radius_entropy`
+(= `radius_sq_entropyFiltration_eq_entropy`), `measFacts_of`, `digitMeasureLog_of` (= `measureIdentity_2`); constructions
+kept as leaves `OppositeFrom` 277, `AdditiveFrom` 187, `MeasureFrom` 436. Pythagoras 910 → 738, and `#g1_has` confirms
+its closure no longer contains `HasGaussianChainLaw.algebraMapMapRingHom`. Remaining 738 is non-Gaussian: averaging,
+renaming, box-sum constructions, and the digit-measure argument (self-similarity + Weyl).
+
+## Gaussian groundwork round G4 (`S07G1/MeasOwn`, `AvgOwn`): digit measure and averaging lemma ours
+
+Memo `step7-memos/gaussian-g4/gaussian-g4-memo.md`. Ours (0 cited, 0 beyond vocabulary): `mass_of`, `selfSim_of`,
+`measure_log_of`, `digitMeasureLog_of'` (= `measureIdentity_2`: mass + self-similarity under `μ ↦ √2μ mod p` + Weyl
+uniqueness), `rNonpos_own`, `nonpos_of` (= `valueNonpos_21`), `avg_of` (= `valueEqZero_304`), `ort_of` (= `matrixEqZero_31`).
+Pythagoras 738 → 735; residue by leaf: two-embedding existence `Embed` 286, box-sum opposite construction 141,
+weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts 29, lift paths 27, rest small.
+
+## Gaussian groundwork G5 (shared constructions; S07G1/SubOwn.lean, memo step7-memos/gaussian-g5/)
+
+* Two-embedding existence (`Embed`, 286): closure step `existsSub7_of` and power-law step `powerPairs_of` ours (0/0).
+  The power law is the geometry's `power` axiom; the 79 is only the box-sum normalisation (78). Remaining pieces:
+  abstract embedding theorem (2), realisability (85 + 57), weight extension (~110).
+* Box-sum opposite pair (`OppositeFrom`, 277 alone): mapped, not rebuilt. It is digit splitting of a uniform residue
+  mod p^j into independent groups, written as renaming representations (76 + 36 + 68 + 25 + small 72). No Gaussian input.
+* Pythagoras count unchanged (735). Open targets: T1 none; T2 and T4 sharper (power axiom pinned).
+
+## Gaussian groundwork G6 (opposite pair and two-embedding rebuilt; S07G1/SplitOwn, OppOwn, EmbOwn, Assemble8; memo step7-memos/gaussian-g6/)
+
+* Ours (0/0): digit splitting layers, `oppositeFrom_of` (whole `matrixSpanRange` argument), `embed_of` (`existsSub_3`,
+  charts, radius identity). Remaining release citations are explicit leaf classes (`OL`, `EL` via `type_of%`; `SL`, `SubL`).
+* Pythagoras 735 → 727 (chain-law free). The count only falls when leaves are proved from scratch. The content of
+  the leaves: finite-cube homogeneity, fresh coordinates, approximation of fixed vectors, realisability and weight
+  extension. About 20 recurring theorems are `mixedRenamingGroup` vocabulary.
+
+## Gaussian groundwork G7 (leaves from scratch; S07G1/CylOwn … PPathOwn, Assemble9–12; memo step7-memos/gaussian-g7/)
+
+* Ours from Mathlib only (0/0): block law `cyl`, homogeneity on block cubes, uniformity/independence leaves,
+  renaming tools, uniform linear forms, digit-model operations (`model_at` → add/scale/zero/pairing/mass), model
+  flat, filtration sum on disjoint blocks, spreading by block swaps. About 35 leaves in all.
+* Pythagoras 727 → 700. Finding: 410 of the 700 are shared by ≥2 of the 235 remaining entry points (renaming-group
+  vocabulary ~20 reached ~108 times; partition-path filtration calculus). Single leaves now give 0–3 each. The next
+  drop needs the PartitionPaths filtration calculus owned as a unit.
+
+## Gaussian groundwork G8 (partition-path toolkit as one unit; S07G1/FiltOwn, ProfOwn, EntOwn, AddOwn, Assemble13; memo step7-memos/gaussian-g8/)
+
+* Ours (0/0): filtration calculus (move, support, renamings, step paths, disjoint and finite sums) swapped into all
+  copies; entropy profiles (quantiles, Cauchy–Schwarz, lift path, one-step profile, kernel entropy = Shannon,
+  additivity over disjoint blocks via product cubes and quantile laws).
+* Pythagoras 700 → 613; partition-path share 309 → 222. The remaining share is renaming vocabulary, keyed variables
+  and independence/range lemmas behind the copied flat/opposite proofs.
+
+## Gaussian groundwork G9 (independence and range lemmas as one unit; S07G1/RangeOwn, Assemble14; memo step7-memos/gaussian-g9/)
+
+* The copied flat and opposite proofs now read `Indep.rangeIdentity`, `IsUniformLocal.rangeIdentity`, `isRatLeSqrt`
+  and `pairwiseGtDisjoint` as leaves; all four are ours (the last new: shifted copies on disjoint column ranges,
+  product law by induction, `transport`).
+* Pythagoras 613 → 590 (346 shared, 244 exclusive). Next: averaging leaves, then the two-embedding leaf.
+
+## Gaussian groundwork G10 (averaging leaves; S07G1/RootOwn, CopyOwn, Assemble15; memo step7-memos/gaussian-g10/)
+
+- √N bound (`mulBoundInProof_63`) ours: limit of projections onto fixed-vector cones of an exhaustion, made invariant by swap renamings, so polar vectors pair ≤ 0 off their block; leaf 87 → 26 (release instances for the action).
+- Disjoint copies (`actEqS` + `integralEqSum`) and renamings-fix-filtrations-off-block (`moveIdentity_13`, `IsFiltrationOn.moveEqX`) ours; 57 → 23 and 41 → 23 (renaming vocabulary).
+- Pythagoras 590 → 547.
+- G11: `stepSub` rank calculus (release `SubPower`) owned as a unit (S07G1/SubCopy, Assemble16): Pythagoras 547 → 529.
+- G11b/c: weight extension by disjoint blocks (`spanIdentity_40`, S07G1/SpanCopy, Assemble17) and digit-measure uniqueness by Weyl (`mEqMeasure_2`, S07G1/WeylCopy, Assemble18) owned: Pythagoras 529 → 509 → 495. 
+- G12: NatAbs (S07G1/NatCopy, Assemble19) and orthogonal-cones-as-product (S07G1/BoxCopy in FlatCopy) owned: Pythagoras 495 → 479 → 469. Remaining frontier ≤ 10 per piece (conj', coneAck, indepZMod, indicatorBaseIdentity); ~315 shared vocabulary.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
@@ -420,7 +511,7 @@ The core's proofs are ours; what remains is its foundation, all classical in kin
 2. **Parabolic weight's Lipschitz calculus**: `subLeDist_5` 358, `subLeDist_14` 198, `isAdmissibleEqRange` 148.
 3. Frobenius scaling `matrixIdentity_709` 132 (deg F* = p·deg); `onePointEqValuationBound_2` (by uniqueness via `stab_of`, memo §6).
 4. Degree lower semicontinuity `matrixLeLiminf` 118; jet calculus 121; apartment splitting 86.
-5. Gaussian groundwork (~690, other thread); earlier residue (rounds 4–5).
+5. Gaussian groundwork (~690, other thread; round G1 above: mostly averaging and renaming bookkeeping); earlier residue (rounds 4–5).
 
 ---
 
