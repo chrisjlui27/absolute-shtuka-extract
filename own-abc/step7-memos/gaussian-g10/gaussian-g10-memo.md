@@ -34,3 +34,9 @@ The drop (43) is smaller than the leaves' own sizes (87+57+41) because the renam
 ## Open targets
 
 Moves **T2 (own the abc proof)** only: step 7's Gaussian groundwork shrinks 590 → 547. Moves none of T1 (explicit model), T3–T7. The √N bound is the one place in the groundwork where polarity (the Gaussian "orthogonality") is used; it is now a theorem of CAT(0) geometry plus renaming symmetry, with no Gaussian law. That is consistent with T1's framing (the Gaussian layer is not produced by this machinery; it is assumed through polarity) and gives T1 nothing new.
+
+## G11 addendum (same day): the `stepSub` rank calculus as one unit
+
+File `SubCopy.lean`, `Assemble16.lean`. The release's `SubPower` calculus (28 theorems: one-copy rescaling, superadditivity of `stepSub` under `⊞`, the modular inequality, map/comap inequalities, the generated-lattice induction) transcribed and owned, with the release definitions `stepSub`/`stepSub_3` kept as vocabulary and unfolded only through our `rfl` lemmas. Leaves SumBound 25 → 10, StepBound 21 → 10, GenZero 31 → 11 (the rest are release rank axioms/lemmas of the finite-mass submodule system: `relEqCard`, `relGt_*`, `rank_sup_add_rank_inf`).
+
+Pythagoras **547 → 529**. Moves T2 only.
