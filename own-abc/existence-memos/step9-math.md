@@ -206,3 +206,67 @@ rerouting only) audit at **0 release theorems**. Files and the math, in order:
 
 Open targets: moves **T2** only (the existence chain is more ours). T1 does not move: the spectral point is
 obtained by compactness (Tychonoff, ultrafilter limits), not constructed.
+
+## 11. The rerouting bound: our own proof (plan, Dec 31)
+
+Target: `Rerouting := ¬LB → ¬FlatCondition_2 memC` (release `notPosHdiam`, 269 release theorems). Read against
+`research/human-proof-6-11/resists/gadget-bounds.md` §2; the proof below is ours and differs in the bookkeeping.
+No duality and no compactness enter. Constants are loose on purpose (κ = 100, error rate 1/1000, u large).
+
+**Input (no conversion lemma needed).** ¬LB gives, for any fixed `C'` and all large `u`, `J ≤ 2^{u/1000}` dyadic
+square tables and an integer `Z` with `|2^{-C'u} E − Σ t_j − Z| ≤ 2^{-2C'u}` (E = `[x₀ = x₂][x₁ = x₃]` on `Q⁴`,
+`Q = [2^u]`). Multiply by `2^{C'u−1}`; a table times `2^m` is a table with smaller `h`, plus an integer when `h < m`.
+So `|½E − Σ t'_j − Z'| ≤ 2^{-C'u}`. Put `L₀ = 2Σt'`, `L₂ = 2Z'`, `L₁ = E − L₀ − L₂`. Then `X := L₀ + L₁ = E − L₂`
+is integral, `L₂ ∈ 2ℤ`, `‖L₁‖₁ ≤ e := 2^{(5−C')u}`, `‖L₀‖₁, ‖L₂‖₁ ≤ b := 2^{8u}`.
+
+**Square networks.** A *cycle network* on legs 0–1–2–3–0 with side bit counts `(n₀₁, n₁₂, n₂₃, n₃₀)` is
+`Σ_{side bits} Π_l a_l(w_l, bits of the two sides at l)` with integer `a_l`. A table `t'` is `2^{-h}` times one
+with bits `(p, u−p, p, u−p)`. Any tensor `D·L` with `D·L` integral is one with bits `(u, 2u, u, 0)` (a path).
+Products over `k` letters add the bit counts. A sum of `M ≤ 2^λ` cycle networks with the same counts is one with
+`λ` more bits on every side (carry the summand's name around the cycle; each leg checks its two sides agree).
+
+**Cell tensors.** For a cell with `k` factors, `E^{⊗k} = Σ_{σ,τ} B^{σ,τ}` where `B^{σ,τ}` sums the words with `σ`
+factors `L₂`, `τ` factors `L₁`, rest `L₀` (two uses of `Π(f+g) = Σ_S Π_S f Π_{Sᶜ} g`). `Σ_τ B^{σ,τ} ∈ 2^σ ℤ`
+(only `X`, `L₂` appear). Expanding each `L₀ = Σ_j 2t'_j` and grouping by `P = Σ p_j`: `B^{σ,τ} = Σ_P B^{σ,τ,P}` with
+`D^k B^{σ,τ,P}` a cycle network with bits `(P + uμ + λ, u(k−μ) − P + 2uμ + λ, P + uμ + λ, u(k−μ) − P + λ)`,
+`μ = σ + τ`, `λ = k(2 + ⌈log₂ J⌉)`. Total bits per cell `2uk + 2uμ + 4λ`: **an `L₀` factor costs 2u bits, any
+other factor 4u**.
+
+**The fine grid.** Cells `(a, c) ∈ [g]²`, `g = κh`; fine edges `inl(a, c)` (`a ≤ g`) and `inr(a, c)` (`c ≤ g`).
+Cell legs: 0 = `inl(a,c)`, 1 = `inr(a,c)`, 2 = `inl(a+1,c)`, 3 = `inr(a,c+1)`. Positions in `ℤ²`:
+`inl(a,c) ↦ (a−c, a+c)`, `inr(a,c) ↦ (a−c+1, a+c)`. So each cell is a unit lattice square with legs at its
+corners in cyclic order; the crossing pairs (0,2), (1,3) are its **diagonals** (length √2), the cycle network's
+sides are its **sides** (length 1). Row `c` and column `a` are straight fine wires along the two diagonal
+directions. The contraction of `E^{⊗k}` in every cell, with the boundary edges matched to given words, is the
+product of the `2g` fine wires of alphabet `Q^k`.
+
+**Regrouping (n copies of W).** `W` = the `2κ` coarse wires of alphabet `Q` from `(−j, j)` to `(κ−j, κ+j)` and from
+`(j, j)` to `(j−κ, j+κ)` (`j < κ`), each of length `κ√2`: `W = edgesT`. With `h = ⌈C⌉`, `k = ⌈n/h⌉`, fine wire
+`hj + r` carries copies `rk + t < n` of coarse wire `j`. So `W^{⊗n}` = the fine-grid contraction above.
+
+**Truncation.** Expand every cell into `Σ_{σ,τ}`. Type families with `Σσ ≥ A` sum to `2^A ℤ`; those with `Σσ < A ≤ Στ`
+are *bad*, of total size `≤ 16^N e^A b^N ≤ 2^{-N}` (`N = kg²`, `A = ⌊N/1000⌋ + 1`, `C' = 10⁴`); the rest are *good*.
+Write `θ = m + θ₁ + r`, `θ₁ ∈ 2^{-A}ℤ ∩ [0,1)`, `|r| ≤ 2^{-A}`: `θ·W^{⊗n} − θ₁·good ∈ ℤ + [−2^{1−A}, 2^{1−A}]`.
+
+**Placement (random shift).** Round fine points by `m ↦ ⌊(m + s)/h⌋` in both coordinates, `s ∈ [h]`, then clamp
+into `Λ = [−κ, κ] × [0, 2κ]` (clamping is 1-Lipschitz). A side moves one coordinate by 1, and for exactly one
+`s` its two ends round apart (by 1). So some `s` makes `Σ bits · |rounded side| ≤ (1/h) Σ bits` for any loads.
+Boundary fine points round within `ℓ∞`-distance 1 of their coarse endpoint.
+
+**Wiring.** A contraction of local integer factors (bits `ξ` homed at coarse points, factors at coarse points) is an
+integer restriction of `N^{⊗m}` when each coarse edge `e` carries `k_e ≥ r_e / L_e` copies, where `r_e` is the number
+of bits read across `e` and `N = Σ_e N_e` is the direct sum over ordered pairs of distinct points of the wire with
+`L_e = ⌈u / (|e| log 2)⌉` bits. With `Σ_e k_e ≤ (log 2/u)·Σ_bits |e| + |E|` and the shift above,
+`Σ k_e ≤ n · 1.01 · log 2 · (2.01κ² + 8κ) + |E| ≤ βn` for `β = 14 700`.
+
+**Count, size, conversion.** Summands: good type families × `P`-families, at most `(3un)^{12κ²C²} ≤ e^{ηn}` once
+`n ≥ aC³`. Coefficients `θ₁/D^N ∈ [−1, 1]`. Matrix entries `≤ B^{Cn}` (all bits and factors are counted).
+A variant of `mem_of_loose` with entries `≤ B^{Cn}` gives `W ≲_memC N^{⊗β}`.
+
+**Flat.** `F(W) = 2κ · u log 2 · κ√2` (`val_edgesT`), `F(N) ≤ u + c` (each wire costs `L_e |e| log 2 ≤ u + |e| log 2`;
+the add axiom costs one GHZ value per summand, a constant of `Λ`). For `u ≥ 100c`:
+`19 603 u ≤ F(W) ≤ β F(N) ≤ 14 700 · 1.01 u`, a contradiction.
+
+Lean files (planned): `S09RerData` (input), `S09RerCyc` (cycle networks, cells), `S09RerGrid` (grid, wires,
+truncation), `S09RerShift` (placement), `S09RerWire` (contraction ⇒ restriction of `N^{⊗m}`), `S09RerFlat`
+(valuation bounds), `S09RerMain` (assembly).
