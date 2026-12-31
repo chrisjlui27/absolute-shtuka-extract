@@ -471,6 +471,15 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
   the leaves: finite-cube homogeneity, fresh coordinates, approximation of fixed vectors, realisability and weight
   extension. About 20 recurring theorems are `mixedRenamingGroup` vocabulary.
 
+## Gaussian groundwork G7 (leaves from scratch; S07G1/CylOwn … PPathOwn, Assemble9–12; memo step7-memos/gaussian-g7/)
+
+* Ours from Mathlib only (0/0): block law `cyl`, homogeneity on block cubes, uniformity/independence leaves,
+  renaming tools, uniform linear forms, digit-model operations (`model_at` → add/scale/zero/pairing/mass), model
+  flat, filtration sum on disjoint blocks, spreading by block swaps. About 35 leaves in all.
+* Pythagoras 727 → 700. Finding: 410 of the 700 are shared by ≥2 of the 235 remaining entry points (renaming-group
+  vocabulary ~20 reached ~108 times; partition-path filtration calculus). Single leaves now give 0–3 each. The next
+  drop needs the PartitionPaths filtration calculus owned as a unit.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
