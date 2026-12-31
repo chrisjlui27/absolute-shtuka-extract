@@ -1,0 +1,144 @@
+=== own-abc/OwnAbc/S07G1/Const.lean
+OwnAbc.S07G1.Const.entropyConst_of: release theorems cited directly 0: []
+OwnAbc.S07G1.Const.F_zero: release theorems cited directly 0: []
+OwnAbc.S07G1.Const.entropyConst_of: 235 repository theorems in closure, 417 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+=== own-abc/OwnAbc/S07G1/Pair.lean
+OwnAbc.S07G1.Pair.entropyIndep_of: release theorems cited directly 0: []
+OwnAbc.S07G1.Pair.entropyIndep_of: 423 repository theorems in closure, 423 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+base size 5059
+OwnAbc.S07G1.Pair.indepRenaming_imp: 75 | outside base 75
+OwnAbc.S07G1.Pair.moveLoc_imp: 22 | outside base 22
+OwnAbc.S07G1.Pair.moveF_imp: 111 | outside base 22
+OwnAbc.S07R5Pyth.Pyth.smulBox_imp: 446 | outside base 27
+=== own-abc/OwnAbc/S07G1/Gauss.lean
+OwnAbc.S07G1.Gauss.centred_radius: release theorems cited directly 0: []
+OwnAbc.S07G1.Gauss.pairing_disjoint: release theorems cited directly 0: []
+OwnAbc.S07G1.Gauss.ranks_mul_disjoint: release theorems cited directly 0: []
+OwnAbc.S07G1.Gauss.ranks_mul_of_tail: release theorems cited directly 0: []
+OwnAbc.S07G1.Gauss.centred_radius: 236 repository theorems in closure, 417 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Gauss.pairing_disjoint: 399 repository theorems in closure, 417 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Gauss.ranks_mul_disjoint: 399 repository theorems in closure, 417 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+base size 5059
+OwnAbc.S07G1.Gauss.jointExt_imp: 50 | outside base 0
+OwnAbc.S07G1.Gauss.pairInt_imp: 180 | outside base 0
+OwnAbc.S07G1.Gauss.marg_imp: 57 | outside base 0
+OwnAbc.S07G1.Gauss.radInt_imp: 182 | outside base 0
+OwnAbc.S07G1.Gauss.addOn_imp: 30 | outside base 30
+OwnAbc.S07G1.Gauss.profAdd_imp: 73 | outside base 72
+OwnAbc.S07R5Pyth.Pyth.boxNorm_imp: 427 | outside base 0
+=== own-abc/OwnAbc/S07G1/Orth.lean
+OwnAbc.S07G1.Orth.polar_F: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.pairing_F_off: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.natAbs_pairing_add: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.polar_natAbs: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.ranks_mul_off: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.orth_off: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.orth_block: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.indep_orth: release theorems cited directly 0: []
+OwnAbc.S07G1.Orth.polar_F: 423 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Orth.pairing_F_off: 423 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Orth.natAbs_pairing_add: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Orth.polar_natAbs: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Orth.ranks_mul_off: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Orth.orth_off: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Orth.orth_block: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Orth.indep_orth: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+base size 5059
+OwnAbc.S07G1.Orth.spread_imp: 68 | outside base 68
+OwnAbc.S07G1.Orth.root_imp: 483 | outside base 33
+OwnAbc.S07G1.Orth.avg_imp: 739 | outside base 153
+OwnAbc.S07G1.Orth.ort_imp: 750 | outside base 155
+OwnAbc.S07G1.Orth.moveDisj_imp: 130 | outside base 41
+OwnAbc.S07G1.Orth.mulFM_imp: 270 | outside base 1
+OwnAbc.S07G1.Orth.fm0_imp: 283 | outside base 22
+OwnAbc.S07G1.Orth.clos_imp: 484 | outside base 11
+OwnAbc.S07G1.Orth.ext_imp: 179 | outside base 79
+OwnAbc.S07G1.Orth.natAbs_imp: 365 | outside base 51
+OwnAbc.S07G1.Orth.stepLin_imp: 457 | outside base 2
+OwnAbc.S07G1.Orth.fmAdd_imp: 417 | outside base 0
+OwnAbc.S07G1.Orth.lat_imp: 76 | outside base 0
+OwnAbc.S07G1.Orth.act_imp: 432 | outside base 29
+OwnAbc.S07G1.Orth.fixOn_imp: 120 | outside base 31
+OwnAbc.S07G1.Orth.fixExt_imp: 196 | outside base 96
+=== own-abc/OwnAbc/S07G1/Digit.lean
+OwnAbc.S07G1.Digit.digitOrth_of: release theorems cited directly 0: []
+OwnAbc.S07G1.Digit.digitOrth_of: 425 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+base size 5059
+OwnAbc.S07G1.Digit.pairIndep_imp: 41 | outside base 41
+OwnAbc.S07G1.Digit.weightPolar_imp: 3039 | outside base 586
+OwnAbc.S07G1.Digit.weightFixed_imp: 111 | outside base 22
+OwnAbc.S07G1.Digit.leaves_imp: 1013 | outside base 336
+OwnAbc.S07R5Pyth.Pyth.digitOrth_imp: 3088 | outside base 635
+=== own-abc/OwnAbc/S07G1/Weight.lean
+OwnAbc.S07G1.Weight.opposite_coord: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.pairing_invariant: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.succ_invariant: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.weightPolar_of: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.polar_entropy: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.polar_negCoord: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.genF_of: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.genH_of: release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.weightPolar_of': release theorems cited directly 0: []
+OwnAbc.S07G1.Weight.opposite_coord: 398 repository theorems in closure, 417 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.pairing_invariant: 425 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.succ_invariant: 427 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.weightPolar_of: 427 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.polar_entropy: 423 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.polar_negCoord: 423 repository theorems in closure, 425 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.genF_of: 425 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.genH_of: 427 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07G1.Weight.weightPolar_of': 427 repository theorems in closure, 728 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+base size 5059
+OwnAbc.S07G1.Weight.transport_imp: 344 | outside base 101
+OwnAbc.S07G1.Weight.coneAck_imp: 2375 | outside base 23
+OwnAbc.S07G1.Weight.succOrth_imp: 535 | outside base 3
+OwnAbc.S07G1.Weight.genF_imp: 857 | outside base 352
+OwnAbc.S07G1.Weight.genH_imp: 1293 | outside base 479
+OwnAbc.S07G1.Weight.fixF_imp: 377 | outside base 133
+OwnAbc.S07G1.Weight.fixH_imp: 518 | outside base 96
+OwnAbc.S07G1.Weight.negStep_imp: 21 | outside base 21
+OwnAbc.S07G1.Weight.liftZero_imp: 21 | outside base 21
+OwnAbc.S07G1.Weight.cancelSteps_imp: 952 | outside base 287
+OwnAbc.S07G1.Weight.polarH_imp: 600 | outside base 87
+=== own-abc/OwnAbc/S07G1/Assemble2.lean
+base size 5059
+OwnAbc.S07G1.Assemble2.digitOrth_g1: 3061 | outside base 608
+OwnAbc.S07R5Pyth.Pyth.digitOrth_imp: 3088 | outside base 635
+OwnAbc.S07G1.Assemble2.digitOrth_g1: outside base 608
+  + OwnAbc.S07G1.Digit.leaves_imp: 336 (cumulative 336)
+  + OwnAbc.S07G1.Digit.pairIndep_imp: 29 (cumulative 365)
+  + OwnAbc.S07G1.Digit.weightFixed_imp: 1 (cumulative 366)
+  + OwnAbc.S07G1.Weight.transport_imp: 37 (cumulative 403)
+  + OwnAbc.S07G1.Weight.coneAck_imp: 23 (cumulative 426)
+  + OwnAbc.S07G1.Weight.fixF_imp: 18 (cumulative 444)
+  + OwnAbc.S07G1.Weight.fixH_imp: 10 (cumulative 454)
+  + OwnAbc.S07G1.Weight.polarH_imp: 1 (cumulative 455)
+  + OwnAbc.S07G1.Weight.negStep_imp: 0 (cumulative 455)
+  + OwnAbc.S07G1.Weight.liftZero_imp: 3 (cumulative 458)
+  + OwnAbc.S07G1.Weight.cancelSteps_imp: 146 (cumulative 604)
+  + OwnAbc.S07G1.Weight.succOrth_imp: 1 (cumulative 605)
+  + OwnAbc.S07G1.Weight.cancelSteps_imp: 0 (cumulative 605)
+  + ArithmeticProofFramework.HasGaussianChainLaw.algebraMapMapRingHom: 0 (cumulative 605)
+  rest: 3
+OwnAbc.S07G1.Assemble2.pyth_imported4: outside base 912
+  + OwnAbc.S07G1.Digit.leaves_imp: 336 (cumulative 336)
+  + OwnAbc.S07G1.Digit.pairIndep_imp: 29 (cumulative 365)
+  + OwnAbc.S07G1.Digit.weightFixed_imp: 1 (cumulative 366)
+  + OwnAbc.S07G1.Weight.transport_imp: 37 (cumulative 403)
+  + OwnAbc.S07G1.Weight.coneAck_imp: 23 (cumulative 426)
+  + OwnAbc.S07G1.Weight.fixF_imp: 18 (cumulative 444)
+  + OwnAbc.S07G1.Weight.fixH_imp: 10 (cumulative 454)
+  + OwnAbc.S07G1.Weight.polarH_imp: 1 (cumulative 455)
+  + OwnAbc.S07G1.Weight.negStep_imp: 0 (cumulative 455)
+  + OwnAbc.S07G1.Weight.liftZero_imp: 3 (cumulative 458)
+  + OwnAbc.S07G1.Weight.cancelSteps_imp: 146 (cumulative 604)
+  + OwnAbc.S07G1.Weight.succOrth_imp: 1 (cumulative 605)
+  + OwnAbc.S07R5Pyth.Pyth.entropyFlat_imp: 41 (cumulative 646)
+  + ArithmeticProofFramework.HasGaussianChainLaw.algebraMapMapRingHom: 0 (cumulative 646)
+  + OwnAbc.S07R5Pyth.Pyth.modelAdd_imp: 6 (cumulative 652)
+  + OwnAbc.S07R5Pyth.Pyth.modelPairing_imp: 2 (cumulative 654)
+  + OwnAbc.S07R5Pyth.Pyth.digitFlat_imp: 38 (cumulative 692)
+  + OwnAbc.S07R5Pyth.Pyth.digitOpposite_imp: 89 (cumulative 781)
+  + OwnAbc.S07R5Pyth.Pyth.entropyAdditive_imp: 2 (cumulative 783)
+  + OwnAbc.S07R5Pyth.Pyth.digitMeasureLog_imp: 118 (cumulative 901)
+  rest: 11
