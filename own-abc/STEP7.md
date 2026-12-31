@@ -1095,3 +1095,33 @@ T3 8,563 → 8,535 → 7,926; T4 8,293 → 8,265 → 7,559; T5 8,144 → 8,116 �
 2. Fibre computation `onePointIdentity_19` (313, classical), `existsOnePointZMod_2` (111).
 3. `existsSub_4` 148; `IsAsymptotic.zMod_3` 90, `distCard_2` 69; star-calculus RHS lemmas (137).
 4. Earlier residue: `valuationBound_47`, `logLeDeg`, `stepIdentity_5`, definitions refactors, Gaussian groundwork.
+
+---
+
+# Round 23 (Dec 31): the SL₂ realisation step is known in kind
+
+Lean in `own-abc/OwnAbc/S07R23Real/Real.lean`. Memo in `own-abc/step7-memos/round23/` (verdict at its top). All layers
+state release statements verbatim, cite 0 release theorems under the strict check, ≤ 3 definition equations beyond
+vocabulary; 10 Facts structures (64 fields), plugs list every field. Axioms propext, Classical.choice, Quot.sound.
+
+**Verdict: known in kind, not new** (correcting round 22's "no classical source"). `stepEqOnePoint` splits three ways:
+- **Integrality** (`stepBoundInProof_2`): the place condition at every Frobenius scale gives transversality for the
+  divided-power torus operators C(−i−1, n). Closest source: Katz's theorem (Gieseker 1975, Thm 1.3) — compatibility at
+  every Frobenius level = an action of all divided-power differential operators; mechanism Lucas's theorem,
+  C(i, p^q n) ≡ C(−H−1, n) on the H-th window. Ours rather than cited: the quantitative defect form at each scale
+  (Riemann–Roch defect count, pigeonhole over windows, slab-by-slab comparison).
+- **Unipotents** (`existsStab`, `subBound_24`): a filtration with divided-power transversality is u(1)·W_≥ for a G_a-action
+  with divided powers (U_m U_l = C(l+m, l) U_{l+m}). Closest: Griffiths/Schmid horizontality (char 0); G_a-actions as
+  iterative Hasse–Schmidt derivations (Miyanishi; Jantzen RAGS I.7, II.1). Elementary; the heart `divided_power` is ours.
+- **Extension** (`stepLePow`): Steinberg's rank-one presentation of SL₂ (Lectures on Chevalley groups §6). Classical.
+- **The combination** — a P¹-family of filtrations whose 3-point fibre reproduces itself at every Frobenius scale is an
+  SL₂ orbit family — has no citation found; nearest relative Wakabayashi's dormant opers of higher level (arXiv:2201.11266).
+
+Ours from Mathlib alone: Lucas (`Bin.lucas_nat`, `Bin.lucas_int`), the window identity `Bin.window` (replaces
+`powIdentity_320`), `Bin.pascal`, `Bin.vandermonde`; on operator plumbing `hasse_entry`, `divided_power`, `torus_scale`,
+`ga_action`. Layers `stepEqOnePoint_of`, `stepBoundGen_of`, `stepBoundTop_of`, `existsStab_of`, `subBound24_of`,
+`stepLePowSL_of`, and others. Sizes (closure / outside core): `stepEqOnePoint` 1,508/283 → 1,471/246 (724 / 28 beyond
+vocabulary with all 64 leaves ours); `hLMonoFibreGt` 2,854 → 2,819; `castGtNeSec` 8,008 → 7,973.
+
+**Where it stops** (222 outside the core): the Weyl-conjugation block `morGtIdentity_17/_13`/`mulEqTor` (~100 each,
+shared; this is `stepLePow`'s real weight), Riemann–Roch defect `scalarColumnImageStrictBound` (31), small leaves.
