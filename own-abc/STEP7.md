@@ -932,3 +932,55 @@ use the box-sum estimate. Flag: `lawLocSubMass` is a third bundle of the same ki
 3. `fieldIdentity_11`'s `locCastNonneg` 606, `distLeLogFinrank`/`levelLevelCondition` 560; `stepIdentity_5`;
    window pigeonholes (fields 1, 6); `lawLocSubMass`.
 4. `existsSubGtCls` 198, `eraseBound_2` 170; Witt nodes 11–14; tent lift, rounding; jet-filtration refactor (round 17).
+
+---
+
+# Round 19 (Dec 31): the opposite construction and the partner-side constructions
+
+Lean in `own-abc/OwnAbc/S07R19Opp`, `S07R19Part`. Memos in `own-abc/step7-memos/round19/`. All layers state the release
+statement verbatim (`type_of% @release`), deeper pieces as Facts structures; 0 release theorems cited under the strict
+check; 0 beyond vocabulary except well-formedness of constructed objects (`powGt_52_of`/`topGt_4_of` 20,
+`existsLimUniv_of`/`subGt_of` 65, `existsSubGtCls_of` 14). Axioms propext, Classical.choice, Quot.sound.
+
+## Opposite construction `existsSub`
+
+Plain math: the transverse space at infinity of a CAT(0) space (Kleiner–Leeb 1997), i.e. degeneration to the associated
+graded along V's one-parameter subgroup (Rees construction); the opposite of V is the reversed grading. The real-weight,
+infinite-dimensional version of "every point at infinity of a building has an opposite" (Tits; Abramenko–Brown), so it
+needs discretisation plus an ultraproduct (Łoś; Heinrich; Ben Yaacov et al.). No new source.
+
+Ours: `existsSub_of`, `existsExistsSubTriv_of`, `existsZModFix_of`; `ultrafilterLeAtTop_2_of`; a 14-theorem limit layer
+(`limOpp_of`, `tightOpp_of`, `oppTail_of`, …); `existsLimUniv_of`, `subGt_of`, `existsSubGtCls_of`; `eraseBound_2_of`,
+`powBoundInProof_325_of`, `matrixLePow_8_of`. Sizes with release leaves (outside the 3,153 core): `existsSub` 1,161 →
+1,140 (501 → 482); `powBoundInProof_565` 3,940 → 3,915 (787 → 762); `algebraMapEqIsUnit` 4,235 → 4,211 (1,082 → 1,058).
+
+## Partner-side constructions P1, P2, P5, P6
+
+Ours: P1 shift extension `logBound_8_of` (limit of conjugations inside the ultrapower); P2 normalisation
+`existsNullCondition_5_of` (rank-minimal extension by Zorn `existsChainIsChain_of`, restriction, homomorphism extension
+`subIdentity_55_of`); P5 shifted flag `appBound_of` (equality case |b′|² = S²/2 of round 18's bound, flatness from the
+Gram equality case); P6 completion `existsNullCondition_3_of` (each hyperplane = total flag sum minus a line, an
+ultralimit over coordinate spaces, `existsZModFix` once per n). Release → ours: P1 573 → 572, P2 1,457 → 1,456,
+P5 2,715 → 2,709, P6 1,365 → 1,363.
+
+## Flags
+
+1. **The four partner-side constructions are one block**: 554 of their 884 outside the core is the opposite
+   construction + ultraproduct; without it they own 178 / 145 / 122 / 28 (union 382). `existsZModFix` is used by P2, P4,
+   P6 and round 18's bounds, all through its statement.
+2. **Owning a construction removes only its glue** (~20); the weight is in its leaves. Outside the core, the opposite
+   construction is two blocks: the associated graded of a chain (209, of which 108 is the definitions `grImpl`,
+   `valueNonnegPolynomialLe`, `univTopIdentity`) and the ultraproduct (268, of which `surjectiveEqRel` is 141).
+3. **Round 18's "all-ours" sizes are upper bounds**: plugs written `{ x_release with f := ours }` keep the replaced
+   release lemmas in the closure (`asmFacts_ours`, `partnerFacts_ours` should be re-measured).
+
+## Ranked residue after round 19
+
+1. `UltrafilterLeNhdsLimTheory.surjectiveEqRel` (141; below it `MeasuredSubmoduleSystem.surjectiveEqRel` 128 own, the
+   metric quotient by a congruence: bookkeeping built by hand).
+2. Graded block (`isComplInProof_3` 186 own, `stepConditionIdentity_4` 213, private `distGe_3` 195): mostly definitions,
+   so the lever is our own graded system (refactor).
+3. P6 flag-sum calculus (69: `Top.atTopLow_2` 63, `isomorphicImpl` 34, `distIdentity_6` 20); P2 `subRange` 44,
+   `existsGen_2` 29; P5 `univNonpos` 16, `matrixBound_34` 23; ultralimit facts (~130).
+4. From round 18: `fieldIdentity_11`'s `locCastNonneg`, `stepIdentity_5`, window pigeonholes, `lawLocSubMass`; Witt
+   nodes 11–14; tent lift, rounding; jet-filtration refactor.

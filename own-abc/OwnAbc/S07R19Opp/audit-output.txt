@@ -1,0 +1,451 @@
+OwnAbc.S07R19Opp.existsSub_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.existsExistsSubTriv_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.existsZModFix_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.ultrafilterLeAtTop_2_of: release theorems cited directly (strict) 1: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.submoduleSystemBound]
+OwnAbc.S07R19Opp.oppTail_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.tightOpp_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.tightNear_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.limEq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.limOpp_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.limCancel_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.tendstoGeDist_3_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.distBound_241_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.powGt_52_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.topGt_4_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.appGtGt_2_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.topGtClsGt_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.lamGtTopGt_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.matrixIdentity_124_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.existsLimUniv_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.subGt_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.existsSubGtCls_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.sumOne_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.sumErase_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.eraseBound_2_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.powBoundInProof_325_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.matrixLePow_8_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Opp.existsSub_of: closure 545; vocabulary 545; beyond vocabulary 0
+OwnAbc.S07R19Opp.existsExistsSubTriv_of: closure 406; vocabulary 407; beyond vocabulary 0
+OwnAbc.S07R19Opp.existsZModFix_of: closure 406; vocabulary 407; beyond vocabulary 0
+OwnAbc.S07R19Opp.ultrafilterLeAtTop_2_of: closure 479; vocabulary 630; beyond vocabulary 0
+OwnAbc.S07R19Opp.oppTail_of: closure 339; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.tightOpp_of: closure 339; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.tightNear_of: closure 136; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.limEq_of: closure 247; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.limOpp_of: closure 400; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.limCancel_of: closure 249; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.tendstoGeDist_3_of: closure 398; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.distBound_241_of: closure 402; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.powGt_52_of: closure 335; vocabulary 610; beyond vocabulary 20
+OwnAbc.S07R19Opp.topGt_4_of: closure 538; vocabulary 610; beyond vocabulary 20
+OwnAbc.S07R19Opp.appGtGt_2_of: closure 474; vocabulary 630; beyond vocabulary 0
+OwnAbc.S07R19Opp.topGtClsGt_of: closure 630; vocabulary 630; beyond vocabulary 0
+OwnAbc.S07R19Opp.lamGtTopGt_of: closure 627; vocabulary 630; beyond vocabulary 0
+OwnAbc.S07R19Opp.matrixIdentity_124_of: closure 494; vocabulary 610; beyond vocabulary 0
+OwnAbc.S07R19Opp.existsLimUniv_of: closure 69; vocabulary 4; beyond vocabulary 65
+OwnAbc.S07R19Opp.subGt_of: closure 69; vocabulary 4; beyond vocabulary 65
+OwnAbc.S07R19Opp.existsSubGtCls_of: closure 322; vocabulary 308; beyond vocabulary 14
+OwnAbc.S07R19Opp.sumOne_of: closure 0; vocabulary 0; beyond vocabulary 0
+OwnAbc.S07R19Opp.sumErase_of: closure 0; vocabulary 0; beyond vocabulary 0
+OwnAbc.S07R19Opp.eraseBound_2_of: closure 659; vocabulary 659; beyond vocabulary 0
+OwnAbc.S07R19Opp.powBoundInProof_325_of: closure 663; vocabulary 664; beyond vocabulary 0
+OwnAbc.S07R19Opp.matrixLePow_8_of: closure 516; vocabulary 516; beyond vocabulary 0
+'OwnAbc.S07R19Opp.existsSub_imp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R19Opp.existsZModFix_imp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R19Opp.existsSubGtCls_imp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R19Opp.matrixLePow_8_imp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: closure 1161; vocabulary 407; beyond vocabulary 754
+OwnAbc.S07R19Opp.existsSub_imp: closure 1159; vocabulary 407; beyond vocabulary 752
+OwnAbc.S07R19Opp.existsSub_imp_all: closure 1140; vocabulary 407; beyond vocabulary 733
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.ultrafilterLeAtTop_2: closure 1136; vocabulary 545; beyond vocabulary 591
+OwnAbc.S07R19Opp.ultrafilterLeAtTop_2_imp_all: closure 1118; vocabulary 545; beyond vocabulary 573
+ArithmeticProofFramework.ResidueGeometry.existsZModFix: closure 1163; vocabulary 403; beyond vocabulary 760
+OwnAbc.S07R19Opp.existsZModFix_imp_all: closure 1140; vocabulary 403; beyond vocabulary 737
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.subGt: closure 234; vocabulary 4; beyond vocabulary 230
+OwnAbc.S07R19Opp.subGt_imp: closure 232; vocabulary 4; beyond vocabulary 228
+ArithmeticProofFramework.ResidueGeometry.existsSubGtCls: closure 486; vocabulary 195; beyond vocabulary 291
+OwnAbc.S07R19Opp.existsSubGtCls_imp_all: closure 483; vocabulary 195; beyond vocabulary 288
+ArithmeticProofFramework.ResidueGeometry.eraseBound_2: closure 1392; vocabulary 659; beyond vocabulary 733
+OwnAbc.S07R19Opp.eraseBound_2_imp: closure 1391; vocabulary 659; beyond vocabulary 732
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_325: closure 1958; vocabulary 515; beyond vocabulary 1443
+OwnAbc.S07R19Opp.powBoundInProof_325_imp_all: closure 1935; vocabulary 515; beyond vocabulary 1420
+ArithmeticProofFramework.ResidueGeometry.matrixLePow_8: closure 1963; vocabulary 516; beyond vocabulary 1447
+OwnAbc.S07R19Opp.matrixLePow_8_imp_all: closure 1939; vocabulary 516; beyond vocabulary 1423
+OwnAbc.S07R19Opp.existsLimUniv_of: 69 repository theorems in closure, 4 reached by the statement's vocabulary, 65 beyond the vocabulary: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsIsGLB_3,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsIsLUB_3,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank.eq_1,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_bot,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.rank_sup_add_rank_inf,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.strictMono_rank,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.tendstoBound_4,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.tendstoBound_6,
+ ArithmeticProofFramework.RealValuedLattice.aEqB_3,
+ ArithmeticProofFramework.RealValuedLattice.aLeB,
+ ArithmeticProofFramework.RealValuedLattice.existsIsGLB_2,
+ ArithmeticProofFramework.RealValuedLattice.existsIsLUB,
+ ArithmeticProofFramework.RealValuedLattice.existsIsLUB_2,
+ ArithmeticProofFramework.RealValuedLattice.rel.eq_1,
+ ArithmeticProofFramework.RealValuedLattice.relBound,
+ ArithmeticProofFramework.RealValuedLattice.relBound_3,
+ ArithmeticProofFramework.RealValuedLattice.relEqSub_2,
+ ArithmeticProofFramework.RealValuedLattice.strictMonotoneLe,
+ ArithmeticProofFramework.RelAddEdistTheory.addIdentity_263,
+ ArithmeticProofFramework.RelAddEdistTheory.existsIsGLB,
+ ArithmeticProofFramework.RelAddEdistTheory.existsIsLUB,
+ ArithmeticProofFramework.RelAddEdistTheory.lengthInProof.eq_1,
+ ArithmeticProofFramework.RelAddEdistTheory.mapMatrixEqProductSubmodules,
+ ArithmeticProofFramework.RelAddEdistTheory.relBound,
+ ArithmeticProofFramework.RelAddEdistTheory.relBound_11,
+ ArithmeticProofFramework.RelAddEdistTheory.relBound_3,
+ ArithmeticProofFramework.RelAddEdistTheory.relDistinct,
+ ArithmeticProofFramework.RelAddEdistTheory.relDistinct_22,
+ ArithmeticProofFramework.RelAddEdistTheory.relDistinct_23,
+ ArithmeticProofFramework.RelAddEdistTheory.relEqCard_3,
+ ArithmeticProofFramework.RelAddEdistTheory.relEqCard_4,
+ ArithmeticProofFramework.RelAddEdistTheory.relEqZero_2,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity_12,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity_3,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity_41,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity_6,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity_69,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity_74,
+ ArithmeticProofFramework.RelAddEdistTheory.relIdentity_80]
+OwnAbc.S07R19Opp.existsSubGtCls_of: 322 repository theorems in closure, 308 reached by the statement's vocabulary, 14 beyond the vocabulary: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.filterLeC_3,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.idealInclusionIdentity,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.idealInclusionIdentity_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.idealInclusionIdentity_3,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.surjectiveComap,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.mass.eq_1,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.subEqCard_3,
+ ArithmeticProofFramework.SubmoduleSystem.Hom.appIdentity,
+ ArithmeticProofFramework.SubmoduleSystem.Hom.appIdentity_3,
+ ArithmeticProofFramework.SubmoduleSystem.bijectiveSub,
+ ArithmeticProofFramework.SubmoduleSystem.iffSubIffSub,
+ ArithmeticProofFramework.SubmoduleSystem.iffSubmoduleMemIInf_2,
+ ArithmeticProofFramework.SubmoduleSystem.mapInfSubEq,
+ ArithmeticProofFramework.SubmoduleSystem.mapSupSubEq]
+OwnAbc.S07R19Opp.powGt_52_of: 335 repository theorems in closure, 610 reached by the statement's vocabulary, 20 beyond the vocabulary: [ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.comapSubmoduleBound_4,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.directSumSubmodulesIdentity_12,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.liftIffLiftIdentityLe,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.liftIffSubmoduleSystem,
+ ArithmeticProofFramework.MapRelIffMapInfTheory.arithmeticActionIdentity_65,
+ ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_2,
+ ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIdentity_8,
+ ArithmeticProofFramework.MapRelIffMapInfTheory.directSumSubmodulesIffInl_2,
+ ArithmeticProofFramework.MapRelIffMapInfTheory.subLe,
+ ArithmeticProofFramework.MapRelIffMapInfTheory.subSupLeSupLe,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.arithmeticActionSumMemLe,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIdentity_3,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleIff_3,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.comapSubmoduleLeB,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesBound,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_3,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.directSumSubmodulesIdentity_5,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.leInfInfLeLeftLe,
+ ArithmeticProofFramework.SubmoduleSystem.Sub.monoIdentity]
+OwnAbc.S07R19Opp.existsSub_imp_all: 1140; minus ∪ leaves: 0
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepCondition_8: 623 (own outside other leaves: 14)
+  ArithmeticProofFramework.L2Filtration.IsOpposite.supClosedInclusion: 423 (own outside other leaves: 8)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.stepStrictBound: 457 (own outside other leaves: 3)
+  ArithmeticProofFramework.UltrafilterLeNhdsLimTheory.surjectiveEqRel: 182 (own outside other leaves: 132)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.eNNRealLeMetric: 69 (own outside other leaves: 1)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.subEqApp: 204 (own outside other leaves: 12)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.appEqIdealInclusion: 110 (own outside other leaves: 11)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.idealInclusionSubmoduleSystem: 100 (own outside other leaves: 2)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.srcEqLim: 337 (own outside other leaves: 5)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.injectiveSubAppEq: 178 (own outside other leaves: 3)
+  ArithmeticProofFramework.L2Filtration.distEqMax: 166 (own outside other leaves: 0)
+  ArithmeticProofFramework.L2Filtration.IsOpposite.castGtNeSec: 366 (own outside other leaves: 1)
+  ArithmeticProofFramework.L2Filtration.FilterDistCondition.rootFilter: 166 (own outside other leaves: 1)
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.tendstoGtDist: 260 (own outside other leaves: 2)
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.tendstoGtLim: 257 (own outside other leaves: 1)
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.limIdentity: 491 (own outside other leaves: 15)
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.limsupCongrMonoEq: 258 (own outside other leaves: 6)
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.constIdentity_4: 257 (own outside other leaves: 2)
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.clsIdentity_3: 260 (own outside other leaves: 2)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.ofForallGt: 237 (own outside other leaves: 3)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.appGt: 353 (own outside other leaves: 3)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixFiniteRangeGt: 508 (own outside other leaves: 0)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentityLeTotalGt: 618 (own outside other leaves: 1)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentityLeTotalGt_2: 628 (own outside other leaves: 5)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixIdentity_371: 370 (own outside other leaves: 1)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.distGe: 669 (own outside other leaves: 45)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.subIdentityPowGt: 348 (own outside other leaves: 5)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.posCardGt: 209 (own outside other leaves: 0)
+  ArithmeticProofFramework.L2Filtration.IsOpposite.distBound: 442 (own outside other leaves: 8)
+  ArithmeticProofFramework.L2Filtration.IsOpposite.smulStepCondition: 430 (own outside other leaves: 14)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.continuousContinuousEq: 458 (own outside other leaves: 0)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.continuousContinuousEq_2: 245 (own outside other leaves: 1)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.lipschitzWithInProof_2: 288 (own outside other leaves: 0)
+  ArithmeticProofFramework.RadialMetricAction.antitoneGeDist: 63 (own outside other leaves: 8)
+  main-only sample: []
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: closure 3940; beyond vocabulary 3097
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: closure 4235; beyond vocabulary 3568
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: closure 3915; beyond vocabulary 3072
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: closure 4211; beyond vocabulary 3544
+against ∪ (3153):
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3940; outside: 787
+  ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4235; outside: 1082
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: 1161; outside: 501
+  ArithmeticProofFramework.ResidueGeometry.existsSubGtCls: 486; outside: 198
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_325: 1958; outside: 509
+  ArithmeticProofFramework.ResidueGeometry.eraseBound_2: 1392; outside: 6
+against ∪ (3153):
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3915; outside: 762
+  ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4211; outside: 1058
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub: 1140; outside: 482
+  ArithmeticProofFramework.ResidueGeometry.existsSubGtCls: 483; outside: 195
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_325: 1935; outside: 487
+  ArithmeticProofFramework.ResidueGeometry.eraseBound_2: 1391; outside: 5
+against ∪ (3153):
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepCondition_8: 623; outside: 99
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.stepStrictBound: 457; outside: 117
+  ArithmeticProofFramework.UltrafilterLeNhdsLimTheory.surjectiveEqRel: 182; outside: 141
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.subEqApp: 204; outside: 103
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.appEqIdealInclusion: 110; outside: 35
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.idealInclusionSubmoduleSystem: 100; outside: 26
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.srcEqLim: 337; outside: 61
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.injectiveSubAppEq: 178; outside: 79
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.tendstoGtDist: 260; outside: 47
+  ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.limIdentity: 491; outside: 61
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.appGt: 353; outside: 72
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixFiniteRangeGt: 508; outside: 80
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentityLeTotalGt_2: 628; outside: 114
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixIdentity_371: 370; outside: 97
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.distGe: 669; outside: 136
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.UltrafilterSubmoduleSystemProduct.subIdentityPowGt: 348; outside: 67
+  ArithmeticProofFramework.ResidueGeometry.powEqMatrix_6: 1374; outside: 5
+  ArithmeticProofFramework.ResidueGeometry.sumBound_5: 1096; outside: 0
+  ArithmeticProofFramework.ResidueGeometry.smulContLe: 1147; outside: 0
+core 3153; g1 outside 209; g2 outside 268; both 7; union 470
+ only g1 sample: [ArithmeticProofFramework.AppSubTheory.appIdentity_21,
+ ArithmeticProofFramework.AppSubTheory.botLe,
+ ArithmeticProofFramework.AppSubTheory.detEqFromCols.eq_1,
+ ArithmeticProofFramework.AppSubTheory.hom_extImpl,
+ ArithmeticProofFramework.AppSubTheory.iffIffSubSub,
+ ArithmeticProofFramework.AppSubTheory.isComplInProof_3,
+ ArithmeticProofFramework.AppSubTheory.leAntisymmSupLeGt,
+ ArithmeticProofFramework.AppSubTheory.liftEqCastSucc,
+ ArithmeticProofFramework.AppSubTheory.liftIdentity_12,
+ ArithmeticProofFramework.AppSubTheory.liftIdentity_3,
+ ArithmeticProofFramework.AppSubTheory.liftIff,
+ ArithmeticProofFramework.AppSubTheory.monotoneSubLe,
+ ArithmeticProofFramework.AppSubTheory.stepCondition_8,
+ ArithmeticProofFramework.AppSubTheory.subEqApp,
+ ArithmeticProofFramework.AppSubTheory.subIdentity_29,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.aboveIdentity,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.aboveIdentity_2,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.aevalEqZero_3.eq_1,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.arithmeticActionIdentity_58,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.botIdentity_31,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.comapEqBot,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.comapIdentity_8,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.injectiveInProof_69,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.subIdentity_7,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.surjectiveCompLeft,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.valuationLeOne_8,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.finrankBoundBound_3,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.infinitePlaceEqFinrank,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.injectiveGtCommute,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftEqCastSucc,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftEqSucc,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity_3,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIdentity_4,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIff,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIff_3,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_19,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.relIdentity_23,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_3,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.submoduleSystemGtRel_4,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.continuousContinuousEq,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.lipschitzWithInProof_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.aboveEqLow,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.aboveIdentity,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.aboveIdentity_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.botIdentity_39,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.castSuccBound_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.castSuccIdentity_5,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.castSuccIdentity_7,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.coeffLeCard]
+ only g2 sample: [ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.evalEqZero,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.filterBound_7,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.polynomialNeNum,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.zXCondition_6,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneAnti,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneClsStep,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.antitoneInProof_20,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.clsStepBound,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.constIff_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.distEqEval,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.existsIntMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioClsStep.eq_1,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioEqAdd,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioIdentity_3,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.intMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableGtNorm_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableGtNorm_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integrableOnGtReal,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.integralLeDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.isFiniteMeasureGtIntegrable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.normLeCard_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.powEqMatrix_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.powLeNorm,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.realIdentity_11,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.sumConst,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.tendstoGtReal_6,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.arithmeticActionIdentity_23,
+ ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.clsEqBot,
+ ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.clsGt,
+ ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.clsIdentity,
+ ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.clsIdentity_3,
+ ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.clsIffTendsto,
+ ArithmeticProofFramework.CompleteRankLattice.UltrafilterSubmoduleSystemProduct.constIdentity_4]
+core 3153; g1 outside 108; g2 outside 209; both 108; union 209
+ only g1 sample: []
+ only g2 sample: [ArithmeticProofFramework.AppSubTheory.appIdentity_21,
+ ArithmeticProofFramework.AppSubTheory.botLe,
+ ArithmeticProofFramework.AppSubTheory.detEqFromCols.eq_1,
+ ArithmeticProofFramework.AppSubTheory.hom_extImpl,
+ ArithmeticProofFramework.AppSubTheory.iffIffSubSub,
+ ArithmeticProofFramework.AppSubTheory.isComplInProof_3,
+ ArithmeticProofFramework.AppSubTheory.leAntisymmSupLeGt,
+ ArithmeticProofFramework.AppSubTheory.liftEqCastSucc,
+ ArithmeticProofFramework.AppSubTheory.liftIdentity_12,
+ ArithmeticProofFramework.AppSubTheory.liftIdentity_3,
+ ArithmeticProofFramework.AppSubTheory.liftIff,
+ ArithmeticProofFramework.AppSubTheory.monotoneSubLe,
+ ArithmeticProofFramework.AppSubTheory.stepCondition_8,
+ ArithmeticProofFramework.AppSubTheory.subEqApp,
+ ArithmeticProofFramework.AppSubTheory.subIdentity_29,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.infinitePlaceEqFinrank,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.liftIff_3,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.ClosedAppSubAppData.coneStep,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.continuousContinuousEq,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.lipschitzWithInProof_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.aboveIdentity_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.castSuccIdentity_5,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.distGe,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.injectiveSubAboveIdentityEq_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.injectiveSubAboveIdentityGt,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.injectiveSubAppEq,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.injectiveSubSubmoduleSystemEq,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.isComplGt,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.leAntisymmSupLeEq_5,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixFiniteRangeGt,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixFiniteRangeGt_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixIdentity_335,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.matrixIdentity_371,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.measureIdentity_43,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepConditionIdentity_4,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepCondition_8,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentityLeTotalGt,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentityLeTotalGt_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentity_62,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepIdentity_81,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.subEqApp,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.succLeCastSucc_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.univTopIdentity.eq_1,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.valuationLeOne_8,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAppCondition.rel,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAppCondition.relInProof_7,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneSub,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.relEqENNReal_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.stepIdentity_70,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.stepStrictBound]
+core 3153; g1 outside 501; g2 outside 198; both 197; union 502
+ only g1 sample: [ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.lowLeRfl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.rootFilter,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.valuationToNNRealCoe,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.adjoinEqTop,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.box,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.congr,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.const,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isometryOfDistEq,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.isomorphicImpl,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.keyMvPolynomial,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtDist,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtIntegral,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLam,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.tendstoGtLim,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.StepIciData.zXCondition_6,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.constIff_2,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.existsIntMeasurable,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.iioClsStep.eq_1,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.powEqMatrix_4,
+ ArithmeticProofFramework.AemeasurableMeasurableFstTheory.sumConst,
+ ArithmeticProofFramework.AppSubTheory.appIdentity_21,
+ ArithmeticProofFramework.AppSubTheory.botLe,
+ ArithmeticProofFramework.AppSubTheory.detEqFromCols.eq_1,
+ ArithmeticProofFramework.AppSubTheory.hom_extImpl,
+ ArithmeticProofFramework.AppSubTheory.iffIffSubSub,
+ ArithmeticProofFramework.AppSubTheory.isComplInProof_3,
+ ArithmeticProofFramework.AppSubTheory.leAntisymmSupLeGt,
+ ArithmeticProofFramework.AppSubTheory.liftEqCastSucc,
+ ArithmeticProofFramework.AppSubTheory.liftIdentity_12,
+ ArithmeticProofFramework.AppSubTheory.liftIdentity_3,
+ ArithmeticProofFramework.AppSubTheory.liftIff,
+ ArithmeticProofFramework.AppSubTheory.monotoneSubLe,
+ ArithmeticProofFramework.AppSubTheory.stepCondition_8,
+ ArithmeticProofFramework.AppSubTheory.subEqApp,
+ ArithmeticProofFramework.AppSubTheory.subIdentity_29,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.aboveIdentity,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.aboveIdentity_2,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.aevalEqZero_3.eq_1,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.arithmeticActionIdentity_58,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.botIdentity_31,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.comapEqBot,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.comapIdentity_8,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.injectiveInProof_69,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.subIdentity_7,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.surjectiveCompLeft,
+ ArithmeticProofFramework.CompLeftFromRowsTheory.valuationLeOne_8,
+ ArithmeticProofFramework.CompleteMeasuredSubmoduleSystem.finrankBoundBound_3]
+ only g2 sample: [ArithmeticProofFramework.ResidueGeometry.existsSubGtCls]
+ArithmeticProofFramework.UltrafilterLeNhdsLimTheory.surjectiveEqRel: 182; minus ∪ direct citations: 1
+  ArithmeticProofFramework.MeasuredSubmoduleSystem.surjectiveEqRel: 154 (own 128)
+  ArithmeticProofFramework.UltrafilterLeNhdsLimTheory.preInProof_4: 53 (own 18)
+  ArithmeticProofFramework.UltrafilterLeNhdsLimTheory.tendstoGtRel_9: 12 (own 0)
+ArithmeticProofFramework.AppSubTheory.stepCondition_8: 622; minus ∪ direct citations: 5
+  ArithmeticProofFramework.L2Filtration.IsOpposite.sEqStep_2: 428 (own 59)
+  ArithmeticProofFramework.L2Filtration.IsOpposite.isComplLinearMap: 370 (own 1)
+  ArithmeticProofFramework.L2Filtration.matrixInProof_166: 365 (own 2)
+  ArithmeticProofFramework.AppSubTheory.isComplInProof_3: 195 (own 186)
+  ArithmeticProofFramework.L2Filtration.instIsFiniteMeasureRealRankMeasure: 48 (own 0)
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.distGe: 669; minus ∪ direct citations: 1
+  _private.P.Framework.SubmoduleSystems.FiniteMassSystems.StepStrictBound.0.ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.distGe_3: 657 (own 195)
+  _private.P.Framework.SubmoduleSystems.FiniteMassSystems.StepStrictBound.0.ArithmeticProofFramework.FiniteMassSubmoduleSystem.bddBelowGeDist: 398 (own 0)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.LaxHom.lipschitzWithInProof_2: 288 (own 1)
+  ArithmeticProofFramework.L2Filtration.tendstoGtDist_2: 167 (own 9)
+  ArithmeticProofFramework.L2Filtration.lowIteEqLeft: 40 (own 1)
+  ArithmeticProofFramework.RadialMetricAction.distBound: 25 (own 0)
+ArithmeticProofFramework.FiniteMassSubmoduleSystem.stepIdentity_70: 220; minus ∪ direct citations: 1
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAntiAntitoneCastSuccLeSuccData.stepConditionIdentity_4: 213 (own 213)
+  ArithmeticProofFramework.L2Filtration.strictMonoEqStep: 6 (own 6)
+
+real	11m36.185s
+user	11m36.312s
+sys	0m2.191s
