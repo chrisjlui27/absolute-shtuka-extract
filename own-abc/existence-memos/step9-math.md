@@ -144,3 +144,22 @@ Note on sums (for the next session). The release's `existsIntegralCondition` is
 approximations; a block with `k` small has no cheap approximation of `F^{⊗k}` by `B^{⊗k}`, but `F^{⊗k}` is a
 restriction of `GHZ_{N^k}` (its support) and `GHZ_1 ≤ B` (`B ≠ 0`), so the GHZ on the right absorbs it at a cost
 `N^k ≤ e^{ηn}` for `k ≤ εn`. Then `F + G` is a restriction of `F ⊕ G`, so `mem_of_restr` and `mem_trans` finish.
+
+Sums, worked out further (Dec 31, 05:10 UTC):
+
+* Reduce to direct sums: `F + F'` is a restriction of `F ⊕ F'` (all legs left or all legs right), so
+  `mem_of_restr` and `mem_trans` reduce `F + F' ≲ GHZ_{J+J'}⊗B` to `F ⊕ F' ≲ (GHZ_J⊗B) ⊕ (GHZ_{J'}⊗B)`, and the
+  right side is a restriction of `GHZ_{J+J'}⊗B`.
+* `(F⊕F')^{⊗n}` is block diagonal over words `w ∈ {L,R}^n` (zero where legs disagree). Words with the same number
+  `k` of `L`s have the same approximation up to permuting coordinates, so the same weights; combine them into one
+  block-diagonal matrix per term. Count `Σ_k J_k ≤ (n+1)·max_k J_k`, not `2^n`.
+* Block `k`: if `k, n−k ≥ n₀(C)`, take the product of the two approximations (counts and errors multiply). If
+  `k < n₀`, write `F^{⊗k}` exactly as `≤ N^k` rank-one terms, each a sign restriction of the nonzero integral target
+  block times a weight (the weight's integer part goes to `Z`), at a cost `N^{n₀} ≤ e^{ηn/3}` once `n ≥ 3n₀ log N/η`;
+  polynomial `n₀` keeps this in the class.
+* Why sums can't be skipped: a route through monoid homomorphisms only (Riesz extension, order unit `GHZ_2`) gives a
+  multiplicative monotone `φ`, but the valuation's `add` axiom (`val(S+T) ≤ max + val GHZ_2`) needs `φ(F⊕F') ≤
+  φ(F)+φ(F')`, which only the additive structure provides.
+
+Size estimate: sums ≈ 600 lines; rank function and amplification ≈ 300; compactness and Zorn ≈ 400 (Mathlib's
+Tychonoff and Zorn); valuation step ≈ 300. Several sessions.
