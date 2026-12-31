@@ -58,17 +58,24 @@ laws) moves T1 too, and should say so.
 
 **Problem.** A Lean proof of abc whose ledger shows 0 release theorems in the proof beyond statement vocabulary
 (own-abc `LEDGER.md`, `STEP7.md`).
-**Proved.** Steps 1–5 all ours (PR 100). Step 7: lift-family and pinch assembly, level-condition calculus (window
-bookkeeping), plane count (Bose NᵀN = pI + J), Pythagoras assembly, choice of p, clean prime q (PRs 101, 103, 108).
-**Step 7, rounds 4–24 (PR 118, paused Dec 31; handoff `own-abc/step7-memos/HANDOFF.md`).** Layers ours: rank
-invariance, Frobenius-limit core (contraction on the CAT(0) cone), subLeGen (479/0), jet Gram arithmetic, Witt nodes
-11–14, partner and opposite constructions, castGtNeSec (domination + equal mass + rigidity), the SL₂ realisation (known
-in kind: Katz/Gieseker + Steinberg; combination uncited) and the Weyl-conjugation block. What is left under them is
-release definitions and shared grading vocabulary, not unread mathematics; the biggest single item is the lattice
-quotient (~90 beyond vocabulary).
-**Remaining (imported).** Step 6 has no ledger row. Step 7 residue (older list, superseded for step 7 by the line
-above): lifting-model existence, Witt action, Frobenius-limit core, Gaussian-model
-foundations (~690 at round 5; **469** after Gaussian groundwork G1–G12, PR 117 merged Dec 31: of the 469, ~315 are shared vocabulary such as the renaming group, submodule-system rank axioms and model definitions, and every remaining single piece is ≤ 10). Steps 8–11 imported; step 10's CN polynomial-matrix identity (I3) is the named next target.
+**Status at the Dec 31 pause** (details: `handoff-jan5/HANDOFF.md`; ledger `own-abc/LEDGER.md`, `STEP6.md`, `STEP7.md`).
+**Proved.** Steps 1–5 all ours (PR 100). **Step 6** [L]: laws E1, E2 (subadditive), Schmidt, 6.B submodularity ours,
+0 beyond vocabulary (PR 114); 6.A's Zorn and invariant-solution layers ours (PR 120, open). **Step 7** [L]: assembly of
+lift family and pinches, level-condition calculus, plane count (Bose NᵀN = pI + J), Pythagoras assembly, choice of p,
+clean prime q (PRs 101, 103, 108); rounds 6–24 (PR 115 merged, PR 118 open, paused; handoff
+`step7-core/HANDOFF-tuesday.md`): rank invariance, Frobenius-limit core (contraction on the CAT(0) cone), `subLeGen`
+(479/0), jet Gram arithmetic, Witt nodes 11–14, partner and opposite constructions, `castGtNeSec` (domination + equal
+mass + rigidity), the SL₂ realisation (known in kind: Katz/Gieseker + Steinberg; combination uncited), the
+Weyl-conjugation block, own jet filtration. Gaussian groundwork G1–G12 (PR 117 merged; handoff PR 122): Pythagoras
+913 → 469, none of the residue Gaussian-specific. **Step 8** [L, PR 121]: parity endgame ours; step 8 =
+`Compression → False`. **Step 9** [L, PR 121]: C1, C2, duality, rerouting ours; LB from step 8's input and four-point ⇒
+flat only. **Step 10** [L, PR 119]: rigidity ours modulo CN; CN's unit-matrix splitting ours.
+**Remaining (imported).** Step 6: 6.A layer 3 (802 beyond vocabulary), the nine estimates at 2000, `deg ⊤ = 0`
+(Gaussian side). Step 7: release definitions and shared vocabulary, not unread mathematics: lattice quotient `LatQuotJ`
+(~90), grading calculus (~74), `grImpl` (≤ 65); Gaussian groundwork ~315 shared vocabulary + single pieces ≤ 10
+(`conj'` next). Step 8: `Compression` (universality, ~3,185 decls). Steps 9–10: CN for valuation metrics (231 release
+theorems), the one import they share. Step 11: 11a 4,550, 11b 3,728 (smallest stage binary ⇒ mixed seed, 1,147).
+Top counts not re-measured since Dec 29 (`abc_of_datum` 15,974, `abc` 24,466); re-measure after the open PRs merge.
 **Check.** Does a ledger count drop, or does a row move from imported to ours, under the audit standard?
 
 ## T3. Bridge the torus spine to abc's second half (step 6)
@@ -76,7 +83,9 @@ foundations (~690 at round 5; **469** after Gaussian groundwork G1–G12, PR 117
 **Problem.** Show how steps 6–11 read the same objects as the torus spine (steps 1–5), through the AdelicModel.
 **Proved.** Step 6.B fed the triple returns only the per-prime half-ledger and the product formula, so act two is
 triple-free [checked]. gln's abc lives on P¹ ∖ {0,1,∞} with a 𝔾_m Teichmüller torus in both abc and RH closures [C].
-**Open.** Compile H2 (AGG step-6 axioms ⇒ gln `SubspaceHeight`); test the conjecture that act two swaps the Frey
+**Proved (Dec 30 evening).** H2 compiled: `Step6Map.ofArakelovDegree`, an Arakelov degree gives gln's
+`SubspaceHeight` laws [L, PR 114]. A height-package map, not a model map; the thread then moved to owning step 6 (T2).
+**Open.** Test the conjecture that act two swaps the Frey
 torus for the cusp torus 𝔾_m (Tate curve at q = 0); JetCurve parabolic weights vs Legendre monodromy.
 **Check.** Does the result give a map or identity between a spine object and a step 6–11 object that compiles or is
 checked numerically? A shape match counts as nothing.
@@ -87,7 +96,9 @@ checked numerically? A shape match counts as nothing.
 **Proved.** Every field occurs in the abc, RH and FM closures; after cutting existence, almost all are still read on
 the consumption side; `lattice_step_mem_uIcc` is read by no consumer; `top_le`, `nonneg` enter at 1–5 sites
 [L, Split.lean]. Gaussian law not needed [L, PR 11]; c > 0 suffices [L, PR 73].
-**Open.** Drop-and-reprove `top_le`, `nonneg`; rewrite steps 3 and 5 with orthogonality of copies only (no rotation
+**Drop test done** [L, PR 110]: `nonneg` and `top_le` replaced by one weaker shift-invariant field `top_sub_le`;
+abc, RH and FM rebuild (326 modules, 0 errors). So the pair = one inequality + a normalisation invisible to deg.
+**Open.** Rewrite steps 3 and 5 with orthogonality of copies only (no rotation
 equation). The second, if it works, reopens atomic models for T1.
 **Check.** A field counts as unneeded only when the proof compiles without it. "Not read" ≠ "not needed", and
 "read" ≠ "needed".
@@ -149,3 +160,18 @@ Scholze's definition?
 **Net for Dec 30.** No result moves T1 toward a solution. T1's no-go table and requirement list are now complete
 and in one place. The live way to change T1 is T4's orthogonality-only rewrite, which would weaken T1's
 requirements. T2 and T5 made real progress.
+
+## Pass over the Dec 31 results (pause)
+
+| Result | Target | What moves |
+|---|---|---|
+| Step 6.A Zorn + invariant-solution layers (PR 120) | T2 | *Proved*: two generic layers ours; layer 3 sized (802). |
+| Step 7 rounds 7–24 (PR 118) | T2 | *Proved*: see T2. Returns diminishing since round 17; residue is release definitions. |
+| Gaussian groundwork G1–G12 (PR 117, PR 122) | T2 | *Proved*: Pythagoras 913 → 469; no Gaussian-specific residue. T1: nothing. |
+| Step 9 C2, duality, rerouting; step 8 parity; step 11 measured (PR 121) | T2 | *Proved*: step 9 ours given four-point ⇒ flat. T1: nothing (duality's spectral point is by compactness). |
+| Step 10 rigidity modulo CN, CN splitting (PR 119) | T2 | *Proved*. |
+| H2 compiled (PR 114, Dec 30 evening) | T3 | *Proved*: height-package map only. |
+| Drop test (PR 110, Dec 30) | T4 | *Requirements*: two fields → one weaker field. |
+
+**Net at the pause.** No result moves T1 toward a solution. T2 moved most; T3 and T4 one step each; T5–T7 unchanged
+since Dec 30. Tuesday's ranked first moves: `handoff-jan5/HANDOFF.md` §4.
