@@ -882,3 +882,53 @@ The two round-17 files are again parallel; their gains are complementary.
 4. Outside this branch: Gaussian groundwork (other thread); rounds 4–6 residue (other half of `powBoundInProof_565`,
    `submonoidEndBound_2`, `stepLeReal_2`, bundle `sumCongrMatrixBound`, Witt nodes 11–14, box-sum degree estimate, tent
    lift, rounding).
+
+---
+
+# Round 18 (Dec 31): back to the unread blocks — the tail signature's other half and the bundle
+
+Lean in `own-abc/OwnAbc/S07R18Sig`, `S07R18Bundle`. Memos in `own-abc/step7-memos/round18/`. All new layers cite 0
+release theorems under the strict check and add 0 beyond vocabulary (except equation lemmas). Deeper pieces are
+hypothesis structures whose fields are typed `type_of% @releaseLemma`. Axioms propext, Classical.choice, Quot.sound.
+
+## Tail signature `powBoundInProof_565` and partner existence `algebraMapEqIsUnit`: every layer ours
+
+- (A) near-orthogonality `matrixLeMul_6_of`, `matrixLeMul_5_of` (989 → 987 with release leaves).
+- (C) ultrapower with diagonal embedding `existsDiagAct_of` (537 → 536).
+- (B) ultralimits of ε_n-signatures are exact signatures `existsLimSig_of` + seven helpers (1,631 → 1,624).
+- (E) a fourth piece round 4 never named: `powBoundInProof_176_of`, `lowExtremal_of`, `lowGram_of` — every exact
+  signature has |b′|² ≥ S²/2 (2,236 → 2,235).
+- (D) `powBoundInProof_565_of` with `powLeNorm_of` (two mutually obtuse vectors in σ's acute region: |u|² + |w|² ≤ |σ|²).
+- (F) `algebraMapEqIsUnit_of`, steps P1–P7 (4,235 → 4,234).
+
+Outside the core owned in rounds 5–17 (3,153): `powBoundInProof_565` 788, `algebraMapEqIsUnit` 1,083. Almost all of
+the 788 is two constructions: **`FiniteMassSubmoduleSystem.existsSub`** (~500: every filtration acquires an opposite
+after a rank-preserving extension, via `ultrafilterLeAtTop_2` 1,136; used by `existsZModFix` and the Gram bound
+`powBoundInProof_325`) and ultraproduct existence `existsSubGtCls` (198). With both in the core, 285 and 580 remain.
+**No new source needed:** ultraproducts (Łoś, Banach-space ultraproducts), a CAT(0) two-vector inequality, the opposite
+construction (every point of a building lies in an apartment with an opposite), and a Gram bound; the duality move
+(Φ for X, Ψ for the dual model, pinned against each other) is the framework's own.
+
+## The bundle `sumCongrMatrixBound`: never one obstacle
+
+It packages ten independent theorems; every reader uses 0–3 fields by projection. Fields: bookkeeping 2, 8; window
+pigeonholes 1 (1,757), 6 (1,230); box-sum degree estimate 4 (786); classical CAT(0)/lattice inequalities 3 (Busemann
+Lipschitz), 5 (degree submodularity), 9 (second-order Busemann), 10 (quadratic AM–GM); CRT bookkeeping 7.
+
+Projection-aware consumers: `fieldIdentity_15` 1,461 → 1,067 (reads fields 9, 10; Lean drop-in
+`Cons.fieldIdentity15'` 1,066; with fields as hypotheses 865); `fieldIdentity_11` 1,653 → 1,103 (reads fields 2, 3, 4
+through `valuationIdentity_5`; drop-in `valuationIdentity5'`). Round 3's next step done: `subgroupEquiv_16`,
+`logBoundLtOfLtOfLe`, `hyHB_3` take only residue-bundle parts 4 and 32 (strict versions 0 cited). Box-sum degree
+estimate: `BoxDeg.logBound30_of` 0 beyond; all weight in `scalarColumnImageBound_3` (529: layer cake `stepIdentity_5`
+371, submodularity `addBound_86` 144, box lemma `stepBoundInProof_10` 116).
+
+Corrections to round 3: `levelLog` and `logLeLogFinrank` do not reach the bundle; `valuationLeSize`, `smulMonoGe` do not
+use the box-sum estimate. Flag: `lawLocSubMass` is a third bundle of the same kind (14 parts).
+
+## Ranked residue after round 18
+
+1. `existsSub` / `ultrafilterLeAtTop_2` (opposite construction, ~500 outside the core). Next: `existsSub_of`.
+2. Partner-side constructions: `existsNullCondition_5` 680, `appBound` 646, `existsNullCondition_3` 623, `logBound_8` 255.
+3. `fieldIdentity_11`'s `locCastNonneg` 606, `distLeLogFinrank`/`levelLevelCondition` 560; `stepIdentity_5`;
+   window pigeonholes (fields 1, 6); `lawLocSubMass`.
+4. `existsSubGtCls` 198, `eraseBound_2` 170; Witt nodes 11–14; tent lift, rounding; jet-filtration refactor (round 17).

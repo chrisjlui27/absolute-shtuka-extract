@@ -1,0 +1,85 @@
+== run 1 (table, deps of powBoundInProof_565 and existsLimSig; Dec 31) ==
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3940; minus ∪ leaves: 365
+  ArithmeticProofFramework.ResidueGeometry.matrixBound_54: 3153 (own outside other leaves: 1679)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.existsLimSig: 1631 (own outside other leaves: 151)
+  ArithmeticProofFramework.ResidueGeometry.existsDiagAct: 537 (own outside other leaves: 159)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixLeMul_5: 989 (own outside other leaves: 32)
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3940; minus ∪ direct citations: 1
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixLeMul_5: 989 (own 25)
+  ArithmeticProofFramework.ResidueGeometry.existsDiagAct: 537 (own 11)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.existsLimSig: 1631 (own 92)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.valuationConditionElimInr: 1298 (own 1)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.sigEqSigEq: 1349 (own 4)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.sigIdentity: 1301 (own 1)
+  ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.srcEqLim: 353 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.SubAppZModLeComapData.zModEq: 90 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.valuationPrimes.valuationToNNRealCoe: 228 (own 0)
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneIdentity_3: 131 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.coneIdentityActIdentityEq_2: 287 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.tendstoGtLam: 349 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.tendstoGtLim: 346 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.IsometryPerfectRingTheory.matrixIdentity_146: 252 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.IsometryPerfectRingTheory.coneIdentityDistEqEq_2: 287 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixEqPow_9: 764 (own 3)
+  _private.P.Framework.PointHyperplaneModels.ModelConstruction.AlgebraMapEqIsUnit.0.ArithmeticProofFramework.ResidueGeometry.powLeNorm: 44 (own 0)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powBoundInProof_176: 2236 (own 304)
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.starIdentityConeIdentityEq: 1272 (own 3)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.sigEqPow: 1530 (own 1)
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.evalIdentityIdentity_16: 1300 (own 7)
+  ArithmeticProofFramework.ResidueGeometry.matrixBound_54: 3153 (own 1396)
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.existsLimSig: 1631; minus ∪ direct citations: 1
+  _private.P.Framework.PointHyperplaneModels.ModelConstruction.FinrankBound.0.ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.limIdentity_14: 1558 (own 142)
+  _private.P.Framework.PointHyperplaneModels.ModelConstruction.FinrankBound.0.ArithmeticProofFramework.ResidueGeometry.valuationPrimesGt: 563 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.valueNeZero_3: 1 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.elimNeZero: 265 (own 7)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.valuationPrimesEqLim: 661 (own 55)
+  _private.P.Framework.PointHyperplaneModels.ModelConstruction.FinrankBound.0.ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.isAlgClosedTendstoEq: 149 (own 0)
+  
+== run 2 ==
+ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: closure 3940; vocabulary 843; beyond vocabulary 3097
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: closure 4235; vocabulary 667; beyond vocabulary 3568
+ArithmeticProofFramework.ResidueGeometry.matrixBound_54: closure 3153; vocabulary 868; beyond vocabulary 2285
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.existsLimSig: closure 1631; vocabulary 843; beyond vocabulary 788
+ArithmeticProofFramework.ResidueGeometry.existsDiagAct: closure 537; vocabulary 200; beyond vocabulary 337
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixLeMul_5: closure 989; vocabulary 868; beyond vocabulary 121
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powBoundInProof_176: closure 2236; vocabulary 672; beyond vocabulary 1564
+ArithmeticProofFramework.ResidueGeometry.existsDiagAct: 537; minus ∪ direct citations: 1
+  _private.P.Framework.PointHyperplaneModels.ModelAxioms.Const.0.ArithmeticProofFramework.ResidueGeometry.appEqCls: 511 (own 166)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.limIdentity_11: 365 (own 16)
+  _private.P.Framework.PointHyperplaneModels.ModelAxioms.Const.0.ArithmeticProofFramework.ResidueGeometry.limIdentity_12: 234 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.valuationPrimes.const: 230 (own 0)
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixLeMul_5: 989; minus ∪ direct citations: 1
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.rangeEqEq: 697 (own 43)
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.matrixBound_99: 526 (own 5)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.isAlgClosedUnusedSectionVarsEq: 532 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixLeMul_6: 915 (own 252)
+  ArithmeticProofFramework.ResidueGeometry.filterUpwardsGt: 487 (own 1)
+  ArithmeticProofFramework.ResidueGeometry.IsometryEquivCondition.leOfSqLeSqSqNonnegLe: 87 (own 6)
+  ArithmeticProofFramework.ResidueGeometry.subgroupZModGt: 274 (own 0)
+  ArithmeticProofFramework.ResidueGeometry.coneIdentity_4: 286 (own 0)
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powBoundInProof_176: 2236; minus ∪ direct citations: 1
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: 1163 (own 2)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.filterUpwardsIsAlgClosedEq: 477 (own 0)
+  _private.P.Framework.PointHyperplaneModels.ModelConstruction.LeAntisymmSqLeSq.0.ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powLeMatrix_25: 2224 (own 955)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_4: 665 (own 9)
+against ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54] (3153):
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.existsLimSig: 1631; outside: 231
+  ArithmeticProofFramework.ResidueGeometry.existsDiagAct: 537; outside: 239
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixLeMul_5: 989; outside: 32
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powBoundInProof_176: 2236; outside: 596
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3940; outside: 787
+  ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: 4235; outside: 1082
+against ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub] (1690):
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.existsLimSig: 1631; outside: 506
+  ArithmeticProofFramework.ResidueGeometry.existsDiagAct: 537; outside: 248
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixLeMul_5: 989; outside: 237
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powBoundInProof_176: 2236; outside: 1033
+  ArithmeticProofFramework.ResidueGeometry.matrixBound_54: 3153; outside: 1463
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3940; outside: 2250
+
+real	4m21.917s
+user	4m20.272s
+sys	0m1.781s
