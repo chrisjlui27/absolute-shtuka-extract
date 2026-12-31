@@ -232,7 +232,7 @@ with `lake env lean` in seconds once Mathlib is fetched.
 ## Status at the Dec 31 pause (added by the handoff thread)
 
 The project paused on Dec 31 until Tuesday 5 Jan (handoff: `HANDOFF.md` at the repo root). Rows above may lag the
-open PRs; at the pause they changed rows as follows, none merged yet:
+PRs below; all five were merged on Dec 31 (~17:00 UTC), but the rows above were not all rewritten:
 
 - **PR 120** (step 6): 6.A's Zorn and invariant-solution layers ours (`Own.exists_addMonoidHom_of_noFreeGain`,
   `Own.exists_invariant_solution`, 0); layer 3 beyond vocabulary 802 (no cycle gains 717, span 309).
@@ -243,4 +243,4 @@ open PRs; at the pause they changed rows as follows, none merged yet:
   step 8 = `Compression → False` (`step8_own`, 0); step 11 measured (`existence-memos/step11-closures.md`).
 - **PR 118** (step 7 rounds 7–24) and **PR 122** (Gaussian groundwork handoff): see `STEP7.md`; Pythagoras 469.
 
-The totals above (`abc_of_datum` 15,974, `abc` 24,466) date from Dec 29 and should be re-measured once these PRs merge.
+The totals above (`abc_of_datum` 15,974, `abc` 24,466) date from Dec 29 and should be re-measured (the PRs are now merged).

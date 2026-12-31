@@ -16,7 +16,10 @@ on gln's `AdelicModel`, a consolidated no-go table, an F_q(t) model statement wi
 statement, a shtuka interface test, and the Gestalten reading. **Nothing this week moved T1** (an explicit model)
 toward a solution; its no-go table and requirement list are complete.
 
-## 2. Unmerged PRs (repo `chrisjlui27/absolute-shtuka-extract`)
+## 2. PRs at the pause (repo `chrisjlui27/absolute-shtuka-extract`)
+
+**Update 31 Dec, ~17:10 UTC:** Lui merged PRs 118–122 (16:59–17:07 UTC). Only PR 123 (this handoff) is open; main is
+already merged into it, with no conflicts. The table below is the state before those merges.
 
 | PR | Thread | What | State on Dec 31 | Note |
 |---|---|---|---|---|
@@ -123,7 +126,7 @@ thread has standing permission.
 
 ## 4. Recommended first moves on Tuesday, ranked
 
-1. **Merge the four open PRs** (after 118's conflict fix) and **re-measure the top theorems** once. Cheapest, and it
+1. **Merge PR 123** (118–122 are already merged) and **re-measure the top theorems** once. Cheapest, and it
    turns a week of `_own` theorems into one honest number per step.
 2. **CN for valuation metrics** (T2): the single import shared by steps 9 and 10.
 3. **Decide the step 7 endgame with Lui**: declare step 7 understood (residue = release definitions and vocabulary),
@@ -153,3 +156,30 @@ Neon: the stopping-point package is ready (`neon-audit-dec31/neon-feedback-dec31
 
 Goal 4 (other theorems); constants work (MUX q, carry costs, ℓ-Bini, W2); curved-point hunts; adeles rounds;
 Ш bound, ideal Waring; adjoint-Selmer numerics. Plan C (Fable math + attribution adversaries) still owed "later".
+
+## 7. Neon's Dec 31 reply on type theory (recorded, nothing to act on)
+
+Lui pursued "numbers as invariant relations in type theory" with Neon (Dec 31, ~17:10 UTC). Neon proposed five
+primitives for a synthetic arithmetic type theory: (1) a scale-flow modality with primes as closed orbits of period
+log p; (2) place modalities ○_v bound by a product formula, with ∞ asymmetric (twistor/quaternionic); (3) contraction
+of the diagonal with a real positive price; (4) an asymptotic-cone modality; (5) an internal Cartier duality via 𝔾_m.
+It reads the Nov–Dec proofs as living in (3)–(4) and Scholze's Jugendtraum in (1), (2), (5). Its closing question was
+which one is the bottleneck.
+
+Checked against the register: **it moves no target.**
+- **(3) restates T1.** The copy map is the GHZ tensor; its price is the nonzero layer with c > 0. "Between Cartesian
+  and linear" fits the no-go table: tree-like points price contraction at 0, and `AffineLayer` / `CommutativeNoGo`
+  exclude the Hilbert and distributive versions. A type theory is a language, not a model. T1 needs a named object
+  with values on joint laws. That the standard models of metric-enriched or real-graded theories fall inside the no-go
+  table is an **unchecked inference** [I].
+- **(4)** is where the Zorn/compactness step sits (existence chain, step 11; T1 requires avoiding it).
+- **(1), (2), (5) belong to T7.** Orbits of length log p fit the Gestalten reading (flow on [M(Z)]_Berk, Frobenius
+  periodic on [M(F_p)]). The twistor part at ∞ is already a listed T7 gap (gln's quaternion J, PR 110). We have no
+  Cartier duality on our side.
+- **Correction to Neon's table.** We found a Mason-type log-derivative only inside the sharp number-field abc
+  (track 41/44), not as the withheld Definition. Its GRH row ("smooth ramp (x/p^h − 1)_+ … CM curves") is unchecked.
+- **Answer to its question:** the bottleneck is pricing the diagonal, constructively and on joint laws (T1).
+
+If someone takes this up on Tuesday, the only testable item is the [I] above: take one standard model of a quantitative
+(Lawvere-metric or real-graded) type theory, read off its price of contraction on GHZ networks, and place it in the no-go
+table. Not ranked among the first moves.
