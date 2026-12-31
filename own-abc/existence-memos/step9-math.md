@@ -57,11 +57,33 @@ From `|2^{−hi}E − Σ_k s_k/2^{h_k} − Z| ≤ 2^{−(hi+acc+1)}` with `≤ 2
 Given `ρ`: `L = 4ρ`, `η = log 2`, `n = Ll + r`, power `l`, accuracy `e^{−C₁ l}`, `C₁ = 2L(C+C′)+1`. Count
 `J·2^l·4^r ≤ 2^{2l+2r} ≤ 2^{4l} ≤ 2^{n/ρ}` once `l ≥ 4ρ`; threshold `n₀ = L(27⌈a⌉L³ + 4ρ + 2)`, `β = 5`.
 
-## 6. Still imported in step 9
+## 6. Cheap routing (C2), ours given duality (Dec 31)
+
+Lean: `S09Cut`, `S09Expander`, `S09RouteVal`, `S09RouteNet`, `S09RouteHouse`, `S09Routing`;
+`routing_own : Duality memC → Routing` and `step9_own'` have **0 release theorems** (audit Dec 31).
+
+* *Metric facts* from the axioms alone: `d p p = 0` (`const`), symmetry (pairing ignores leg order), triangle
+  inequality (`[x₀=x₂]` is a restriction of `[x₀=x₁′][x₁″=x₂]` on `Bool × Bool`, the middle leg checking `x₁′=x₁″`).
+* *Pull-back* of a valuation along a label map, so a four-point violation anywhere gives one on `Fin 4`.
+* *Cut lemma.* Gromov product `G(u,v) = (d(u,o)+d(v,o)−d(u,v))/2` at a base point. The tree inequality makes
+  `min(G(u,v),G(v,w)) ≤ G(u,w)`. Then `d = Σ m_i · δ_{S_i}` with `m_i ≥ 0` and cut metrics `δ_S`: peel off the smallest
+  nonzero value of `G` on the cluster `{u | G(a,u) > 0}` and induct on the support. Hence if every cut of `S`
+  separates at most as much weight of `E` as of `E′`, then `Σ_E a·d ≤ Σ_{E′} a′·d`.
+* *Expander.* On `𝔽₂^(a·a)` take the `4^a` rank-one matrices `u vᵀ`. For a character `ξ ≠ 0`,
+  `Σ_{u,v} (−1)^{uᵀξv} = 2^a·#ker(ξᵀ) ≤ 4^a/2`. With `Σ_u 1_S(u)1_S(u+g) = 2^{−k}Σ_ξ \hat{1_S}(ξ)²χ_ξ(g)` this gives at
+  least `D|S||Sᶜ|/2^k ≥ D·min/2` cut edges. Unit matrices are rank one, so the generators span.
+* *Valuation half.* With `β = 4^a`, each cut of the permutation's edges `v—πv` costs
+  `β·#{v | S v ≠ S(πv)} ≤ 2β·min ≤ 4·#cut(S)`. So the permutation tensor (β bits per leg) is at most the expander's edge
+  tensor (4 bits per edge) for every valuation without four-point violation. Duality turns this into `≲_O`.
+* *Unpacking.* A sign restriction of `edge^{⊗n}` is a sign network on the Cayley graph (the edge tensor forces the
+  two ends of each edge to agree, so the sum over legs is a sum over edge labels). On a connected graph, `J ≤ 2^w`
+  networks with `l` bits add up to one with `l+w` bits (an extra label per edge, constant by connectivity). Then the
+  dyadic format, then one slot per exponent: `5n` bits per edge, `K = 5`, threshold `n₀(C) ≤ a·C³`.
+
+## 7. Still imported in step 9
 
 | input | release theorem | size | plan |
 |---|---|---|---|
-| duality | `MemExpCondition.expBound_12` | 247 | next after routing |
-| routing (C2) | `hspanCond` | 333 (shares duality) | in progress: comap, Gromov-product cut lemma, Fourier expander on rank-one generators, unpacking on the Cayley graph |
+| duality | `MemExpCondition.expBound_12` | 247 | next: Strassen-type separation (`existsExpMatrix`) and the upgrade of a spectral point to a valuation (`logIdentity_14`) |
 | rerouting | `notPosHdiam` | 271 | after duality |
 | four-point ⇒ flat | `MaxCondition_2.finsuppEqAdd` | 595 | step 10 thread (CN) |
