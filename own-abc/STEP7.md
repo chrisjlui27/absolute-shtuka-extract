@@ -653,3 +653,38 @@ continuity along directed sups); and 13 well-definedness proofs inside the relea
 discretize and ⊞ (`stepGt_*`, `iioGt`, `LimTendstoAtTopAntiData.add`, `directedGtStep`, `stepEqIio_3`,
 `supLeSupLeftSupLeSupRightEq`, `relLeENNReal`). These sit in the *statements* of `DistMaxL`, `DiscDist`, `ConvComm`, so no
 proof can remove them; that needs our own definitions of those three operations.
+
+---
+
+# Round 13 (Dec 31): `subLeGen` is ours
+
+Lean in `own-abc/OwnAbc/S07R13Final/Final.lean`. Memo in `own-abc/step7-memos/round13/`.
+
+**`subLeGen_r13_deep` with release leaves plugged in: 479 / 0** — closure equals the statement's vocabulary; nothing
+beyond it (round 12 493 / 14, release 824 / 345). Under the stricter `#r13_direct2`, all 80 round-13 declarations and
+every round-8–12 lemma `subLeGen_r13_of` walks into cite 0 release theorems. Axioms: propext, Classical.choice, Quot.sound.
+
+- **`measureIdentity_10` (`JointComp`) proved** (`jointComp_of`): compare both measures on quadrants; a quadrant's preimage
+  is U×V with U, V upper sets of ℝ, each a countable union of rays (`upper_cover`). Classical: π–λ uniqueness for
+  distribution functions on ℝ² (Billingsley Thm 3.3, §12) plus the quantile transform.
+- **Our own ⊞, truncation, discretisation**: `trunc13`, `disc13` as `comp` reparametrisations; `conv13` with our
+  well-definedness proof `convWD_of` (from `InfSupDir`, and `SupInfDir` now derived from `RankAnti` by `supInfDir_of`).
+  Agreement with the release: `trunc13_eq`, `disc13_eq`, `conv13_eq` (`rfl`). The CN chain restated for `conv13`
+  (`cn13_of`, `denseFin13_of`) compiled unchanged.
+- **Tail hypothesis-only**: `truncPi13_of`, `shiftPi13_of`, `jetMono13_of`, `stdTrunc13_of`, `mulRank13_of`,
+  `stdMono13_of`, `stdMulInto13_of`, `kerSplit13_of`, `genLattice13_of`, `pullSplit13_of`, on our own membership API.
+
+**Correction to round 12's audit:** `#r12_direct` skipped names containing `_eq_`, hiding
+`rank_eq_rank_map_add_rank_inf_ker`; `mulRank_of`/`kerSplit_of` cited 5 and 7 release theorems, not 4 and 6.
+
+**What remains under `subLeGen`:** 42 imported release leaves, all inside the statement's vocabulary — the release's own
+facts on the way to defining the objects (joint measure from `exists_jointRankMeasure`, L² metric as a second moment,
+rank-continuity fields). Proving them would cut the leaf count, not the beyond-vocabulary count. Cheapest: `SelRank`,
+`RankMapLe`, `TruncNullity` from `RankNull`; `PolyMulComp` from Mathlib. Deepest: `JointQuad`/`QuadUnique` (2-D
+Lebesgue–Stieltjes) and `DistJoint`/`MomDist`.
+
+**Step 7 picture after round 13.** Under the lifting model, the compatibility behind the parabolic weight is now ours
+down to vocabulary. The remaining step-7 residue lies elsewhere: the 479 object vocabulary itself; level-0 facts and
+density (round 7 items 2–3: `addBound_8`, `constSubmonoidEndEq`, `existsIsAlgebraicEval`, …); Gaussian groundwork (other
+thread); and the earlier residue of rounds 4–6 (other half of `powBoundInProof_565`, `submonoidEndBound_2`,
+`stepLeReal_2`, bundle `sumCongrMatrixBound`, Witt nodes 11–14, box-sum degree estimate, tent lift, rounding).
