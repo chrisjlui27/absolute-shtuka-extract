@@ -688,3 +688,57 @@ down to vocabulary. The remaining step-7 residue lies elsewhere: the 479 object 
 density (round 7 items 2–3: `addBound_8`, `constSubmonoidEndEq`, `existsIsAlgebraicEval`, …); Gaussian groundwork (other
 thread); and the earlier residue of rounds 4–6 (other half of `powBoundInProof_565`, `submonoidEndBound_2`,
 `stepLeReal_2`, bundle `sumCongrMatrixBound`, Witt nodes 11–14, box-sum degree estimate, tent lift, rounding).
+
+---
+
+# Round 14 (Dec 31): level-0 facts and density
+
+Lean in `own-abc/OwnAbc/S07R14Level0`, `S07R14Density`. Memos in `own-abc/step7-memos/round14/`. All new layers add 0
+beyond vocabulary and cite 0 release theorems under the strict check; axioms propext, Classical.choice, Quot.sound.
+
+## Density: the release's density routes through the whole jet theory; ours doesn't
+
+**Flag:** release `genEqAeval` goes through `exists_liftImpl`, which also lifts the parabolic weight
+(`pullIdentity_7`: 687 closure, 513 own), i.e. the pull/jet theory. Density needs only a lattice element and its
+degree. Our `lift_of` drops the weight clause and closes in 120, all inside its vocabulary. 66 theorems ours.
+
+| statement | release → ours, release leaves plugged in (closure / beyond vocabulary) |
+|---|---|
+| `existsIsAlgebraicEval` | 856 / 451 → 488 / 83 |
+| `distLeAdd_34` | 858 / 444 → 431 / 17 |
+| `distLeAdd_24` | 901 / 487 → 502 / 88 |
+| `rangeStrictBound_3` | 866 / 461 → 484 / 79 |
+| consumer `isAdmissibleEqRange` | 886 / 472 → 500 / 86 |
+| consumers `distBound_134` / HN `distLeAdd_15` | 885 → 500 / 902 → 502 |
+
+Remaining: `avgApprox` 71 and `finApprox` 70 beyond vocabulary (truncation/discretisation of L² steps, L² metric
+lemmas, `measureIdentity_10`): plain measure theory, and much of it already ours from round 13.
+
+## Level-0 facts: the content was the jet Gram facts
+
+Ours (19 layers): `filtLim_of`, `filtLayer_of`, `qLim_of`, `satLeft(G)_of`, `satSuper(G)_of`, `jetGeneric_of`,
+`satUpper(G)_of`, `famUpper_of`, `constW_of`, `rescale_of`; from Mathlib alone `stepMeas14_of`, `stepInt14_of`,
+`intDeg14_of`, `iteSub14_ae`, `qdiv14_of`.
+
+| statement | before → after (closure / beyond vocabulary / outside density half) |
+|---|---|
+| `tendstoGtAtTop_33` | 665/272/77 → 434/41/22 (a relabelling of `tendstoGtMatrix_2`; content = round 13's family jet limit) |
+| `SaturatedFiltration.subLeDist` | 743/460/108 → 512/229/49 |
+| `matrixBound_3` | 690/407/97 → 473/190/43 |
+| `addBound_8` | 806/362/139 → 742/298/88 |
+| `constSubmonoidEndEq` (Φ') | 888/401/132 → 569/82/27 |
+| consumers `phi_subLeDist_5/7`, `_14` | 1,132 → 1,115; 959 → 839 |
+
+Corrections to round 7: `constSubmonoidEndEq`'s 131 and half of `matrixBound_3`'s 97 came from `constEqMatrix_2` (657),
+now removed by `constW_of`; the identity itself is bookkeeping.
+
+## Ranked residue after round 14
+
+1. **Jet Gram / asymptotic-fibre facts** under all five level-0 pieces (`powEqMul_10` 77 own, `mulLeMatrix_3/_7`,
+   `matrixLimUnderEqEq`, `tendstoGtMatrix_5`, `oneMulSqrtSqEq`); route: `MonoMonotoneTopValEqData` from round 8's jet
+   rank plus round 12's `DegForm`/`StepForm`. Then `JetUpper` (`matrixBound_138`), constant jets (`constEqMatrix_3` 412,
+   `constIdentity` 211).
+2. **Lattice properties of Φ' proved directly** for `phiLat`: round 8 transfers seven of them from the release Φ (~845
+   each); proving them directly is the next lever for the Lipschitz consumers.
+3. Density's `avgApprox`/`finApprox` (plain measure theory).
+4. Gaussian groundwork (other thread); 479 object vocabulary; rounds 4–6 residue.
