@@ -1060,3 +1060,38 @@ T3 and the tower reach the same block through `Lift.spanUnivGeMatrixCondition`.
 (883 own) → **`hLMonoFibreGt`** in `SL2Representations` (987 outside the core, 874 own): a weighted star of point
 filtrations collapses onto a single point (looks like a weighted median/barycentre in a tree). Then `spanUnivGtAdd` (185
 own), `distCardLeAntisymmGt` (70), `constCountableGe` (33, classical).
+
+---
+
+# Round 22 (Dec 31): the domination step — the star collapse
+
+Lean in `own-abc/OwnAbc/S07R22Star/Star.lean`. Memo in `own-abc/step7-memos/round22/` (verdict at its top). Every `*_of`
+cites 0 release theorems under the strict check, 0 beyond vocabulary (3 definition equations for `h0SmulApply_of`).
+
+**Verdict on `hLMonoFibreGt`** (987 outside the core): three leaves (915) plus glue.
+- **Fibre computation, classical** (`SpecialLinearGroupSubalgebraEndOne.rangeConditionGt`, 597): the collapse point φ(s)
+  is the fibre at s of the maximal destabilising sub-line-bundle of a rank-2 parabolic bundle on P¹ (tautological flags
+  at the points of C, weights ω), normalised under Frobenius; δ is the normalised slope gap. Sources: Birkhoff–
+  Grothendieck splitting, uniqueness of the destabilising sub-line-bundle, Langer's strong HN for the Frobenius limit.
+  GIT (Mumford's weighted-points criterion, the weighted median) is only the constant-φ shadow; non-constant φ occurs
+  (uniform weights on P¹(F_p) give δ ≥ p − 1: round 3's star-extremality).
+- **Realisation, no classical source** (`OnePointFlagTheory.stepEqOnePoint`, 283, 170 own): an atomless top-place family
+  is, at scale p^−j, the orbit family of an SL₂-representation with divided powers; integrality from the place
+  condition at every Frobenius power. Nearest analogues (Jacobson–Morozov, Deligne's weight filtration, Schmid's
+  SL₂-orbit theorem) do not state it.
+- **Atom removal, bespoke** (`existsSub_4`, 148): an ultraproduct construction.
+
+Ours: `hLMono_of`, `hLMonoFibreGt_of` (2,854 → 895 closure, 9 Facts fields), `stepEqOnePoint_of`, `cardIdentity65_of`,
+`h0SmulApply_of`, `toNNRealGt2_of`, `realUniv_of`, `spanUnivGtAdd_of`, `distCardLeAntisymmGt_of`; outright
+`fibreData_mono`, `fibreData_of_approx`, `measurableLtMul'`, `emb_zero/one`, and **`constCountableGe` from Mathlib alone**
+(so `mIdentity_3` is fully ours; `measureRealEq`'s only leaf is the star formula `univFinsuppEqReal`).
+
+Consumers (release → drop-ins → with the three hLMono leaves also ours): `castGtNeSec` 8,008 → 7,980 → 7,274;
+T3 8,563 → 8,535 → 7,926; T4 8,293 → 8,265 → 7,559; T5 8,144 → 8,116 → 7,410; `strictMonoEqUniv` 8,843 → 8,815 → 8,208.
+
+## Ranked residue after round 22
+
+1. **Realisation** (no classical source): `stepBoundInProof_2` 82, `stepLePow` 68, `existsStab` 44, `subBound_24` 14.
+2. Fibre computation `onePointIdentity_19` (313, classical), `existsOnePointZMod_2` (111).
+3. `existsSub_4` 148; `IsAsymptotic.zMod_3` 90, `distCard_2` 69; star-calculus RHS lemmas (137).
+4. Earlier residue: `valuationBound_47`, `logLeDeg`, `stepIdentity_5`, definitions refactors, Gaussian groundwork.
