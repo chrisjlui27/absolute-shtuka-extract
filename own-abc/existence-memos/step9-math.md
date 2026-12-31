@@ -128,4 +128,12 @@ Own route, not the release's (`CardAccCondition` / `MaxConditionCondition` / `ca
   `n ≥ M, (8|V|/η)²` via `log n < 2√n`), and **`mem_trans`** (transitivity of `≲_memC`, `U` integral): 0 release
   theorems.
 
-Next: tensoring (`S ≲ T ⇒ S⊗U ≲ T⊗U`), sums, then the rank function and amplification (§8 steps 1–2).
+* **Restrictions** (`S09DualRestr.mem_of_restr`): a rational restriction of an integral `T` is `≲ T`. Clear
+  denominators, `S^{⊗n} = q^{-n|V|}A^{⊗n}(T^{⊗n})` exactly; the weight `θq^{-n|V|}` splits into integer part (to `Z`)
+  and fractional part (weight in `[0,1)`). 0 release theorems.
+* **Tensoring** (`S09DualKron.mem_kron`): `S ≲ T ⇒ S⊗U ≲ T⊗U` for integral `T, U` (matrix `A ⊗ id`, error times
+  `(Σ|U|)^n`, absorbed by `C' = C + 1 + log(Σ|U|+1)`; `loose_rename` transports along `(X×W)^n ≅ X^n × W^n`).
+  0 release theorems.
+
+Next: sums (`F ≲ GHZ_J⊗B, G ≲ GHZ_{J'}⊗B ⇒ F⊕G ≲ GHZ_{J+J'}⊗B`), then the rank function and amplification
+(§8 steps 1–2).
