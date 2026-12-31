@@ -789,3 +789,40 @@ the level-0 sandwich `satSuper_r14` 350 / `finUpper_r14` 318, `conePairCof` 249,
 3. `JetShiftW` (146 beyond), `JetInc` (40), `ConstW` (143), `ConePairCof` (long), `RadialMetricAction.matrixLeDist`
    (CAT(0) Cauchy–Schwarz on `M.F`).
 4. Gaussian groundwork (other thread); 479 object vocabulary; rounds 4–6 residue.
+
+---
+
+# Round 16 (Dec 31): meets, shifts, the jet upper bound and cone pairings
+
+Lean in `own-abc/OwnAbc/S07R16Meet`, `S07R16Upper`. Memos in `own-abc/step7-memos/round16/`. All new layers cite 0
+release theorems under the strict check; 0 beyond vocabulary except `cnGen_of` (5, unfolding round-13 own definitions)
+and `fibLim_of` (1, an equation lemma). Axioms propext, Classical.choice, Quot.sound.
+
+| leaf (closure / beyond vocabulary) | before → round 16 | plain math |
+|---|---|---|
+| `MeetRankLim` = `SaturatedFamily.tendstoGt_2` | 190/120 → 109/39 | summability of fibre-meet excess (`drop16_of`), point-by-point interpolation (`interp16_of`), values of a multiple, fibre rank |
+| `JetShiftW` (`matrixIdentity_352`) | 404/146 → 344/86 | `L2Filtration.matrixIdentityEq` replaced by `TopPair` + `OneStepPair` (`momOfLat16_of`) |
+| `JetInc` (`matrixBound_94`) | 299/40 → 276/17 | modular increment inequality from class fields + step-integral leaves |
+| `ConstW` (`constEqMatrix_2`) | 414/143 → 354/83 | only ⊤ and ⊥ are used, both read off the defining supremum |
+| `JetUpper` (`matrixBound_138`) | 461/203 → 374/116 | leading-coefficient rank–nullity, iterated and integrated; chart facts from `chart16_of` |
+| `ConePairCof` | 720/245 → 515/40 | L² pairing limit: finite range, density, Cauchy–Schwarz (ε/5); pairing/radius iso derived (`pushIso16_of`) |
+| `FibLim` | 428/165 → 415/152 | round 15's `fibreLim_of` + `limEq_of` |
+| cone Cauchy–Schwarz `RadialMetricAction.matrixLeDist` | 410/175 → 237/2 (on `M.F`) | from round 13's CN (`cnGen_of`, `coneCS_of`) |
+
+Consumers (release leaves plugged in): `SaturatedFiltration.subLeDist` 490 → 446; `addBound_8` 715 → 674;
+`constSubmonoidEndEq` 567 → 516; `matrixBound_3` 474 → 403; `phi_subLeDist_5/7` 991 → 977 (Meet half) / 922 (Upper half);
+`phi_subLeDist_14` 830 → 612 (Upper half).
+
+**Flags.** (1) `constIdentity` is not needed for `ConstW`; no consumer of ours depends on it now. (2) The arithmetic of
+the Gram theory is one exact sequence, not an estimate: everything rests on `EvalSplit` =
+`ValCastSuccValSuccTheory.comapSubmoduleEq` (rank–nullity for evaluation at a point, ker ev_p = im ℓ_p); the
+"summability" is degree bookkeeping on top. The release's interpolation (vanishing polynomial of degree |T|) is not
+needed. (3) `ConePairCof`'s arithmetic input costs 1 beyond vocabulary; the rest of its 720 was generic analysis.
+
+## Ranked residue after round 16
+
+1. `EvalSplit` (`submoduleSystemSub_2`: ker ev = im ℓ for binary forms, 91/24) — would take `MeetRankLim` to ~0.
+2. `ConstFilt` (285/124), `FibLim` (415/152), CAT(0) cone leaves `jetSuper`, `jetBox`; density `densePairs_r14`.
+3. Small: `comapSym` 4, `jetCoord`/`coordIdentity` 7, one-step integral leaves, `chart_r16` 55.
+4. The two round-16 files are parallel branches; merging them into one composite is bookkeeping.
+5. Gaussian groundwork (other thread); 479 object vocabulary; rounds 4–6 residue.
