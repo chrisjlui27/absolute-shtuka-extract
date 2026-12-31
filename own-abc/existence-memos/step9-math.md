@@ -137,3 +137,10 @@ Own route, not the release's (`CardAccCondition` / `MaxConditionCondition` / `ca
 
 Next: sums (`F ≲ GHZ_J⊗B, G ≲ GHZ_{J'}⊗B ⇒ F⊕G ≲ GHZ_{J+J'}⊗B`), then the rank function and amplification
 (§8 steps 1–2).
+
+Note on sums (for the next session). The release's `existsIntegralCondition` is
+`F ≲ GHZ_J⊗B, G ≲ GHZ_{J'}⊗B ⇒ F + G ≲ GHZ_{J+J'}⊗B`. Our route: `(F⊕G)^{⊗n}` is block diagonal over words in
+`{F, G}^n`; a block `F^{⊗k}⊗G^{⊗(n−k)}` with both `k, n−k` large is handled by `mem_kron`-style products of the two
+approximations; a block with `k` small has no cheap approximation of `F^{⊗k}` by `B^{⊗k}`, but `F^{⊗k}` is a
+restriction of `GHZ_{N^k}` (its support) and `GHZ_1 ≤ B` (`B ≠ 0`), so the GHZ on the right absorbs it at a cost
+`N^k ≤ e^{ηn}` for `k ≤ εn`. Then `F + G` is a restriction of `F ⊕ G`, so `mem_of_restr` and `mem_trans` finish.
