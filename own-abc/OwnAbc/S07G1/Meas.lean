@@ -1,5 +1,6 @@
 import OwnAbc.S07G1.MeasCopy
 import OwnAbc.S07G1.Opp
+import OwnAbc.S07G1.FiltOwn
 
 /-!
 # Gaussian groundwork G3b: the digit measure is the log measure, through our chain
@@ -67,7 +68,7 @@ theorem measureFrom_imp : MeasureFrom := by
 theorem profEnt_imp : ProfEnt := by
   intro Γ Z h
   obtain ⟨I, hI⟩ := h.existsElimInrSubring
-  exact ⟨I, PartitionPath.zeroLeOneMove hI, by
+  exact ⟨I, OwnAbc.S07G1.FiltOwn.F_on hI, by
     rw [(PartitionPath.valuationBoundIdentity_5 hI le_rfl).2, partitionEntropy_ker_eq_entropy hI]⟩
 
 end OwnAbc.S07G1.Meas

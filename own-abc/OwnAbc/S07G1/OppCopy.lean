@@ -1,4 +1,5 @@
 import OwnAbc.S07G1.FlatCopy
+import OwnAbc.S07G1.FiltOwn
 
 /-!
 # Copy of the release opposite-pair construction (`matrixSpanRange`, IsGoodRule.lean) with its Gaussian inputs taken
@@ -71,9 +72,9 @@ theorem topInProof3C [W.IsDense] {B : FamElimInrDepNilData} {y : W.M.F} (h : B.s
 
 theorem topInProof2C (B : FamElimInrDepNilData) :
     IsPolarToInvariants (B.top W) ∧ IsPolarToInvariants (B.existsCharZeroIsAlgClosed W) := by
-  refine ⟨OppFacts.polF ?_, (OppFacts.polF ⟨B.I, PartitionPath.submoduleCondition_2 le_top⟩).g B.g⟩
-  rw [FamElimInrDepNilData.existsArithmeticAbelianHeights, ← PartitionPath.moveIdentity_6]
-  exact PartitionPath.IsFinitelySupportedFiltration.move ⟨B.I, PartitionPath.zeroLeOneMove le_rfl⟩ B.g.2
+  refine ⟨OppFacts.polF ?_, (OppFacts.polF ⟨B.I, OwnAbc.S07G1.FiltOwn.neg_on le_top⟩).g B.g⟩
+  rw [FamElimInrDepNilData.existsArithmeticAbelianHeights, ← OwnAbc.S07G1.FiltOwn.move_F]
+  exact OwnAbc.S07G1.FiltOwn.finMove_gen ⟨B.I, OwnAbc.S07G1.FiltOwn.F_on le_rfl⟩ B.g.2
 
 /-! ### Cancellation against invariants (MatrixCondition.lean) -/
 section Orth

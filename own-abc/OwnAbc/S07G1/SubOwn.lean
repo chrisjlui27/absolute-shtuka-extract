@@ -1,4 +1,5 @@
 import OwnAbc.S07G1.Assemble7
+import OwnAbc.S07G1.FiltOwn
 
 /-!
 # Gaussian groundwork G5a: the two-embedding existence, its closure step ours
@@ -78,7 +79,7 @@ def RangeImage : Prop :=
 def ZeroPow : Prop :=
   ∀ {m : ℕ} (c : BlockCopies m), c.pow (fun _ => PartitionPath.zero) = PartitionPath.zero ∧
     PartitionPath.listSum (List.ofFn fun _ : Fin m => PartitionPath.zero) = PartitionPath.zero
-/-- (ZeroOn) the zero path lives on any block (release `PartitionPath.aevalIff_6`). -/
+/-- (ZeroOn) the zero path lives on any block (release `OwnAbc.S07G1.FiltOwn.zero_on`). -/
 def ZeroOn : Prop := ∀ I : Finset MixedAlphabetIndex, (PartitionPath.zero : PartitionPath MixedAlphabetIndex).IsFiltrationOn I
 /-- (UpdatePow) one block's normalised copies (release `updateEqNNReal`; zero path as hypothesis). -/
 def UpdatePow : Prop :=
@@ -143,7 +144,7 @@ theorem existsSub7_of (AE : AbsEmbed) (PP : PowerPairs) (PN : PushNonempty) (SM 
 
 /-! ## Leaves discharged by the release (measurement only) -/
 theorem zeroPow_imp : ZeroPow := fun c => c.aevalIffIdentity_4
-theorem zeroOn_imp : ZeroOn := fun _ => PartitionPath.aevalIff_6
+theorem zeroOn_imp : ZeroOn := fun _ => OwnAbc.S07G1.FiltOwn.zero_on
 theorem updatePow_imp : UpdatePow := by
   intro p _ W _ m c j x hx
   exact updateEqNNRealC c j hx

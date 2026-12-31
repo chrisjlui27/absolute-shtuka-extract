@@ -1,4 +1,5 @@
 import OwnAbc.S07G1.OppCopy
+import OwnAbc.S07G1.FiltOwn
 
 /-!
 # Copy of the release digit-measure identity (`PrimeDigitModel.measureIdentity_2`: the digit measure is the log
@@ -38,7 +39,7 @@ theorem spanIdentity86C {J : Type} (s : Finset J) (x : J → PartitionPath Mixed
     | cons j l ih =>
       obtain ⟨hj, hl⟩ := List.nodup_cons.1 hl
       rw [List.toFinset_cons, PartitionPath.insertIdentity, List.map_cons, List.foldr_cons, ← ih hl]
-      refine W.add _ _ _ _ (h j) (PartitionPath.biUnionInProof _ x A (fun i _ => h i) fun _ _ _ _ ne => hd ne) ?_
+      refine W.add _ _ _ _ (h j) (OwnAbc.S07G1.FiltOwn.biUnion_on _ x A (fun i _ => h i) fun _ _ _ _ ne => hd ne) ?_
       exact (Finset.disjoint_biUnion_right ..).2 fun i hi => hd fun e => hj (e ▸ List.mem_toFinset.1 hi)
   simpa only [Finset.toList_toFinset, boxSum] using list _ s.nodup_toList
 
@@ -56,12 +57,12 @@ theorem updateEqNNRealC {m : ℕ} (c : BlockCopies m) (j : Fin m) {x : Partition
     W.F (c.pow (Function.update (fun _ => .zero) j x)) =
       (NNReal.sqrt (c.q j))⁻¹ • boxSum Finset.univ fun k => c.g j k • W.F x := by
   have pos : ∀ i, 0 < 1 / √(c.q i) := fun i => by have := c.pos i; positivity
-  have on : ∀ k, (x.move (c.g j k).1).IsFiltrationOn (c.I' j k) := fun k => hx.move (c.move_coordinatePartition j k) (c.move_outsidePartition j k)
+  have on : ∀ k, (x.move (c.g j k).1).IsFiltrationOn (c.I' j k) := fun k => OwnAbc.S07G1.FiltOwn.move_gen hx (c.move_coordinatePartition j k) (c.move_outsidePartition j k)
   have disjointSpan : Pairwise fun k k' => Disjoint (c.I' j k) (c.I' j k') := fun k k' ne =>
     c.pairwise_disjoint_copies (i := ⟨j, k⟩) (j := ⟨j, k'⟩) (by simpa using ne)
   have scale : 1 / √(c.q j) = ((NNReal.sqrt (c.q j))⁻¹ : ℝ≥0) := by simp
   rw [BlockCopies.pow, PartitionPath.ofFnEqUniv, finsuppIdentity_7 j fun i hi => ?_, Function.update_self, PartitionPath.ofFnEqUniv, scale,
-    W.scale _ _ (by simpa using (c.pos j).ne') ⟨_, PartitionPath.biUnionInProof _ _ _ (fun k _ => on k) fun _ _ _ _ ne => disjointSpan ne⟩,
+    W.scale _ _ (by simpa using (c.pos j).ne') ⟨_, OwnAbc.S07G1.FiltOwn.biUnion_on _ _ _ (fun k _ => on k) fun _ _ _ _ ne => disjointSpan ne⟩,
     spanIdentity86C _ _ _ on disjointSpan]
   · exact congrArg _ (spanIdentity fun k _ => (moveIdentity_2 _ ⟨_, hx⟩).symm)
   · simp only [Function.update_of_ne hi, PartitionPath.aevalIffIdentity_2]
@@ -82,12 +83,12 @@ theorem equivFinCardGtC {σ : Type} [Fintype σ] {I : σ → Finset MixedAlphabe
   have filterLocal : ∀ i, ∃ x : Fin (Fintype.card σ) → PartitionPath MixedAlphabetIndex, (∀ j, (x j).IsFiltrationOn (c.I j)) ∧
       (z i).1 = W.F (PartitionPath.listSum (List.ofFn x)) ∧ (z i).2 = W.F (c.pow x) := fun i => by
     rcases hz i with h | ⟨α, x, hx, h⟩ <;> rw [h]
-    · exact ⟨fun _ => .zero, fun _ => PartitionPath.aevalIff_6, by rw [c.aevalIffIdentity_4.2, (MeasFacts.f0 (W := W))], by rw [c.aevalIffIdentity_4.1, (MeasFacts.f0 (W := W))]⟩
+    · exact ⟨fun _ => .zero, fun _ => OwnAbc.S07G1.FiltOwn.zero_on, by rw [c.aevalIffIdentity_4.2, (MeasFacts.f0 (W := W))], by rw [c.aevalIffIdentity_4.1, (MeasFacts.f0 (W := W))]⟩
     obtain ⟨j, rfl⟩ := e.surjective α
     refine ⟨Function.update (fun _ => .zero) j x, fun j' => ?_, ?_, (updateEqNNRealC c j hx).symm⟩
     · rcases eq_or_ne j' j with rfl | ne
       · rwa [Function.update_self]
-      · rw [Function.update_of_ne ne]; exact PartitionPath.aevalIff_6
+      · rw [Function.update_of_ne ne]; exact OwnAbc.S07G1.FiltOwn.zero_on
     · rw [PartitionPath.ofFnEqUniv, finsuppIdentity_7 j fun _ ne => Function.update_of_ne ne _ _, Function.update_self]
   choose x on h₁ h₂ using filterLocal
   simp only [submoduleSystemSub_17, h₁, h₂]
@@ -100,7 +101,7 @@ theorem op30 (W : ResidueGaussianGeometry p) [OppFacts W] (I : Finset MixedAlpha
     L2Filtration.IsOpposite (W.F (PartitionPath.F (coordinatePartition I))) (W.F (PartitionPath.negativeStep ⊤ I)) := OppFacts.op I
 theorem submoduleConditionIdentity2C {Y : SamplePartition MixedAlphabetIndex} {I : Finset MixedAlphabetIndex} (h : Y.IsSupportedOn I) :
     W.F (.negativeStep Y I) = W.F (.F Y) ⊞₂ negCoordinateFiltration W I := by
-  have on := PartitionPath.submoduleCondition_2 h
+  have on := OwnAbc.S07G1.FiltOwn.neg_on h
   have lift : (PartitionPath.negativeStep Y I).lift ((1 : ℝ≥0) : ℝ) I = .F Y := by
     funext t
     simp only [PartitionPath.lift, PartitionPath.restrict, PartitionPath.negativeStep, PartitionPath.F, NNReal.coe_one, tsub_le_iff_right, neg_add_cancel, zero_add]
@@ -114,7 +115,7 @@ theorem submoduleConditionIdentity2C {Y : SamplePartition MixedAlphabetIndex} {I
       exact (Y ⊓ outsidePartition I ⊔ coordinatePartition I).trans' (le_sup_right (a := Y ⊓ outsidePartition I) isOpenMemTarget) (le_sup_left (b := coordinatePartition I)
         ⟨Y.trans' (Y.symm' (h isOpenMemTarget)) e, ElimCondition.iffElimCondition.2 fun n hn => ite_eq_right hn⟩)
     · exact top_sup_eq _
-  have comapBound := OppFacts.vb (W := W) on (PartitionPath.aevalIff_6 (I := ∅)) (Finset.disjoint_empty_right I)
+  have comapBound := OppFacts.vb (W := W) on (OwnAbc.S07G1.FiltOwn.zero_on (I := ∅)) (Finset.disjoint_empty_right I)
   rw [PartitionPath.aevalIffEqX, (op30 (W := W) I).sEqStep] at comapBound
   rw [← lift, W.lift 1 I _ on, one_smul, boxMidIdentityEq (W.F (.F _))]
   exact (IdealIndRenameBindData.equivEqZero (op30 (W := W) I) comapBound).symm
@@ -122,7 +123,7 @@ theorem submoduleConditionIdentity2C {Y : SamplePartition MixedAlphabetIndex} {I
 variable (D : PrimeDigitModel W)
 theorem allGtC {φ : FpDual p} (hφ : IsNonzeroFinitelySupported p φ) : ∀ᶠ i in atTop, FilterLocalRangeImageAllEventually i fun u => (D.B all).H 1 (finsuppLcomapDomain u φ) := by
   filter_upwards [eventually_forall_ge_atTop.2 hφ.2] with i hi
-  refine ⟨⟨_, PartitionPath.submoduleCondition_2 (dependsOnIffElimInr.1 (dependsOnSubmoduleZMod_2 all φ)), ?_⟩, fun u u' c => ?_⟩
+  refine ⟨⟨_, OwnAbc.S07G1.FiltOwn.neg_on (dependsOnIffElimInr.1 (dependsOnSubmoduleZMod_2 all φ)), ?_⟩, fun u u' c => ?_⟩
   · have : finsuppLcomapDomain all φ = φ := inlIdentityEqZero fun n => (congrArg _ (zModIdentity_10 all n).symm).trans (zModIdentity_18 all φ _)
     rw [this, D.H_one all φ i hi hφ.1, submoduleConditionIdentity2C (dependsOnIffElimInr.1 (dependsOnSubmoduleZMod_2 all φ)), entropyFiltration]
   · rw [allIdentity_2 D _ (hφ.finsuppLcomapDomain u), c.surjectiveUsiEq hi]

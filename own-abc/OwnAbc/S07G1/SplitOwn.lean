@@ -1,4 +1,5 @@
 import OwnAbc.S07G1.SubOwn
+import OwnAbc.S07G1.FiltOwn
 
 /-!
 # Gaussian groundwork G6a: renaming representations and digit splitting, the layers ours
@@ -229,7 +230,7 @@ theorem fixCongr_imp : FixCongr := fun h h' y => FamElimInrDepNilData.subringIff
 theorem intMono_imp : IntMono := fun h hJ => StepIntegrableCondition.mono h hJ
 theorem topEq_imp : TopEq := fun B => FamElimInrDepNilData.topEqSubmoduleSize B
 theorem fixOn_imp : FixOn := fun h => moveIdentity_4 h
-theorem onCoord_imp : OnCoord := fun _ => PartitionPath.zeroLeOneMove le_rfl
+theorem onCoord_imp : OnCoord := fun _ => OwnAbc.S07G1.FiltOwn.F_on le_rfl
 theorem onNeg_imp : OnNeg := fun _ => PartitionPath.submoduleCondition_2 le_top
 
 end OwnAbc.S07G1.SplitOwn

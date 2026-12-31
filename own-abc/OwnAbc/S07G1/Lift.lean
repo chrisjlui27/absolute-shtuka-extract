@@ -1,4 +1,5 @@
 import OwnAbc.S07G1.Weight
+import OwnAbc.S07G1.FiltOwn
 
 /-!
 # Gaussian groundwork G2a: the last Gaussian leaf, (CancelSteps), from the chain law at lifts (ours)
@@ -141,7 +142,7 @@ theorem liftPath_imp : LiftPath := by
 
 theorem boxCancel_imp : BoxCancel := fun h p p' => (h.sEqStep _).2 (p.box h p')
 
-theorem coordOn_imp : CoordOn := fun _ => PartitionPath.zeroLeOneMove le_rfl
+theorem coordOn_imp : CoordOn := fun _ => OwnAbc.S07G1.FiltOwn.F_on le_rfl
 
 section Copy
 variable {p : ℕ} [Fact p.Prime] {W : ResidueGaussianGeometry p} {I J : Finset MixedAlphabetIndex}
@@ -173,14 +174,14 @@ variable (DP : ∀ {I I' : Finset MixedAlphabetIndex} {x x' : PartitionPath Mixe
 include DP in
 theorem sz25 {x : PartitionPath MixedAlphabetIndex} (h : x.IsFiltrationOn I) (hd : Disjoint I J) :
     IdealIndRenameBindData (entropyFiltration W (submoduleSize J)) (negCoordinateFiltration W J) (W.F x) :=
-  (congrArg₂ (· + ·) (DP h (coordOn_imp J) hd) (DP h (PartitionPath.submoduleCondition_2 le_top) hd)).trans (add_zero 0)
+  (congrArg₂ (· + ·) (DP h (coordOn_imp J) hd) (DP h (OwnAbc.S07G1.FiltOwn.neg_on le_top) hd)).trans (add_zero 0)
 
 include DP OP in
 theorem unionId (hd : Disjoint I J) :
     negCoordinateFiltration W I = entropyFiltration W (submoduleSize J) ⊞₂ negCoordinateFiltration W (I ∪ J) := by
   rw [unionIdentity_2 hd, boxMidIdentityEq (entropyFiltration W (submoduleSize J))]
   exact (IdealIndRenameBindData.equivEqZero ((boxMidIdentityEq _ _).trans (OP J))
-    (sz25 DP (PartitionPath.submoduleCondition_2 le_top) hd).symm).symm
+    (sz25 DP (OwnAbc.S07G1.FiltOwn.neg_on le_top) hd).symm).symm
 
 include DP OP in
 theorem topEqSS (hd : Disjoint I J) :
@@ -194,7 +195,7 @@ theorem sz10 {S : W.M.Sub Unit}
     L2Filtration.PairingsCancelAt (entropyFiltration W (submoduleSize I)) (negCoordinateFiltration W I) S := by
   refine FiniteMassSubmoduleSystem.subIffClosureSubset (OP I) (FM I) ?_ h
   rintro _ ⟨x, a, -, on, rfl⟩
-  have := VB on (PartitionPath.aevalIff_6 (I := ∅)) (Finset.disjoint_empty_right I) a
+  have := VB on (OwnAbc.S07G1.FiltOwn.zero_on (I := ∅)) (Finset.disjoint_empty_right I) a
   rwa [PartitionPath.aevalIffEqX] at this
 
 include VB FM OP in
@@ -202,7 +203,7 @@ theorem sz5 {S : W.M.Sub Unit} (h : StepIntegrableCondition_2 W I S) :
     L2Filtration.PairingsCancelAt (entropyFiltration W (submoduleSize I)) (negCoordinateFiltration W I) S := by
   refine FiniteMassSubmoduleSystem.subIffClosureSubset (OP I) (FM I) ?_ h
   rintro _ ⟨J, hd, x, a, -, on, rfl⟩
-  have := VB PartitionPath.aevalIff_6 on hd a
+  have := VB OwnAbc.S07G1.FiltOwn.zero_on on hd a
   rwa [PartitionPath.add_comm', PartitionPath.aevalIffEqX] at this
 
 include DP VB FM OP in
@@ -224,7 +225,7 @@ theorem comapBound_copy [W.IsDense] {y : W.M.F} (h : RenamingDisjointCondition I
     rwa [addId13, Finset.union_comm] at this
   have neg : L2Filtration.PairingsCancelOnSteps (entropyFiltration W (submoduleSize D)) (negCoordinateFiltration W D)
       (negCoordinateFiltration W (I ∪ D)) := by
-    have := VB (PartitionPath.submoduleCondition_2 le_top) (PartitionPath.submoduleCondition_2 le_top) hd.symm
+    have := VB (OwnAbc.S07G1.FiltOwn.neg_on le_top) (OwnAbc.S07G1.FiltOwn.neg_on le_top) hd.symm
     rwa [scId4, Finset.union_comm] at this
   have cz := FiniteMassSubmoduleSystem.projInProof_3 h₀ h₁ (OP D) (FM D) topInProof top neg
     fun t => sz5 VB FM OP (h.existsMvPolynomialAeval hd.symm t)

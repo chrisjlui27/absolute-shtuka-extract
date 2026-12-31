@@ -1,4 +1,5 @@
 import OwnAbc.S07G1.SplitOwn
+import OwnAbc.S07G1.FiltOwn
 
 /-!
 # Gaussian groundwork G6b: the box-sum opposite pair, rebuilt
@@ -445,13 +446,13 @@ theorem ol_imp : OL where
   matId2 := @ArithmeticProofFramework.RadialMetricAction.matrixIdentity_2
   isClosed6 := @ArithmeticProofFramework.RadialMetricAction.isClosedInProof_6
   isClosedProj := @ArithmeticProofFramework.RadialMetricAction.isClosedProjIdentity
-  pMove6 := @ArithmeticProofFramework.PartitionPath.moveIdentity_6
-  pFinMove := @ArithmeticProofFramework.PartitionPath.IsFinitelySupportedFiltration.move
-  pZeroLe := @ArithmeticProofFramework.PartitionPath.zeroLeOneMove
-  pSub2 := @ArithmeticProofFramework.PartitionPath.submoduleCondition_2
-  pAeval6 := @ArithmeticProofFramework.PartitionPath.aevalIff_6
-  pAevalX := @ArithmeticProofFramework.PartitionPath.aevalIffEqX
-  pAddComm := @ArithmeticProofFramework.PartitionPath.add_comm'
+  pMove6 := @OwnAbc.S07G1.FiltOwn.move_F
+  pFinMove := @OwnAbc.S07G1.FiltOwn.finMove_gen
+  pZeroLe := @OwnAbc.S07G1.FiltOwn.F_on
+  pSub2 := @OwnAbc.S07G1.FiltOwn.neg_on
+  pAeval6 := @OwnAbc.S07G1.FiltOwn.zero_on
+  pAevalX := @OwnAbc.S07G1.FiltOwn.add_zero_gen
+  pAddComm := @OwnAbc.S07G1.FiltOwn.add_comm_gen
   fSubClos := @ArithmeticProofFramework.FiniteMassSubmoduleSystem.subIffClosureSubset
   fImpMono := @ArithmeticProofFramework.FiniteMassSubmoduleSystem.impMonoSubset
   fSMem3 := @ArithmeticProofFramework.FiniteMassSubmoduleSystem.sMembership_3
