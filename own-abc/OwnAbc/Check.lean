@@ -2,6 +2,7 @@ import OwnAbc.Abc
 import OwnAbc.Audit
 import OwnAbc.S10Split
 import OwnAbc.S10Bridge
+import OwnAbc.S10SplitSym
 
 /-! # Checks: axioms, and the closure audit of every "ours" step and every imported piece -/
 
@@ -107,3 +108,4 @@ import OwnAbc.S10Bridge
 #audit_ours OwnAbc.Step10.diag_split_weak
 #audit_ours OwnAbc.Step10.rigidity
 #audit_ours OwnAbc.Step10.distBound_156_ours
+#audit_ours OwnAbc.Step10.Sym.unit_split

@@ -133,3 +133,7 @@ OwnAbc.Step10.ultra: closure 12492 constants; repository non-theorem constants 0
 OwnAbc.Step10.rigidity: closure 18817 constants; repository non-theorem constants 0; repository theorems 0: []
 'OwnAbc.Step10.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
 OwnAbc.Step10.distBound_156_ours: closure 23671 constants; repository non-theorem constants 224; repository theorems 261
+
+## Dec 31 targeted audit (step 10 splitting)
+OwnAbc.Step10.Sym.unit_split: closure 21632 constants; repository non-theorem constants 0; repository theorems 0: []
+'OwnAbc.Step10.Sym.unit_split' depends on axioms: [propext, Classical.choice, Quot.sound]
