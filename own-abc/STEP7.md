@@ -742,3 +742,50 @@ now removed by `constW_of`; the identity itself is bookkeeping.
    each); proving them directly is the next lever for the Lipschitz consumers.
 3. Density's `avgApprox`/`finApprox` (plain measure theory).
 4. Gaussian groundwork (other thread); 479 object vocabulary; rounds 4–6 residue.
+
+---
+
+# Round 15 (Dec 31): jet Gram facts and the explicit weight's lattice properties
+
+Lean in `own-abc/OwnAbc/S07R15Gram`, `S07R15Lattice`. Memos in `own-abc/step7-memos/round15/`. All new layers cite 0
+release theorems under the strict check and add 0 beyond vocabulary; axioms propext, Classical.choice, Quot.sound.
+
+## Jet Gram facts: one theorem, two instantiations
+
+The whole Gram family is one theorem: a monotone f from families to a rank lattice with f(const ⊤) = ⊤ and
+val(f 𝔟) = q·rk 𝔟 (`MonoTopVal`, release `MonoMonotoneTopValEqData`), instantiated at the fibre (q = 1) and at the jet
+module (round 8's `JetRank` + `JetTop`). From it: two-variable layer cake (`mtvForm2_of`), q·⟨c,c'⟩ ≤ ⟨x,y⟩
+(`mtvGramLe_of`), q·⟨c,c⟩ = |x|² (`mtvGramEq_of`), hence `JetNorm` (`powEqMul_10`), `JetGram` (`mulLeMatrix_7`),
+`FibreCS` (`matrixLeDist_9`), `ConstGram`, `ConstLim` (`tendstoGtMatrix_21`), `limEq_of`. The step functional
+`natDegreeNeEval` is ours from Mathlib alone (7 lemmas); constant jets `constJet_of`/`constJetTB_of`, `jetTop_of`.
+Correction to round 14: `DegForm`/`StepForm` are not needed, only the signed layer cake plus ⟨1_S,1_T⟩ = val(S ⊓ T).
+
+| statement (closure / beyond vocab / outside density half) | release | round 14 | round 15 |
+|---|---|---|---|
+| `SaturatedFiltration.subLeDist` | 743/460/108 | 512/229/49 | 490/207/28 |
+| `addBound_8` | 806/362/139 | 742/298/88 | 715/271/61 |
+| `tendstoGtAtTop_33` | 665/272/77 | 434/41/22 | 432/39/20 |
+| `constSubmonoidEndEq` (Φ') | 888/401/132 | 569/82/27 | 567/80/24 |
+
+## Lattice properties of Φ' proved directly
+
+All seven, from the McShane formula, no transfer from the release Φ: `latZero_of`, `zeroData_of` 845 → 479 (no
+hypothesis; round 8's ~845 was the cost of reaching the release `choose`), `top_of`, `bot_of`, `latEval_of` → 556,
+`latConst_of` → 562 (the 77 beyond is round 14's `ConstW`), `monoZ_of` 844 → 521. `famZero_of` replaces
+`isConstructibleMemAsIdeal`. `pairEq_of`, `cofLim_of` proved, content in `ConePairCof` (720) and `FibLim` (428).
+Round 14's density plugs in.
+
+**Consumers (both halves combined, release leaves plugged in):** `phi_subLeDist_5/7` 1,115 → 991;
+`phi_isAdmissibleEqRange` 884 → 500; `phi_subLeDist_14` 839 → 830.
+
+**Flag:** the lattice properties were not the expensive part. `phi_subLeDist_7` still has ~512 beyond vocabulary, mainly
+the level-0 sandwich `satSuper_r14` 350 / `finUpper_r14` 318, `conePairCof` 249, `satMixed` 134, `satLeft` 128.
+
+## Ranked residue after round 15
+
+1. `MeetRankLim` = `SaturatedFamily.tendstoGt_2` (rank of meets converges cofinitely; 120 beyond): the one arithmetic
+   leaf left in the Gram theory.
+2. `JetUpper` (`matrixBound_138`) with `JetConstPi` = `constIdentity` (210): trunc/chart coordinate algebra, route written.
+3. `JetShiftW` (146 beyond), `JetInc` (40), `ConstW` (143), `ConePairCof` (long), `RadialMetricAction.matrixLeDist`
+   (CAT(0) Cauchy–Schwarz on `M.F`).
+4. Gaussian groundwork (other thread); 479 object vocabulary; rounds 4–6 residue.
