@@ -500,7 +500,8 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
 - √N bound (`mulBoundInProof_63`) ours: limit of projections onto fixed-vector cones of an exhaustion, made invariant by swap renamings, so polar vectors pair ≤ 0 off their block; leaf 87 → 26 (release instances for the action).
 - Disjoint copies (`actEqS` + `integralEqSum`) and renamings-fix-filtrations-off-block (`moveIdentity_13`, `IsFiltrationOn.moveEqX`) ours; 57 → 23 and 41 → 23 (renaming vocabulary).
 - Pythagoras 590 → 547.
-- G11: `stepSub` rank calculus (release `SubPower`) owned as a unit (S07G1/SubCopy, Assemble16): Pythagoras 547 → 529. Next: EmbOwn el_imp (spanIdentity_40), MeasOwn unique_imp, OppOwn ol_imp.
+- G11: `stepSub` rank calculus (release `SubPower`) owned as a unit (S07G1/SubCopy, Assemble16): Pythagoras 547 → 529.
+- G11b/c: weight extension by disjoint blocks (`spanIdentity_40`, S07G1/SpanCopy, Assemble17) and digit-measure uniqueness by Weyl (`mEqMeasure_2`, S07G1/WeylCopy, Assemble18) owned: Pythagoras 529 → 509 → 495. Next: frontier pieces ≤ 10 each (distIdentity_39, conj', coneAck, indepZMod).
 
 ## Ranked residue after round 6
 

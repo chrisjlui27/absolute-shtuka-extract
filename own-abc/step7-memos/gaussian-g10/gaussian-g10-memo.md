@@ -40,3 +40,10 @@ Moves **T2 (own the abc proof)** only: step 7's Gaussian groundwork shrinks 590 
 File `SubCopy.lean`, `Assemble16.lean`. The release's `SubPower` calculus (28 theorems: one-copy rescaling, superadditivity of `stepSub` under `⊞`, the modular inequality, map/comap inequalities, the generated-lattice induction) transcribed and owned, with the release definitions `stepSub`/`stepSub_3` kept as vocabulary and unfolded only through our `rfl` lemmas. Leaves SumBound 25 → 10, StepBound 21 → 10, GenZero 31 → 11 (the rest are release rank axioms/lemmas of the finite-mass submodule system: `relEqCard`, `relGt_*`, `rank_sup_add_rank_inf`).
 
 Pythagoras **547 → 529**. Moves T2 only.
+
+## G11b, G11c (same day): weight extension and digit-measure uniqueness
+
+* `SpanCopy.lean` (+ `Assemble17`): the weight extension by disjoint blocks (release `spanIdentity_40`, leaf `span40` of the two-embedding construction, and `subgroupEquivEqApp`), transcribed with its block machinery (`OrderDualCondition`, `MeasureFin`, `ToFunInvFun`: the block homomorphism of `GL`, block models orthogonal across blocks, box sums of compatible models, a spectral representation from a weight family). Leaf 40 → 16. Pythagoras **529 → 509**.
+* `WeylCopy.lean` (+ `Assemble18`): uniqueness of the digit measure (release `mEqMeasure_2`): push to the circle `ℝ/(log p)ℤ`, the map becomes rotation by `log √2`, irrational for `p ≥ 3`; dense rotations force Haar. Leaf 19 → 4. Pythagoras **509 → 495**.
+
+Running total this round: **590 → 495**. Moves T2 only.
