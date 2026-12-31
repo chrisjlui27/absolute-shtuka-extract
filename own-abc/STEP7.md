@@ -1032,3 +1032,31 @@ place-map geometry (`distBound_99` 242).
 2. `logLeDeg` with the Arakelov step-lattice calculus; `stepIdentity_5`; `relLeAdd_3`; place leaves.
 3. Atom reordering `valuationBound_47` (Kummer's congruence on lattices).
 4. Definitions refactors (jet filtration, graded system), `surjectiveEqRel`; Gaussian groundwork (other thread).
+
+---
+
+# Round 21 (Dec 31): what forces the spectral measure to be the log measure
+
+Lean in `own-abc/OwnAbc/S07R21Log/Log.lean`. Memo in `own-abc/step7-memos/round21/` (the answer is at its top). Layers
+cite 0 release theorems under the strict check; 0–1 beyond vocabulary (5 for `univBound2_of`; instance/equation lemmas).
+
+**Answer.** `castGtNeSec` chains O.Z.m = (D.B ι).m (`D.m_B`) = D.m = logMeasure p (`PrimeDigitModel.measureIdentity_2`).
+The Weyl/self-similarity argument of round 5 enters only through `measureIdentity_2`, which lies entirely inside the
+`massSubgroupZMod` core (3,834, 0 outside). What `castGtNeSec` itself proves is **Z.m = D.m, by comparison, not by an
+invariance**: domination (Z's star functional ≤ the digit model's at every scale, `univFinsuppBound`), equal total mass
+log p (`realEqLog`), and rigidity (`measureRealEq`: the star functional's closed form averages a log-periodic kernel over
+ℝ_{>0}/p^ℤ — Fubini + translation invariance — then call-function inversion `constCountableGe`, Breeden–Litzenberger).
+Inputs: `LiftingModel.F_one_eq_low`, `H_one_eq_embed`, the isometry of `T.embed`, `D.m_B`; no scaling or Frobenius field;
+`D.one`/`D.eqv` unused. The domination step has no classical source we know.
+
+Ours: `castGtNeSec_of`, `measureRealEq_of`, `mIdentity3_of` (averaging, Mathlib only), `univFinsuppBound_of`,
+`univBound2_of`; drop-ins `castGtNeSec'`, `castGtNeSecDeep`. Sizes (release → our layers → `castGtNeSec` fully ours):
+T3 `liftEqLab` 8,563 → 8,558 → 8,518; T4 `distLePow_6` 8,293 → 8,288 → 6,945; T5 `Lift.algebIdentity` 8,144 → 8,139 →
+4,577; `strictMonoEqUniv` 8,843 → 8,838 → 8,799. Correction to round 20: "one theorem deep" holds for T4 and T5 only;
+T3 and the tower reach the same block through `Lift.spanUnivGeMatrixCondition`.
+
+**Where it stops:** the domination step (1,544 outside the core): `univBound_2` (1,445) → star calculus
+`OnePointMeasurableRealToNNRealTheory.realUniv` (1,105, shared by `castGtNeSec`, T3 and the tower) → `cardIdentity_65`
+(883 own) → **`hLMonoFibreGt`** in `SL2Representations` (987 outside the core, 874 own): a weighted star of point
+filtrations collapses onto a single point (looks like a weighted median/barycentre in a tree). Then `spanUnivGtAdd` (185
+own), `distCardLeAntisymmGt` (70), `constCountableGe` (33, classical).

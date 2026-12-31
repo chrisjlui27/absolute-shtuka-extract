@@ -1,0 +1,326 @@
+# S07R21Log audit output (runs M0, M1, M2, M3 of round 21; lists truncated to 300 chars per line)
+
+## run M0
+/tmp/r21/M0.lean:406:0: error: Unexpected name `ToolsSec` after `end`: The current section is unnamed
+
+Hint: Delete the name `ToolsSec` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵T̵o̵o̵l̵s̵S̵e̵c̵
+/tmp/r21/M0.lean:409:0: error: unknown PointHyperplaneModel.SpectralRepresentation.starEqLogb
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 8008; outside core 1544; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: 7980; outside core 1516; own 1510
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.measureRealEq: 2380; outside core 23; own 23
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.realEqLog: 4224; outside core 10; own 4
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: 7980; outside core 1516; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: 7607; outside core 1445; own 319
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity: 4263; outside core 1111; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.succConditionEqFinsupp: 4454; outside core 53; own 22
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.finsuppSingle_22: 4213; outside core 41; own 19
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.cardLePow_28: 4193; outside core 18; own 3
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univFinsuppEqUniv: 761; outside core 13; own 0
+  ArithmeticProofFramework.ResidueGeometry.labEqCard: 4166; outside core 11; own 9
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.matrixIdentityEq_2: 480; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.embed.eq_1: 443; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.linearIndependentZMod_2: 1; outside core 1; own 0
+ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.measureRealEq: 2380; outside core 23; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.mIdentity_3: 34; outside core 19; own 19
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.univFinsuppEqReal: 2345; outside core 3; own 3
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 8008; outside core 1544
+  ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2: closure 3834; outside core 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: closure 7980; outside core 1516
+  union outside core 1544; shared by ≥ 2: 1516; in all: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: 1516
+  ∩ ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2 / ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: 0
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 28
+  own ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2: 0
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: 0
+
+## run M1
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 8008; vocabulary 748; beyond 7260: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogConditio
+ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2: closure 3834; vocabulary 728; beyond 3106: [ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box, ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity, Arith
+ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.measureRealEq: closure 2380; vocabulary 707; beyond 1673: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd, ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound, ArithmeticProofFramework
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: closure 7980; vocabulary 748; beyond 7232: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCon
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.realEqLog: closure 4224; vocabulary 748; beyond 3476: [ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box, ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity, ArithmeticProofF
+ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.isFiniteMeasureEqReal: closure 945; vocabulary 728; beyond 457: [ArithmeticProofFramework.CongrDistLimUnderTheory.powIdentity_56, ArithmeticProofFramework.ContinuousDifferentiableCondition.H.eq_1, ArithmeticProofFramework.ContinuousDifferentia
+ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.univFinsuppEqReal: closure 2345; vocabulary 707; beyond 1638: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd, ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound, ArithmeticProofFrame
+ArithmeticProofFramework.ResidueGeometry.mIdentity_3: closure 34; vocabulary 0; beyond 34: [ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.integrableGtVolume, ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.tendstoGtMax, ArithmeticProofFramework.ResidueGeometry.BoundedWe
+ArithmeticProofFramework.ResidueGeometry.constCountableGe: closure 33; vocabulary 1; beyond 32: [ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.integrableGtVolume, ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.tendstoGtMax, ArithmeticProofFramework.ResidueGeometry.IsFi
+ArithmeticProofFramework.ResidueGeometry.SpectralRepresentation.starEqLogb: closure 2254; vocabulary 707; beyond 1547: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd, ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound, ArithmeticProofFramework.Bin
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.cardLePow_28: closure 4193; vocabulary 748; beyond 3445: [ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box, ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLimIdentity, ArithmeticPro
+ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: closure 7607; vocabulary 728; beyond 6879: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCo
+ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity: closure 4263; vocabulary 707; beyond 3556: [ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.box, ArithmeticProofFramework.AemeasurableMeasurableFstTheory.FilterDistCondition.boxLi
+ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: closure 7529; vocabulary 4286; beyond 3243: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCond
+ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: 7607; outside core 1445; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_2: 7530; outside core 1424; own 309
+  ArithmeticProofFramework.ResidueGeometry.powEqIntegral_2: 4265; outside core 1113; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univFinsuppEqUniv: 761; outside core 13; own 12
+  ArithmeticProofFramework.ResidueGeometry.IsGoodRule.matrixInProof_207: 4030; outside core 5; own 3
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.starIdentity_5: 3658; outside core 3; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.eqvReflSubmoduleMatrix: 4025; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.submoduleZModFinrankIdentity: 91; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.linearIndependentZMod_2: 1; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.distMeasureIdentity: 1166; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity: 4263; outside core 1111; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.aevalIdentityIdentity_14: 4258; outside core 1107; own 2
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv: 4256; outside core 1105; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.completionIdentityGt: 137; outside core 137; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.SignIdentityWittVectorCondition.fieldEqZero: 2972; outside core 44; own 2
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.iciBound: 260; outside core 4; own 1
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.succCondition: 1306; outside core 2; own 0
+ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: 7529; outside core 1423; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.matrixConditionGtIndicatorIdentity: 4885; outside core 1123; own 7
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityEqIntegral: 4881; outside core 1119; own 1
+  ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.indicatorIdentityIdentity: 4875; outside core 1118; own 1
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityIdentity_5: 4877; outside core 1115; own 2
+  ArithmeticProofFramework.ResidueGeometry.powEqIntegral_2: 4265; outside core 1113; own 0
+  ArithmeticProofFramework.ResidueGeometry.transcendentalEqAdjoin: 6205; outside core 193; own 104
+  ArithmeticProofFramework.ResidueGeometry.cardInProof_25: 2539; outside core 77; own 72
+  ArithmeticProofFramework.ResidueGeometry.existsSpanUnivMatrixCondition: 5897; outside core 75; own 7
+  ArithmeticProofFramework.ResidueGeometry.submoduleZModIdentity_3: 3711; outside core 30; own 2
+  ArithmeticProofFramework.ResidueGeometry.submoduleZMod_50: 38; outside core 14; own 0
+  ArithmeticProofFramework.ResidueGeometry.submoduleMatrixGtIndicatorIdentity_2: 1195; outside core 8; own 2
+  ArithmeticProofFramework.ResidueGeometry.submoduleZMod_51: 12; outside core 8; own 0
+  ArithmeticProofFramework.ResidueGeometry.existsFlatIndicatorIdentity: 3666; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModIdentity_35: 8; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixIdentity_174: 1247; outside core 4; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixEqMeasure: 3875; outside core 3; own 2
+  ArithmeticProofFramework.ResidueGeometry.submoduleMatrixIndicatorIdentity: 139; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.indepGt_3: 32; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.cardIdentity_13: 1302; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.memMapInvFunEq: 575; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.cardIdentityCard: 1237; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityIdentity_2: 1355; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubmoduleZModFlatFlatData.onePointZModMem: 404; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsAsymptotic.topInProof_2: 1203; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.indicatorBase_6: 6; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.onePointZMod_13.eq_1: 399; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.zMod_31: 35; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.coneSmul: 1260; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.exactsConst: 11; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModInfty: 20; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.coordGt_2: 20; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModGt: 23; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityZMod.eq_1: 661; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.computableGt_2: 3; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.indicatorBaseIdentity_2: 1; outside core 1; own 1
+  ArithmeticProofFramework.RadialMetricAction.SmulBoxMatrixInfixlData.elimBoxEq_2: 16; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.SubmoduleZModFlatFlatData.spanRange_2: 403; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.PolynomialIdentityCondition_2.cardEqLinearMap: 2; outside core 1; own 0
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: closure 7529; outside core 1423
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity: closure 4263; outside core 1111
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: closure 7607; outside core 1445
+  union outside core 1445; shared by ≥ 2: 1423; in all: 1111
+  ∩ ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3 / ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity: 1111
+  ∩ ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3 / ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: 1423
+  ∩ ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity / ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: 1111
+  own ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: 0
+  own ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity: 0
+  own ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: 22
+
+## run M2
+OwnAbc.S07R21Log.Log.castGtNeSec_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.measureRealEq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.mIdentity3_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.univFinsuppBound_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.univBound2_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.shift_eq: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.kernel_integral: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.profile_continuous: release theorems cited directly (strict) 0: []
+OwnAbc.S07R21Log.Log.castGtNeSec_of: closure 707; vocabulary 748; beyond 1: [ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.instIsFiniteMeasureRealM]
+OwnAbc.S07R21Log.Log.measureRealEq_of: closure 523; vocabulary 707; beyond 1: [ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.instIsFiniteMeasureRealM]
+OwnAbc.S07R21Log.Log.mIdentity3_of: closure 1; vocabulary 1; beyond 0: []
+OwnAbc.S07R21Log.Log.univFinsuppBound_of: closure 707; vocabulary 748; beyond 1: [ArithmeticProofFramework.ResidueGeometry.LiftingModel.embed.eq_1]
+OwnAbc.S07R21Log.Log.univBound2_of: closure 695; vocabulary 728; beyond 5: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneIdentity_2, ArithmeticProofFramework.GaussianGeometry.subgroupEquivNatAbsEq, ArithmeticProofFramework.ResidueGeometry.IsAsymptotic.eq_1, ArithmeticProofFramework.Residue
+OwnAbc.S07R21Log.Plug.castGtNeSec': closure 8007; vocabulary 748; beyond 7259: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticP
+OwnAbc.S07R21Log.Plug.castGtNeSecDeep: closure 8003; vocabulary 748; beyond 7255: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, Arithmet
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 8008; vocabulary 748; beyond 7260: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogConditio
+OwnAbc.S07R21Log.Plug.univFinsuppBound': closure 7978; vocabulary 748; beyond 7230: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, Arithm
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.univFinsuppBound: closure 7980; vocabulary 748; beyond 7232: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCon
+OwnAbc.S07R21Log.Plug.univBound2': closure 7606; vocabulary 728; beyond 6878: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticPr
+ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.univBound_2: closure 7607; vocabulary 728; beyond 6879: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCo
+OwnAbc.S07R21Log.Plug.measureRealEq': closure 2377; vocabulary 707; beyond 1670: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd, ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound, ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constB
+ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.measureRealEq: closure 2380; vocabulary 707; beyond 1673: [ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.comapDistinctEqAdd, ArithmeticProofFramework.BinaryForms.AntiSumRangeSuccTheory.constBound, ArithmeticProofFramework
+OwnAbc.S07R21Log.Plug.mIdentity3': closure 33; vocabulary 0; beyond 33: [ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.integrableGtVolume, ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.tendstoGtMax, ArithmeticProofFramework.ResidueGeometry.BoundedWeight.measurableGtBd
+ArithmeticProofFramework.ResidueGeometry.mIdentity_3: closure 34; vocabulary 0; beyond 34: [ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.integrableGtVolume, ArithmeticProofFramework.IntegrableConstIsFiniteMeasureTheory.tendstoGtMax, ArithmeticProofFramework.ResidueGeometry.BoundedWe
+core ∪[]: 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 8008; outside core 8008
+  ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2: closure 3834; outside core 3834
+  ArithmeticProofFramework.ResidueGeometry.IsAdmissibleWindow.indicatorBaseIdentity: closure 6; outside core 6
+  union outside core 8008; shared by ≥ 2: 3839; in all: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2: 3834
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.IsAdmissibleWindow.indicatorBaseIdentity: 6
+  ∩ ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2 / ArithmeticProofFramework.ResidueGeometry.IsAdmissibleWindow.indicatorBaseIdentity: 1
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 4169
+  own ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.measureIdentity_2: 0
+  own ArithmeticProofFramework.ResidueGeometry.IsAdmissibleWindow.indicatorBaseIdentity: 0
+ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv: 4256; outside core 1105; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.toNNRealGt_2: 4244; outside core 1095; own 956
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.distLeCard_10: 750; outside core 145; own 4
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.distLeReal: 601; outside core 4; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.distBound_33: 1086; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.measurableLtMul: 1; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: 7529; outside core 312; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.transcendentalEqAdjoin: 6205; outside core 189; own 104
+  ArithmeticProofFramework.ResidueGeometry.cardInProof_25: 2539; outside core 77; own 72
+  ArithmeticProofFramework.ResidueGeometry.existsSpanUnivMatrixCondition: 5897; outside core 75; own 7
+  ArithmeticProofFramework.ResidueGeometry.submoduleZModIdentity_3: 3711; outside core 29; own 2
+  ArithmeticProofFramework.ResidueGeometry.submoduleZMod_50: 38; outside core 14; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixConditionGtIndicatorIdentity: 4885; outside core 12; own 7
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityEqIntegral: 4881; outside core 11; own 1
+  ArithmeticProofFramework.ResidueGeometry.submoduleZMod_51: 12; outside core 8; own 0
+  ArithmeticProofFramework.ResidueGeometry.submoduleMatrixGtIndicatorIdentity_2: 1195; outside core 8; own 2
+  ArithmeticProofFramework.ResidueGeometry.PrimeDigitModel.indicatorIdentityIdentity: 4875; outside core 7; own 1
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityIdentity_5: 4877; outside core 7; own 2
+  ArithmeticProofFramework.ResidueGeometry.zModIdentity_35: 8; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.existsFlatIndicatorIdentity: 3666; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.powEqIntegral_2: 4265; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixIdentity_174: 1247; outside core 4; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixEqMeasure: 3875; outside core 3; own 2
+  ArithmeticProofFramework.ResidueGeometry.cardIdentityCard: 1237; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.indepGt_3: 32; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.memMapInvFunEq: 575; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.submoduleMatrixIndicatorIdentity: 139; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsAsymptotic.topInProof_2: 1203; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.cardIdentity_13: 1302; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubmoduleZModFlatFlatData.onePointZModMem: 404; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.indicatorBase_6: 6; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.computableGt_2: 3; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.zMod_31: 35; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.exactsConst: 11; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModInfty: 20; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.coordGt_2: 20; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModGt: 23; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.onePointZMod_13.eq_1: 399; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityIdentity_2: 1355; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.indicatorBaseIdentity_2: 1; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.indicatorIdentityZMod.eq_1: 661; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.SubmoduleZModFlatFlatData.spanRange_2: 403; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.PolynomialIdentityCondition_2.cardEqLinearMap: 2; outside core 1; own 0
+ArithmeticProofFramework.ResidueGeometry.transcendentalEqAdjoin: 6205; outside core 193; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.spanUnivGtAdd: 6199; outside core 187; own 185
+  ArithmeticProofFramework.ResidueGeometry.zModEqSubmoduleZMod: 4; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModIdentity_12: 1; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.framesEq: 1; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.zModIdentity_49: 1; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.isUnitInProof_41: 1; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.spanIdentity_23: 1209; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.coordGt_2: 20; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.cardInProof_25: 2539; outside core 77; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.distCardLeAntisymmGt: 1742; outside core 70; own 70
+  ArithmeticProofFramework.ResidueGeometry.matrixIdentity_174: 1247; outside core 4; own 3
+  ArithmeticProofFramework.ResidueGeometry.memMapInvFunEq: 575; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.existsSubfieldOnePoint: 1923; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.realEqLog: 4224; outside core 10; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.powEqLog_2: 4223; outside core 9; own 9
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 8008; outside core 1544
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8563; outside core 2090
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: closure 8293; outside core 1821
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: closure 8144; outside core 1671
+  union outside core 2221; shared by ≥ 2: 1728; in all: 1544
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 1544
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: 1544
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 1544
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab / ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: 1698
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab / ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 1658
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6 / ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 1638
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 0
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 367
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: 118
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 8
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8558; beyond vocabulary 7804
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: closure 8288; beyond vocabulary 7534
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: closure 8139; beyond vocabulary 7391
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8838; beyond vocabulary 8084
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8518; beyond vocabulary 7764
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: closure 6945; beyond vocabulary 6191
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: closure 4577; beyond vocabulary 3829
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8799; beyond vocabulary 8045
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 4541; beyond vocabulary 3793
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8557; beyond vocabulary 7803
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: closure 6998; beyond vocabulary 6244
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: closure 4687; beyond vocabulary 3939
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8837; beyond vocabulary 8083
+'OwnAbc.S07R21Log.Plug.castGtNeSecDeep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## run M3
+ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.toNNRealGt_2: 4244; outside core 1095; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.AevalIdentityCondition_3.h0SmulApply: 4240; outside core 1092; own 906
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.constIndicatorIdentity: 1789; outside core 187; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.idImpl: 1; outside core 1; own 1
+ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.AevalIdentityCondition_3.h0SmulApply: 4240; outside core 1092; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.cardIdentity_65: 3706; outside core 1020; own 883
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.aevalIdentityIdentity_90: 1523; outside core 183; own 11
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.mulEqSubringIdentity: 1539; outside core 181; own 7
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.completionIdentityGt_2: 137; outside core 137; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.algebraMapIdentity.eq_1: 112; outside core 112; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.AevalIdentityCondition_3.eq_1: 778; outside core 112; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.SignIdentityWittVectorCondition.zModIff: 1350; outside core 37; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.topExacts: 1338; outside core 29; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.exactsInProof_2: 2944; outside core 23; own 2
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.matrixIdentityBox_2: 622; outside core 13; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.ElimInrCondition_2.box: 433; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.succCondition: 1306; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.memMapInvFunEq: 575; outside core 2; own 0
+  ArithmeticProofFramework.RadialMetricAction.CommuteMvPolynomialCondition.zModIff: 11; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.natDegreeNeEval.eq_1: 244; outside core 1; own 0
+  ArithmeticProofFramework.RadialMetricAction.AlgebraMapCondition_3.comapBoundZeroLeOneLe: 11; outside core 1; own 0
+  ArithmeticProofFramework.RadialMetricAction.AlgebraMapCondition_3.elimInProof: 71; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.matrixIdentityBox: 2376; outside core 1; own 0
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv: closure 4256; outside core 1105
+  ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: closure 7529; outside core 1423
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: closure 8008; outside core 1544
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8563; outside core 2090
+  ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8843; outside core 2224
+  union outside core 2224; shared by ≥ 2: 2090; in all: 1105
+  ∩ ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv / ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: 1105
+  ∩ ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv / ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 1105
+  ∩ ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv / ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 1105
+  ∩ ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv / ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: 1105
+  ∩ ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3 / ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 1423
+  ∩ ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3 / ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 1423
+  ∩ ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3 / ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: 1423
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 1544
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec / ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: 1544
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab / ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: 2090
+  own ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv: 0
+  own ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3: 0
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 0
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 0
+  own ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: 134
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8518; beyond vocabulary 7764
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity, ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.aevalIdentit
+  ArithmeticProofFramework.ResidueGeometry.powEqIntegral_2 in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.spanUnivGeMatrixCondition, ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_2, ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatri
+  ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3 in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_2]
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.toNNRealGt_2 in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv]
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8799; beyond vocabulary 8045
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.indicatorIdentityIdentity, ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.aevalIdentit
+  ArithmeticProofFramework.ResidueGeometry.powEqIntegral_2 in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.spanUnivGeMatrixCondition, ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_2, ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatri
+  ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_3 in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.spanUnivGeMatrixCondition_2]
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.toNNRealGt_2 in closure: true; named by: [ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.realUniv]
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 7753; beyond vocabulary 6999
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8036; beyond vocabulary 7282
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: closure 7384; beyond vocabulary 6630
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: closure 7235; beyond vocabulary 6487
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 7516; beyond vocabulary 6762
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 7866; beyond vocabulary 7112
+
+## run M4
+ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.cardIdentity_65: 3706; outside core 1020; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.hLMonoFibreGt: 2854; outside core 987; own 874
+  ArithmeticProofFramework.ResidueGeometry.sumBound_6: 115; outside core 115; own 2
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.ElimInrCondition_2.setoidInProof_7: 1294; outside core 18; own 2
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.setoidGt: 1769; outside core 12; own 4
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.setoidInProof_7: 617; outside core 12; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.ElimInrCondition_2.setoidGt_2: 606; outside core 12; own 2
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.setoidIdentity_2: 618; outside core 11; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.zeroNeOneSub: 585; outside core 7; own 0
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.cardIdentity_36: 1305; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.invFunCard: 1240; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.memMapInvFunEq: 575; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.elimHyEq: 470; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.matrixIdentity_7: 3; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.OnePointMeasurableRealToNNRealTheory.invFunEqU: 2; outside core 1; own 0
