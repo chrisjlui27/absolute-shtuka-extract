@@ -109,3 +109,23 @@ nonzero). Release proof (`OrderDual.h0Push`, 247 release theorems), in our words
 
 Then `F(T) < F(S)` contradicts the hypothesis. Order of work: 1 and 2 (the `≲_O` algebra) first, since the rerouting
 bound needs them too.
+
+## 9. Duality in Lean, part 1: the `≲` algebra starts (Dec 31)
+
+Own route, not the release's (`CardAccCondition` / `MaxConditionCondition` / `cardBound_74`):
+
+* **Loose format** (`S09DualBits.Loose`): `θ S ≈ Σ_i c_i A_i(T) + Z` with integer matrices `|A_i| ≤ H`, real weights
+  `|c_i| ≤ 1`, error `acc`, at most `J` terms. The release's signed dyadic format is the case `H = 1`
+  (`loose_of_sign`).
+* **Back to signed dyadic** (`loose_sign`): binary digits of each entry (`int_bits`, `|a| < 2^L` gives `L` signed
+  digits), multilinear expansion over digit choices (`appR_bits`, `L^{|V|}` sign terms per term), weights rounded to
+  `m/2^P` and `m` absorbed into one leg; terms whose weight is `2^{≥0}` are integers when `T` is integral and move to
+  `Z`. Cost: `J·(P+L)^{|V|}` terms, extra error `J·2^{-P}·H^{|V|}·Σ|T|`.
+* **Composition at one power** (`S09DualComp`): `loose_push` (push an approximation of `cT` through an integer
+  restriction; error times `#Y·H^{|V|}`, entries `H·H'·max|Y_v|`), `loose_trans`.
+* **Asymptotics** (`S09DualMem`): `mem_of_loose` (loose approximations at every power with `e^{ηn}` terms, entries
+  `B^n`, error `e^{-(C+1)n}`, for `n ≥ aC³`, give `≲` for the polynomial class; `(nM)^{|V|} ≤ e^{ηn/2}` once
+  `n ≥ M, (8|V|/η)²` via `log n < 2√n`), and **`mem_trans`** (transitivity of `≲_memC`, `U` integral): 0 release
+  theorems.
+
+Next: tensoring (`S ≲ T ⇒ S⊗U ≲ T⊗U`), sums, then the rank function and amplification (§8 steps 1–2).
