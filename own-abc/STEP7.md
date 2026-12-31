@@ -488,6 +488,13 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
 * Pythagoras 700 → 613; partition-path share 309 → 222. The remaining share is renaming vocabulary, keyed variables
   and independence/range lemmas behind the copied flat/opposite proofs.
 
+## Gaussian groundwork G9 (independence and range lemmas as one unit; S07G1/RangeOwn, Assemble14; memo step7-memos/gaussian-g9/)
+
+* The copied flat and opposite proofs now read `Indep.rangeIdentity`, `IsUniformLocal.rangeIdentity`, `isRatLeSqrt`
+  and `pairwiseGtDisjoint` as leaves; all four are ours (the last new: shifted copies on disjoint column ranges,
+  product law by induction, `transport`).
+* Pythagoras 613 → 590 (346 shared, 244 exclusive). Next: averaging leaves, then the two-embedding leaf.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:

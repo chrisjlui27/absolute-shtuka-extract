@@ -67,7 +67,7 @@ theorem entropyAdditive_of (L : Leaves) (CS : ProfCS) (LP : LiftPath) (BC : BoxC
 /-! ## Leaves discharged by the release copy (measurement only) -/
 theorem additiveFrom_imp : AdditiveFrom := by
   intro p _ W _ f Γ _ E hE x y hx hy
-  exact matrixIdentity74C hE hx hy
+  exact matrixIdentity74C OwnAbc.S07G1.Orth.partner_imp OwnAbc.S07G1.Orth.uniRange_imp hE hx hy
 
 theorem oppositeFrom_imp : OppositeFrom := by
   intro p _ W _ o f D j E hE

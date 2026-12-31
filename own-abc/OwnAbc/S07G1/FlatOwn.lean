@@ -46,7 +46,7 @@ theorem flatG7 [DigitFacts W] {σ : Type} [Fintype σ] [DecidableEq σ] {E : σ 
   have valuationIdentity_2 : ∀ α, IsUniformLocal (E α) := fun α =>
     (OwnAbc.S07G1.UnifOwn.pairUniform_own.1 (OwnAbc.S07G1.UnifOwn.uniform_equiv hE (Equiv.piSplitAt α fun _ => ZMod p))).1
   have indep : MutuallyIndependent E := OwnAbc.S07G1.ProbOwn.uniformIndep_own hE
-  obtain ⟨Z, -, hZImpl⟩ := isRatLeSqrt Unit hE.1
+  obtain ⟨Z, -, hZImpl⟩ := G1Copy.OrthFacts.pt (W := W) Unit hE.1
   have prod := fun (γ γ' : σ → ℝ → ℝ≥0) (hγ : ∀ α, IsBoundedWeight p (γ α)) (hγ' : ∀ α, IsBoundedWeight p (γ' α)) =>
     G1Copy.matrixConditionEqDist indep hZImpl.symm (fun α => constMeasureSmulEqG7 D (valuationIdentity_2 α))
       (by rintro α _ ⟨γ, hγ, rfl⟩; exact ⟨(DigitFacts.ev D hγ).isCentered _ (valuationIdentity_2 α), (D.eqv γ hγ).aevalEqU (valuationIdentity_2 α)⟩)

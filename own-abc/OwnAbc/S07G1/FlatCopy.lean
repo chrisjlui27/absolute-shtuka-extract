@@ -33,6 +33,10 @@ class OrthFacts {K : Type} [Field K] (W : GaussianGeometry K) : Prop where
     B.subalgebraMvPolynomial W y → conePairing x y = 0
   oi : ∀ {x p : W.M.F}, IsPolarToInvariants x → SubmoduleMatrixSubmoduleSize_2 x → IsRenamingInvariant p →
     conePairing x p = 0
+  ir : OwnAbc.S07G1.Pair.IndepRenaming
+  ur : OwnAbc.S07G1.Orth.UniRange
+  pt : OwnAbc.S07G1.Orth.Partner
+  pg : OwnAbc.S07G1.Orth.PairDisj
 
 variable {K : Type} [Field K] {W : GaussianGeometry K} {Γ Δ Θ : Type} [W.IsDense] [OrthFacts W]
 
@@ -56,13 +60,13 @@ theorem distIdentity_21 {B : FamElimInrDepNilData} {x y y' : W.M.F} (hN : IsPola
 theorem distIdentity_3 {Z : MixedSampleSpace → Γ} {Z' : MixedSampleSpace → Δ} (h : Indep Z Z') {x y y' : W.M.F} (hN : IsPolarToInvariants x) (hx : IsFixedByStabilizer Z x)
     (hy : IsFixedByStabilizer Z' y) (hy' : IsFixedByStabilizer Z' y') :
     dist (x ⊞₂ y) (x ⊞₂ y') = dist y y' ∧ x ⊞₂ (y ⊞₂ y') = (x ⊞₂ y) ⊞₂ y' :=
-  let ⟨_, hB, hB'⟩ := h.rangeIdentity
+  let ⟨_, hB, hB'⟩ := OrthFacts.ir (W := W) h
   distIdentity_21 hN (hx.on hB) (hy.existsMvPolynomialAeval hB') (hy'.existsMvPolynomialAeval hB')
 theorem matrixCondition_30 {B : FamElimInrDepNilData} {x y : W.M.F} (hN : IsPolarToInvariants x) (hx : B.subringInProof_3 x) (hy : B.subalgebraMvPolynomial W y) (hN' : IsPolarToInvariants y) :
     IsPolarToInvariants (x ⊞₂ y) := fun p hp => (matrixIdentity_362 hN hx hy (hp.existsMvPolynomialAeval B)).trans_le (hN' p hp)
 theorem polynomialIffMatrixCondition {Z : MixedSampleSpace → Γ} {Z' : MixedSampleSpace → Δ} (h : Indep Z Z') {x y : W.M.F} (hN : IsPolarToInvariants x) (hx : IsFixedByStabilizer Z x)
     (hy : IsFixedByStabilizer Z' y) : polynomialIff (x ⊞₂ y) = polynomialIff y ∧ (IsPolarToInvariants y → IsPolarToInvariants (x ⊞₂ y)) :=
-  let ⟨B, hB, hB'⟩ := h.rangeIdentity
+  let ⟨B, hB, hB'⟩ := OrthFacts.ir (W := W) h
   ⟨projectionToBase_congr isClosedInProof_2.1 isClosedInProof_2.2 fun _ hp => matrixIdentity_362 hN (hx.on hB) (hy.existsMvPolynomialAeval hB') (IsRenamingInvariant.existsMvPolynomialAeval hp B),
     matrixCondition_30 hN (hx.on hB) (hy.existsMvPolynomialAeval hB')⟩
 theorem distIdentity_23 {B : FamElimInrDepNilData} {𝒦 : Set W.M.F} (spanInProof_19 : SmulBoxSpanDisjointUnionRightData 𝒦) (hN : ∀ x ∈ 𝒦, IsPolarToInvariants x ∧ B.subringInProof_3 x) {x x' y y' : W.M.F}
@@ -74,7 +78,7 @@ theorem distIdentity_2 {Z : MixedSampleSpace → Γ} {Z' : MixedSampleSpace → 
     (hNLeM : IsPolarToInvariants (x ⊞₂ x')) (hx : IsFixedByStabilizer Z x) (hx' : IsFixedByStabilizer Z x') (hy : IsFixedByStabilizer Z' y) (hy' : IsFixedByStabilizer Z' y') :
     dist (x ⊞₂ y) (x' ⊞₂ y') ^ 2 = dist x x' ^ 2 + dist y y' ^ 2 ∧
     conePairing (x ⊞₂ y) (x' ⊞₂ y') = conePairing x x' + conePairing y y' ∧ (x ⊞₂ y) ⊞₂ (x' ⊞₂ y') = (x ⊞₂ x') ⊞₂ (y ⊞₂ y') := by
-  obtain ⟨B, hB, hB'⟩ := h.rangeIdentity
+  obtain ⟨B, hB, hB'⟩ := OrthFacts.ir (W := W) h
   have flat := smulBoxIdentityGe x x'
   refine distIdentity_23 (B := B) ⟨flat.zero, flat.smul, flat.box⟩ ?_ ⟨1, 0, by simp⟩ ⟨0, 1, by simp⟩ (hy.existsMvPolynomialAeval hB')
     (hy'.existsMvPolynomialAeval hB')
@@ -86,7 +90,7 @@ omit [W.IsDense] in
 theorem existsSubmoduleMatrixSubring {σ : Type} [Fintype σ] {Γ : σ → Type} {Z : ∀ α, MixedSampleSpace → Γ α} (h : MutuallyIndependent Z) :
     ∃ B : σ → FamElimInrDepNilData, ∀ α, (∀ x : W.M.F, IsFixedByStabilizer (Z α) x → (B α).subringInProof_3 x) ∧
       ∀ β ≠ α, ∀ x : W.M.F, IsFixedByStabilizer (Z β) x → ∃ J, Disjoint (B α).I J ∧ RenamingDisjointCondition J ((B α).g⁻¹ • x) := by
-  obtain ⟨g, I, hI, dep⟩ := h.pairwiseGtDisjoint
+  obtain ⟨g, I, hI, dep⟩ := OrthFacts.pg (W := W) h
   have on : ∀ α (x : W.M.F), IsFixedByStabilizer (Z α) x → RenamingDisjointCondition (I α) (g⁻¹⁻¹ • x) := fun α x hx => by
     rw [inv_inv]; exact (hx.smul g).renamingZIdentity (dep α)
   exact ⟨fun α => ⟨g⁻¹, I α⟩, fun α => ⟨on α, fun β hβ x hx => ⟨I β, hI hβ.symm, on β x hx⟩⟩⟩
@@ -169,7 +173,7 @@ theorem matrixConditionEqDist {σ : Type} [Fintype σ] {Γ : σ → Type} {Z : �
     dist (boxSum Finset.univ x ⊞₂ y) (boxSum Finset.univ x' ⊞₂ y') ^ 2 = ∑ α, dist (x α) (x' α) ^ 2 + dist y y' ^ 2 ∧
     conePairing (boxSum Finset.univ x ⊞₂ y) (boxSum Finset.univ x' ⊞₂ y') = ∑ α, conePairing (x α) (x' α) + conePairing y y' ∧
     boxSum Finset.univ x ⊞₂ boxSum Finset.univ x' = boxSum Finset.univ fun α => x α ⊞₂ x' α := by
-  obtain ⟨B, hB, hB'⟩ := h'.rangeIdentity
+  obtain ⟨B, hB, hB'⟩ := OrthFacts.ir (W := W) h'
   obtain ⟨i₁, i₂, i₃, i₄⟩ := matrixConditionEqDist_2 h spanInProof_19 hN hx hx'
   have on : ∀ z ∈ {y | ∃ x : σ → W.M.F, (∀ α, x α ∈ 𝒦 α) ∧ y = boxSum Finset.univ x}, IsPolarToInvariants z ∧ B.subringInProof_3 z := by
     rintro _ ⟨u, hu, rfl⟩
@@ -270,7 +274,7 @@ theorem flatG1 [DigitFacts W] {σ : Type} [Fintype σ] [DecidableEq σ] {E : σ 
       (∀ x ∈ 𝒦, IsPolarToInvariants x ∧ IsFixedByStabilizer (fun ω α => E α ω) x) ∧
       ∀ x ∈ 𝒦, ∃ γ : σ → ℝ → ℝ≥0, (∀ α, IsBoundedWeight p (γ α)) ∧ x = boxSum Finset.univ fun α => D.weightedFiltration (γ α) (E α) := by
   obtain ⟨valuationIdentity_2, indep⟩ := iffCardSubmoduleIndep.1 hE
-  obtain ⟨Z, -, hZImpl⟩ := isRatLeSqrt Unit hE.1
+  obtain ⟨Z, -, hZImpl⟩ := OrthFacts.pt (W := W) Unit hE.1
   have prod := fun (γ γ' : σ → ℝ → ℝ≥0) (hγ : ∀ α, IsBoundedWeight p (γ α)) (hγ' : ∀ α, IsBoundedWeight p (γ' α)) =>
     G1Copy.matrixConditionEqDist indep hZImpl.symm (fun α => D.constMeasureSmulEqG1 (valuationIdentity_2 α))
       (by rintro α _ ⟨γ, hγ, rfl⟩; exact ⟨(DigitFacts.ev D hγ).isCentered _ (valuationIdentity_2 α), (D.eqv γ hγ).aevalEqU (valuationIdentity_2 α)⟩)

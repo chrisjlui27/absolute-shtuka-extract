@@ -57,7 +57,8 @@ def FixedEnt : Prop :=
 /-- The orthogonality facts, from our chain. -/
 theorem orthFacts_of (L : Leaves) {p : ℕ} [Fact p.Prime] (W : ResidueGaussianGeometry p) [W.IsDense] :
     OrthFacts W :=
-  ⟨fun hN hx hy => orth_block L hN hx hy, fun hN hx hp => by rw [pairing_symm]; exact pairing_invariant L hN hx hp⟩
+  ⟨fun hN hx hy => orth_block L hN hx hy, fun hN hx hp => by rw [pairing_symm]; exact pairing_invariant L hN hx hp,
+    L.ir, L.ur, L.pt, L.pg⟩
 
 /-- The polarity of weighted digit filtrations, from our chain. -/
 theorem digitFacts_of (WP : WeightPolar) {p : ℕ} [Fact p.Prime] (W : ResidueGaussianGeometry p) [W.IsDense] :

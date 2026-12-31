@@ -138,6 +138,22 @@ def FixExt : Prop :=
     {y : W.M.F}, IsFixedByStabilizer Z y → ∀ {B : FamElimInrDepNilData}, B.LocSetoidCondition Z →
     B.subalgebraMvPolynomial W y
 
+/-- (UniRange) **a uniform variable independent of `Z` is a renamed block with `Z` off it** (release
+`IsUniformLocal.rangeIdentity`). -/
+def UniRange : Prop :=
+  ∀ {Γ Δ : Type} [Fintype Γ] {E : MixedSampleSpace → Γ} {Z : MixedSampleSpace → Δ}, IsUniformLocal E → Indep E Z →
+    ∃ B : FamElimInrDepNilData, B.Is E ∧ B.LocSetoidCondition Z
+/-- (Partner) **a local variable has a uniform independent partner** (release `isRatLeSqrt`). -/
+def Partner : Prop :=
+  ∀ (Γ : Type) [Fintype Γ] [Nonempty Γ] {Δ : Type} {Z : MixedSampleSpace → Δ}, Loc Z →
+    ∃ E : MixedSampleSpace → Γ, IsUniformLocal E ∧ Indep E Z
+/-- (PairDisj) **mutually independent variables sit on pairwise disjoint blocks after one renaming** (release
+`MutuallyIndependent.pairwiseGtDisjoint`). -/
+def PairDisj : Prop :=
+  ∀ {σ : Type} [Fintype σ] {Γ : σ → Type} {Z : ∀ α, MixedSampleSpace → Γ α}, MutuallyIndependent Z →
+    ∃ (g : mixedRenamingGroup) (I : σ → Finset MixedAlphabetIndex), Pairwise (fun α β => Disjoint (I α) (I β)) ∧
+      ∀ α, DependsOn (moveVar g (Z α)) (I α : Set MixedAlphabetIndex)
+
 /-- All leaves of this file and of `Gauss.lean`, bundled. -/
 structure Leaves : Prop where
   je : JointExt
@@ -165,6 +181,9 @@ structure Leaves : Prop where
   ir : OwnAbc.S07G1.Pair.IndepRenaming
   fo : FixOn
   fe : FixExt
+  ur : UniRange
+  pt : Partner
+  pg : PairDisj
 
 /-! ## Ours -/
 
@@ -308,6 +327,9 @@ namespace OwnAbc.S07G1.Orth
 /-! ## Leaves discharged by the release (measurement only) -/
 section Imp
 open ArithmeticProofFramework ArithmeticProofFramework.ResidueGeometry FiniteMassSubmoduleSystem
+theorem uniRange_imp : UniRange := fun hE h => hE.rangeIdentity h
+theorem partner_imp : Partner := fun Γ _ _ _ _ h => isRatLeSqrt Γ h
+theorem pairDisj_imp : PairDisj := fun h => h.pairwiseGtDisjoint
 theorem spread_imp : Spread := fun h => pairwiseGtDisjoint_3 h
 theorem root_imp : Root := fun g h => rNonposRoot g h
 theorem avg_imp : Avg := by

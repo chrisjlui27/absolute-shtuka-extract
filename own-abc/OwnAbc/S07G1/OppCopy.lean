@@ -213,11 +213,11 @@ end Rule
 /-! ### Additivity of the entropy pairing on fixed filtrations (MoveMulUnionComm.lean) -/
 section Add
 variable [W.IsDense]
-theorem matrixIdentity74C [Fintype Γ] {E : MixedSampleSpace → Γ} (hE : IsUniformLocal E) {x y : W.M.F}
+theorem matrixIdentity74C (PT : OwnAbc.S07G1.Orth.Partner) (UR : OwnAbc.S07G1.Orth.UniRange) [Fintype Γ] {E : MixedSampleSpace → Γ} (hE : IsUniformLocal E) {x y : W.M.F}
     (hx : IsFixedByStabilizer E x) (hy : IsFixedByStabilizer E y) :
     conePairing (entropyFiltration W E) (x ⊞₂ y) = conePairing (entropyFiltration W E) x + conePairing (entropyFiltration W E) y := by
-  obtain ⟨E', -, ind⟩ := isRatLeSqrt Unit hE.1
-  obtain ⟨B, hB, -⟩ := hE.rangeIdentity ind.symm
+  obtain ⟨E', -, ind⟩ := PT Unit hE.1
+  obtain ⟨B, hB, -⟩ := UR hE ind.symm
   rw [← hB.top]
   exact IdealIndRenameBindData.matrixIdentity_15 (topInProofC B) (((topInProofC B).sEqStep x).1 (topInProof3C (hx.on hB.ge)))
     (((topInProofC B).sEqStep y).1 (topInProof3C (hy.on hB.ge)))

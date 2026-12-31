@@ -42,6 +42,9 @@ theorem leaves_g4 : Leaves where
   ir := OwnAbc.S07G1.PathOwn.indepRenaming_own
   fo := fixOn_imp
   fe := fixExt_imp
+  ur := OwnAbc.S07G1.Orth.uniRange_imp
+  pt := OwnAbc.S07G1.Orth.partner_imp
+  pg := OwnAbc.S07G1.Orth.pairDisj_imp
 
 theorem cancelSteps_g4 : CancelSteps :=
   cancelSteps_of leaves_g4 OwnAbc.S07G1.ProfOwn.profCS_own OwnAbc.S07G1.ProfOwn.liftPath_own boxCancel_imp onCoord_own onNeg_own OwnAbc.S07G1.PathOwn.liftZero_own cancelFrom_imp

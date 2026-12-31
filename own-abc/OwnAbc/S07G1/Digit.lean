@@ -75,6 +75,9 @@ theorem leaves_imp : Leaves where
   ir := OwnAbc.S07G1.Pair.indepRenaming_imp
   fo := fixOn_imp
   fe := fixExt_imp
+  ur := OwnAbc.S07G1.Orth.uniRange_imp
+  pt := OwnAbc.S07G1.Orth.partner_imp
+  pg := OwnAbc.S07G1.Orth.pairDisj_imp
 
 end OwnAbc.S07G1.Digit
 
