@@ -501,7 +501,8 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
 - Disjoint copies (`actEqS` + `integralEqSum`) and renamings-fix-filtrations-off-block (`moveIdentity_13`, `IsFiltrationOn.moveEqX`) ours; 57 → 23 and 41 → 23 (renaming vocabulary).
 - Pythagoras 590 → 547.
 - G11: `stepSub` rank calculus (release `SubPower`) owned as a unit (S07G1/SubCopy, Assemble16): Pythagoras 547 → 529.
-- G11b/c: weight extension by disjoint blocks (`spanIdentity_40`, S07G1/SpanCopy, Assemble17) and digit-measure uniqueness by Weyl (`mEqMeasure_2`, S07G1/WeylCopy, Assemble18) owned: Pythagoras 529 → 509 → 495. Next: frontier pieces ≤ 10 each (distIdentity_39, conj', coneAck, indepZMod).
+- G11b/c: weight extension by disjoint blocks (`spanIdentity_40`, S07G1/SpanCopy, Assemble17) and digit-measure uniqueness by Weyl (`mEqMeasure_2`, S07G1/WeylCopy, Assemble18) owned: Pythagoras 529 → 509 → 495. 
+- G12: NatAbs (S07G1/NatCopy, Assemble19) and orthogonal-cones-as-product (S07G1/BoxCopy in FlatCopy) owned: Pythagoras 495 → 479 → 469. Remaining frontier ≤ 10 per piece (conj', coneAck, indepZMod, indicatorBaseIdentity); ~315 shared vocabulary.
 
 ## Ranked residue after round 6
 

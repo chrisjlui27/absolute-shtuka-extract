@@ -47,3 +47,10 @@ Pythagoras **547 → 529**. Moves T2 only.
 * `WeylCopy.lean` (+ `Assemble18`): uniqueness of the digit measure (release `mEqMeasure_2`): push to the circle `ℝ/(log p)ℤ`, the map becomes rotation by `log √2`, irrational for `p ≥ 3`; dense rotations force Haar. Leaf 19 → 4. Pythagoras **509 → 495**.
 
 Running total this round: **590 → 495**. Moves T2 only.
+
+## G12 (same day): centred step indicators, orthogonal cones as a product
+
+* `NatCopy.lean` (+ `Assemble19`): the calculus of `ν(U) = 1_U − rank U` (leaf `NatAbs`), over our `SubCopy` rank calculus. Leaf 51 → 35. Pythagoras **495 → 479**.
+* `BoxCopy.lean`, plugged into `FlatCopy`: orthogonal cones add like a product (release `distIdentity_39`: `d(x⊞y, x'⊞y')² = d(x,x')² + d(y,y')²`, via the CN bound one way and the midpoint parallelogram lemma the other). Pythagoras **479 → 469**.
+
+Running total this round: **590 → 469**. Remaining frontier pieces are ≤ 10 each, and about 315 of the 469 are shared vocabulary (renaming group, submodule-system rank axioms, model definitions). Moves T2 only.

@@ -1,4 +1,5 @@
 import OwnAbc.S07G1.Lift
+import OwnAbc.S07G1.BoxCopy
 
 /-!
 # Copy of the release flat construction (`matrixConditionMembership` and its private lemmas) with its two
@@ -49,7 +50,7 @@ theorem distIdentity_51 {B : FamElimInrDepNilData} {x y y' : W.M.F} (hN : IsPola
     (a b : ℝ≥0) : dist (a • x ⊞₂ y) (b • x ⊞₂ y') ^ 2 = dist (a • x) (b • x) ^ 2 + dist y y' ^ 2 ∧
     conePairing (a • x ⊞₂ y) (b • x ⊞₂ y') = conePairing (a • x) (b • x) + conePairing y y' ∧
     (a • x ⊞₂ y) ⊞₂ (b • x ⊞₂ y') = (a • x ⊞₂ b • x) ⊞₂ (y ⊞₂ y') :=
-  distIdentity_39 (rangeGe x) B.isClosedInProof_4.1
+  OwnAbc.S07G1.BoxCopy.prodC (rangeGe x) B.isClosedInProof_4.1
     (by rintro _ ⟨c, rfl⟩ z hz; rw [matrixIdentity_4, OrthFacts.ob hN hx hz, mul_zero]) ⟨a, rfl⟩ ⟨b, rfl⟩ hy hy'
 theorem matrixIdentity_362 {B : FamElimInrDepNilData} {x y u : W.M.F} (hN : IsPolarToInvariants x) (hx : B.subringInProof_3 x) (hy : B.subalgebraMvPolynomial W y) (hu : B.subalgebraMvPolynomial W u) :
     conePairing (x ⊞₂ y) u = conePairing y u := by simpa using (distIdentity_51 hN hx hy hu 1 0).2.1
@@ -73,7 +74,7 @@ theorem distIdentity_23 {B : FamElimInrDepNilData} {𝒦 : Set W.M.F} (spanInPro
     (hx : x ∈ 𝒦) (hx' : x' ∈ 𝒦) (hy : B.subalgebraMvPolynomial W y) (hy' : B.subalgebraMvPolynomial W y') :
     dist (x ⊞₂ y) (x' ⊞₂ y') ^ 2 = dist x x' ^ 2 + dist y y' ^ 2 ∧
     conePairing (x ⊞₂ y) (x' ⊞₂ y') = conePairing x x' + conePairing y y' ∧ (x ⊞₂ y) ⊞₂ (x' ⊞₂ y') = (x ⊞₂ x') ⊞₂ (y ⊞₂ y') :=
-  distIdentity_39 spanInProof_19 B.isClosedInProof_4.1 (fun x hx _ hy => OrthFacts.ob (hN x hx).1 (hN x hx).2 hy) hx hx' hy hy'
+  OwnAbc.S07G1.BoxCopy.prodC spanInProof_19 B.isClosedInProof_4.1 (fun x hx _ hy => OrthFacts.ob (hN x hx).1 (hN x hx).2 hy) hx hx' hy hy'
 theorem distIdentity_2 {Z : MixedSampleSpace → Γ} {Z' : MixedSampleSpace → Δ} (h : Indep Z Z') {x x' y y' : W.M.F} (hN : IsPolarToInvariants x) (hN' : IsPolarToInvariants x')
     (hNLeM : IsPolarToInvariants (x ⊞₂ x')) (hx : IsFixedByStabilizer Z x) (hx' : IsFixedByStabilizer Z x') (hy : IsFixedByStabilizer Z' y) (hy' : IsFixedByStabilizer Z' y') :
     dist (x ⊞₂ y) (x' ⊞₂ y') ^ 2 = dist x x' ^ 2 + dist y y' ^ 2 ∧
