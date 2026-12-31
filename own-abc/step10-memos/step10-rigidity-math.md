@@ -151,9 +151,13 @@ So for 𝒰-most `n` the defect is `< κ`, a contradiction. ∎
   (the three tensor inequalities). (T4) is the definition of class 𝒮 plus a two-line limit.
 * Nothing here is new mathematics. It is the classical fact that a CAT(0)-type square with Euclidean diagonals spans a
   flat, proved with (T1) and (T2) instead of comparison triangles, plus a standard ultralimit.
-* Lean: **feasible next**. Only `S`, `u` and `existsMatrixTrace` are release definitions. The proofs above use (T1)–(T4)
-  as release theorems, so an "ours" version would have 0 release theorems only once CN itself is ours. Until then, a
-  Lean rewrite would give "ours modulo (T1)–(T4)", which the ledger can record as such.
+* **Lean (Dec 31): ours, modulo (T1)–(T3).** `OwnAbc.Step10.GeoSpace` takes (T1)–(T3) as axioms. CN is stated only at
+  interpolation points, `d(m(x,v,r), z)²`, and its general form is derived (`GeoSpace.cn`), so that it passes to
+  ultralimits pointwise. `S10Geo` proves §1–§3 (`Sq.dist_S_eq`). `S10Rigid` proves (T4) (`ultra`: a `GeoSpace`'s
+  ultralimit is a `GeoSpace`), §4 (`Short.dist_eq`) and §5 (`rigidity`). All have 0 release theorems.
+  `S10Bridge.GeoSpace.ofIcc` shows that the release's `IccMaxData` satisfies the axioms, and `distBound_156_ours`
+  re-derives the release statement. Its closure has 261 release theorems, against 319 for the release proof: CN, the
+  quadrilateral inequality, Busemann convexity and the metric basics, and nothing else.
 
 **Release proofs read for this memo** (to be added to the ledger): `src/P/Framework/TensorValuations/LiouvilleFlats/`:
 `DistBound2.lean` (all), `Bound.lean` (all), `CondSuccCondition.lean` (all), `SideData.lean` (all), and the statements
