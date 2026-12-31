@@ -495,6 +495,12 @@ weighted-model flat 61, √N bound 38, profile additivity 39, step-lattice facts
   product law by induction, `transport`).
 * Pythagoras 613 → 590 (346 shared, 244 exclusive). Next: averaging leaves, then the two-embedding leaf.
 
+## Gaussian groundwork G10 (averaging leaves; S07G1/RootOwn, CopyOwn, Assemble15; memo step7-memos/gaussian-g10/)
+
+- √N bound (`mulBoundInProof_63`) ours: limit of projections onto fixed-vector cones of an exhaustion, made invariant by swap renamings, so polar vectors pair ≤ 0 off their block; leaf 87 → 26 (release instances for the action).
+- Disjoint copies (`actEqS` + `integralEqSum`) and renamings-fix-filtrations-off-block (`moveIdentity_13`, `IsFiltrationOn.moveEqX`) ours; 57 → 23 and 41 → 23 (renaming vocabulary).
+- Pythagoras 590 → 547. Next: rank-lattice leaves (ActInv/SumBound/StepBound/GenZero) as one unit; then EmbOwn el_imp, OppOwn ol_imp.
+
 ## Ranked residue after round 6
 
 The core's proofs are ours; what remains is its foundation, all classical in kind:
