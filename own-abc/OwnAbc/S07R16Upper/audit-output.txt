@@ -1,0 +1,309 @@
+OwnAbc.S07R16Upper.coordTrunc_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.coordRow_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.piLeCoord_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.piKerCoord_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.rankMono16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.rankNonneg16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.truncLead_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.sumBound_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.fibreRk_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.sumEq_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.jetUpper_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.constRank_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.jetConstPi_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.pairZero16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.csAbs16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.finIntLim16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.oneStepLim16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.finPairLim16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.isoLip16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.pushMom16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.pushOneStep16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.pushOneStepEq16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.pushIso16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.coneIso_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.coneLim16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.finDense_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.coneCS_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.cnGen_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.conePairCof_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.fibLim_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.chart16_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R16Upper.coordTrunc_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.coordRow_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.piLeCoord_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.piKerCoord_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.rankMono16_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.rankNonneg16_of: 1 repository theorems in closure, 1 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.truncLead_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.sumBound_of: 67 repository theorems in closure, 67 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.fibreRk_of: 237 repository theorems in closure, 237 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.sumEq_of: 237 repository theorems in closure, 237 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.jetUpper_of: 271 repository theorems in closure, 271 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.constRank_of: 83 repository theorems in closure, 83 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.jetConstPi_of: 83 repository theorems in closure, 83 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.pairZero16_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.csAbs16_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.finIntLim16_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.oneStepLim16_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.finPairLim16_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.isoLip16_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.pushMom16_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.pushOneStep16_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.pushOneStepEq16_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.pushIso16_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.coneIso_of: 477 repository theorems in closure, 477 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.coneLim16_of: 178 repository theorems in closure, 178 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.finDense_of: 114 repository theorems in closure, 114 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.coneCS_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.cnGen_of: 139 repository theorems in closure, 134 reached by the statement's vocabulary, 5 beyond the vocabulary: [ArithmeticProofFramework.L2Filtration.botGt_2,
+ ArithmeticProofFramework.L2Filtration.cellGt,
+ ArithmeticProofFramework.LeIInfLeISupTheory.botGt_2,
+ ArithmeticProofFramework.LeIInfLeISupTheory.cellGt,
+ ArithmeticProofFramework.LeIInfLeISupTheory.iioConditionGtStep]
+OwnAbc.S07R16Upper.conePairCof_of: 477 repository theorems in closure, 477 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R16Upper.fibLim_of: 268 repository theorems in closure, 267 reached by the statement's vocabulary, 1 beyond the vocabulary: [ArithmeticProofFramework.BinaryForms.SaturatedFiltration.natDegreeNeEval.eq_1]
+OwnAbc.S07R16Upper.chart16_of: 259 repository theorems in closure, 259 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+'OwnAbc.S07R16Upper.jetUpper_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Upper.jetConstPi_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Upper.coneLim16_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Upper.conePairCof_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Upper.coneCS_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Upper.fibLim_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R16Upper.phi_subLeDist_7_r16' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R14Level0.jetUpper_imported: closure 461; vocabulary 258; beyond vocabulary 203
+OwnAbc.S07R16Upper.jetUpper_r16i: closure 450; vocabulary 258; beyond vocabulary 192
+OwnAbc.S07R16Upper.jetUpper_r16: closure 374; vocabulary 258; beyond vocabulary 116
+OwnAbc.S07R15Gram.jetConstPi_imported: closure 210; vocabulary 83; beyond vocabulary 127
+OwnAbc.S07R16Upper.jetConstPi_r16i: closure 202; vocabulary 83; beyond vocabulary 119
+OwnAbc.S07R16Upper.jetConstPi_r16: closure 351; vocabulary 83; beyond vocabulary 268
+OwnAbc.S07R14Level0.conePairCof_imported: closure 720; vocabulary 475; beyond vocabulary 245
+OwnAbc.S07R16Upper.conePairCof_r16i: closure 699; vocabulary 475; beyond vocabulary 224
+OwnAbc.S07R16Upper.conePairCof_r16: closure 515; vocabulary 475; beyond vocabulary 40
+OwnAbc.S07R14Level0.fibLim_imported: closure 428; vocabulary 263; beyond vocabulary 165
+OwnAbc.S07R16Upper.fibLim_r16: closure 415; vocabulary 263; beyond vocabulary 152
+OwnAbc.S07R16Upper.coneCSU_imported: closure 410; vocabulary 235; beyond vocabulary 175
+OwnAbc.S07R16Upper.coneCSU_r16: closure 237; vocabulary 235; beyond vocabulary 2
+OwnAbc.S07R16Upper.coneCSL_imported: closure 635; vocabulary 467; beyond vocabulary 168
+OwnAbc.S07R16Upper.coneCSL_r16: closure 469; vocabulary 467; beyond vocabulary 2
+OwnAbc.S07R16Upper.chart_r16: closure 326; vocabulary 258; beyond vocabulary 68
+OwnAbc.S07R16Upper.jetCoord_imported: closure 103; vocabulary 67; beyond vocabulary 36
+OwnAbc.S07R16Upper.coordNullity_imported: closure 68; vocabulary 67; beyond vocabulary 1
+OwnAbc.S07R16Upper.mapLeIffU_imported: closure 69; vocabulary 67; beyond vocabulary 2
+OwnAbc.S07R16Upper.mapMulU_imported: closure 2; vocabulary 1; beyond vocabulary 2
+OwnAbc.S07R16Upper.comapSym_imported: closure 30; vocabulary 1; beyond vocabulary 30
+OwnAbc.S07R16Upper.piMapLe_imported: closure 72; vocabulary 67; beyond vocabulary 5
+OwnAbc.S07R16Upper.coneEval_imported: closure 319; vocabulary 317; beyond vocabulary 2
+OwnAbc.S07R16Upper.coneIso_imported: closure 521; vocabulary 475; beyond vocabulary 46
+OwnAbc.S07R16Upper.coneIso_r16: closure 512; vocabulary 475; beyond vocabulary 37
+OwnAbc.S07R16Upper.coneMeetLim_imported: closure 318; vocabulary 317; beyond vocabulary 1
+OwnAbc.S07R16Upper.oneStepInt_imported: closure 212; vocabulary 178; beyond vocabulary 34
+OwnAbc.S07R16Upper.finTail_imported: closure 1; vocabulary 0; beyond vocabulary 1
+OwnAbc.S07R16Upper.finDense_imported: closure 184; vocabulary 114; beyond vocabulary 70
+OwnAbc.S07R16Upper.finDenseL_r16: closure 422; vocabulary 405; beyond vocabulary 17
+OwnAbc.S07R16Upper.botZero_imported: closure 179; vocabulary 178; beyond vocabulary 1
+ArithmeticProofFramework.BinaryForms.SaturatedFamily.matrixBound_3: closure 664; vocabulary 258; beyond vocabulary 406
+ArithmeticProofFramework.BinaryForms.SaturatedFiltration.matrixBound_3: closure 690; vocabulary 283; beyond vocabulary 407
+OwnAbc.S07R15Gram.matrixBound_3_r15: closure 474; vocabulary 283; beyond vocabulary 191
+OwnAbc.S07R16Upper.matrixBound_3_r15c: closure 474; vocabulary 283; beyond vocabulary 191
+OwnAbc.S07R16Upper.matrixBound_3_r16: closure 403; vocabulary 283; beyond vocabulary 120
+OwnAbc.S07R15Gram.phi_subLeDist_5_r15: closure 1106; vocabulary 479; beyond vocabulary 627
+OwnAbc.S07R14Level0.phi_subLeDist_5_r15: closure 991; vocabulary 479; beyond vocabulary 512
+OwnAbc.S07R16Upper.phi_subLeDist_5_r15c: closure 980; vocabulary 479; beyond vocabulary 501
+OwnAbc.S07R16Upper.phi_subLeDist_5_r16: closure 922; vocabulary 479; beyond vocabulary 443
+OwnAbc.S07R15Gram.phi_subLeDist_7_r15: closure 1106; vocabulary 479; beyond vocabulary 627
+OwnAbc.S07R14Level0.phi_subLeDist_7_r15: closure 991; vocabulary 479; beyond vocabulary 512
+OwnAbc.S07R16Upper.phi_subLeDist_7_r15c: closure 980; vocabulary 479; beyond vocabulary 501
+OwnAbc.S07R16Upper.phi_subLeDist_7_r16: closure 922; vocabulary 479; beyond vocabulary 443
+OwnAbc.S07R15Gram.phi_subLeDist_14_r15: closure 830; vocabulary 487; beyond vocabulary 343
+OwnAbc.S07R14Level0.phi_subLeDist_14_r15: closure 839; vocabulary 487; beyond vocabulary 352
+OwnAbc.S07R16Upper.phi_subLeDist_14_r15c: closure 834; vocabulary 487; beyond vocabulary 347
+OwnAbc.S07R16Upper.phi_subLeDist_14_r16: closure 612; vocabulary 487; beyond vocabulary 125
+OwnAbc.S07R16Upper.jetUpper_r16: 374; vocabulary 258; beyond vocabulary 116
+  OwnAbc.S07R16Upper.jetCoord_imported: 103; outside vocabulary 35; own outside vocabulary and other leaves 7
+  OwnAbc.S07R16Upper.coordNullity_imported: 68; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.mapLeIffU_imported: 69; outside vocabulary 2; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.mapMulU_imported: 2; outside vocabulary 2; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.comapSym_imported: 30; outside vocabulary 28; own outside vocabulary and other leaves 4
+  OwnAbc.S07R16Upper.piMapLe_imported: 72; outside vocabulary 2; own outside vocabulary and other leaves 2
+  OwnAbc.S07R16Upper.chart_r16: 326; outside vocabulary 68; own outside vocabulary and other leaves 55
+  OwnAbc.S07R15Gram.piOfLat_imported: 146; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R15Gram.piPair_imported: 262; outside vocabulary 8; own outside vocabulary and other leaves 3
+  OwnAbc.S07R15Gram.shiftPair_imported: 248; outside vocabulary 11; own outside vocabulary and other leaves 6
+  OwnAbc.S07R14Level0.piRank_imported: 78; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.piTopBot_imported: 241; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R14Level0.mapLeIff_imported: 69; outside vocabulary 2; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.eqOfLeRank_imported: 68; outside vocabulary 1; own outside vocabulary and other leaves 0
+OwnAbc.S07R16Upper.conePairCof_r16: 515; vocabulary 475; beyond vocabulary 40
+  OwnAbc.S07R16Upper.coneMeetLim_imported: 318; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R16Upper.coneEval_imported: 319; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.cnGen_r16: 169; outside vocabulary 2; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.oneStepInt_imported: 212; outside vocabulary 36; own outside vocabulary and other leaves 6
+  OwnAbc.S07R16Upper.finTail_imported: 1; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R16Upper.finDenseL_r16: 422; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.botZero_imported: 179; outside vocabulary 3; own outside vocabulary and other leaves 1
+  OwnAbc.S07R14Level0.layerCake_imported: 195; outside vocabulary 19; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.topPair_imported: 198; outside vocabulary 22; own outside vocabulary and other leaves 1
+OwnAbc.S07R16Upper.fibLim_r16: 415; vocabulary 263; beyond vocabulary 152
+  OwnAbc.S07R14Level0.layerCake_imported: 195; outside vocabulary 19; own outside vocabulary and other leaves 2
+  OwnAbc.S07R14Level0.topPair_imported: 198; outside vocabulary 22; own outside vocabulary and other leaves 11
+  OwnAbc.S07R15Gram.ospU_imported: 252; outside vocabulary 17; own outside vocabulary and other leaves 3
+  OwnAbc.S07R14Level0.constBounds_imported: 90; outside vocabulary 6; own outside vocabulary and other leaves 6
+  OwnAbc.S07R15Gram.meetLat_imported: 75; outside vocabulary 6; own outside vocabulary and other leaves 4
+  OwnAbc.S07R15Gram.botRank_imported: 141; outside vocabulary 50; own outside vocabulary and other leaves 2
+  OwnAbc.S07R15Gram.fibreMono_imported: 72; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.constFibre_imported: 88; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.fibreRank_imported: 128; outside vocabulary 48; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.meetRankLim_imported: 190; outside vocabulary 105; own outside vocabulary and other leaves 55
+OwnAbc.S07R16Upper.matrixBound_3_r16: 403; vocabulary 283; beyond vocabulary 120
+  OwnAbc.S07R14Level0.famQLim_r13: 326; outside vocabulary 57; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.layerCake_imported: 195; outside vocabulary 17; own outside vocabulary and other leaves 9
+  OwnAbc.S07R14Level0.topPair_imported: 198; outside vocabulary 18; own outside vocabulary and other leaves 7
+  OwnAbc.S07R16Upper.jetUpper_r16: 374; outside vocabulary 100; own outside vocabulary and other leaves 7
+  OwnAbc.S07R16Upper.jetConstPi_r16: 351; outside vocabulary 77; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.piOfLat_imported: 146; outside vocabulary 1; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.piPair_imported: 262; outside vocabulary 8; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.shiftPair_imported: 248; outside vocabulary 11; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.piTopBot_imported: 241; outside vocabulary 1; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.constBounds_imported: 90; outside vocabulary 4; own outside vocabulary and other leaves 4
+OwnAbc.S07R16Upper.phi_subLeDist_7_r16: 922; vocabulary 479; beyond vocabulary 443
+  OwnAbc.S07R14Level0.compat_r13: 479; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.famQLim_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.quad_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.scale_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.jetUpper_r16: 374; outside vocabulary 42; own outside vocabulary and other leaves 7
+  OwnAbc.S07R16Upper.jetConstPi_r16: 351; outside vocabulary 20; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.conePairCof_r16: 515; outside vocabulary 44; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.fibLim_r16: 415; outside vocabulary 44; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.coneCSU_r16: 237; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.meetRankLim_imported: 190; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.jetInc_imported: 299; outside vocabulary 37; own outside vocabulary and other leaves 3
+  OwnAbc.S07R14Level0.jetShiftW_imported: 404; outside vocabulary 78; own outside vocabulary and other leaves 3
+  OwnAbc.S07R14Level0.densePairs_r14: 500; outside vocabulary 64; own outside vocabulary and other leaves 22
+  OwnAbc.S07R14Level0.latDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.pairDense_r14: 322; outside vocabulary 5; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.jetSuper_imported: 424; outside vocabulary 180; own outside vocabulary and other leaves 19
+  OwnAbc.S07R14Level0.jetBox_imported: 459; outside vocabulary 193; own outside vocabulary and other leaves 29
+  OwnAbc.S07R14Level0.constJetDist_imported: 265; outside vocabulary 10; own outside vocabulary and other leaves 1
+  OwnAbc.S07R14Level0.denseFin_r13: 190; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.constLim_r15: 488; outside vocabulary 103; own outside vocabulary and other leaves 10
+  OwnAbc.S07R14Level0.truncTo_imported: 226; outside vocabulary 25; own outside vocabulary and other leaves 2
+  OwnAbc.S07R14Level0.intLip_imported: 410; outside vocabulary 5; own outside vocabulary and other leaves 2
+  OwnAbc.S07R14Level0.intPair_imported: 500; outside vocabulary 31; own outside vocabulary and other leaves 3
+  OwnAbc.S07R14Level0.stepConst_imported: 354; outside vocabulary 20; own outside vocabulary and other leaves 2
+  OwnAbc.S07R14Level0.ofLatDist_imported: 488; outside vocabulary 19; own outside vocabulary and other leaves 2
+  OwnAbc.S07R14Level0.fibreOfLat_imported: 342; outside vocabulary 10; own outside vocabulary and other leaves 2
+  OwnAbc.S07R14Level0.evLip_imported: 522; outside vocabulary 51; own outside vocabulary and other leaves 13
+  OwnAbc.S07R14Level0.intForm_imported: 482; outside vocabulary 3; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.genTop_imported: 317; outside vocabulary 5; own outside vocabulary and other leaves 2
+OwnAbc.S07R16Upper.phi_subLeDist_14_r16: 612; vocabulary 487; beyond vocabulary 125
+  OwnAbc.S07R14Level0.compat_r13: 479; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.famQLim_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.quad_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.scale_r13: 326; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R16Upper.jetConstPi_r16: 351; outside vocabulary 20; own outside vocabulary and other leaves 20
+  OwnAbc.S07R16Upper.conePairCof_r16: 515; outside vocabulary 43; own outside vocabulary and other leaves 13
+  OwnAbc.S07R16Upper.fibLim_r16: 415; outside vocabulary 42; own outside vocabulary and other leaves 12
+  OwnAbc.S07R16Upper.coneCSU_r16: 237; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R15Gram.meetRankLim_imported: 190; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R14Level0.constJetDist_imported: 265; outside vocabulary 10; own outside vocabulary and other leaves 5
+  OwnAbc.S07R14Level0.genTop_imported: 317; outside vocabulary 2; own outside vocabulary and other leaves 2
+@SaturatedFamily.matrixBound_138 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 : SaturatedFamily M) {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 →
+    ∀ (z : M.F) (q : ℕ),
+      𝔟.matrixInProof_209 g z q ≤
+        RadialMetricAction.conePairing (L2Filtration.ofLatticeElement (𝔟.fiber (onePointMatrix g))) z * ↑q
+@SaturatedFamily.addBound_426 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} (𝔟 : SaturatedFamily M)
+  {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 →
+    ∀ (q : ℕ) (X : ℕ → M.Sub Unit),
+      𝔟.truncInProof g (q + 1) X ≤
+        FiniteMassSubmoduleSystem.rank (𝔟.fiber (onePointMatrix g) ⊓ X 0) + 𝔟.truncInProof g q fun i => X (i + 1)
+@SaturatedFamily.sumBound_128 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} (𝔟 : SaturatedFamily M)
+  {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 →
+    ∀ (q : ℕ) (X : ℕ → M.Sub Unit),
+      𝔟.truncInProof g q X ≤ ∑ i, FiniteMassSubmoduleSystem.rank (𝔟.fiber (onePointMatrix g) ⊓ X ↑i)
+@SaturatedFamily.sumIdentity_382 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 : SaturatedFamily M) {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 →
+    ∀ (q : ℕ) {X : ℕ → M.Sub Unit},
+      (∀ (i : ℕ), X i = ⊥ ∨ ∀ j ≥ i, X j = ⊤) →
+        𝔟.truncInProof g q X = ∑ i, FiniteMassSubmoduleSystem.rank (𝔟.fiber (onePointMatrix g) ⊓ X ↑i)
+@SaturatedFamily.mulIdentityEq_4 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 : SaturatedFamily M) {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 → FiniteMassSubmoduleSystem.rank (𝔟.fiber (onePointMatrix g)) = 𝔟.rank
+@SaturatedFamily.coordIdentity : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} (𝔟 : SaturatedFamily M)
+  {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 → SubmoduleSystem.Sub.map (coordImpl K 1 0) (𝔟.supportMemIdeal g 1) = 𝔟.fiber (onePointMatrix g)
+@SaturatedFamily.constIdentity : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} (S : M.Sub Unit)
+  {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 → ∀ (q : ℕ), (SaturatedFamily.const S).supportMemIdeal g q = piSubspace fun x => S
+@SaturatedFamily.constIdentity_3 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} (S : M.Sub Unit),
+  (SaturatedFamily.const S).rank = FiniteMassSubmoduleSystem.rank S
+@ComapEqTruncTheory.constIdentity : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 → ∀ (S : M.Sub Unit) (q : ℕ), (SaturatedFamily.const S).supportMemIdeal g q = piSubspace fun x => S
+@ComapEqTruncTheory.coordIdentity : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (𝔟 : SaturatedFamily M) {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 → SubmoduleSystem.Sub.map (coordImpl K 1 0) (𝔟.supportMemIdeal g 1) = 𝔟.fiber (onePointMatrix g)
+@ComapEqTruncTheory.truncLe : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} {m n : ℕ}
+  (t : Matrix (Fin m) (Fin n) K) (S : M.Sub Unit),
+  SubmoduleSystem.Sub.map t (piSubspace fun x => S) ≤ piSubspace fun x => S
+@ComapEqTruncTheory.comapSubmoduleEqMatrix : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  {g : Matrix (Fin 2) (Fin 2) K},
+  g.det ≠ 0 →
+    ∀ {e : ℕ} (A : M.Sub (Fin e)),
+      SubmoduleSystem.Sub.comap (symPowMatrix g e) A = SubmoduleSystem.Sub.map (symPowMatrix g⁻¹ e) A
+@submonoidEnd.tendstoGtMatrix : ∀ {K : Type} [inst : Field K] [inst_1 : Infinite K] {Λ : Frobenius K}
+  {M : FiniteMassSubmoduleSystem K} (ξ η : submonoidEnd Λ M),
+  Filter.Tendsto (fun s => RadialMetricAction.conePairing (ξ.ringHomBound s) (η.ringHomBound s)) Filter.cofinite
+    (nhds (RadialMetricAction.conePairing ξ η))
+@L2Filtration.tendstoGtMatrix_8 : ∀ {L : Type u_1} [inst : CompleteRankLattice L] {L' : Type u_2}
+  [inst_1 : CompleteRankLattice L'] {ι : Type u_3} {l : Filter ι} (f : ι → L →o L')
+  (hvImpl : ∀ (i : ι) (a : L), val ((f i) a) = val a) (ht : ∀ (i : ι), (f i) ⊤ = ⊤),
+  (∀ (S T : L), Filter.Tendsto (fun i => val ((f i) S ⊓ (f i) T)) l (nhds (val (S ⊓ T)))) →
+    ∀ (x y : L2Filtration L),
+      Filter.Tendsto
+        (fun i =>
+          RadialMetricAction.conePairing (L2Filtration.mapRankPreserving (f i) ⋯ ⋯ x)
+            (L2Filtration.mapRankPreserving (f i) ⋯ ⋯ y))
+        l (nhds (RadialMetricAction.conePairing x y))
+@L2Filtration.tendstoGtLam_8 : ∀ {L : Type u_1} [inst : CompleteRankLattice L] {ι : Type u_2} {l : Filter ι}
+  {x : L2Filtration L},
+  (Set.range x.step).Finite →
+    ∀ (χ : ι → L → ℝ),
+      (∀ (i : ι), χ i ⊥ = 0) →
+        (∀ (i : ι), χ i ⊤ = 0) →
+          (∀ (S : L), Filter.Tendsto (fun x => χ x S) l (nhds 0)) →
+            Filter.Tendsto (fun i => ∫ (a : ℝ), χ i (x.step a)) l (nhds 0)
+@submonoidEnd_2.tendstoGt_2 : ∀ {K : Type} [inst : Field K] [inst_1 : Infinite K] {Λ : Frobenius K}
+  {M : FiniteMassSubmoduleSystem K} (x y : submonoidEnd_2 Λ M),
+  Filter.Tendsto (fun s => val (↑x s ⊓ ↑y s)) Filter.cofinite (nhds (val (x ⊓ y)))
+@SaturatedFiltration.tendstoGtMatrix_7 : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K}
+  (c c' : SaturatedFiltration M) [Infinite K],
+  Filter.Tendsto
+    (fun s => RadialMetricAction.conePairing (c.fiber (homogeneousCoords s)) (c'.fiber (homogeneousCoords s)))
+    Filter.cofinite (nhds (c.limUnderCofinite c'))
+@SaturatedFiltration.matrixLimUnderEqEq : ∀ {K : Type} [inst : Field K] {M : FiniteMassSubmoduleSystem K} [Infinite K]
+  (c c' : SaturatedFiltration M), c.limUnderCofinite c' = c.valEq c'
+@RadialMetricAction.matrixLeDist : ∀ {X : Type u_1} [inst : MetricSpace X] [inst_1 : RadialMetricAction X]
+  [IsCompleteCAT0 X] (x y y' : X),
+  RadialMetricAction.conePairing x y - RadialMetricAction.conePairing x y' ≤ RadialMetricAction.radius x * dist y y'
+@RadialMetricAction.matrixLeDist_3 : ∀ {X : Type u_1} [inst : MetricSpace X] [inst_1 : RadialMetricAction X]
+  [IsCompleteCAT0 X] (x x' y y' : X),
+  RadialMetricAction.conePairing x y - RadialMetricAction.conePairing x' y - RadialMetricAction.conePairing x y' +
+      RadialMetricAction.conePairing x' y' ≤
+    dist x x' * dist y y'
+@L2Filtration.matrixIdentity_18 : ∀ {L : Type u_1} [inst : CompleteRankLattice L] {L' : Type u_2}
+  [inst_1 : CompleteRankLattice L'] (f : L →o L') (hvImpl : ∀ (a : L), val (f a) = val a) (ht : f ⊤ = ⊤)
+  (x y : L2Filtration L),
+  RadialMetricAction.conePairing x y ≤
+      RadialMetricAction.conePairing (L2Filtration.mapRankPreserving f hvImpl ht x)
+        (L2Filtration.mapRankPreserving f hvImpl ht y) ∧
+    RadialMetricAction.radius (L2Filtration.mapRankPreserving f hvImpl ht x) = RadialMetricAction.radius x
+@L2Filtration.existsHxStep : ∀ {L : Type u_1} [inst : CompleteRankLattice L] {x : L2Filtration L},
+  (Set.range x.step).Finite → ∃ R, x.LowStepFtopData ↑R
+@L2Filtration.rangeStrictBound : ∀ {L : Type u_1} [inst : CompleteRankLattice L] (x : L2Filtration L) {ε : ℝ},
+  0 < ε → ∃ y R, (Set.range y.step).Finite ∧ y.LowStepFtopData ↑R ∧ dist x y < ε

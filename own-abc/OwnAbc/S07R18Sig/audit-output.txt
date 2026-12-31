@@ -1,0 +1,259 @@
+OwnAbc.S07R18Sig.filt_ext: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.matrixLeMul_6_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.matrixLeMul_5_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.diagLim_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.diagOne_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.existsDiagAct_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.limPairConst_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.limBoxConst_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.limBal_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.limTail_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.rankH_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.tightH_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.limSig_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.existsLimSig_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.lowExtremal_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.lowGram_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.powBoundInProof_176_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.powLeNorm_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.powBoundInProof_565_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.algebraMapEqIsUnit_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R18Sig.matrixLeMul_6_of: closure 674; vocabulary 868; beyond vocabulary 0
+OwnAbc.S07R18Sig.matrixLeMul_5_of: closure 868; vocabulary 868; beyond vocabulary 0
+OwnAbc.S07R18Sig.existsDiagAct_of: closure 199; vocabulary 200; beyond vocabulary 0
+OwnAbc.S07R18Sig.limSig_of: closure 843; vocabulary 843; beyond vocabulary 0
+OwnAbc.S07R18Sig.existsLimSig_of: closure 846; vocabulary 843; beyond vocabulary 3
+OwnAbc.S07R18Sig.lowExtremal_of: closure 672; vocabulary 673; beyond vocabulary 0
+OwnAbc.S07R18Sig.lowGram_of: closure 672; vocabulary 673; beyond vocabulary 0
+OwnAbc.S07R18Sig.powBoundInProof_176_of: closure 672; vocabulary 673; beyond vocabulary 0
+OwnAbc.S07R18Sig.powBoundInProof_565_of: closure 1348; vocabulary 1348; beyond vocabulary 0
+OwnAbc.S07R18Sig.algebraMapEqIsUnit_of: closure 864; vocabulary 864; beyond vocabulary 0
+OwnAbc.S07R18Sig.existsLimSig_of: 846 repository theorems in closure, 843 reached by the statement's vocabulary, 3 beyond the vocabulary: [ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.H₀.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.fromBlocksIdentity.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.sig.eq_1]
+'OwnAbc.S07R18Sig.powBoundInProof_565_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R18Sig.powBoundInProof_565_imp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R18Sig.algebraMapEqIsUnit_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R18Sig.matrixLeMul_5_imp: closure 987; vocabulary 868; beyond vocabulary 119
+OwnAbc.S07R18Sig.existsDiagAct_imp: closure 536; vocabulary 200; beyond vocabulary 336
+OwnAbc.S07R18Sig.existsLimSig_imp: closure 1624; vocabulary 843; beyond vocabulary 781
+OwnAbc.S07R18Sig.powBoundInProof_176_imp: closure 2235; vocabulary 672; beyond vocabulary 1563
+OwnAbc.S07R18Sig.powBoundInProof_565_imp: closure 3940; vocabulary 843; beyond vocabulary 3097
+OwnAbc.S07R18Sig.powBoundInProof_565_imp_all: closure 3941; vocabulary 843; beyond vocabulary 3098
+OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp: closure 4234; vocabulary 667; beyond vocabulary 3567
+OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: closure 4236; vocabulary 667; beyond vocabulary 3569
+OwnAbc.S07R18Sig.matrixLeMul_5_imp: 987; minus ∪ leaves: 244
+  ArithmeticProofFramework.ResidueGeometry.SublatticeMemMemIsComplData.lamEqFinrankIdentity: 522 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.matrixNonpos_7: 600 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.SublatticeMemMemIsComplData.matrixBound_211: 542 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.SublatticeMemMemIsComplData.matrixBound_140: 533 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.IsometryEquivCondition.cMembership_2: 71 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.elimNeZero: 265 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.isAlgClosedUnusedSectionVarsEq: 532 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.rangeEqEq: 697 (own outside other leaves: 43)
+  ArithmeticProofFramework.ResidueGeometry.matrixBound_99: 526 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.filterUpwardsGt: 487 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.subgroupZModGt: 274 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.addEqRange,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.existsComputableEffectiveCase,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.matrixEqRange_2,
+ ArithmeticProofFramework.BinaryForms.CeilAddLeCeilSubIntCastTheory.StepCondition_6.matrixEqRange_8,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.ackMembership,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.mul,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.FamDegNatDegreeTruncData.pow,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.aEqB_9,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.addBound_21,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqA_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleEqBot_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_24,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleIdentity_36,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.comapSubmoduleInfCommEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eIdentity_2,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.eqZeroOrPosSubsingletonLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffApp,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.iffKeyInf,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mkEqZeroBotLe,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.mulIdentity_126,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeBound_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLeOne,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.natDegreeLtE,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.oneIdentity_11,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.powLeAdd_10,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.prodNeZero,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.subInfBotEq,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.sumIdentity_140,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.sumIdentity_34,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.sumLeB_2,
+ ArithmeticProofFramework.BinaryForms.Data.aIdentityFamEq,
+ ArithmeticProofFramework.BinaryForms.Data.addEqMatrixZMod,
+ ArithmeticProofFramework.BinaryForms.Data.addEqSum_2,
+ ArithmeticProofFramework.BinaryForms.Data.addIdentity_271,
+ ArithmeticProofFramework.BinaryForms.Data.antitoneGtIsSaturated,
+ ArithmeticProofFramework.BinaryForms.Data.botIdentity_3,
+ ArithmeticProofFramework.BinaryForms.Data.comapSubmoduleIdentity_11,
+ ArithmeticProofFramework.BinaryForms.Data.comapSubmoduleIdentity_5,
+ ArithmeticProofFramework.BinaryForms.Data.famInProof_28,
+ ArithmeticProofFramework.BinaryForms.Data.famLe,
+ ArithmeticProofFramework.BinaryForms.Data.iocEqIsSaturated,
+ ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqConst_3,
+ ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqConst_4,
+ ArithmeticProofFramework.BinaryForms.Data.isSaturatedEqMatrixZMod,
+ ArithmeticProofFramework.BinaryForms.Data.isSaturated_2,
+ ArithmeticProofFramework.BinaryForms.Data.isSaturated_3,
+ ArithmeticProofFramework.BinaryForms.Data.leRflMonotoneLe,
+ ArithmeticProofFramework.BinaryForms.Data.ltOrGeLeTopLe,
+ ArithmeticProofFramework.BinaryForms.Data.matrixZMod.eq_1,
+ ArithmeticProofFramework.BinaryForms.Data.matrixZModIdentity_5,
+ ArithmeticProofFramework.BinaryForms.Data.monotoneGt_2,
+ ArithmeticProofFramework.BinaryForms.Data.monotoneInProof_18,
+ ArithmeticProofFramework.BinaryForms.Data.rangeGtIsSaturated,
+ ArithmeticProofFramework.BinaryForms.Data.saturatedHullFamily.eq_1,
+ ArithmeticProofFramework.BinaryForms.Data.sectionCoeffCountAt.eq_1,
+ ArithmeticProofFramework.BinaryForms.Data.submoduleSystemSub_25,
+ ArithmeticProofFramework.BinaryForms.Data.topIdentity_5,
+ ArithmeticProofFramework.BinaryForms.DetFinTwoValSuccTheory.aIdentity_22,
+ ArithmeticProofFramework.BinaryForms.DetFinTwoValSuccTheory.addBound_175]
+OwnAbc.S07R18Sig.existsDiagAct_imp: 536; minus ∪ leaves: 0
+  ArithmeticProofFramework.ResidueGeometry.existsSubGtCls: 486 (own outside other leaves: 147)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.subEqApp: 354 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.toRingHomEqAlgebraMap: 349 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.eNNRealLeMetric: 339 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.limIdentity_11: 365 (own outside other leaves: 20)
+  ArithmeticProofFramework.ResidueGeometry.valuationPrimes.const: 230 (own outside other leaves: 5)
+  main-only sample: []
+OwnAbc.S07R18Sig.existsLimSig_imp: 1624; minus ∪ leaves: 148
+  ArithmeticProofFramework.ResidueGeometry.tendstoGtMatrix_25: 1338 (own outside other leaves: 747)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.valuationPrimesEqLim: 661 (own outside other leaves: 57)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.tendstoGtLim: 346 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.tendstoGtLam: 349 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.tendstoGtDist: 349 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.tendstoGtLim_2: 344 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.limIdentity: 580 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.limIdentity_7: 355 (own outside other leaves: 5)
+  ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_6: 235 (own outside other leaves: 6)
+  ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.srcEqLim: 353 (own outside other leaves: 8)
+  ArithmeticProofFramework.ResidueGeometry.valuationPrimes.valuationToNNRealCoe: 228 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.valuationPrimes.box: 460 (own outside other leaves: 1)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.elimNeZero: 265 (own outside other leaves: 20)
+  ArithmeticProofFramework.ResidueGeometry.IsometryPerfectRingTheory.iffDistDistIdentity: 259 (own outside other leaves: 12)
+  main-only sample: [ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.appISupCongr,
+ ArithmeticProofFramework.BinaryForms.ComapEqTruncTheory.appIdentity_7,
+ ArithmeticProofFramework.BinaryForms.Data.generatedSections.eq_1,
+ ArithmeticProofFramework.BinaryForms.Data.sections.eq_1,
+ ArithmeticProofFramework.BinaryForms.GradedFamily.IsSaturated.hom,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.appIdentity_5,
+ ArithmeticProofFramework.BinaryForms.SaturatedFamily.fiber.eq_1,
+ ArithmeticProofFramework.BinaryForms.SubSatTheory.appIdentity_35,
+ ArithmeticProofFramework.BinaryForms.appData,
+ ArithmeticProofFramework.BinaryForms.appData_2,
+ ArithmeticProofFramework.BinaryForms.appISupCongr,
+ ArithmeticProofFramework.BinaryForms.piSubspace.eq_1,
+ ArithmeticProofFramework.CompleteRankLattice.infLtAdd,
+ ArithmeticProofFramework.CompleteRankLattice.supStrictBound,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAppCondition.appIdentity_17,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.SubAppCondition.appIdentity_7,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneIdentity,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneIdentity_2,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneIdentity_6,
+ ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneIff,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.distIdentity_19,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.fEqVolume,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.integrableEqStep,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.integrableGtStep,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.integrableGtStep_2,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.leAntisymmMonoEq,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.matrixIdentity_18,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.measureIdentity_47,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.measureIff,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.negIdentity,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.negIdentityIntegralMapEq,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.sEqStep,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.stepIdentity_3,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.tendstoGtStep,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.tendstoGtStep_3,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.tendstoGtStep_7,
+ ArithmeticProofFramework.L2Filtration.InfEqLeftStepTheory.uLeV_2,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.constSmul,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.constSmulConst,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.eq_1,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.iffStepAddComm,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.matrixNonpos,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.sEqStep,
+ ArithmeticProofFramework.L2Filtration.IsOpposite.symm,
+ ArithmeticProofFramework.L2Filtration.PairingsCancelAt.symm,
+ ArithmeticProofFramework.L2Filtration.PairingsCancelOnSteps.symm,
+ ArithmeticProofFramework.L2Filtration.distIdentityEq,
+ ArithmeticProofFramework.L2Filtration.distIdentity_50,
+ ArithmeticProofFramework.L2Filtration.lipschitzWithInProof,
+ ArithmeticProofFramework.L2Filtration.lipschitzWithMatrixEq,
+ ArithmeticProofFramework.L2Filtration.matrixIdentity_18,
+ ArithmeticProofFramework.L2Filtration.measurableSndEq,
+ ArithmeticProofFramework.L2Filtration.measureIdentity_9,
+ ArithmeticProofFramework.L2Filtration.rangeStepEq_2,
+ ArithmeticProofFramework.L2Filtration.stepIdentityApplyIteEq_2,
+ ArithmeticProofFramework.RadialMetricAction.boxMidEq,
+ ArithmeticProofFramework.RadialMetricAction.continuousGtMatrix,
+ ArithmeticProofFramework.RadialMetricAction.iffDistEqZeroDistIdentity,
+ ArithmeticProofFramework.RadialMetricAction.matrixBound,
+ ArithmeticProofFramework.RadialMetricAction.matrixIdentitySmul]
+OwnAbc.S07R18Sig.powBoundInProof_176_imp: 2235; minus ∪ leaves: 2
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: 1163 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_4: 665 (own outside other leaves: 9)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixIdentity_274: 492 (own outside other leaves: 3)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqPow_2: 625 (own outside other leaves: 3)
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 1614 (own outside other leaves: 35)
+  ArithmeticProofFramework.ResidueGeometry.matrixLePow_8: 1963 (own outside other leaves: 13)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powIdentity_130: 669 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.matrixEqPow_15: 626 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.redIdentity_5: 1515 (own outside other leaves: 47)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.filterUpwardsIsAlgClosedEq: 477 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.aevalIdentity_4.eq_1,
+ ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.powEqAevalIdentity]
+OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp: 4234; minus ∪ leaves: 11
+  ArithmeticProofFramework.ResidueGeometry.powBoundInProof_565: 3940 (own outside other leaves: 1202)
+  ArithmeticProofFramework.ResidueGeometry.logBound_8: 573 (own outside other leaves: 7)
+  ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: 1457 (own outside other leaves: 110)
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: 1163 (own outside other leaves: 0)
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 2715 (own outside other leaves: 19)
+  ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 1365 (own outside other leaves: 80)
+  ArithmeticProofFramework.ResidueGeometry.leAntisymmSqLeSq: 2003 (own outside other leaves: 44)
+  ArithmeticProofFramework.ResidueGeometry.ArithmeticCondition_19.comapAlgebraMap_2: 631 (own outside other leaves: 2)
+  ArithmeticProofFramework.ResidueGeometry.matrixBound_16: 1149 (own outside other leaves: 0)
+  main-only sample: [ArithmeticProofFramework.ResidueGeometry.ContTwoTheory.valueNeZero_90,
+ ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.finrankBoundEqSetoid,
+ ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.finrankBoundIdentity_9,
+ ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.iffSetoidMatrix,
+ ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.matrixIdentitySetoidLe,
+ ArithmeticProofFramework.ResidueGeometry.PointHyperplaneModel.nullCondition_7,
+ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.congr,
+ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.finrankBound,
+ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.setoidInProof,
+ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.trans,
+ ArithmeticProofFramework.ResidueGeometry.finsuppLcomapDomain.eq_1]
+against ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54] (3153):
+  OwnAbc.S07R18Sig.matrixLeMul_5_imp: 987; outside: 30
+  OwnAbc.S07R18Sig.existsDiagAct_imp: 536; outside: 238
+  OwnAbc.S07R18Sig.existsLimSig_imp: 1624; outside: 225
+  OwnAbc.S07R18Sig.powBoundInProof_176_imp: 2235; outside: 595
+  OwnAbc.S07R18Sig.powBoundInProof_565_imp_all: 3941; outside: 788
+  OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 4236; outside: 1083
+  ArithmeticProofFramework.ResidueGeometry.tendstoGtMatrix_25: 1338; outside: 148
+  ArithmeticProofFramework.ResidueGeometry.existsSubGtCls: 486; outside: 198
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.subEqApp: 354; outside: 82
+  ArithmeticProofFramework.ResidueGeometry.LieFinrankCondition.valuationPrimesEqLim: 661; outside: 110
+  ArithmeticProofFramework.ResidueGeometry.existsZModFix: 1163; outside: 503
+  ArithmeticProofFramework.ResidueGeometry.matrixLePow_8: 1963; outside: 513
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 1614; outside: 65
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_4: 665; outside: 14
+  ArithmeticProofFramework.ResidueGeometry.SublatticeMemMemIsComplData.lamEqFinrankIdentity: 522; outside: 1
+  ArithmeticProofFramework.ResidueGeometry.logBound_8: 573; outside: 255
+  ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: 1457; outside: 680
+  ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: 2715; outside: 646
+  ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: 1365; outside: 623
+  ArithmeticProofFramework.ResidueGeometry.leAntisymmSqLeSq: 2003; outside: 76
+
+real	8m53.742s
+user	8m29.250s
+sys	0m6.184s

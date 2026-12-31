@@ -6,3 +6,5 @@
 'Step6Map.Own.globalDefect_eq_zero_of_leftInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Step6Map.Own.globalDefect_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Step6Map.Own.schmidt_law_own' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step6Map.Own.exists_addMonoidHom_of_noFreeGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step6Map.Own.exists_invariant_solution' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,358 @@
+OwnAbc.S07R19Part.logBound_8_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.filt_ext: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.zornMin: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.existsPreorderLift_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.existsChainIsChain_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.subIdentity_55_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.existsNullCondition_5_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.appBound_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.existsNullCondition_3_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.smulEqLowGt_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.fdA: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.existsWittVectorTruncate_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R19Part.logBound_8_of: closure 265; vocabulary 266; beyond vocabulary 0 []
+OwnAbc.S07R19Part.existsPreorderLift_of: closure 402; vocabulary 403; beyond vocabulary 0 []
+OwnAbc.S07R19Part.existsChainIsChain_of: closure 403; vocabulary 403; beyond vocabulary 0 []
+OwnAbc.S07R19Part.subIdentity_55_of: closure 67; vocabulary 68; beyond vocabulary 0 []
+OwnAbc.S07R19Part.existsNullCondition_5_of: closure 601; vocabulary 601; beyond vocabulary 0 []
+OwnAbc.S07R19Part.appBound_of: closure 858; vocabulary 859; beyond vocabulary 0 []
+OwnAbc.S07R19Part.existsNullCondition_3_of: closure 688; vocabulary 688; beyond vocabulary 0 []
+OwnAbc.S07R19Part.smulEqLowGt_of: closure 498; vocabulary 498; beyond vocabulary 0 []
+OwnAbc.S07R19Part.fdA: closure 0; vocabulary 0; beyond vocabulary 0 []
+OwnAbc.S07R19Part.existsWittVectorTruncate_of: closure 498; vocabulary 498; beyond vocabulary 0 []
+'OwnAbc.S07R19Part.logBound_8_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R19Part.existsNullCondition_5_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R19Part.appBound_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R19Part.existsNullCondition_3_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19' depends on axioms: [propext, Classical.choice, Quot.sound]
+ArithmeticProofFramework.ResidueGeometry.logBound_8: closure 573; vocabulary 259; beyond vocabulary 314
+OwnAbc.S07R19Part.logBound_8_imp: closure 572; vocabulary 259; beyond vocabulary 313
+OwnAbc.S07R19Part.logBound_8_imp_all: closure 572; vocabulary 259; beyond vocabulary 313
+ArithmeticProofFramework.ResidueGeometry.existsNullCondition_5: closure 1457; vocabulary 601; beyond vocabulary 856
+OwnAbc.S07R19Part.existsNullCondition_5_imp: closure 1456; vocabulary 601; beyond vocabulary 855
+OwnAbc.S07R19Part.existsNullCondition_5_imp_all: closure 1456; vocabulary 601; beyond vocabulary 855
+ArithmeticProofFramework.ResidueGeometry.ZModTailDistSigData.appBound: closure 2715; vocabulary 755; beyond vocabulary 1960
+OwnAbc.S07R19Part.appBound_imp: closure 2709; vocabulary 755; beyond vocabulary 1954
+ArithmeticProofFramework.ResidueGeometry.SubDegLowFlagData.existsNullCondition_3: closure 1365; vocabulary 407; beyond vocabulary 958
+OwnAbc.S07R19Part.existsNullCondition_3_imp: closure 1363; vocabulary 407; beyond vocabulary 956
+OwnAbc.S07R19Part.existsNullCondition_3_imp_all: closure 1363; vocabulary 407; beyond vocabulary 956
+ArithmeticProofFramework.ResidueGeometry.algebraMapEqIsUnit: closure 4235; vocabulary 667; beyond vocabulary 3568
+OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp: closure 4234; vocabulary 667; beyond vocabulary 3567
+OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: closure 4236; vocabulary 667; beyond vocabulary 3569
+OwnAbc.S07R19Part.algebraMapEqIsUnit_imp19: closure 4234; vocabulary 667; beyond vocabulary 3567
+OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: closure 4236; vocabulary 667; beyond vocabulary 3569
+core ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54]: 3153
+  OwnAbc.S07R19Part.logBound_8_imp_all: closure 572; outside core 254
+  OwnAbc.S07R19Part.existsNullCondition_5_imp_all: closure 1456; outside core 679
+  OwnAbc.S07R19Part.appBound_imp: closure 2709; outside core 640
+  OwnAbc.S07R19Part.existsNullCondition_3_imp_all: closure 1363; outside core 621
+  OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: closure 4236; outside core 1083
+  OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: closure 4236; outside core 1083
+  union outside core 1083; shared by ≥ 2: 1083; in all: 227
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.existsNullCondition_5_imp_all: 234
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.appBound_imp: 229
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 228
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 254
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 254
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R19Part.appBound_imp: 539
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 541
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 679
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 679
+  ∩ OwnAbc.S07R19Part.appBound_imp / OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 540
+  ∩ OwnAbc.S07R19Part.appBound_imp / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 640
+  ∩ OwnAbc.S07R19Part.appBound_imp / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 640
+  ∩ OwnAbc.S07R19Part.existsNullCondition_3_imp_all / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 621
+  ∩ OwnAbc.S07R19Part.existsNullCondition_3_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 621
+  ∩ OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 1083
+  own OwnAbc.S07R19Part.logBound_8_imp_all: 0
+  own OwnAbc.S07R19Part.existsNullCondition_5_imp_all: 0
+  own OwnAbc.S07R19Part.appBound_imp: 0
+  own OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 0
+  own OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 0
+  own OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 0
+core ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54, ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub, ArithmeticProofFramework.ResidueGeometry.existsSubGtCls]: 3655
+  OwnAbc.S07R19Part.logBound_8_imp_all: closure 572; outside core 27
+  OwnAbc.S07R19Part.existsNullCondition_5_imp_all: closure 1456; outside core 177
+  OwnAbc.S07R19Part.appBound_imp: closure 2709; outside core 139
+  OwnAbc.S07R19Part.existsNullCondition_3_imp_all: closure 1363; outside core 120
+  OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: closure 4236; outside core 581
+  OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: closure 4236; outside core 581
+  union outside core 581; shared by ≥ 2: 581; in all: 1
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.existsNullCondition_5_imp_all: 7
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.appBound_imp: 3
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 2
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 27
+  ∩ OwnAbc.S07R19Part.logBound_8_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 27
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R19Part.appBound_imp: 38
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 40
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 177
+  ∩ OwnAbc.S07R19Part.existsNullCondition_5_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 177
+  ∩ OwnAbc.S07R19Part.appBound_imp / OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 39
+  ∩ OwnAbc.S07R19Part.appBound_imp / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 139
+  ∩ OwnAbc.S07R19Part.appBound_imp / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 139
+  ∩ OwnAbc.S07R19Part.existsNullCondition_3_imp_all / OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 120
+  ∩ OwnAbc.S07R19Part.existsNullCondition_3_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 120
+  ∩ OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all / OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 581
+  own OwnAbc.S07R19Part.logBound_8_imp_all: 0
+  own OwnAbc.S07R19Part.existsNullCondition_5_imp_all: 0
+  own OwnAbc.S07R19Part.appBound_imp: 0
+  own OwnAbc.S07R19Part.existsNullCondition_3_imp_all: 0
+  own OwnAbc.S07R18Sig.algebraMapEqIsUnit_imp_all: 0
+  own OwnAbc.S07R19Part.algebraMapEqIsUnit_imp_all19: 0
+core ∪[ArithmeticProofFramework.ResidueGeometry.tendstoGtValuationBound, ArithmeticProofFramework.BinaryForms.OnePointHzTheory.existsSubmonoidEndSub, ArithmeticProofFramework.ResidueGeometry.matrixBound_54, ArithmeticProofFramework.FiniteMassSubmoduleSystem.existsSub, ArithmeticProofFramework.ResidueGeometry.existsSubGtCls]: 3655
+  ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity: closure 364; outside core 10
+  ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5: closure 353; outside core 6
+  ArithmeticProofFramework.ResidueGeometry.tendstoGt_37: closure 786; outside core 23
+  ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap: closure 169; outside core 45
+  ArithmeticProofFramework.ResidueGeometry.appSub_5: closure 71; outside core 1
+  ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: closure 678; outside core 48
+  ArithmeticProofFramework.ResidueGeometry.fixFix: closure 607; outside core 16
+  ArithmeticProofFramework.ResidueGeometry.topDistIdentity: closure 575; outside core 24
+  ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: closure 608; outside core 21
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: closure 1596; outside core 22
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: closure 599; outside core 27
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: closure 1614; outside core 58
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: closure 664; outside core 13
+  ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: closure 614; outside core 9
+  ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: closure 550; outside core 36
+  ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: closure 119; outside core 2
+  ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: closure 782; outside core 79
+  ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: closure 745; outside core 72
+  ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: closure 790; outside core 70
+  ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: closure 810; outside core 79
+  ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: closure 271; outside core 2
+  union outside core 313; shared by ≥ 2: 102; in all: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.tendstoGt_37: 3
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.appSub_5: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.fixFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.tendstoGt_37: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.appSub_5: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.fixFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.appSub_5: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.fixFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.tendstoGt_37 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.appSub_5: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 5
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.fixFix: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.fixFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.appSub_5 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.fixFix: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 10
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.eqvEqUniv / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 2
+  ∩ ArithmeticProofFramework.ResidueGeometry.fixFix / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 24
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 24
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 20
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 20
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 20
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 24
+  ∩ ArithmeticProofFramework.ResidueGeometry.topDistIdentity / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 1
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 27
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 21
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 20
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 20
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 24
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 3
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 6
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 22
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 21
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 21
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 25
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 3
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3 / ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3 / ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 36
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 35
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 67
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 67
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3 / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 67
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3 / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 67
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 67
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof / ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 68
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  ∩ ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound / ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 0
+  own ArithmeticProofFramework.ResidueGeometry.BiInfCongrLeRecTheory.isCoprimeIdentity: 7
+  own ArithmeticProofFramework.ResidueGeometry.UltrafilterExtSrcClsData.limIdentity_5: 3
+  own ArithmeticProofFramework.ResidueGeometry.tendstoGt_37: 20
+  own ArithmeticProofFramework.FiniteMassSubmoduleSystem.toRingHomEqAlgebraMap: 40
+  own ArithmeticProofFramework.ResidueGeometry.appSub_5: 1
+  own ArithmeticProofFramework.ResidueGeometry.eqvEqUniv: 32
+  own ArithmeticProofFramework.ResidueGeometry.fixFix: 13
+  own ArithmeticProofFramework.ResidueGeometry.topDistIdentity: 0
+  own ArithmeticProofFramework.ResidueGeometry.ZModSubAppLeComapData.NullCondition.topBoxCondition: 11
+  own ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.outPrimeEq_2: 22
+  own ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqMatrix: 0
+  own ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixBound_34: 23
+  own ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.matrixNonpos_3: 9
+  own ArithmeticProofFramework.ResidueGeometry.PerfectRingInfiniteTheory.valuationSubringEqZero_3: 3
+  own ArithmeticProofFramework.ResidueGeometry.Top.toLinearMapIdentity_3: 0
+  own ArithmeticProofFramework.ResidueGeometry.Top.filterEqIdealInclusion: 1
+  own ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.matrixEqLinearMap_3: 11
+  own ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.hyperfilterLowSignIdentityEq: 4
+  own ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.topInProof: 2
+  own ArithmeticProofFramework.ResidueGeometry.Top.TowerConstantsImpl.comapBound: 7
+  own ArithmeticProofFramework.ResidueGeometry.Top.eqOrNeFix: 2
+real	7m46.682s
+user	7m49.572s
+sys	0m2.137s

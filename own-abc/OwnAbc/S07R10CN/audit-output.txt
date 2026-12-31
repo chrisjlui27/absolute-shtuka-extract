@@ -1,0 +1,208 @@
+OwnAbc.S07R10CN.truncTendsto_of: 136 repository theorems in closure, 136 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.truncDisc_fin_of: 43 repository theorems in closure, 43 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.denseFin_of: 141 repository theorems in closure, 141 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.dilate_fin_of: 36 repository theorems in closure, 36 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.mom_symm_of: 114 repository theorems in closure, 114 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.mom_eq_of: 126 repository theorems in closure, 126 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.mom_tendsto_of: 126 repository theorems in closure, 126 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.tPoint_sq_of: 143 repository theorems in closure, 143 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.tPoint_pair_of: 143 repository theorems in closure, 143 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.tPoint_superFin_of: 76 repository theorems in closure, 76 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.tPoint_tendsto_of: 143 repository theorems in closure, 143 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.tPoint_super_of: 143 repository theorems in closure, 143 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.cn_of: 143 repository theorems in closure, 143 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.infMod_of: 0 repository theorems in closure, 0 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.degSuper_of: 58 repository theorems in closure, 58 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.degBot_of: 58 repository theorems in closure, 58 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.superFin_of: 72 repository theorems in closure, 72 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.subLeGen_r10_of: 492 repository theorems in closure, 492 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.subLeGen_r9_of: 488 repository theorems in closure, 488 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.quad_of: 235 repository theorems in closure, 235 reached by the statement's vocabulary, 0 beyond the vocabulary: []
+OwnAbc.S07R10CN.truncTendsto_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.truncDisc_fin_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.denseFin_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.dilate_fin_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.mom_symm_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.mom_eq_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.mom_tendsto_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.tPoint_sq_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.tPoint_pair_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.tPoint_superFin_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.tPoint_tendsto_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.tPoint_super_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.cn_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.infMod_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.degSuper_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.degBot_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.superFin_of: release theorems cited directly 0: []
+OwnAbc.S07R10CN.subLeGen_r10_of: release theorems cited directly 0: []
+'OwnAbc.S07R10CN.cn_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R10CN.superFin_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R10CN.denseFin_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R10CN.subLeGen_r10_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R10CN.subLeGen_r10_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+OwnAbc.S07R10CN.cn_of: closure 143; vocabulary 143; beyond vocabulary 0
+OwnAbc.S07R10CN.superFin_of: closure 72; vocabulary 72; beyond vocabulary 0
+OwnAbc.S07R10CN.subLeGen_r10_of: closure 492; vocabulary 492; beyond vocabulary 0
+ArithmeticProofFramework.L2Filtration.measureIntegrableBound: closure 174; vocabulary 66; beyond vocabulary 108
+OwnAbc.S07R10CN.superFin_r10: closure 170; vocabulary 66; beyond vocabulary 104
+OwnAbc.S07R10CN.cn_release: closure 328; vocabulary 114; beyond vocabulary 214
+OwnAbc.S07R10CN.cn_r10a: closure 290; vocabulary 114; beyond vocabulary 176
+OwnAbc.S07R10CN.cn_r10b: closure 286; vocabulary 114; beyond vocabulary 172
+OwnAbc.S07R10CN.cn_r10: closure 296; vocabulary 114; beyond vocabulary 182
+ArithmeticProofFramework.L2Filtration.dense_finiteRange: closure 153; vocabulary 114; beyond vocabulary 39
+OwnAbc.S07R10CN.denseFin_r10: closure 176; vocabulary 114; beyond vocabulary 62
+ArithmeticProofFramework.RadialMetricAction.matrixLeDist_3: closure 18; vocabulary 0; beyond vocabulary 18
+OwnAbc.S07R10CN.quad_imported: closure 406; vocabulary 235; beyond vocabulary 171
+OwnAbc.S07R10CN.quad_r9: closure 398; vocabulary 235; beyond vocabulary 163
+OwnAbc.S07R10CN.quad_r10: closure 364; vocabulary 235; beyond vocabulary 129
+ArithmeticProofFramework.BinaryForms.BiSupAddNonemptyIoiTheory.subLeGen: closure 824; vocabulary 479; beyond vocabulary 345
+OwnAbc.S07R10CN.subLeGen_r9_deep: closure 746; vocabulary 479; beyond vocabulary 267
+OwnAbc.S07R10CN.subLeGen_r10a: closure 713; vocabulary 479; beyond vocabulary 234
+OwnAbc.S07R10CN.subLeGen_r10_deep: closure 705; vocabulary 479; beyond vocabulary 226
+against ∪[OwnAbc.S07R10CN.voc_phiCone] (479):
+  ArithmeticProofFramework.L2Filtration.IntegralMapAemeasurableTheory.iccHaveI: 318; outside: 144
+  OwnAbc.S07R10CN.jetCN_imported: 387; outside: 154
+  OwnAbc.S07R10CN.cn_release: 328; outside: 154
+  OwnAbc.S07R10CN.jetCN_r10a: 349; outside: 121
+  OwnAbc.S07R10CN.cn_r10a: 290; outside: 121
+  OwnAbc.S07R10CN.jetCN_r10b: 345; outside: 117
+  OwnAbc.S07R10CN.jetCN_r10: 355; outside: 127
+  OwnAbc.S07R10CN.cn_r10: 296; outside: 127
+  OwnAbc.S07R10CN.quad_imported: 406; outside: 162
+  OwnAbc.S07R10CN.quad_r9: 398; outside: 154
+  OwnAbc.S07R10CN.quad_r10: 364; outside: 127
+  ArithmeticProofFramework.L2Filtration.measureIntegrableBound: 174; outside: 79
+  OwnAbc.S07R10CN.superFin_r10: 170; outside: 75
+  OwnAbc.S07R10CN.subLeGen_deep: 800; outside: 321
+  OwnAbc.S07R10CN.subLeGen_r9_deep: 746; outside: 267
+  OwnAbc.S07R10CN.subLeGen_r10a: 713; outside: 234
+  OwnAbc.S07R10CN.subLeGen_r10_deep: 705; outside: 226
+against ∪[OwnAbc.S07R10CN.voc_phiCone] (479):
+  OwnAbc.S07R10CN.momDist_imported: 124; outside: 0
+  OwnAbc.S07R10CN.momZero_imported: 97; outside: 0
+  OwnAbc.S07R10CN.momDil_imported: 95; outside: 0
+  OwnAbc.S07R10CN.momConv_imported: 129; outside: 42
+  OwnAbc.S07R10CN.momConvSq_imported: 130; outside: 43
+  OwnAbc.S07R10CN.convComm_imported: 38; outside: 11
+  OwnAbc.S07R10CN.superFin_imported: 174; outside: 79
+  OwnAbc.S07R10CN.denseFin_imported: 153; outside: 23
+  OwnAbc.S07R10CN.denseFin_r10: 176; outside: 33
+  OwnAbc.S07R10CN.distMaxL_imported: 166; outside: 24
+  OwnAbc.S07R10CN.sqIntL_imported: 57; outside: 0
+  OwnAbc.S07R10CN.discDist_imported: 154; outside: 16
+  OwnAbc.S07R10CN.degForm_imported: 113; outside: 18
+  OwnAbc.S07R10CN.stepForm_imported: 110; outside: 17
+  OwnAbc.S07R10CN.degBound_imported: 84; outside: 58
+OwnAbc.S07R10CN.jetCN_r10: 355; vocabulary 173; beyond vocabulary 182
+  OwnAbc.S07R10CN.momDist_imported: 124; outside vocabulary 10; own outside vocabulary and other leaves 1
+  OwnAbc.S07R10CN.momZero_imported: 97; outside vocabulary 44; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.momDil_imported: 95; outside vocabulary 42; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.momConv_imported: 129; outside vocabulary 62; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.momConvSq_imported: 130; outside vocabulary 63; own outside vocabulary and other leaves 3
+  OwnAbc.S07R10CN.convComm_imported: 38; outside vocabulary 21; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.degForm_imported: 113; outside vocabulary 45; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.stepForm_imported: 110; outside vocabulary 44; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.degBound_imported: 84; outside vocabulary 68; own outside vocabulary and other leaves 34
+  OwnAbc.S07R10CN.distMaxL_imported: 166; outside vocabulary 52; own outside vocabulary and other leaves 10
+  OwnAbc.S07R10CN.sqIntL_imported: 57; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.discDist_imported: 154; outside vocabulary 40; own outside vocabulary and other leaves 9
+OwnAbc.S07R10CN.subLeGen_r10_deep: 705; vocabulary 479; beyond vocabulary 226
+  OwnAbc.S07R10CN.pullFin_imported: 178; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.pullFib_imported: 175; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.pullJetLe_imported: 162; outside vocabulary 35; own outside vocabulary and other leaves 4
+  OwnAbc.S07R10CN.pullLen_imported: 80; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.lenSum_imported: 3; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R10CN.pullRank_imported: 128; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.pullSplit_imported: 79; outside vocabulary 2; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.pairStep_imported: 269; outside vocabulary 30; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.jetStepInt_imported: 288; outside vocabulary 30; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.chartSat_imported: 43; outside vocabulary 26; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.chartRkPieces_imported: 99; outside vocabulary 18; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.stdTrunc_imported: 76; outside vocabulary 5; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.stdMono_imported: 96; outside vocabulary 3; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.supVal_imported: 70; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.kerSplit_imported: 102; outside vocabulary 7; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.satDiv_imported: 17; outside vocabulary 4; own outside vocabulary and other leaves 4
+  OwnAbc.S07R10CN.hilbSlope_imported: 127; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.stdMulInto_imported: 99; outside vocabulary 6; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.mapLeIff_imported: 69; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.eqOfLeRank_imported: 68; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.truncNullity_imported: 68; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.projFormula_imported: 1; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.comapMono_imported: 69; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.truncPi_imported: 73; outside vocabulary 3; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.shiftPi_imported: 72; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R10CN.mulRank_imported: 88; outside vocabulary 3; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.rankZero_imported: 69; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.distMaxL_imported: 166; outside vocabulary 24; own outside vocabulary and other leaves 10
+  OwnAbc.S07R10CN.sqIntL_imported: 57; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.momDist_imported: 124; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.momZero_imported: 97; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.momDil_imported: 95; outside vocabulary 0; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.momConv_imported: 129; outside vocabulary 42; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.momConvSq_imported: 130; outside vocabulary 43; own outside vocabulary and other leaves 3
+  OwnAbc.S07R10CN.convComm_imported: 38; outside vocabulary 11; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.degForm_imported: 113; outside vocabulary 18; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.stepForm_imported: 110; outside vocabulary 17; own outside vocabulary and other leaves 1
+  OwnAbc.S07R10CN.degBound_imported: 84; outside vocabulary 58; own outside vocabulary and other leaves 34
+  OwnAbc.S07R10CN.discDist_imported: 154; outside vocabulary 16; own outside vocabulary and other leaves 9
+  OwnAbc.S07R10CN.scale_imported: 270; outside vocabulary 13; own outside vocabulary and other leaves 8
+  OwnAbc.S07R10CN.oneStepPair_imported: 252; outside vocabulary 15; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.jetMono_imported: 72; outside vocabulary 1; own outside vocabulary and other leaves 1
+  OwnAbc.S07R10CN.meetLe_imported: 73; outside vocabulary 2; own outside vocabulary and other leaves 2
+  OwnAbc.S07R10CN.toZeroDet_imported: 2; outside vocabulary 2; own outside vocabulary and other leaves 0
+  OwnAbc.S07R10CN.genLattice_imported: 319; outside vocabulary 2; own outside vocabulary and other leaves 2
+OwnAbc.S07R10CN.jetCN_imported minus ∪[OwnAbc.S07R10CN.voc_phiCone, OwnAbc.S07R10CN.jetCN_r10]: 53 repository theorems
+OwnAbc.S07R10CN.jetCN_r10 minus ∪[OwnAbc.S07R10CN.voc_phiCone, OwnAbc.S07R10CN.jetCN_imported]: 26 repository theorems
+ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.stepEqFramePre_3: 49; minus ∪ direct citations: 1
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.stepIdentity_44: 47 (own 46)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.CoeffCondition.stepEqUniv: 1 (own 0)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.stepLeFramePre: 1 (own 1)
+ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.stepIdentity_44: 47; minus ∪ direct citations: 1
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.strictMonoEqUniv: 7 (own 6)
+  ArithmeticProofFramework.L2Filtration.stepEqIio_2: 36 (own 22)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.CoeffCondition.stepEqUniv: 1 (own 1)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.supBound: 15 (own 2)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.iioLeStep: 1 (own 1)
+ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.univFilterBound: 13; minus ∪ direct citations: 1
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.sumBound_119: 3 (own 1)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.univFilterEqSum: 4 (own 2)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.integrableUnivFilter: 9 (own 2)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.integrableGtSum: 3 (own 0)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.univFilter_25.eq_1: 1 (own 0)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.FilterCondition_2.disjointUnionImpl: 1 (own 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.DisjointUnion.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.univFilterBound._simp_1_2: 0 (own 0)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.FilterCondition_2.univFilterIdentity_3: 3 (own 0)
+ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure: 104; minus ∪ direct citations: 1
+  ArithmeticProofFramework.L2Filtration.measureIdentity: 50 (own 2)
+  ArithmeticProofFramework.L2Filtration.instIsFiniteMeasureProdRealJointRankMeasure: 47 (own 0)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.stepEqIio_4: 40 (own 22)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.realIdentity_12: 13 (own 1)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.antitoneInProof_15: 4 (own 1)
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.realEqStep_5: 75 (own 26)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.MulMemOfReal.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure._simp_1_2: 0 (own 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.MulMemOfReal.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure._simp_1_3: 0 (own 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.MulMemOfReal.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure._simp_1_4: 0 (own 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.MulMemOfReal.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure._simp_1_5: 0 (own 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.MulMemOfReal.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure._simp_1_6: 0 (own 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.MulMemOfReal.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure._simp_1_7: 0 (own 0)
+  _private.P.Framework.SubmoduleSystems.L2Filtrations.MulMemOfReal.0.ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure._simp_1_8: 0 (own 0)
+against ∪[OwnAbc.S07R10CN.voc_phiCone] (479):
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.stepIdentity_44: 47; outside: 21
+  ArithmeticProofFramework.L2Filtration.stepEqIio_2: 36; outside: 10
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.univFilterBound: 13; outside: 13
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.sumBound_119: 3; outside: 3
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.framePreIdentity_10: 13; outside: 13
+  ArithmeticProofFramework.supIdentity_5: 9; outside: 9
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.degIdentity_13: 11; outside: 11
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.strictMonoEqUniv: 7; outside: 6
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.evalIffEqMeasure: 104; outside: 40
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.addIdentity_60: 115; outside: 41
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.stepEqIio_4: 40; outside: 14
+  ArithmeticProofFramework.L2Filtration.IsUpperSetMeasurableSndTheory.realEqSup: 63; outside: 15
+  ArithmeticProofFramework.L2Filtration.measureIdentity: 50; outside: 0
+
+real	5m13.654s
+user	5m22.325s
+sys	0m2.157s

@@ -60,8 +60,14 @@ laws) moves T1 too, and should say so.
 (own-abc `LEDGER.md`, `STEP7.md`).
 **Proved.** Steps 1–5 all ours (PR 100). Step 7: lift-family and pinch assembly, level-condition calculus (window
 bookkeeping), plane count (Bose NᵀN = pI + J), Pythagoras assembly, choice of p, clean prime q (PRs 101, 103, 108).
-**Remaining (imported).** Step 6 has no ledger row. Step 7 residue: lifting-model existence (~6,600, spectral
-theorem `measurableSetEqIoc` 5,059), Witt action nodes 11–14, Frobenius-limit core (1,759), Gaussian-model
+**Step 7, rounds 4–24 (PR 118, paused Dec 31; handoff `own-abc/step7-memos/HANDOFF.md`).** Layers ours: rank
+invariance, Frobenius-limit core (contraction on the CAT(0) cone), subLeGen (479/0), jet Gram arithmetic, Witt nodes
+11–14, partner and opposite constructions, castGtNeSec (domination + equal mass + rigidity), the SL₂ realisation (known
+in kind: Katz/Gieseker + Steinberg; combination uncited) and the Weyl-conjugation block. What is left under them is
+release definitions and shared grading vocabulary, not unread mathematics; the biggest single item is the lattice
+quotient (~90 beyond vocabulary).
+**Remaining (imported).** Step 6 has no ledger row. Step 7 residue (older list, superseded for step 7 by the line
+above): lifting-model existence, Witt action, Frobenius-limit core, Gaussian-model
 foundations (~690 at round 5; **469** after Gaussian groundwork G1–G12, PR 117 merged Dec 31: of the 469, ~315 are shared vocabulary such as the renaming group, submodule-system rank axioms and model definitions, and every remaining single piece is ≤ 10). Steps 8–11 imported; step 10's CN polynomial-matrix identity (I3) is the named next target.
 **Check.** Does a ledger count drop, or does a row move from imported to ours, under the audit standard?
 
