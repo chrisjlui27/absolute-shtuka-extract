@@ -87,3 +87,25 @@ Lean: `S09Cut`, `S09Expander`, `S09RouteVal`, `S09RouteNet`, `S09RouteHouse`, `S
 | duality | `MemExpCondition.expBound_12` | 247 | next: Strassen-type separation (`existsExpMatrix`) and the upgrade of a spectral point to a valuation (`logIdentity_14`) |
 | rerouting | `notPosHdiam` | 271 | after duality |
 | four-point ⇒ flat | `MaxCondition_2.finsuppEqAdd` | 595 | step 10 thread (CN) |
+
+## 8. Duality, read (Dec 31; Lean not started)
+
+Statement (`Duality O`): if `F(S) ≤ F(T)` for every valuation `F` monotone for `≲_O`, then `S ≲_O T` (`T` integral,
+nonzero). Release proof (`OrderDual.h0Push`, 247 release theorems), in our words:
+
+1. **Rank function.** `ν_m(W) = min{J | W ≲_O GHZ_J ⊗ T^{⊗m}}`. It is monotone, subadditive on sums and `0` on `0`
+   (needs the `≲_O` algebra: transitivity, tensoring, sums; ≈150 release theorems).
+2. **Amplification.** If `S ≴_O T` there is `η > 0` with `S^{⊗m} ≴_O GHZ_J ⊗ T^{⊗m}` whenever `J ≤ e^{ηm}`
+   (`univValueNonneg`, 76).
+3. **A normalised limit.** `p_m(W) = e^{−ηm} ν_m(S^{⊗m}·W)` lies in a compact cone of functionals (bounded by
+   `c(W)·p(1)`, Tychonoff); averaging `Σ_{m≤N} p_m` and letting `N → ∞` gives `f` with `f(1) = 1`,
+   `e^η f(T·W) ≤ f(S·W)` and `f` monotone for `≲_O` (`mulIdentity_854`, 8).
+4. **Zorn.** Among functionals dominated by `f` and respecting the same relations, a minimal one is multiplicative:
+   a spectral point `φ` with `φ(T) < φ(S)` that is monotone for `≲_O` (`aevalIdentity_2`, `Cone.finInf`, 28).
+5. **Back to a valuation.** `F(x) = log φ(push_y T)`. Every axiom is direct except `add`, which uses
+   amplification again: `(S+T)^{⊗n} = Σ_k` (binomial terms), each a restriction of
+   `GHZ_{C(n,k)} ⊗ S^{⊗k} ⊗ T^{⊗(n−k)}` with `C(n,k) ≤ 2^n`. So `φ(S+T)^n ≤ (n+1)(max·φ(GHZ_2))^n`, and the
+   `n`-th root gives the axiom (`logMatrixPush`, `logIdentity_14`, 77).
+
+Then `F(T) < F(S)` contradicts the hypothesis. Order of work: 1 and 2 (the `≲_O` algebra) first, since the rerouting
+bound needs them too.
