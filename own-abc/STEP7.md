@@ -984,3 +984,51 @@ P5 2,715 → 2,709, P6 1,365 → 1,363.
    `existsGen_2` 29; P5 `univNonpos` 16, `matrixBound_34` 23; ultralimit facts (~130).
 4. From round 18: `fieldIdentity_11`'s `locCastNonneg`, `stepIdentity_5`, window pigeonholes, `lawLocSubMass`; Witt
    nodes 11–14; tent lift, rounding; jet-filtration refactor.
+
+---
+
+# Round 20 (Dec 31): Witt nodes 11–14, window pigeonholes, place lemmas, the lift family's pieces
+
+Lean in `own-abc/OwnAbc/S07R20Witt`, `S07R20Pigeon`. Memos in `own-abc/step7-memos/round20/`. Layers state the release
+statements verbatim, deeper pieces as Facts structures, every plug lists its fields; 0 release theorems cited under the
+strict check; 0 beyond vocabulary up to equation/instance lemmas. Axioms propext, Classical.choice, Quot.sound.
+
+## Headline: the lift family rests on one theorem, the spectral measure = log measure
+
+T3, T4, T5 (tent lift, rounding limit, good-of-lift) share ~1,630 theorems outside the `massSubgroupZMod` core
+(6,619); ~1,490 of them belong to one theorem, **`LiftingModel.castGtNeSec : O.Z.m = logMeasure p`**
+(EqvOnePoint.lean:160): the lifting model's spectral measure is the log measure dμ/μ on [1, p). T5 is not bookkeeping
+(correction to round 2): its mass field goes through the isometry `Lift.eNNRealLeMetric`, which needs it; T3's extra
+`existsLimSig` reaches it through `powEqMeasure_2`. Round 5 met the same identity under the Pythagoras identity
+(D.m = dμ/μ: rotation by log √2 on ℝ/log p is uniquely ergodic, Weyl; non-classical step the self-similarity
+`existsSubalgebraAlgebraicIndependent`). This is where the release identifies the model measure with the log measure.
+
+Ours: `liftGt_of`, `distLePow6_of`, `algebIdentity_of`, `liftEqLab_of`. Drop-ins: T4 8,293 → 8,291, T5 8,144 → 8,143,
+T3 8,563 → 8,562; tower existence `strictMonoEqUniv` 8,843 → 8,839.
+
+## Witt nodes 11–14: small once node 8 and 10 are ours
+
+Round 2's +851 / +1,450 / +1,205 counted mostly nodes 8 and 10 (already ours). Ours: node 14 `gamGt_2_of`; node 11
+`subringBGtSubmodule_of` in three layers (conjugating elementary matrices inside GL₄ to move between levels: Steinberg
+relations); node 12 `TorCondition` transport (`subringConditionFinsupp_3_of`, `_2_of`, `aevalIffGt_2_of`,
+`ofForallSubmoduleTor_of`); atom calculus `addGt_32_of`, `valuationBound_35_of`, `mvPolynomialGt_5_of`, `gamGt_3/4_of`.
+Outside nodes 8 ∪ 10: node 14 173 → 155, node 11 162 → 150; `existsAtTop` (Witt action under the pinch) 3,199 → 3,183
+(706 → 690 outside 8 ∪ 10). Corrections to round 2: the atom calculus uses neither node 11 nor 14; `TorCondition` is a
+torus condition, not Tor of Witt modules (no Tor, no Artin–Hasse here). Left: atom reordering `valuationBound_47` (310),
+whose core `castMemPow` (144) is Kummer's congruence X^{p^m} ≡ 1 mod (X−1, p)^{m+1} on lattices.
+
+## Window pigeonholes and place lemmas
+
+Field 1 `Window.stepCondition23_of` (with `factorizationBound_of`, `rangeBound34_of`, `stepDefect_of`) and field 6
+`stepIdentityDeg_of` (`cutIntegral_of`, `cutConst_of`), 0 beyond vocabulary. Weight: field 1's `rangeBound_34` (1,659),
+mainly the Siegel-type bound `logLeDeg` (1,440) and `relLeAdd_3` (671); field 6's layer cake `stepIdentity_5` (893) and
+`degEqZero` (710). Place lemmas `locCastNonneg`, `levelLevelCondition`, `distLeLogFinrank` (641, not 560 as round 18
+said) have `_of` layers; `fieldIdentity_11` 1,103 → 1,100; weight in `distLevel'` 220, `levelInProof3'` 186 and
+place-map geometry (`distBound_99` 242).
+
+## Ranked residue after round 20
+
+1. **`castGtNeSec`** (spectral measure = log measure; ~1,490, shared by the whole lift family).
+2. `logLeDeg` with the Arakelov step-lattice calculus; `stepIdentity_5`; `relLeAdd_3`; place leaves.
+3. Atom reordering `valuationBound_47` (Kummer's congruence on lattices).
+4. Definitions refactors (jet filtration, graded system), `surjectiveEqRel`; Gaussian groundwork (other thread).

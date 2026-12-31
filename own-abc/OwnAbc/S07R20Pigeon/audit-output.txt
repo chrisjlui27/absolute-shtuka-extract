@@ -1,0 +1,660 @@
+Step 7 round 20 (pigeon agent): audit outputs. Lines starting with '  •' (closure listings) removed for size; long lines cut at 600 chars.
+Compiled with: lake env lean <file>. Run files are copies of the folder files with the named commands uncommented.
+
+===== folder compile F_Pigeon (commands commented; #check/#print axioms)
+OwnAbc.S07R20Pigeon.Window.stepCondition23_of : OwnAbc.S07R20Pigeon.Window.SC23Facts → StepCondition_10
+OwnAbc.S07R20Pigeon.Window.factorizationBound_of : OwnAbc.S07R20Pigeon.Window.FBFacts →
+  OwnAbc.S07R20Pigeon.Window.FactorizationBound
+@OwnAbc.S07R20Pigeon.Window.rangeBound34_of : ∀ {A : ArithmeticProofFramework.ArithmeticGaussianGeometry}
+  (d : ArithmeticProofFramework.ArakelovDegree A) {k : ℕ},
+  OwnAbc.S07R20Pigeon.Window.RBFacts →
+    ∀ (E : A.SupportMonomialDataMatrixDegData k),
+      E.subalgebraMvPolynomial (0, 1) →
+        ∀ (s : Finset Nat.Primes),
+          ∑ ℓ ∈ s, ArithmeticProofFramework.PadicValIntPureTheory.rangeInProof_2 E ℓ * Real.log ↑↑ℓ ≤ logInProof_69 d E
+OwnAbc.S07R20Pigeon.Window.stepIdentityDeg_of : OwnAbc.S07R20Pigeon.Window.SIDFacts → PrimesIntegralIdentityCondition_8
+@OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.locCastNonneg_of : ∀
+  {A : ArithmeticProofFramework.ArithmeticGaussianGeometry} {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ}
+  {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal}
+  {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes} {m : ℕ},
+  OwnAbc.S07R20Pigeon.Place.LocFacts →
+    K.AddBoundPowBoundLevelLamLevelData → DepCardDepData K dep τ → ValuationCondition_4 R q m → R.UnivDepCondition q m
+@OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.distLeLogFinrank_of : ∀
+  {A : ArithmeticProofFramework.ArithmeticGaussianGeometry} {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ}
+  {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal}
+  {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes} {m : ℕ},
+  OwnAbc.S07R20Pigeon.Place.DistFacts →
+    K.AddBoundPowBoundLevelLamLevelData →
+      DepCardDepData K dep τ →
+        ValuationCondition_4 R q m →
+          ∀ (g : ↥ArithmeticProofFramework.Ultralimits.subgroupEquiv),
+            ExplicitBoundsCondition (submoduleInProof_91 g (R.Z ∘ Sum.inl)) (R.Z ∘ Sum.inl) K.π →
+              dist (g • R.iffLinearIndependentSubmodule q m) (R.iffLinearIndependentSubmodule q m) ≤
+                ↑m * (3 * K.logFinrank_3 60)
+@OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.levelLevelCondition_of : ∀
+  {A : ArithmeticProofFramework.ArithmeticGaussianGeometry} {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ}
+  {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal}
+  {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes} {m : ℕ},
+  OwnAbc.S07R20Pigeon.Place.LDFacts →
+    K.AddBoundPowBoundLevelLamLevelData →
+      DepCardDepData K dep τ → ValuationCondition_4 R q m → LogDistCondition_2 K q (R.iffLinearIndependentSubmodule q m)
+OwnAbc.S07R20Pigeon.Plug.stepCondition23' : StepCondition_10
+OwnAbc.S07R20Pigeon.Plug.stepIdentityDeg' : PrimesIntegralIdentityCondition_8
+@OwnAbc.S07R20Pigeon.Plug.locCastNonneg' : ∀ {A : ArithmeticProofFramework.ArithmeticGaussianGeometry}
+  {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ} {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι]
+  {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal} {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes}
+  {m : ℕ},
+  K.AddBoundPowBoundLevelLamLevelData → DepCardDepData K dep τ → ValuationCondition_4 R q m → R.UnivDepCondition q m
+'OwnAbc.S07R20Pigeon.Plug.stepCondition23'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.stepIdentityDeg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.locCastNonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.distLeLogFinrank'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.levelLevelCondition'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m14.607s
+user	0m15.108s
+sys	0m2.173s
+
+===== folder compile F_Lifts (commands commented; #check/#print axioms)
+@OwnAbc.S07R20Pigeon.Lift.liftGt_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.TruncFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {q : PrimePowerFiltrationRule W (j + 1)},
+            O.Lift (hiEndNNReal η l) (windowTent η l) q →
+              ∀ {ρ : NNReal},
+                1 ≤ ρ →
+                  O.Lift l.toNNReal ((fun x => l.toNNReal) ⊓ ρ • windowTent η l)
+                    (shiftProj W l.toNNReal fun E => ρ • q E)
+@OwnAbc.S07R20Pigeon.Lift.distLePow6_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.RoundFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {q : PrimePowerFiltrationRule W (j + 1)},
+            O.Lift (hiEndNNReal η l) (windowTent η l) q →
+              ∃ G',
+                O.Lift 1 (windowIndicator η l) G' ∧
+                  ∀ (ρ : NNReal),
+                    1 ≤ ρ →
+                      ∀ (L : MixedSampleSpace → ZMod (p ^ (j + 1))),
+                        IsUniformLocal L →
+                          dist (shiftProj W l.toNNReal (fun E => ρ • q E) L) (l.toNNReal • G' L) ^ 2 ≤ l ^ 2 / ↑ρ
+@OwnAbc.S07R20Pigeon.Lift.algebIdentity_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p}
+  {j : ℕ} {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.GoodFacts →
+    ∀ {O : LiftingModel D η l G},
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {G' : PrimePowerFiltrationRule W (j + 1)}, O.Lift 1 (windowIndicator η l) G' → IsGoodRule D η l (j + 1) G'
+@OwnAbc.S07R20Pigeon.Lift.liftEqLab_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.TentFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {S : Set ℝ},
+            MeasurableSet S →
+              window η l ⊆ S →
+                ∀ {x : PrimePowerFiltrationRule W (j + 1)},
+                  O.Lift l.toNNReal (S.indicator fun x => l.toNNReal) x →
+                    ∃ q,
+                      O.Lift (hiEndNNReal η l) (windowTent η l) q ∧
+                        ∀ (E₁ E₂ : MixedSampleSpace → ZMod (p ^ (j + 1))),
+                          IsUniformLocal (pairVariables E₁ E₂) →
+                            aevalEqRange W (aevalIdentity_4 η l)
+                                (fibZMod p (onePointZMod_5 p)
+                                  (lab x (fun E => l.toNNReal • PrimePowerFiltrationRule.up (j + 1) G E) E₁ E₂) ↑6) =
+                              lab q (fun E => hiEndNNReal η l • PrimePowerFiltrationRule.up (j + 1) G E) E₁ E₂ ↑6
+'OwnAbc.S07R20Pigeon.Plug.distLePow6'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.algebIdentity'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.liftEqLab'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m10.608s
+user	0m9.827s
+sys	0m1.775s
+
+===== folder compile F_Measure (commands commented; #check/#print axioms)
+own-abc/OwnAbc/S07R20Pigeon/Measure.lean:332:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+@OwnAbc.S07R20Pigeon.Plug.locCastNonneg' : ∀ {A : ArithmeticGaussianGeometry} {d : ArakelovDegree A} {n : ℕ} {ι : Type}
+  [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → ℝ≥0}
+  {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes} {m : ℕ},
+  K.AddBoundPowBoundLevelLamLevelData → DepCardDepData K dep τ → ValuationCondition_4 R q m → R.UnivDepCondition q m
+'OwnAbc.S07R20Pigeon.Plug.locCastNonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m28.788s
+user	0m50.762s
+sys	0m2.085s
+
+===== Pg: Pigeon.lean runs 1,2,4 (strict check, vocab, drop-ins, deps of field-1/6 leaves)
+OwnAbc.S07R20Pigeon.Window.stepCondition23_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.factorizationBound_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.cutIntegral_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.cutConst_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.stepIdentityDeg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.locCastNonneg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.distLeLogFinrank_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.levelLevelCondition_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.stepCondition23_of: closure 421; vocabulary 718; beyond 0: []
+OwnAbc.S07R20Pigeon.Window.factorizationBound_of: closure 501; vocabulary 798; beyond 0: []
+OwnAbc.S07R20Pigeon.Window.stepIdentityDeg_of: closure 310; vocabulary 549; beyond 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.locCastNonneg_of: closure 362; vocabulary 981; beyond 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.distLeLogFinrank_of: closure 364; vocabulary 981; beyond 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.levelLevelCondition_of: closure 328; vocabulary 981; beyond 0: []
+OwnAbc.S07R20Pigeon.Plug.stepCondition23': closure 1756; vocabulary 718; beyond 1042: [ArithmeticProofFramework.ArakelovDegree.addBound_22, ArithmeticProofFramework.ArakelovDegree.addIdentity_140, ArithmeticProofFramework.ArakelovDegree.addIdentity_31, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.degIdentity_3, ArithmeticProofFramework.ArakelovDegree.evalDistinctLeIntegralIdentity, ArithmeticProofFramework.ArakelovDegree.integrableGtDeg, ArithmeticProofFramework.ArakelovDegree.integralIdentityEqD
+ExplicitBounds.PrimesStepTheory.stepCondition_23: closure 1757; vocabulary 718; beyond 1043: [ArithmeticProofFramework.ArakelovDegree.addBound_22, ArithmeticProofFramework.ArakelovDegree.addIdentity_140, ArithmeticProofFramework.ArakelovDegree.addIdentity_31, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.degIdentity_3, ArithmeticProofFramework.ArakelovDegree.evalDistinctLeIntegralIdentity, ArithmeticProofFramework.ArakelovDegree.integrableGtDeg, ArithmeticProofFramework.ArakelovDegree.integralIden
+OwnAbc.S07R20Pigeon.Plug.stepIdentityDeg': closure 1229; vocabulary 549; beyond 684: [ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.subBound_6, ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.totalDegreeEqC, ArithmeticProofFramework.ArithmeticGaussianGeometry.grpOverPrimes.eq_1, ArithmeticProofFramework.ArithmeticGaussianGeometry.resEqRed, ArithmeticProofFramework.ArithmeticGaussianGeometry.stepIdentity_5, ArithmeticProofFramework.Arithme
+ExplicitBounds.PrimesStepTheory.stepIdentityDeg: closure 1230; vocabulary 549; beyond 685: [ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.subBound_6, ArithmeticProofFramework.ArithmeticGaussianGeometry.IsFiniteStepGenerated.totalDegreeEqC, ArithmeticProofFramework.ArithmeticGaussianGeometry.grpOverPrimes.eq_1, ArithmeticProofFramework.ArithmeticGaussianGeometry.resEqRed, ArithmeticProofFramework.ArithmeticGaussianGeometry.stepIdentity_5, ArithmeticProofFramework.A
+OwnAbc.S07R20Pigeon.Plug.locCastNonneg': closure 2780; vocabulary 981; beyond 1804: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.mulIdentity_24, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArakelovDegree.relBound_59, ArithmeticP
+ExplicitBounds.PrimeLevels.ValuationCondition_4.locCastNonneg: closure 2762; vocabulary 981; beyond 1786: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.mulIdentity_24, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArakelovDegree.re
+OwnAbc.S07R20Pigeon.Plug.levelLevelCondition': closure 2780; vocabulary 981; beyond 1804: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.mulIdentity_24, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArakelovDegree.relBound_59, Arith
+ExplicitBounds.PrimeLevels.ValuationCondition_4.levelLevelCondition: closure 2643; vocabulary 981; beyond 1744: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.mulIdentity_24, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArakelovDeg
+OwnAbc.S07R20Pigeon.Plug.distLeLogFinrank': closure 2780; vocabulary 981; beyond 1804: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.mulIdentity_24, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArakelovDegree.relBound_59, Arithmet
+ExplicitBounds.PrimeLevels.ValuationCondition_4.distLeLogFinrank: closure 2761; vocabulary 981; beyond 1785: [ArithmeticProofFramework.ArakelovDegree.actNatAbsEq, ArithmeticProofFramework.ArakelovDegree.degEqZero, ArithmeticProofFramework.ArakelovDegree.degEqZero_2, ArithmeticProofFramework.ArakelovDegree.depEqOne, ArithmeticProofFramework.ArakelovDegree.distLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.measureLeScalarColumnImage, ArithmeticProofFramework.ArakelovDegree.mulIdentity_24, ArithmeticProofFramework.ArakelovDegree.natAbsEqMul_2, ArithmeticProofFramework.ArakelovDegree
+ExplicitBounds.PrimesStepTheory.stepCondition_23: 1757; outside core 1757; outside core ∪ citations 1
+  ExplicitBounds.PrimesStepTheory.rangeBound_34: 1659; outside core 1659; own 1072
+  ExplicitBounds.PrimesStepTheory.relLeAdd_3: 671; outside core 671; own 97
+  ArithmeticProofFramework.BinaryForms.Data.stepIdentityUnusedVariablesEq: 505; outside core 505; own 0
+  ArithmeticProofFramework.BinaryForms.Data.onePointInfty: 505; outside core 505; own 0
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.subEqBot: 95; outside core 95; own 0
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.finInProof: 76; outside core 76; own 0
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.matrixDistinct: 68; outside core 68; own 0
+ExplicitBounds.PrimesStepTheory.rangeBound_34: 1659; outside core 1659; outside core ∪ citations 1
+  ArithmeticProofFramework.RedDisjointEmptyLeftTheory.logLeDeg: 1440; outside core 1440; own 103
+  ArithmeticProofFramework.PadicValIntPureTheory.degBoundInProof_5: 1227; outside core 1227; own 14
+  ArithmeticProofFramework.ArakelovDegree.iocIdentity_2: 1197; outside core 1197; own 0
+  ArithmeticProofFramework.PadicValIntPureTheory.integralIdentityLeAdd: 854; outside core 854; own 2
+  ArithmeticProofFramework.ArakelovDegree.trivEqDeg: 769; outside core 769; own 0
+  ArithmeticProofFramework.ArakelovDegree.trivIdentity: 769; outside core 769; own 0
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.imageSubset: 521; outside core 521; own 6
+  ArithmeticProofFramework.IsCoprimePadicValIntTheory.onePointInfty: 511; outside core 511; own 6
+  ArithmeticProofFramework.IsCoprimePadicValIntTheory.evalDistinctEqStep: 426; outside core 426; own 3
+  ExplicitBounds.PrimesStepTheory.logInProof_69.eq_1: 422; outside core 422; own 1
+  ArithmeticProofFramework.PadicValIntPureTheory.addEqEvalDistinct_2: 141; outside core 141; own 2
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.finInProof: 76; outside core 76; own 1
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.summableGtLog: 69; outside core 69; own 0
+  ArithmeticProofFramework.ArakelovDegree.valueNonneg_4: 68; outside core 68; own 1
+  ArithmeticProofFramework.ArakelovDegree.integralMapDegreeDefect.eq_1: 68; outside core 68; own 0
+  ArithmeticProofFramework.PadicValIntPureTheory.logBound_9: 2; outside core 2; own 1
+  ArithmeticProofFramework.monotoneInProof_4: 2; outside core 2; own 0
+  ArithmeticProofFramework.PadicValIntPureTheory.oneBound_4: 1; outside core 1; own 1
+ExplicitBounds.PrimesStepTheory.relLeAdd_3: 671; outside core 671; outside core ∪ citations 1
+  ExplicitBounds.PrimesStepTheory.addLeEvalDistinct: 599; outside core 599; own 172
+  ArithmeticProofFramework.IsCoprimePadicValIntTheory.evalDistinctEqStep: 426; outside core 426; own 3
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.grpOverIdentity_3: 109; outside core 109; own 11
+  ArithmeticProofFramework.ArithmeticGaussianGeometry.grpOverEqUniv: 103; outside core 103; own 7
+  ArithmeticProofFramework.ClosedSubmoduleSystem.monotoneInProof: 26; outside core 26; own 4
+  ArithmeticProofFramework.ClosedSubmoduleSystem.subAddCancelSubNonnegLe: 21; outside core 21; own 1
+  ArithmeticProofFramework.ClosedSubmoduleSystem.sIdentity: 20; outside core 20; own 0
+  ArithmeticProofFramework.IsCoprimePadicValIntTheory.adjugateEqOne: 17; outside core 17; own 1
+  ArithmeticProofFramework.MeasuredSubmoduleSystem.relBound_2: 9; outside core 9; own 0
+  ArithmeticProofFramework.BinaryForms.matrixIdentity_38: 9; outside core 9; own 0
+  ArithmeticProofFramework.PadicValIntPureTheory.univLeZ: 6; outside core 6; own 1
+  ArithmeticProofFramework.ClosedSubmoduleSystem.hSSIdentityMem: 6; outside core 6; own 1
+  ArithmeticProofFramework.PadicValIntPureTheory.depIdentity_2: 2; outside core 2; own 2
+  ArithmeticProofFramework.SubmoduleSystem.Sub.hIdentity: 2; outside core 2; own 0
+  ArithmeticProofFramework.SubmoduleSystem.Sub.monoIdentity: 2; outside core 2; own 0
+  ArithmeticProofFramework.PadicValIntPureTheory.ev.eq_1: 1; outside core 1; own 1
+  ArithmeticProofFramework.PadicValIntPureTheory.padicValIntIdentity_2: 1; outside core 1; own 1
+/tmp/r20-pig/Pg.lean:889:0: error: unknown bLeLogFinrank
+/tmp/r20-pig/Pg.lean:890:0: error: unknown bLeLogFinrank
+
+real	5m33.783s
+user	5m13.853s
+sys	0m4.231s
+
+===== PR3: Pigeon.lean run 1 strict (incl. rangeBound34_of, stepDefect_of) + run 3 consumers levelInProof_10 / bLeLogFinrank (release, then drop-ins)
+OwnAbc.S07R20Pigeon.Window.stepCondition23_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.factorizationBound_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.rangeBound34_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.stepDefect_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.cutIntegral_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.cutConst_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Window.stepIdentityDeg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.locCastNonneg_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.distLeLogFinrank_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.levelLevelCondition_of: release theorems cited directly (strict) 0: []
+ExplicitBounds.PrimeLevels.NumFactorialBoundRootAckLevelData.levelInProof_10: closure 3135; beyond vocabulary 2171
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.NumFactorialBoundRootAckLevelData.levelInProof_10 reads [ExplicitBounds.PrimesStepTheory.stepCondition_23]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.stepCondition_23]
+  ExplicitBounds.PrimesStepTheory.stepCondition_23 in closure: true; named by: [ExplicitBounds.PrimeLevels.NumFactorialBoundRootAckLevelData.levelInProof_10]
+  ExplicitBounds.PrimesStepTheory.stepIdentityDeg in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes 1611, ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound 1078, ExplicitBounds.TranslationMassTheory.dsimpZMod_3 1056, ExplicitBounds.TranslationMassTheory.castNonneg 543]
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.bLeLogFinrank: closure 3045; beyond vocabulary 2083
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.bLeLogFinrank reads [ExplicitBounds.PrimesStepTheory.stepIdentityDeg]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: [ExplicitBounds.PrimesStepTheory.stepIdentityDeg]
+  ExplicitBounds.PrimesStepTheory.stepCondition_23 in closure: false; named by: []
+  ExplicitBounds.PrimesStepTheory.stepIdentityDeg in closure: true; named by: [ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.bLeLogFinrank]
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [ExplicitBounds.PrimeLevels.LevelLevelData.LevelCondition.levelInProof 2040, ExplicitBounds.SubalgebraDifferentiableOnCondition.leRflHyPrimes 1611, ExplicitBounds.maxConditionCardCondition 1476, ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound 916, ExplicitBounds.DependsOnRenamingTheory.lawLocSubMass 750, ExplicitBounds.submoduleConditionLocMeasure 179]
+ExplicitBounds.PrimeLevels.NumFactorialBoundRootAckLevelData.levelInProof_10: closure 3133; beyond vocabulary 2169
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.NumFactorialBoundRootAckLevelData.levelInProof_10 reads [ExplicitBounds.PrimesStepTheory.stepCondition_23]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: []
+  ExplicitBounds.PrimesStepTheory.stepCondition_23 in closure: false; named by: [ExplicitBounds.PrimeLevels.NumFactorialBoundRootAckLevelData.levelInProof_10]
+  ExplicitBounds.PrimesStepTheory.stepIdentityDeg in closure: false; named by: []
+  OwnAbc.S07R20Pigeon.Plug.stepCondition23' in closure: true; named by: []
+  OwnAbc.S07R20Pigeon.Plug.stepIdentityDeg' in closure: false; named by: []
+ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.bLeLogFinrank: closure 3044; beyond vocabulary 2082
+  readers of ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound: [ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.bLeLogFinrank reads [ExplicitBounds.PrimesStepTheory.stepIdentityDeg]]
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; fields in closure: []
+  ExplicitBounds.PrimesStepTheory.stepCondition_23 in closure: false; named by: []
+  ExplicitBounds.PrimesStepTheory.stepIdentityDeg in closure: false; named by: [ExplicitBounds.PrimeLevels.DepPrimesMatrixDepData.bLeLogFinrank]
+  OwnAbc.S07R20Pigeon.Plug.stepCondition23' in closure: false; named by: []
+  OwnAbc.S07R20Pigeon.Plug.stepIdentityDeg' in closure: true; named by: []
+OwnAbc.S07R20Pigeon.Window.stepCondition23_of : OwnAbc.S07R20Pigeon.Window.SC23Facts → StepCondition_10
+OwnAbc.S07R20Pigeon.Window.factorizationBound_of : OwnAbc.S07R20Pigeon.Window.FBFacts →
+  OwnAbc.S07R20Pigeon.Window.FactorizationBound
+@OwnAbc.S07R20Pigeon.Window.rangeBound34_of : ∀ {A : ArithmeticProofFramework.ArithmeticGaussianGeometry}
+  (d : ArithmeticProofFramework.ArakelovDegree A) {k : ℕ},
+  OwnAbc.S07R20Pigeon.Window.RBFacts →
+    ∀ (E : A.SupportMonomialDataMatrixDegData k),
+      E.subalgebraMvPolynomial (0, 1) →
+        ∀ (s : Finset Nat.Primes),
+          ∑ ℓ ∈ s, ArithmeticProofFramework.PadicValIntPureTheory.rangeInProof_2 E ℓ * Real.log ↑↑ℓ ≤ logInProof_69 d E
+OwnAbc.S07R20Pigeon.Window.stepIdentityDeg_of : OwnAbc.S07R20Pigeon.Window.SIDFacts → PrimesIntegralIdentityCondition_8
+@OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.locCastNonneg_of : ∀
+  {A : ArithmeticProofFramework.ArithmeticGaussianGeometry} {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ}
+  {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal}
+  {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes} {m : ℕ},
+  OwnAbc.S07R20Pigeon.Place.LocFacts →
+    K.AddBoundPowBoundLevelLamLevelData → DepCardDepData K dep τ → ValuationCondition_4 R q m → R.UnivDepCondition q m
+@OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.distLeLogFinrank_of : ∀
+  {A : ArithmeticProofFramework.ArithmeticGaussianGeometry} {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ}
+  {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal}
+  {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes} {m : ℕ},
+  OwnAbc.S07R20Pigeon.Place.DistFacts →
+    K.AddBoundPowBoundLevelLamLevelData →
+      DepCardDepData K dep τ →
+        ValuationCondition_4 R q m →
+          ∀ (g : ↥ArithmeticProofFramework.Ultralimits.subgroupEquiv),
+            ExplicitBoundsCondition (submoduleInProof_91 g (R.Z ∘ Sum.inl)) (R.Z ∘ Sum.inl) K.π →
+              dist (g • R.iffLinearIndependentSubmodule q m) (R.iffLinearIndependentSubmodule q m) ≤
+                ↑m * (3 * K.logFinrank_3 60)
+@OwnAbc.S07R20Pigeon.Place.ValuationCondition_4.levelLevelCondition_of : ∀
+  {A : ArithmeticProofFramework.ArithmeticGaussianGeometry} {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ}
+  {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι] {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal}
+  {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes} {m : ℕ},
+  OwnAbc.S07R20Pigeon.Place.LDFacts →
+    K.AddBoundPowBoundLevelLamLevelData →
+      DepCardDepData K dep τ → ValuationCondition_4 R q m → LogDistCondition_2 K q (R.iffLinearIndependentSubmodule q m)
+OwnAbc.S07R20Pigeon.Plug.stepCondition23' : StepCondition_10
+OwnAbc.S07R20Pigeon.Plug.stepIdentityDeg' : PrimesIntegralIdentityCondition_8
+@OwnAbc.S07R20Pigeon.Plug.locCastNonneg' : ∀ {A : ArithmeticProofFramework.ArithmeticGaussianGeometry}
+  {d : ArithmeticProofFramework.ArakelovDegree A} {n : ℕ} {ι : Type} [inst : Fintype ι] [inst_1 : DecidableEq ι]
+  {K : LevelLevelData d n} {dep : ι → ℕ} {τ : ι → NNReal} {R : DepSubmoduleDisjointSpanDepData K dep τ} {q : Nat.Primes}
+  {m : ℕ},
+  K.AddBoundPowBoundLevelLamLevelData → DepCardDepData K dep τ → ValuationCondition_4 R q m → R.UnivDepCondition q m
+'OwnAbc.S07R20Pigeon.Plug.stepCondition23'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.stepIdentityDeg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.locCastNonneg'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.distLeLogFinrank'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.levelLevelCondition'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	5m36.555s
+user	5m38.169s
+sys	0m2.421s
+
+===== M: Measure.lean run M: (b) in round 18 state (G)/(D), fieldIdentity_11
+/tmp/r20-pig/M.lean:324:10: warning: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 1749; beyond vocabulary 1103
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.Cons.valuationIdentity5' 1074, ExplicitBounds.PrimeLevels.ValuationCondition_4.locCastNonneg 606, ExplicitBounds.PrimesStepTheory.hnPolynomialLog 378, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, ExplicitBounds.PrimeLevels.levelFieldIdentity 197, ExplicitBounds.submoduleConditionLocMeasure 179, ExplicitBounds.PrimesStepTheory.degLogAct 85, ExplicitBounds.PrimeLevels.LevelLevelData.ArithmeticHyperbolicCondition_9.smul 23, ExplicitBounds.PrimeLevels.LevelLevelData.levelEq_2 18]
+ExplicitBounds.PrimeLevels.ValuationCondition_4.fieldIdentity_11: closure 1746; beyond vocabulary 1100
+  ExplicitBounds.PrimesStepTheory.sumCongrMatrixBound in closure: false; named by: []
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.Cons.valuationIdentity5' 1072, OwnAbc.S07R20Pigeon.Plug.locCastNonneg' 605, ExplicitBounds.PrimesStepTheory.hnPolynomialLog 378, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, ExplicitBounds.PrimeLevels.levelFieldIdentity 197, ExplicitBounds.submoduleConditionLocMeasure 179, ExplicitBounds.PrimesStepTheory.degLogAct 85, ExplicitBounds.PrimeLevels.LevelLevelData.ArithmeticHyperbolicCondition_9.smul 23, ExplicitBounds.PrimeLevels.LevelLevelData.levelEq_2 18]
+ExplicitBounds.PrimeLevels.ValuationCondition_4.locCastNonneg: closure 1233; beyond vocabulary 606
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [_private.P.GaussianGeometryEstimates.LevelPackages.ValuationIdentity.0.ExplicitBounds.PrimeLevels.distBound_95 220, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, ArithmeticProofFramework.GeometryPlace.integralIdentityIdentity 213, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3' 186, ExplicitBounds.PrimeLevels.univDep_3 42, ArithmeticProofFramework.L2Filtration.eqOrNeFieldSimpEq 26]
+ExplicitBounds.PrimeLevels.ValuationCondition_4.levelLevelCondition: closure 1109; beyond vocabulary 560
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3' 186, ArithmeticProofFramework.GeometryPlace.distIdentity_5 139, ArithmeticProofFramework.L2Filtration.eqOrNeFieldSimpEq 26, ExplicitBounds.PrimeLevels.levelLeLevelLam_2 17]
+ExplicitBounds.PrimeLevels.ValuationCondition_4.distLeLogFinrank: closure 1270; beyond vocabulary 641
+  constituents (beyond-vocabulary theorems reached, ≥ 15): [_private.P.GaussianGeometryEstimates.LevelPackages.ValuationIdentity.0.ExplicitBounds.PrimeLevels.distBound_99 242, OwnAbc.S07R18Bundle.R3.Calc.distLevel' 220, _private.P.GaussianGeometryEstimates.LevelPackages.ValuationIdentity.0.ExplicitBounds.PrimeLevels.distBound_95 220, OwnAbc.S07R18Bundle.R3.Calc.levelInProof3' 186, ExplicitBounds.submoduleConditionLocMeasure 179, OwnAbc.S07R18Bundle.R3.Calc.smul' 57, ArithmeticProofFramework.ArithmeticGaussianGeometry.placeEq 53]
+OwnAbc.S07R20Pigeon.Plug.locCastNonneg': closure 1232; beyond vocabulary 605
+OwnAbc.S07R20Pigeon.Plug.levelLevelCondition': closure 1108; beyond vocabulary 559
+OwnAbc.S07R20Pigeon.Plug.distLeLogFinrank': closure 1269; beyond vocabulary 640
+
+real	6m50.168s
+user	7m10.889s
+sys	0m2.121s
+
+===== LM: Lifts.lean strict/vocab/drop-ins (partial: killed at 3500 s during #r20_roots, buffered tail lost)
+OwnAbc.S07R20Pigeon.Lift.liftGt_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Lift.distLePow6_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Lift.algebIdentity_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Lift.liftEqLab_of: release theorems cited directly (strict) 0: []
+OwnAbc.S07R20Pigeon.Lift.liftGt_of: closure 430; vocabulary 754; beyond 0: []
+OwnAbc.S07R20Pigeon.Lift.distLePow6_of: closure 430; vocabulary 754; beyond 0: []
+OwnAbc.S07R20Pigeon.Lift.algebIdentity_of: closure 399; vocabulary 748; beyond 0: []
+OwnAbc.S07R20Pigeon.Lift.liftEqLab_of: closure 705; vocabulary 754; beyond 10: [ArithmeticProofFramework.FiniteMassSubmoduleSystem.coneIdentity_2, ArithmeticProofFramework.FiniteMassSubmoduleSystem.isometryCone, ArithmeticProofFramework.GaussianGeometry.instIsIsometricSMulSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupRenamingGroupFM, ArithmeticProofFramework.GaussianGeometry.isometryInProof_2, ArithmeticProofFramework.GaussianGeometry.subgroupEquivNatAbsEq, ArithmeticProofFramework.L2Filtration.distIdentity_30, ArithmeticProofFramework.ResidueGeometry.instSMulCommClassSubtypePermSampleSpa
+OwnAbc.S07R20Pigeon.Plug.distLePow6': closure 8291; vocabulary 754; beyond 7537: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityL
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: closure 8293; vocabulary 754; beyond 7539: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof, ArithmeticProofFramework.AeTendstoAverageClosedBall
+OwnAbc.S07R20Pigeon.Plug.algebIdentity': closure 8143; vocabulary 748; beyond 7395: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdenti
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: closure 8144; vocabulary 748; beyond 7396: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof, ArithmeticProofFramework.AeTendstoAverageClo
+OwnAbc.S07R20Pigeon.Plug.liftEqLab': closure 8562; vocabulary 754; beyond 7808: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLo
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8563; vocabulary 754; beyond 7809: [ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.const, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.indicatorInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableGtGaussianReal, ArithmeticProofFramework.AeTendstoAverageClosedBallEqIccTheory.IntegralIdentityLogCondition.integrableInProof, ArithmeticProofFramework.AeTendstoAverageClosedBallEq
+real	58m20.030s
+user	0m0.732s
+sys	0m0.370s
+
+===== LR1: Lifts.lean #r20_block and #r20_deps
+core ∪[ArithmeticProofFramework.ResidueGeometry.massSubgroupZMod]: 6619
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: closure 8563; outside core 2090
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: closure 8293; outside core 1821
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: closure 8144; outside core 1671
+  union outside core 2221; shared by ≥ 2: 1728; in all: 1633
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab / ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: 1698
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab / ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 1658
+  ∩ ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6 / ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 1638
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftEqLab: 367
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.distLePow_6: 118
+  own ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.algebIdentity: 8
+ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.eNNRealLeMetric: 8104; outside core 1631; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 8008; outside core 1544; own 1493
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.eNNRealLeMetric: 4459; outside core 108; own 54
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.submoduleZModEqZMod: 4304; outside core 35; own 6
+  ArithmeticProofFramework.ResidueGeometry.monoOffPar: 1203; outside core 13; own 4
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.finsuppGeSubmoduleZMod_2: 4111; outside core 9; own 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.finsuppGeSubmoduleZMod: 4110; outside core 9; own 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.finsuppSingle_2: 4109; outside core 8; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsDenseAtTopTheory.zModNeZero: 24; outside core 4; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.matrixIdentity_227: 4168; outside core 4; own 1
+  ArithmeticProofFramework.ResidueGeometry.ConjMetricSpaceTheory.finsuppIdentity_8: 465; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.Eqv.lowIdentity: 456; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.AtTopMatrixCondition.zModIff: 442; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.submoduleZModFinrankIdentity_2: 48; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.on: 29; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.eqvSubmodule: 144; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.topInProof_3: 976; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixBound: 36; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_2: 30; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.Is.top: 88; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.IsOpposite.matrixNonpos: 368; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.submoduleZMod_15: 103; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.IsOpposite.sEqStep: 411; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.Eqv.aevalEqU: 20; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.FamElimInrDepNilData.topInProof: 729; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsGoodRule.matrixGtIndicatorBase: 4024; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.liftGt_2: 8272; outside core 1800; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.castGtNeSec: 8008; outside core 1544; own 1279
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.logHeightLeFinrank_3: 6322; outside core 294; own 44
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.finitePlaceLeInfinitePlace: 4601; outside core 190; own 87
+  ArithmeticProofFramework.ResidueGeometry.IsAsymptotic.zMod_3: 4164; outside core 97; own 0
+  ArithmeticProofFramework.ResidueGeometry.liftLeCard: 1369; outside core 45; own 35
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.SubmoduleSubmoduleIndepCondition.tendstoGtSubmoduleEqv: 734; outside core 41; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.finsuppSingle_13: 4195; outside core 41; own 3
+  ArithmeticProofFramework.ResidueGeometry.grpOverIdentity_4: 4200; outside core 24; own 1
+  ArithmeticProofFramework.ResidueGeometry.isClosedInProof_3: 4148; outside core 17; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.succCondition_2: 4280; outside core 9; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftInProof_2: 4034; outside core 8; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.finsuppSingle_2: 4109; outside core 8; own 0
+  ArithmeticProofFramework.ResidueGeometry.grpOverMembership: 59; outside core 7; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.powEqMul_14: 3902; outside core 6; own 0
+  ArithmeticProofFramework.ResidueGeometry.eqvInProof_6: 606; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixEqMeasure: 3875; outside core 3; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.infApplyMulIdentityGt: 3; outside core 3; own 1
+  ArithmeticProofFramework.ResidueGeometry.distIdentity_9: 4167; outside core 3; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.zModNeZero_2: 4; outside core 3; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.mulIdentity_128: 2; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.min: 1; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.smulCommRootEq: 448; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.exactsConst: 11; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.xEqY: 45; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.matrixIdentity_121: 1198; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.embed.eq_1: 443; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.eqvMatrix: 491; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.submoduleZModGt_5: 91; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsDenseEqvTheory_2.algebraicNumbersEqConj: 43; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.liftDigitFiltration.eq_1: 399; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.instSMulCommClassSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupMixedRenamingGroupNNRealFM: 269; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.box.congr_simp: 11; outside core 0; own 0
+  ArithmeticProofFramework.GaussianGeometry.instIsIsometricSMulSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupRenamingGroupFM: 213; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.matrixIdentity_18: 226; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsAsymptotic.eq_1: 399; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.boxEqTop: 21; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.spanRange_5: 3630; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.valueNonneg: 1; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.continuousGtMatrix: 1; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.matrixEqIntegral: 594; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixEqPow: 1; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.valueEqZero_3: 1; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.valuationIdentity_3: 5; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity_4: 30; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.powEqMatrix: 39; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.matrixIdentity_11: 23; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.WeightedProjectiveModel.SuccCondition.coneAckMembershipNe: 2375; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.SmulBoxSpanDisjointUnionRightData.projIdentitySmul: 50; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.matrixIdentity: 2; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.submoduleZMod_15: 103; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.const: 2; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.LevelLift.existsLimSig: 8292; outside core 1819; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.finitePlaceLeInfinitePlace: 8159; outside core 1686; own 70
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.powEqMeasure_2: 8036; outside core 1572; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.logHeightLeFinrank_3: 6361; outside core 312; own 76
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.finsuppSingleAevalIdentity: 4221; outside core 70; own 2
+  ArithmeticProofFramework.ResidueGeometry.grpOverIdentity_4: 4200; outside core 24; own 3
+  ArithmeticProofFramework.ResidueGeometry.iocIdentity: 2001; outside core 23; own 21
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.subgroupZModEqSubmoduleZMod: 881; outside core 19; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.submoduleZModEqMeasure: 3911; outside core 17; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.boxZeroNeOne: 618; outside core 17; own 1
+  ArithmeticProofFramework.ResidueGeometry.AtTopMatrixCondition.mvPolynomialNeIsHomogeneous: 4157; outside core 16; own 3
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.subgroupZModSubmoduleZMod: 124; outside core 14; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.aIdentity: 10; outside core 10; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.cLeMatrix: 60; outside core 8; own 1
+  ArithmeticProofFramework.ResidueGeometry.grpOverMembership: 59; outside core 7; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.generalPositionSubmoduleZMod_2: 108; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.spanIdentityMemRangeEq: 968; outside core 4; own 1
+  ArithmeticProofFramework.ResidueGeometry.distIdentity_9: 4167; outside core 3; own 0
+  ArithmeticProofFramework.ResidueGeometry.exactsConst: 11; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.submoduleZModMatrix.eq_1: 399; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.prodMapInProof.uMembership: 442; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.cLeMatrix_2: 2; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.projFixedByStabilizer.eq_1: 37; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.matrixIdentityEq_2: 480; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.xMembership_3: 442; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.liftDigitFiltration.eq_1: 399; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.embed.eq_1: 443; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.unfoldFunProp: 1; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.submoduleZMod_27.eq_1: 399; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.atTopIdentity: 1; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.projIdentity: 63; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.const: 2; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.instSMulCommClassSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupMixedRenamingGroupNNRealFM: 269; outside core 0; own 0
+  ArithmeticProofFramework.GaussianGeometry.instIsIsometricSMulSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupRenamingGroupFM: 213; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.intermediateFieldGt: 1; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.integrableOnEqIoi: 2; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.isClosedIdentity_2: 43; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.submoduleMatrixIsClosed: 44; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.distMeasureNonneg: 399; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.indicatorInProof: 1; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.SmulBoxSpanDisjointUnionRightData.projIdentitySmul: 50; outside core 0; own 0
+ArithmeticProofFramework.ResidueGeometry.LevelLift.aevalEqAlgebraMap: 8208; outside core 1736; outside core ∪ citations 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.spanUnivGeMatrixCondition: 8112; outside core 1640; own 1295
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.isUnitEqDomain: 6211; outside core 199; own 4
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.labEqCard: 4562; outside core 155; own 1
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.Lift.finsuppEqZMod: 4518; outside core 139; own 1
+  ArithmeticProofFramework.ResidueGeometry.spanUnivIdentity: 5874; outside core 73; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.PrimeIcoLinearIndependentIndicator.indicatorIdentity_2: 3746; outside core 47; own 21
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.finrankIdentityIdentity_2: 4187; outside core 22; own 2
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.finsuppSingle_5: 1136; outside core 21; own 2
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.submoduleZModFinrankIdentity: 121; outside core 12; own 2
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.submoduleZMod_19: 120; outside core 11; own 1
+  ArithmeticProofFramework.ResidueGeometry.AtTopMatrixCondition.ringHomBound: 4164; outside core 10; own 0
+  ArithmeticProofFramework.ResidueGeometry.LiftingModel.liftInProof_2: 4034; outside core 8; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.addIdentity_36: 1238; outside core 7; own 3
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.isUnitMatrixZMod: 9; outside core 6; own 3
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.Base.zModEqFinsupp_4: 9; outside core 6; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.Base.zModEqFinsupp_2: 9; outside core 6; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.Base.rootSharpMordellConjecture: 8; outside core 5; own 4
+  ArithmeticProofFramework.ResidueGeometry.submoduleMatrix_36: 1165; outside core 5; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.linearIndependentZMod: 21; outside core 4; own 1
+  ArithmeticProofFramework.ResidueGeometry.submoduleSubmoduleMatrixMem: 1164; outside core 4; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.Base.lEqZero: 6; outside core 3; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.Base.singleIdentity_11: 6; outside core 3; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.submoduleMatrix_18: 480; outside core 3; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.cardIdentity_4: 3; outside core 3; own 2
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.valuationStrictBound_3: 1167; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.zModNotMem: 2; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.spanIdentity_6: 33; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.leAntisymmTransEq_3: 400; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.Base.submoduleZModIdentity_4: 5; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.zModEqOne_2: 3; outside core 2; own 1
+  ArithmeticProofFramework.ResidueGeometry.cardIdentity_24: 1713; outside core 2; own 2
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.Base.submoduleZModIdentity_5: 5; outside core 2; own 0
+  ArithmeticProofFramework.ResidueGeometry.leSuccSubgroupZModEq: 4060; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.lab.eq_1: 399; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.aevalIdentity_8.eq_1: 1; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.finsuppSingleEqFinsupp: 1; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.zModEqC: 2; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.locIdentity_5: 56; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.spanUniv_4.eq_1: 399; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.matrixSubmoduleZMod_2.eq_1: 399; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.exactsConst: 11; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.zModInfty: 20; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.finTwoArrowEquivFinCasesGt_2: 20; outside core 1; own 0
+  ArithmeticProofFramework.ResidueGeometry.LevelLift.eqvSmulGt: 457; outside core 1; own 1
+  ArithmeticProofFramework.ResidueGeometry.Eqv.aevalEqU: 20; outside core 0; own 0
+  ArithmeticProofFramework.GaussianGeometry.instIsIsometricSMulSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupRenamingGroupFM: 213; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.boxMidIdentityEq: 23; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsBoundedWeight.indicatorInProof: 1; outside core 0; own 0
+  ArithmeticProofFramework.RadialMetricAction.box.congr_simp: 11; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.isometrySmulLipschitzWithEq: 40; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.locIdentity: 143; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.instSMulCommClassSubtypePermSampleSpaceMixedAlphabetIndexMemSubgroupMixedRenamingGroupNNRealFM: 269; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.uniqueApplySymmApply: 1; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsUniformLocal.comp: 18; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.Indep.mono: 20; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.Indep.symm: 3; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.IsFixedByStabilizer.mono: 21; outside core 0; own 0
+  ArithmeticProofFramework.L2Filtration.instIsCompleteCAT0: 320; outside core 0; own 0
+  ArithmeticProofFramework.ResidueGeometry.indepIff: 25; outside core 0; own 0
+@OwnAbc.S07R20Pigeon.Lift.liftGt_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.TruncFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {q : PrimePowerFiltrationRule W (j + 1)},
+            O.Lift (hiEndNNReal η l) (windowTent η l) q →
+              ∀ {ρ : NNReal},
+                1 ≤ ρ →
+                  O.Lift l.toNNReal ((fun x => l.toNNReal) ⊓ ρ • windowTent η l)
+                    (shiftProj W l.toNNReal fun E => ρ • q E)
+@OwnAbc.S07R20Pigeon.Lift.distLePow6_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.RoundFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {q : PrimePowerFiltrationRule W (j + 1)},
+            O.Lift (hiEndNNReal η l) (windowTent η l) q →
+              ∃ G',
+                O.Lift 1 (windowIndicator η l) G' ∧
+                  ∀ (ρ : NNReal),
+                    1 ≤ ρ →
+                      ∀ (L : MixedSampleSpace → ZMod (p ^ (j + 1))),
+                        IsUniformLocal L →
+                          dist (shiftProj W l.toNNReal (fun E => ρ • q E) L) (l.toNNReal • G' L) ^ 2 ≤ l ^ 2 / ↑ρ
+@OwnAbc.S07R20Pigeon.Lift.algebIdentity_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p}
+  {j : ℕ} {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.GoodFacts →
+    ∀ {O : LiftingModel D η l G},
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {G' : PrimePowerFiltrationRule W (j + 1)}, O.Lift 1 (windowIndicator η l) G' → IsGoodRule D η l (j + 1) G'
+@OwnAbc.S07R20Pigeon.Lift.liftEqLab_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.TentFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {S : Set ℝ},
+            MeasurableSet S →
+              window η l ⊆ S →
+                ∀ {x : PrimePowerFiltrationRule W (j + 1)},
+                  O.Lift l.toNNReal (S.indicator fun x => l.toNNReal) x →
+                    ∃ q,
+                      O.Lift (hiEndNNReal η l) (windowTent η l) q ∧
+                        ∀ (E₁ E₂ : MixedSampleSpace → ZMod (p ^ (j + 1))),
+                          IsUniformLocal (pairVariables E₁ E₂) →
+                            aevalEqRange W (aevalIdentity_4 η l)
+                                (fibZMod p (onePointZMod_5 p)
+                                  (lab x (fun E => l.toNNReal • PrimePowerFiltrationRule.up (j + 1) G E) E₁ E₂) ↑6) =
+                              lab q (fun E => hiEndNNReal η l • PrimePowerFiltrationRule.up (j + 1) G E) E₁ E₂ ↑6
+'OwnAbc.S07R20Pigeon.Plug.distLePow6'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.algebIdentity'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.liftEqLab'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	16m4.501s
+user	15m36.031s
+sys	0m6.062s
+
+===== LC2: Lifts.lean consumers finrankEqSpan/strictMonoEqUniv (drop-ins first, then release)
+ArithmeticProofFramework.ResidueGeometry.finrankEqSpan: closure 8837; beyond vocabulary 8083
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8839; beyond vocabulary 8085
+ArithmeticProofFramework.ResidueGeometry.finrankEqSpan: closure 8841; beyond vocabulary 8087
+ArithmeticProofFramework.ResidueGeometry.strictMonoEqUniv: closure 8843; beyond vocabulary 8089
+@OwnAbc.S07R20Pigeon.Lift.liftGt_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.TruncFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {q : PrimePowerFiltrationRule W (j + 1)},
+            O.Lift (hiEndNNReal η l) (windowTent η l) q →
+              ∀ {ρ : NNReal},
+                1 ≤ ρ →
+                  O.Lift l.toNNReal ((fun x => l.toNNReal) ⊓ ρ • windowTent η l)
+                    (shiftProj W l.toNNReal fun E => ρ • q E)
+@OwnAbc.S07R20Pigeon.Lift.distLePow6_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.RoundFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {q : PrimePowerFiltrationRule W (j + 1)},
+            O.Lift (hiEndNNReal η l) (windowTent η l) q →
+              ∃ G',
+                O.Lift 1 (windowIndicator η l) G' ∧
+                  ∀ (ρ : NNReal),
+                    1 ≤ ρ →
+                      ∀ (L : MixedSampleSpace → ZMod (p ^ (j + 1))),
+                        IsUniformLocal L →
+                          dist (shiftProj W l.toNNReal (fun E => ρ • q E) L) (l.toNNReal • G' L) ^ 2 ≤ l ^ 2 / ↑ρ
+@OwnAbc.S07R20Pigeon.Lift.algebIdentity_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p}
+  {j : ℕ} {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.GoodFacts →
+    ∀ {O : LiftingModel D η l G},
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {G' : PrimePowerFiltrationRule W (j + 1)}, O.Lift 1 (windowIndicator η l) G' → IsGoodRule D η l (j + 1) G'
+@OwnAbc.S07R20Pigeon.Lift.liftEqLab_of : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {W : ResidueGaussianGeometry p} {j : ℕ}
+  {D : PrimeDigitModel W} {η l : ℝ} {G : PrimePowerFiltrationRule W j} [GaussianGeometry.IsDense W],
+  OwnAbc.S07R20Pigeon.Lift.TentFacts →
+    ∀ (O : LiftingModel D η l G),
+      IsAdmissibleWindow p η l →
+        IsGoodRule D η l j G →
+          ∀ {S : Set ℝ},
+            MeasurableSet S →
+              window η l ⊆ S →
+                ∀ {x : PrimePowerFiltrationRule W (j + 1)},
+                  O.Lift l.toNNReal (S.indicator fun x => l.toNNReal) x →
+                    ∃ q,
+                      O.Lift (hiEndNNReal η l) (windowTent η l) q ∧
+                        ∀ (E₁ E₂ : MixedSampleSpace → ZMod (p ^ (j + 1))),
+                          IsUniformLocal (pairVariables E₁ E₂) →
+                            aevalEqRange W (aevalIdentity_4 η l)
+                                (fibZMod p (onePointZMod_5 p)
+                                  (lab x (fun E => l.toNNReal • PrimePowerFiltrationRule.up (j + 1) G E) E₁ E₂) ↑6) =
+                              lab q (fun E => hiEndNNReal η l • PrimePowerFiltrationRule.up (j + 1) G E) E₁ E₂ ↑6
+'OwnAbc.S07R20Pigeon.Plug.distLePow6'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.algebIdentity'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OwnAbc.S07R20Pigeon.Plug.liftEqLab'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m11.820s
+user	1m45.063s
+sys	0m6.019s
