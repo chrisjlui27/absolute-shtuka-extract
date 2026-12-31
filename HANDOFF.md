@@ -25,7 +25,7 @@ toward a solution; its no-go table and requirement list are complete.
 | 120 | Bridge the torus spine to abc's second half | Step 6.A's two generic layers (Zorn, invariant solution) ours | open | Touches `LEDGER.md`, `STEP6.md` |
 | 121 | Own existence steps 8, 9 and 11 | Step 9 C2, duality, rerouting ours; step 8 parity piece; step 11 measured | open, stopped clean | Touches `LEDGER.md` |
 | 122 | Own step 7's Gaussian groundwork | Docs only: thread handoff `own-abc/step7-memos/gaussian-handoff/HANDOFF-tue.md`, T2 line, STEP7 pause note (all Lean merged in PR 117) | open | Also edits `OPEN-TARGETS.md` and `STEP7.md`. |
-| (this thread's PR) | Write the handoff | this file, reconciled `OPEN-TARGETS.md`, ledger status note, PLAN-v2 status | open, docs only | Its `OPEN-TARGETS.md` already contains 118's and 122's edits: on conflict take this PR's version. |
+| 123 | Write the handoff | this file, reconciled `OPEN-TARGETS.md`, ledger status note, PLAN-v2 status | open, docs only | Its `OPEN-TARGETS.md` already contains 118's and 122's edits: on conflict take this PR's version. |
 
 **Merge order suggested:** 120 → 119 → 121 (each touches a different row of `LEDGER.md`; expect small textual
 conflicts in the header/totals lines, resolve by keeping both rows), then 118 → 122 (both touch `STEP7.md` and
