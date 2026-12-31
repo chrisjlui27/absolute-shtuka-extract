@@ -84,7 +84,7 @@ Lean: `S09Cut`, `S09Expander`, `S09RouteVal`, `S09RouteNet`, `S09RouteHouse`, `S
 
 | input | release theorem | size | plan |
 |---|---|---|---|
-| duality | `MemExpCondition.expBound_12` | 247 | next: Strassen-type separation (`existsExpMatrix`) and the upgrade of a spectral point to a valuation (`logIdentity_14`) |
+| duality | `MemExpCondition.expBound_12` | 247 | **ours (Dec 31): `duality_own`, 0 release theorems, §10** |
 | rerouting | `notPosHdiam` | 271 | after duality |
 | four-point ⇒ flat | `MaxCondition_2.finsuppEqAdd` | 595 | step 10 thread (CN) |
 
@@ -168,3 +168,41 @@ F ⊕ F' ≲ T ⊕ T'` for integral nonzero `T, T'` and integral `F'`). 0 releas
 
 Size estimate (before the sums were done): sums ≈ 600 lines; rank function and amplification ≈ 300; compactness and Zorn ≈ 400 (Mathlib's
 Tychonoff and Zorn); valuation step ≈ 300. Several sessions.
+
+## 10. Duality is ours (Dec 31)
+
+`OwnAbc.Step9.duality_own : Duality memC` and `step9_own''` (step 9 from step 8 given four-point ⇒ flat and
+rerouting only) audit at **0 release theorems**. Files and the math, in order:
+
+1. **Cones** (`S09DualCone`, Mathlib only). A set `C` of functionals on a monoid-up-to-`C`, closed, a convex cone,
+   stable under `f ↦ f(S·_)`, with `0 ≤ f(U) ≤ c(U)·f(1)`. Normalised members are compact (Tychonoff);
+   approximate linear constraints have exact solutions (ultrafilter limit). **Dichotomy**: for `S` and `l > 0`, the
+   Cesàro sums of `l^{-n} f(S^n·_)` give a member with `l·g ≤ g(S·_)` everywhere or `g(S·_) ≤ l·g` everywhere.
+   **Multiplicative point**: finite intersections over pairs `(S, l)` (dichotomy, then cut the cone), compactness;
+   then `g(SU) = g(S)g(U)` from both inequalities at `l = g(S) ± δ`. **Averaging**: `l·p_{m+1}(TW) ≤ p_m(SW)` and
+   `p_{m+1}(1) ≥ 1` give a normalised `f` with `l·f(TW) ≤ f(SW)` (sum `p_0..p_N`, divide, limit).
+2. **Exact restrictions** (`S09DualRAlg`): reindexing, composition, Kronecker products, zero, scalars, the unit,
+   **pushing labels** (fix unread coordinates at a base point), `F+G ≼ F ⊕ G`, `U ≼ GHZ_J ⊗ B` once `J` exceeds the
+   entry count, `GHZ_J⊗B ⊕ GHZ_{J'}⊗B ≼ GHZ_{J+J'}⊗B`.
+3. **One-alphabet tensors** (`S09DualOb`): objects `Ob V`, product `⊗`, unit; `Pt ψ` = monotone under `≼`,
+   subadditive, `ψ(0) = 0`. These form a cone with `c(U) = #entries` (`U = Σ_x U(x)δ_x`, each `≼ 1`).
+4. **Rank function** (`S09DualRank`): `ν_B(U) = min{J | U ≲ GHZ_J ⊗ B}`. Monotone (rational `≼` then `≲`, by
+   clearing denominators), subadditive (`F+G ≼ qF ⊕ qG ≲ … ≼ GHZ_{J+J'}⊗B`, with `F ≲ GHZ_0⊗B ⇒ F = 0` for the
+   edge case), respects `≲` after tensoring with any `U`, and the **power step**
+   `ν_{T^{m+1}}(S^{m+1}TW) ≤ ν_{T^m}(S^m SW)`.
+5. **Amplification** (`S09DualAmp`): `(GHZ_J ⊗ U)^{⊗k}` is `J^k` integer slices of `U^{⊗k}`, so a GHZ factor costs
+   only a count; powers of powers are powers; a leftover `S^{⊗r}`, `r < m`, is exact by rank-one pieces. Hence if
+   every `η` has `S^m ≲ GHZ_J ⊗ T^m` with `J ≤ e^{ηm}`, then `S ≲ T`.
+6. **Spectral point** (`S09DualPoint.spectral`): from `S ≴ T`, amplification gives `η`; `p_m(W) =
+   e^{-ηm}ν_{T^m}(S^m W)` averages to `f` with `e^η f(TW) ≤ f(SW)`; a multiplicative point of the cone cut by these
+   relations and by `≲` between integral tensors has `φ(T) < φ(S)`.
+7. **Binomial bound** (`S09DualBinom`): for monotone, subadditive, multiplicative, normalised `ψ` on tensors with legs
+   `V`: `(S+T)^{⊗n} ≼ (S⊕T)^{⊗n} = Σ_k D_k`, `D_k ≼ G_k ⊗ S^{⊗k} ⊗ T^{⊗(n−k)}` with `G_k` the GHZ tensor on
+   weight-`k` words, `G_k ≼ GHZ_2^{⊗n}`. So `ψ(S+T)^n ≤ (n+1)(max·ψ(GHZ_2))^n`; `n`-th roots.
+8. **Valuation** (`S09DualVal`): `val(T, y) = log φ(push_y T)`; `≲` survives pushing labels (`mem_push`), so
+   `distLeAdd memC` holds; `add` is the binomial bound; `const`: a tensor reading one leg is `≼ 1`.
+9. **Duality** (`S09DualFinal.duality_own`): if `S ≴ T` then `push_id S ≴ push_id T`, the spectral point separates
+   them, and its valuation contradicts the hypothesis.
+
+Open targets: moves **T2** only (the existence chain is more ours). T1 does not move: the spectral point is
+obtained by compactness (Tychonoff, ultrafilter limits), not constructed.
