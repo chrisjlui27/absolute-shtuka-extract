@@ -60,9 +60,15 @@ laws) moves T1 too, and should say so.
 (own-abc `LEDGER.md`, `STEP7.md`).
 **Proved.** Steps 1–5 all ours (PR 100). Step 7: lift-family and pinch assembly, level-condition calculus (window
 bookkeeping), plane count (Bose NᵀN = pI + J), Pythagoras assembly, choice of p, clean prime q (PRs 101, 103, 108).
-**Remaining (imported).** Step 6 has no ledger row. Step 7 residue: lifting-model existence (~6,600, spectral
-theorem `measurableSetEqIoc` 5,059), Witt action nodes 11–14, Frobenius-limit core (1,759), Gaussian-model
-foundations (~690). Steps 8–11 imported; step 10's CN polynomial-matrix identity (I3) is the named next target.
+**Step 7, rounds 4–24 (PR 118, paused Dec 31; handoff `own-abc/step7-memos/HANDOFF.md`).** Layers ours: rank
+invariance, Frobenius-limit core (contraction on the CAT(0) cone), subLeGen (479/0), jet Gram arithmetic, Witt nodes
+11–14, partner and opposite constructions, castGtNeSec (domination + equal mass + rigidity), the SL₂ realisation (known
+in kind: Katz/Gieseker + Steinberg; combination uncited) and the Weyl-conjugation block. What is left under them is
+release definitions and shared grading vocabulary, not unread mathematics; the biggest single item is the lattice
+quotient (~90 beyond vocabulary).
+**Remaining (imported).** Step 6 has no ledger row. Step 7 residue (older list, superseded for step 7 by the line
+above): lifting-model existence, Witt action, Frobenius-limit core, Gaussian-model
+foundations (~690 at round 5; **469** after Gaussian groundwork G1–G12, PR 117 merged Dec 31: of the 469, ~315 are shared vocabulary such as the renaming group, submodule-system rank axioms and model definitions, and every remaining single piece is ≤ 10). Steps 8–11 imported; step 10's CN polynomial-matrix identity (I3) is the named next target.
 **Check.** Does a ledger count drop, or does a row move from imported to ours, under the audit standard?
 
 ## T3. Bridge the torus spine to abc's second half (step 6)
@@ -137,6 +143,8 @@ Scholze's definition?
 | Torus spine → second half (memo) | T3, T1 | T3 *proved*: act two triple-free; 𝔾_m torus found in gln closures. H2 not compiled. T1: H5 restates the no-go for finite-rank torus pictures (nothing new). |
 | Scholze "Jugendtraum" notes | T7 | *Requirements*: firsthand spec to test against. No comparison proved. |
 | Neon second reply, links checked (PLAN-v2) | T1 | Helminen's Hexagon abstract (Dec 23) states the same flat-apartment no-go; agrees, adds nothing we use. |
+| Gestalten reading (`gestalten-reading/memo.md`) | T7, T1 | T7 *Requirements*: flow as torsor data, Frobenius at closed points as theorem, p-adic integral locus Scholze lacks. Follow-up: in gln `pencilFibre_smul_leAlong` the Frobenius step is exact (scaling by p = Frobenius pull-back at t^p=t+1); the only lax step is one carry at node p−1→0. Matches Scholze's Frobenius periodicity; check passed in weak form (gln lemma, not a model field). T1: nothing (no inequalities in Gestalten). |
+| Gaussian groundwork G1–G12 (PR 117, merged Dec 31) | T2 | *Proved*: averaging lemma incl. √N bound (CAT(0) + renaming symmetry, no Gaussian law), partition-path toolkit, stepSub rank calculus, weight extension, Weyl uniqueness, NatAbs, orthogonal cones as product. Pythagoras residue 913 → 469. T1: nothing. |
 
 **Net for Dec 30.** No result moves T1 toward a solution. T1's no-go table and requirement list are now complete
 and in one place. The live way to change T1 is T4's orthogonality-only rewrite, which would weaken T1's

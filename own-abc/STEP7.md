@@ -1216,3 +1216,42 @@ vocabulary with all 64 leaves ours); `hLMonoFibreGt` 2,854 → 2,819; `castGtNeS
 
 **Where it stops** (222 outside the core): the Weyl-conjugation block `morGtIdentity_17/_13`/`mulEqTor` (~100 each,
 shared; this is `stepLePow`'s real weight), Riemann–Roch defect `scalarColumnImageStrictBound` (31), small leaves.
+
+---
+
+# Round 24 (Dec 31): Weyl conjugation and the definition refactors
+
+Lean in `own-abc/OwnAbc/S07R24Weyl`, `S07R24Defs`. Memos in `own-abc/step7-memos/round24/`. All layers cite 0 release
+theorems under the strict check; 0 beyond vocabulary up to equation lemmas (`weylU`/`weylV` 5, `stepLePow_of` 34 from
+`idealBound_2`'s statement vocabulary). Axioms propext, Classical.choice, Quot.sound.
+
+## Weyl-conjugation block: closed
+
+`morGtIdentity_17`, `morGtIdentity_13`, `mulEqTor` proved on our side (`weylU`, `weylV`, `torus`) from `GradFacts` (11
+statements of the release's grading calculus, none mentioning u, v, n or SL₂). Classical: torus acting on root groups,
+rank-one Bruhat relation n(t) = u(t)v(−t⁻¹)u(t), rigidity U⁻ ∩ Stab(W_<) = 1 (Steinberg, Lectures §3, §6). The 2×2
+identity n(t)n(1)⁻¹ = diag(t⁻¹, t) (`sl2Torus`) from Mathlib alone. `stepLePow` now needs only Steinberg's presentation
+(1 field) plus `GradFacts`: 269/115 → 219/65 (own 0). Riemann–Roch defect `defectBound_of` (window pigeonhole from
+Mathlib), `sumMemNotInPrime_of`, `algebraMapMemCardIdentity`/`mulIdentityISupCongrEq` `_of` layers.
+
+Consumers (closure / outside core; release → +round 23 → +round 24): `stepEqOnePoint` 1,508/283 → 1,471/246 →
+1,410/185; `hLMonoFibreGt` 2,854 → 2,819 → 2,780; `castGtNeSec` 8,008 → 7,973 → 7,934. Of the 222 outside the core, 147
+remain: 74 one shared grading-calculus base, 27 under `existsSpanUniv` (diag(φ) = Σφ(i)π_i) — framework bookkeeping.
+Correction to round 23: the ~90 overlap is `mulIff_15/_40` and `existsSpanUniv`, not `stabIff_2`/`existsStepStab`.
+
+## Own jet filtration (closes round 17 items 2–3) and the metric quotient
+
+`jetF` with our own field proofs, `jetF_eq` (= release `supportMemIdeal`, by `rfl`), constructor `IsL2Filtration.lowInt`
+as hypothesis `LowInt`; `QLim`, `JetGram`, `JetNorm`, `FiltLim`, `FiltLayer`, `JetGeneric`, `ConstGram`, `ConstJet`
+restated (24 layers). Round-17 files merged. Consumers (closure / beyond vocabulary; round 17 → merged → own filtration):
+`addBound_8` 615/171 → 597/153 → 554/110; `subLeDist` 446/163 → 438/155 → 382/99; `phi_subLeDist_5/7` 861/382 → 851/372
+→ 812/333; `phi_subLeDist_14` 599/112 → 591/104 → 538/51.
+
+Metric quotient `surjectiveEqRel` ours (`surjEqRelJ`, closure 1 given the lattice quotient `LatQuotJ`); it measures 153
+beyond vocabulary (not 128), of which 117 is the lattice quotient. Consumers move little (`existsSub` 1,140 → 1,131,
+`algebraMapEqIsUnit` 4,211 → 4,206): the weight is the lattice quotient itself. The graded system `grImpl` was not
+rebuilt (≤ 65 removable; it sits inside release proofs, so an own version needs those proofs rebuilt).
+
+## Final state of step 7 (Dec 31, paused for the week)
+
+See `own-abc/step7-memos/HANDOFF.md`.
