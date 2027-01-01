@@ -18,8 +18,8 @@ toward a solution; its no-go table and requirement list are complete.
 
 ## 2. PRs at the pause (repo `chrisjlui27/absolute-shtuka-extract`)
 
-**Update 31 Dec, ~17:10 UTC:** Lui merged PRs 118–122 (16:59–17:07 UTC). Only PR 123 (this handoff) is open; main is
-already merged into it, with no conflicts. The table below is the state before those merges.
+**Update 31 Dec, ~17:10 UTC:** Lui merged PRs 118–122 (16:59–17:07 UTC). PR 123 (this handoff) was merged the same
+evening. The table below is the state before those merges.
 
 | PR | Thread | What | State on Dec 31 | Note |
 |---|---|---|---|---|
@@ -126,7 +126,16 @@ thread has standing permission.
 
 ## 4. Recommended first moves on Tuesday, ranked
 
-1. **Merge PR 123** (118–122 are already merged) and **re-measure the top theorems** once. Cheapest, and it
+0. **Read the price in OpenAI's "The arithmetic tensor curve" (Dec 30)**, narrow, in this thread (Lui chose
+   "Same thread, on Tuesday" on Jan 1). Source reading only, no Lean builds. Read only Paper I §§2–4 and the product
+   formula of the Dec 19 paper ("RH for elliptic curves over Q and symmetric powers", Thm 3.5). Answer two questions:
+   (a) is the "admissible Euclidean tensor price" explicit anywhere past two-site and diagonal (GHZ) tensors, and
+   (b) does it match gln's AdelicModel layer? First pass (coordinator, Jan 1, nothing checked): the price is a
+   Strassen spectral point that exists by ultrafilter, compactness and Zorn, and it is explicit only on two-site and
+   GHZ tensors, so T1 is not solved. T7 gains a requirement: the guide leaves the local comparison with Scholze open.
+   The paper cites the Alpöge–Claude Lean and Sernau, not gln, and says nothing on abc. The reading list with line
+   numbers is in the memory note research-openai-tensor-curve.
+1. **Re-measure the top theorems** once (PRs 118–123 are merged). Cheapest, and it
    turns a week of `_own` theorems into one honest number per step.
 2. **CN for valuation metrics** (T2): the single import shared by steps 9 and 10.
 3. **Decide the step 7 endgame with Lui**: declare step 7 understood (residue = release definitions and vocabulary),
